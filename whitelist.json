@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7339,
-  "last_updated": "2026-11-28T15:59:04.491Z",
+  "version": 7340,
+  "last_updated": "2026-11-28T15:59:08.859Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "370RoHa5Y1JuHncF8kfLej",
+      "title": "כל מה שתגיד",
+      "artist": "ליאור פינטו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:59:08.859Z"
+    },
     {
       "id": "6pilZa7CdnpxxDXVHJZrrc",
       "title": "למה אני אוהב אותך",
