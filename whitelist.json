@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7541,
-  "last_updated": "2026-11-28T19:25:27.637Z",
+  "version": 7543,
+  "last_updated": "2026-11-28T19:25:32.183Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OlZQcdfGmkMXAXPZVlNyV",
+      "title": "את כל מה שרציתי לאהוב",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:32.183Z"
+    },
+    {
+      "id": "6VDYDLGIcBGQmZIfFMmTqK",
+      "title": "טראנס הדרדסים",
+      "artist": "דרדסים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:32.183Z"
+    },
     {
       "id": "7J2QRVIvlY0fF4VXyjm5UZ",
       "title": "קולות הנושמים",
