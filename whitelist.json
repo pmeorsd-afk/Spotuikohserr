@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7396,
-  "last_updated": "2026-11-28T16:04:42.100Z",
+  "version": 7397,
+  "last_updated": "2026-11-28T16:04:47.245Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ya4jlZgG3ELu1n3SKrZyA",
+      "title": "Arp 303",
+      "artist": "Astral Light",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:04:47.245Z"
+    },
     {
       "id": "091k57HL6VXPUBIQ2TOf4l",
       "title": "תגידי ת'אמת",
