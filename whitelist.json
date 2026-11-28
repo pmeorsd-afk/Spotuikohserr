@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7545,
-  "last_updated": "2026-11-28T19:42:12.647Z",
+  "version": 7546,
+  "last_updated": "2026-11-28T19:50:37.827Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OptkEJ1n567OVM1ojeZUZ",
+      "title": "Shape of You",
+      "artist": "Boostereo, Audino, Nexeri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:50:37.827Z"
+    },
     {
       "id": "1ttb9BhW6H9pFgwfpkUz9k",
       "title": "שמש",
