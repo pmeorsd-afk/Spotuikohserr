@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7372,
-  "last_updated": "2026-11-28T16:02:00.008Z",
+  "version": 7373,
+  "last_updated": "2026-11-28T16:02:03.644Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "35WX8A6Moz3IDd7VdOYZXM",
+      "title": "Weekend",
+      "artist": "Dekel, Shtuby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:03.644Z"
+    },
     {
       "id": "0I4p8xyF51Xxdj50lKYy2I",
       "title": "ילדה מתל אביב",
