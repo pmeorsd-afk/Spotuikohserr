@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7326,
-  "last_updated": "2026-11-28T15:57:38.949Z",
+  "version": 7327,
+  "last_updated": "2026-11-28T15:57:54.257Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5uYaRfuYWR8MtomnhZFGds",
+      "title": "מבור אל הר",
+      "artist": "Ben Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:57:54.257Z"
+    },
     {
       "id": "5CWcUbkHHz99ivxKVEXFpa",
       "title": "מודה אני",
