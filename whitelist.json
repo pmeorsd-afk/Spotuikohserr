@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7361,
-  "last_updated": "2026-11-28T16:00:56.714Z",
+  "version": 7362,
+  "last_updated": "2026-11-28T16:01:02.790Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BDlslPSchChRC1hXbb80e",
+      "title": "Aura",
+      "artist": "Freedom Fighters, Dekel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:01:02.790Z"
+    },
     {
       "id": "7373WHGxYygvhyOv2SbWGt",
       "title": "את יפה & מספרת לי עולם",
