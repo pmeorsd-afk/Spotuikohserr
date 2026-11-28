@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7522,
-  "last_updated": "2026-11-28T18:42:53.968Z",
+  "version": 7523,
+  "last_updated": "2026-11-28T18:42:58.100Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6curRKNltpU23TF44qIJVA",
+      "title": "יו יה",
+      "artist": "Kaveret",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:42:58.100Z"
+    },
     {
       "id": "0zS8wOi1fILDb5yMbAB14h",
       "title": "פודקאסט על רצח",
