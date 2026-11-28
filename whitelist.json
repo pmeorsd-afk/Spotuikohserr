@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7463,
-  "last_updated": "2026-11-28T16:15:14.378Z",
+  "version": 7464,
+  "last_updated": "2026-11-28T16:15:17.992Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FFaBT8Jal7HSw1fh2qQvr",
+      "title": "לשכוח אותך",
+      "artist": "ליאב מורחי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:17.992Z"
+    },
     {
       "id": "7IsffpfJ1SHEu4EEiyAjng",
       "title": "קפה וסיגריה",
