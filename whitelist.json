@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7480,
-  "last_updated": "2026-11-28T16:17:03.875Z",
+  "version": 7481,
+  "last_updated": "2026-11-28T16:25:16.838Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2BRFVDz6J5p422Sr8EYtGT",
+      "title": "אעופה אשכונה",
+      "artist": "Yossi Mor, Leilot De Manat Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:25:16.838Z"
+    },
     {
       "id": "7dEKwMoUZCpvUFLLuJQjju",
       "title": "I Was Made For Lovin' You - Single Mix",
