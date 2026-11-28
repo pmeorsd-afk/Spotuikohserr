@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7497,
-  "last_updated": "2026-11-28T17:28:58.315Z",
+  "version": 7498,
+  "last_updated": "2026-11-28T17:29:02.532Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1JOC7PhEEO4ar457hfrg9R",
+      "title": "את כבר לא איתי",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:29:02.532Z"
+    },
     {
       "id": "1GfLKqo01z64o3vJSgdiHv",
       "title": "אשרינו",
