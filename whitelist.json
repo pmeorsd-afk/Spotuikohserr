@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7501,
-  "last_updated": "2026-11-28T17:39:49.261Z",
+  "version": 7502,
+  "last_updated": "2026-11-28T17:39:53.115Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0QJzNjHLWwsts5MhgomqPw",
+      "title": "התמונות שבאלבום",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:39:53.115Z"
+    },
     {
       "id": "4OyJVoYrtdZnuxBBkf8syc",
       "title": "דברי אלי",
