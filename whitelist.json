@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7551,
-  "last_updated": "2026-11-28T20:02:12.891Z",
+  "version": 7552,
+  "last_updated": "2026-11-28T20:02:16.605Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1qmvFRX84cALAVse2VD798",
+      "title": "מחרוזת: היא לא יודעת",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:02:16.605Z"
+    },
     {
       "id": "3HghEbcnlau89q7TwhJpiV",
       "title": "יה",
