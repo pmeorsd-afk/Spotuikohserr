@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7327,
-  "last_updated": "2026-11-28T15:57:54.257Z",
+  "version": 7328,
+  "last_updated": "2026-11-28T15:58:22.048Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4WhXDuOk4Me4aqXNF7CZ02",
+      "title": "בוכה כמו צונאמי",
+      "artist": "Ben Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:22.048Z"
+    },
     {
       "id": "5uYaRfuYWR8MtomnhZFGds",
       "title": "מבור אל הר",
