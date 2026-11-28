@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7464,
-  "last_updated": "2026-11-28T16:15:17.992Z",
+  "version": 7465,
+  "last_updated": "2026-11-28T16:15:21.758Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2b3Tw29XHX7fo5m7ZPGXS0",
+      "title": "כלא 6",
+      "artist": "אברהם חתומה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:21.758Z"
+    },
     {
       "id": "3FFaBT8Jal7HSw1fh2qQvr",
       "title": "לשכוח אותך",
