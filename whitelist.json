@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7429,
-  "last_updated": "2026-11-28T16:10:17.685Z",
+  "version": 7430,
+  "last_updated": "2026-11-28T16:10:21.302Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "47AQd4RdCm34RjkHGjSSar",
+      "title": "מיליון שירים",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:10:21.302Z"
+    },
     {
       "id": "3O0QW7Fx35Sf5nMWAJpGzy",
       "title": "עשר מעשר 10/10",
