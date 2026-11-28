@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7536,
-  "last_updated": "2026-11-28T19:25:15.603Z",
+  "version": 7538,
+  "last_updated": "2026-11-28T19:25:19.787Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zvPXrGluBOhiMA2mlwSBG",
+      "title": "את",
+      "artist": "Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:19.787Z"
+    },
+    {
+      "id": "3ksxh9kid1G24IigxgD8qX",
+      "title": "מדליקה לי הכל & כולנו רוצים אהבה - Live",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:19.787Z"
+    },
     {
       "id": "6mCWbMMxaK5FsCpI9jNQUb",
       "title": "Sacrifice",
