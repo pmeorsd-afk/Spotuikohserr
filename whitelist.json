@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7410,
-  "last_updated": "2026-11-28T16:05:51.584Z",
+  "version": 7411,
+  "last_updated": "2026-11-28T16:05:56.230Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58pWWWIePapqY8IjRdGauf",
+      "title": "Move Ya Body",
+      "artist": "Yalla Habebe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:56.230Z"
+    },
     {
       "id": "2jLcwYog8ujcWJd2I4bBnM",
       "title": "SING IT BACK",
