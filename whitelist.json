@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7407,
-  "last_updated": "2026-11-28T16:05:39.016Z",
+  "version": 7408,
+  "last_updated": "2026-11-28T16:05:42.685Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ekoUHScohhFaSE5yS28K3",
+      "title": "Nova",
+      "artist": "Ace Ventura, Protonica",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:42.685Z"
+    },
     {
       "id": "6zxh76orN21elxPfN7XzMm",
       "title": "בית עם גינה",
