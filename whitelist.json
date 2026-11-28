@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7335,
-  "last_updated": "2026-11-28T15:58:52.269Z",
+  "version": 7337,
+  "last_updated": "2026-11-28T15:58:55.756Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J6wWk0mX39zaozfvuIglw",
+      "title": "ידיים זרות",
+      "artist": "נתנאל ששון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:55.756Z"
+    },
+    {
+      "id": "5D8RWM6CFLtMspqwMisQx7",
+      "title": "תמיד זה סרט",
+      "artist": "Ilay Elmakys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:55.756Z"
+    },
     {
       "id": "4QxVmYegUr1QyMhRJQx08L",
       "title": "נשיקות ודמעות",
