@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7425,
-  "last_updated": "2026-11-28T16:09:26.525Z",
+  "version": 7426,
+  "last_updated": "2026-11-28T16:09:30.183Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1m9QQafn8Mfab5OtJZ60s5",
+      "title": "גולגול מנקות",
+      "artist": "אוריה אזערי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:09:30.183Z"
+    },
     {
       "id": "0r4KbuRGB9ZhWMU0jNINln",
       "title": "עיניים עצובות",
