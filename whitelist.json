@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7331,
-  "last_updated": "2026-11-28T15:58:37.089Z",
+  "version": 7332,
+  "last_updated": "2026-11-28T15:58:41.292Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gxoP5GgbMJUyvfjoUnbfx",
+      "title": "בלאגן",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:41.292Z"
+    },
     {
       "id": "5DZ8C4ECBGxveR31MDq0BV",
       "title": "אופוריה",
