@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7412,
-  "last_updated": "2026-11-28T16:05:59.742Z",
+  "version": 7414,
+  "last_updated": "2026-11-28T16:06:03.442Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tLtX32DPebVlYyOY6LhDw",
+      "title": "Crush",
+      "artist": "Niki Muxx",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:06:03.442Z"
+    },
+    {
+      "id": "62Aipi6vLvWKU3B9VVp36I",
+      "title": "Fallin'",
+      "artist": "Vanetty, Loubna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:06:03.442Z"
+    },
     {
       "id": "5sXlHi2li6ol7a2zXNY44q",
       "title": "צלקות וציורים",
