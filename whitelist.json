@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7505,
-  "last_updated": "2026-11-28T17:42:35.261Z",
+  "version": 7506,
+  "last_updated": "2026-11-28T17:42:38.990Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4GCGH6TJ69neckwITeBFXK",
+      "title": "Earth Song",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:42:38.990Z"
+    },
     {
       "id": "664qQmJ9Gn84A0hjMJ5gF6",
       "title": "בלדה לחובש",
