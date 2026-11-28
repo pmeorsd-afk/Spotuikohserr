@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7370,
-  "last_updated": "2026-11-28T16:01:51.477Z",
+  "version": 7371,
+  "last_updated": "2026-11-28T16:01:56.596Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2tVRpvCXoxQcyXdq1RiX1H",
+      "title": "איך נחזיק ידיים",
+      "artist": "Zohar Ashirov, אליאן כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:01:56.596Z"
+    },
     {
       "id": "7JkZzoSGyeImBpwZZEMd5i",
       "title": "Magneto",
