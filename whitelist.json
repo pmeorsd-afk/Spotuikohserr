@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7534,
-  "last_updated": "2026-11-28T19:04:54.407Z",
+  "version": 7535,
+  "last_updated": "2026-11-28T19:04:57.845Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2o4WZsaLU4kWmzyI9dfIS4",
+      "title": "Nothing Compares 2 U (Single Version) - 2020 Remaster",
+      "artist": "Sinéad O'Connor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:04:57.845Z"
+    },
     {
       "id": "4zLeN6RUtzSFs3GaJF1xpa",
       "title": "מחרוזת: לינדה, ג'ייגולי",
