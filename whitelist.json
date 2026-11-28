@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7457,
-  "last_updated": "2026-11-28T16:14:45.591Z",
+  "version": 7458,
+  "last_updated": "2026-11-28T16:14:49.831Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "42fh4c7HuN09XcqWYtjw4j",
+      "title": "אי אי אי",
+      "artist": "NOROZ, Boi Ecchi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:14:49.831Z"
+    },
     {
       "id": "4ELLF1iMJpE8gS7sRET0VX",
       "title": "מאסטר בפרידות",
