@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7416,
-  "last_updated": "2026-11-28T16:06:50.203Z",
+  "version": 7417,
+  "last_updated": "2026-11-28T16:06:54.901Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Z5H4eYWnIqapCnBJDeFS1",
+      "title": "Last Night",
+      "artist": "Backeer, Elline",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:06:54.901Z"
+    },
     {
       "id": "6akuDFA1O3nxg8JPkCfo2N",
       "title": "Pump It Up! - Radio Edit",
