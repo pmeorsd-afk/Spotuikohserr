@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7348,
-  "last_updated": "2026-11-28T15:59:55.077Z",
+  "version": 7349,
+  "last_updated": "2026-11-28T16:00:17.243Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2QaiXfZCGiMDSWsNAqggh8",
+      "title": "חלומות של אחרים",
+      "artist": "Naor Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:17.243Z"
+    },
     {
       "id": "7fjfVPG1ZkqoPnTjBoNQKu",
       "title": "מצאתי את האור",
