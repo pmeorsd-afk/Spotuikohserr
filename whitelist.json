@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7341,
-  "last_updated": "2026-11-28T15:59:19.559Z",
+  "version": 7342,
+  "last_updated": "2026-11-28T15:59:25.425Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fuzBsFsAuMdtTGQw3gihF",
+      "title": "נופל כמו ילד",
+      "artist": "אורי סבאן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:59:25.425Z"
+    },
     {
       "id": "4qTLgldgQ0a3fA1ZUJHAhA",
       "title": "מי מצחיק אותך",
