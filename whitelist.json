@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7571,
-  "last_updated": "2026-11-28T21:26:53.501Z",
+  "version": 7573,
+  "last_updated": "2026-11-28T21:26:57.276Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EZ8kxsAXxuAf9PqOfqXkx",
+      "title": "שלום לך שלם",
+      "artist": "תזמורת אנדלוסאלם, יצחק כהן, יעקב בן אדיבה, רז אלבז",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:57.276Z"
+    },
+    {
+      "id": "11f61SgsH9Cq0hytwntu1c",
+      "title": "Let Him In",
+      "artist": "Daniel Yizhaky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:57.276Z"
+    },
     {
       "id": "392New8zC94iVvPfp2iSEh",
       "title": "אוצ אוצ",
