@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7447,
-  "last_updated": "2026-11-28T16:12:13.602Z",
+  "version": 7449,
+  "last_updated": "2026-11-28T16:12:17.512Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZfgpguQ2cqSRBZx7TdzPS",
+      "title": "Oh Mein Papa",
+      "artist": "Eddie Calvert",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:17.512Z"
+    },
+    {
+      "id": "5fFNw4YX4N8sR1CFzbPTDW",
+      "title": "דבש ותפוח",
+      "artist": "Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:17.512Z"
+    },
     {
       "id": "3DOc99LAAeUA2mTXNjIoC9",
       "title": "The Lonely Shepherd",
