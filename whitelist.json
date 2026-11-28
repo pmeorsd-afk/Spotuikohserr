@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7504,
-  "last_updated": "2026-11-28T17:40:00.649Z",
+  "version": 7505,
+  "last_updated": "2026-11-28T17:42:35.261Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "664qQmJ9Gn84A0hjMJ5gF6",
+      "title": "בלדה לחובש",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:42:35.261Z"
+    },
     {
       "id": "5BZe10GPqYT83sbwZvZe12",
       "title": "ברחובות העיר",
