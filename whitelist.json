@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7453,
-  "last_updated": "2026-11-28T16:14:26.226Z",
+  "version": 7454,
+  "last_updated": "2026-11-28T16:14:31.922Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4S0NeR728WxyndN8KlFvO6",
+      "title": "Main Themes - From \"Exodus\"",
+      "artist": "Mantovani et son orchestre",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:14:31.922Z"
+    },
     {
       "id": "2DvSxtzTtBaphn0RKUhJ2O",
       "title": "מתוק כשמרלי",
