@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7519,
-  "last_updated": "2026-11-28T18:10:18.946Z",
+  "version": 7520,
+  "last_updated": "2026-11-28T18:29:22.329Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GaZqtJ8Jm4vzsQMkz5z5S",
+      "title": "הפועל פתח-תקוה את חיי",
+      "artist": "06 החזית הכחולה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:29:22.329Z"
+    },
     {
       "id": "4Um5WE9dGmQSulELens2Cu",
       "title": "Alien",
