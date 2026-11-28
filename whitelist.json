@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7556,
-  "last_updated": "2026-11-28T20:34:11.153Z",
+  "version": 7557,
+  "last_updated": "2026-11-28T20:34:16.757Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3oVIKaMJqbaLl7MHmD4E5B",
+      "title": "לבחור נכון - בהופעה בקיסריה 2018",
+      "artist": "Ishay Ribo, Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:34:16.757Z"
+    },
     {
       "id": "1z7FW0nlEBGtQWQ19kz7qp",
       "title": "I Got It From My Mama",
