@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7557,
-  "last_updated": "2026-11-28T20:34:16.757Z",
+  "version": 7558,
+  "last_updated": "2026-11-28T20:34:20.258Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kbj5MwxO1bq9wjT5g9HaA",
+      "title": "Shut Up and Dance",
+      "artist": "WALK THE MOON",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:34:20.258Z"
+    },
     {
       "id": "3oVIKaMJqbaLl7MHmD4E5B",
       "title": "לבחור נכון - בהופעה בקיסריה 2018",
