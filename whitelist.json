@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7489,
-  "last_updated": "2026-11-28T16:51:40.635Z",
+  "version": 7490,
+  "last_updated": "2026-11-28T16:52:07.387Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ycWLEP1GsNjVvcjawXz3z",
+      "title": "Praise The Lord (Da Shine) (feat. Skepta)",
+      "artist": "A$AP Rocky, Skepta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:52:07.387Z"
+    },
     {
       "id": "6gBFPUFcJLzWGx4lenP6h2",
       "title": "goosebumps",
