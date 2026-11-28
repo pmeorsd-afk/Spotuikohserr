@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7376,
-  "last_updated": "2026-11-28T16:02:32.716Z",
+  "version": 7378,
+  "last_updated": "2026-11-28T16:02:36.684Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XwzbtmkJV9LUuLWpoo3Vo",
+      "title": "מלון בהוואי",
+      "artist": "מושיקו ינגילוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:36.684Z"
+    },
+    {
+      "id": "3e4cW9umvBAULvf4DF6Ss5",
+      "title": "Bluetooth",
+      "artist": "Shtuby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:36.684Z"
+    },
     {
       "id": "60kYXmWhiTuBcIXkwKZwzh",
       "title": "Grounding",
