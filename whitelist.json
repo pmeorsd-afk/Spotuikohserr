@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7525,
-  "last_updated": "2026-11-28T18:50:11.654Z",
+  "version": 7527,
+  "last_updated": "2026-11-28T18:50:15.240Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2eq2T5nu5NBvHYKzDatmt3",
+      "title": "ככה זה (לאהוב אותך)",
+      "artist": "Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:50:15.240Z"
+    },
+    {
+      "id": "4bdU4WPc9JeKttnBj9ssDB",
+      "title": "באו הצלילים",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:50:15.240Z"
+    },
     {
       "id": "50PeqUz1BjMw9ayNTk5O4d",
       "title": "I've Been Thinking About You",
