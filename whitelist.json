@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7512,
-  "last_updated": "2026-11-28T17:53:02.373Z",
+  "version": 7513,
+  "last_updated": "2026-11-28T18:03:24.291Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "44BFnXn0fHRMTn3I3ihbU6",
+      "title": "הרם סם סם",
+      "artist": "Cogomelo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:03:24.291Z"
+    },
     {
       "id": "5VYhL1H2kAoXjWt8m2MKVl",
       "title": "שינויי מזג האוויר",
