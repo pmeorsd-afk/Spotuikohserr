@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7343,
-  "last_updated": "2026-11-28T15:59:32.909Z",
+  "version": 7344,
+  "last_updated": "2026-11-28T15:59:36.718Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4C5uJltqcylVyBPen7SkKQ",
+      "title": "מיליונים",
+      "artist": "Dudi Buzaglo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:59:36.718Z"
+    },
     {
       "id": "7EjjOqTUBeW1FpHPRzKt7m",
       "title": "לוקח טרמפ",
