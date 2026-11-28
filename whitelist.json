@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7406,
-  "last_updated": "2026-11-28T16:05:34.402Z",
+  "version": 7407,
+  "last_updated": "2026-11-28T16:05:39.016Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6zxh76orN21elxPfN7XzMm",
+      "title": "בית עם גינה",
+      "artist": "Elior Zandani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:39.016Z"
+    },
     {
       "id": "1M6AT0hruEGN6SsQYsz7EN",
       "title": "חשמל באוויר",
