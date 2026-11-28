@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7538,
-  "last_updated": "2026-11-28T19:25:19.787Z",
+  "version": 7539,
+  "last_updated": "2026-11-28T19:25:24.007Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21sUkbh9rQ8p4luwW9nCpH",
+      "title": "ליבי",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:24.007Z"
+    },
     {
       "id": "2zvPXrGluBOhiMA2mlwSBG",
       "title": "את",
