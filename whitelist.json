@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7321,
-  "last_updated": "2026-11-28T15:57:19.588Z",
+  "version": 7322,
+  "last_updated": "2026-11-28T15:57:23.281Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Zcm1DH6YSlU9y0WAz8F3i",
+      "title": "אני רץ",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:57:23.281Z"
+    },
     {
       "id": "7q40jR7vLHky0IKFTJWJ4K",
       "title": "שלום אהובתי",
