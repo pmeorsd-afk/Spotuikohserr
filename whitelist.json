@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7444,
-  "last_updated": "2026-11-28T16:12:01.892Z",
+  "version": 7445,
+  "last_updated": "2026-11-28T16:12:06.465Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7v7hviqNoOOusVcwE0XifW",
+      "title": "ואת",
+      "artist": "נווה לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:06.465Z"
+    },
     {
       "id": "4DLbzaXY1sH2W5Aq6MjmFT",
       "title": "כמה הייתי רוצה",
