@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7354,
-  "last_updated": "2026-11-28T16:00:33.183Z",
+  "version": 7355,
+  "last_updated": "2026-11-28T16:00:38.320Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3IXvKUVmyaqqw7gkav0XUm",
+      "title": "את שומעת - קאבר",
+      "artist": "Ben Yamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:38.320Z"
+    },
     {
       "id": "4SaU5LnTjJJCazZKll2UoR",
       "title": "Sol",
