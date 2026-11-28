@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7539,
-  "last_updated": "2026-11-28T19:25:24.007Z",
+  "version": 7541,
+  "last_updated": "2026-11-28T19:25:27.637Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J2QRVIvlY0fF4VXyjm5UZ",
+      "title": "קולות הנושמים",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:27.637Z"
+    },
+    {
+      "id": "0OusmFNu4kTlvLifphqzLB",
+      "title": "I'm In California",
+      "artist": "Monday Justice, Natty Rico, Snoop Dogg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:25:27.637Z"
+    },
     {
       "id": "21sUkbh9rQ8p4luwW9nCpH",
       "title": "ליבי",
