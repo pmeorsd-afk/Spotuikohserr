@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7351,
-  "last_updated": "2026-11-28T16:00:25.384Z",
+  "version": 7352,
+  "last_updated": "2026-11-28T16:00:29.333Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1OE6jyIoCVFjU8FOCdNE2g",
+      "title": "Bloom",
+      "artist": "Dekel, Shtuby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:29.333Z"
+    },
     {
       "id": "53kPmnbIp00ICtyuN2dd2u",
       "title": "Luna",
