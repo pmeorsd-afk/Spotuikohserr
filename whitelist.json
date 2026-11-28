@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7347,
-  "last_updated": "2026-11-28T15:59:48.592Z",
+  "version": 7348,
+  "last_updated": "2026-11-28T15:59:55.077Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fjfVPG1ZkqoPnTjBoNQKu",
+      "title": "מצאתי את האור",
+      "artist": "Roee Sendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:59:55.077Z"
+    },
     {
       "id": "7dnf7H2FyA294za7YYpZvq",
       "title": "אין נחמה",
