@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7473,
-  "last_updated": "2026-11-28T16:16:24.204Z",
+  "version": 7474,
+  "last_updated": "2026-11-28T16:16:33.905Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4EiZAtEeemnw0NDxvGtqng",
+      "title": "מחרוזת להיטים",
+      "artist": "בנאל בן ציון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:16:33.905Z"
+    },
     {
       "id": "13SiLAUPLkkGWusaP1bgwW",
       "title": "בסוף היום",
