@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7466,
-  "last_updated": "2026-11-28T16:15:25.128Z",
+  "version": 7467,
+  "last_updated": "2026-11-28T16:15:28.889Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TDap6q3OfRmLKsOE7lOAC",
+      "title": "זיכרונות מפורטו",
+      "artist": "ליאור פינטו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:28.889Z"
+    },
     {
       "id": "7bp3tJtGvTTtY8V4YZWe6i",
       "title": "חורף אחד בלעדייך",
