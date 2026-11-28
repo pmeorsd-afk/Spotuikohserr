@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7543,
-  "last_updated": "2026-11-28T19:25:32.183Z",
+  "version": 7544,
+  "last_updated": "2026-11-28T19:42:05.899Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TieIQTlipul7oxGldyX09",
+      "title": "Big in Japan - Single Version; 2019 Remaster",
+      "artist": "Alphaville",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:42:05.899Z"
+    },
     {
       "id": "2OlZQcdfGmkMXAXPZVlNyV",
       "title": "את כל מה שרציתי לאהוב",
