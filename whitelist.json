@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7520,
-  "last_updated": "2026-11-28T18:29:22.329Z",
+  "version": 7521,
+  "last_updated": "2026-11-28T18:29:26.208Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0iM2vXFebAeChethPC6w5b",
+      "title": "עוד רגע",
+      "artist": "פאר טסי, מאור אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:29:26.208Z"
+    },
     {
       "id": "5GaZqtJ8Jm4vzsQMkz5z5S",
       "title": "הפועל פתח-תקוה את חיי",
