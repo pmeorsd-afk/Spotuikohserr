@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7315,
-  "last_updated": "2026-11-28T15:56:48.230Z",
+  "version": 7316,
+  "last_updated": "2026-11-28T15:56:52.285Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WA1Wlh2P3JqdkeYE1wd85",
+      "title": "פגישה לאין קיץ",
+      "artist": "Arik Einstein, Avner Kenner, ואבנר קנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:52.285Z"
+    },
     {
       "id": "2xtGFPXdUnH7Kqfw9sbIZQ",
       "title": "דרישת שלום מחיים אחרים (מילי) Drishat Shalom Me'Chaim Acherim (Mili)",
