@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7392,
-  "last_updated": "2026-11-28T16:04:26.279Z",
+  "version": 7393,
+  "last_updated": "2026-11-28T16:04:29.928Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4g72i37zDt6O7GWaq4bSlY",
+      "title": "Alice in wonderland",
+      "artist": "Crocoloko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:04:29.928Z"
+    },
     {
       "id": "0lrywsgD35npR4Ezu43E4I",
       "title": "פספסתי ת'רכבת",
