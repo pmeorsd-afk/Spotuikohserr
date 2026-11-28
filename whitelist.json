@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7467,
-  "last_updated": "2026-11-28T16:15:28.889Z",
+  "version": 7469,
+  "last_updated": "2026-11-28T16:15:33.100Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5o7kNY3APZ8rH3IXDMCyEn",
+      "title": "זה לא נורמלי",
+      "artist": "מושיקו ינגילוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:33.100Z"
+    },
+    {
+      "id": "0CBn8vvPOrkJNcdw7oNqiB",
+      "title": "כל החברים סביבנו",
+      "artist": "התאומים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:33.100Z"
+    },
     {
       "id": "6TDap6q3OfRmLKsOE7lOAC",
       "title": "זיכרונות מפורטו",
