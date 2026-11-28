@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7487,
-  "last_updated": "2026-11-28T16:46:16.228Z",
+  "version": 7488,
+  "last_updated": "2026-11-28T16:51:36.887Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Ez93xwoBoFXT6Zk4Mv9CD",
+      "title": "מברוק עליק",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:51:36.887Z"
+    },
     {
       "id": "39shmbIHICJ2Wxnk1fPSdz",
       "title": "Should I Stay or Should I Go - Remastered",
