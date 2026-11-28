@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7527,
-  "last_updated": "2026-11-28T18:50:15.240Z",
+  "version": 7528,
+  "last_updated": "2026-11-28T18:55:45.793Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3c2ZJ0EICFynDGYCeqOrcK",
+      "title": "כאילו אין עולם",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:55:45.793Z"
+    },
     {
       "id": "2eq2T5nu5NBvHYKzDatmt3",
       "title": "ככה זה (לאהוב אותך)",
