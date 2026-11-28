@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7579,
-  "last_updated": "2026-11-28T23:20:23.961Z",
+  "version": 7580,
+  "last_updated": "2026-11-28T23:20:28.200Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5csvWnjl4Md1wxahS8XGIh",
+      "title": "נסיכת הכפר",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T23:20:28.200Z"
+    },
     {
       "id": "1NlgBF1OHrvDKiiQfx8p7v",
       "title": "בננות",
