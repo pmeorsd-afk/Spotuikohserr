@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7507,
-  "last_updated": "2026-11-28T17:42:42.358Z",
+  "version": 7508,
+  "last_updated": "2026-11-28T17:51:32.601Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4aSYwoEt26WqLvOCvxFzGW",
+      "title": "Lev Sameach",
+      "artist": "Sruli Broncher, Yishay Lapidot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:51:32.601Z"
+    },
     {
       "id": "5t4CMwoUwWecA6Q4G6WyeP",
       "title": "אני עוזב",
