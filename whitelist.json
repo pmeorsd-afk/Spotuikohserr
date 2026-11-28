@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7546,
-  "last_updated": "2026-11-28T19:50:37.827Z",
+  "version": 7547,
+  "last_updated": "2026-11-28T19:50:41.830Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0NJdtoQ3RX5ckBjJlNXhlP",
+      "title": "La Isla Bonita",
+      "artist": "Madonna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:50:41.830Z"
+    },
     {
       "id": "2OptkEJ1n567OVM1ojeZUZ",
       "title": "Shape of You",
