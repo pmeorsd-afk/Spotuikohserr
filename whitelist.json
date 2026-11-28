@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7479,
-  "last_updated": "2026-11-28T16:17:00.097Z",
+  "version": 7480,
+  "last_updated": "2026-11-28T16:17:03.875Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dEKwMoUZCpvUFLLuJQjju",
+      "title": "I Was Made For Lovin' You - Single Mix",
+      "artist": "KISS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:17:03.875Z"
+    },
     {
       "id": "5T7ywazdGIydr6JCW6t02j",
       "title": "Smooth Criminal - 2012 Remaster",
