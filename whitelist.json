@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7436,
-  "last_updated": "2026-11-28T16:11:02.010Z",
+  "version": 7437,
+  "last_updated": "2026-11-28T16:11:06.121Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01nkyblqk7T28IhGt8M0II",
+      "title": "הבטחות שלנו",
+      "artist": "Zohar Ashirov, בר סיידו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:11:06.121Z"
+    },
     {
       "id": "5Mmk2ii6laakqfeCT7OnVD",
       "title": "Thong Song",
