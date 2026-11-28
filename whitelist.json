@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7484,
-  "last_updated": "2026-11-28T16:46:05.153Z",
+  "version": 7485,
+  "last_updated": "2026-11-28T16:46:09.202Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DMKwE2E2iYDKY01C335Uw",
+      "title": "Carry on Wayward Son",
+      "artist": "Kansas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:46:09.202Z"
+    },
     {
       "id": "4hV8BiT0KsEIOqtd6xEs0Y",
       "title": "רחוק מכאן",
