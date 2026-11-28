@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7329,
-  "last_updated": "2026-11-28T15:58:25.723Z",
+  "version": 7330,
+  "last_updated": "2026-11-28T15:58:32.877Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5FABPu5ltfDoKCITdHTdcg",
+      "title": "הפרפרים עזבו",
+      "artist": "נתנאל ששון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:32.877Z"
+    },
     {
       "id": "4dmZ8Dh5pxMgxauU3XjQJp",
       "title": "אין כבר פתרון",
