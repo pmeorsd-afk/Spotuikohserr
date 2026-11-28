@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7465,
-  "last_updated": "2026-11-28T16:15:21.758Z",
+  "version": 7466,
+  "last_updated": "2026-11-28T16:15:25.128Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7bp3tJtGvTTtY8V4YZWe6i",
+      "title": "חורף אחד בלעדייך",
+      "artist": "Yossi Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:25.128Z"
+    },
     {
       "id": "2b3Tw29XHX7fo5m7ZPGXS0",
       "title": "כלא 6",
