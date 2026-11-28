@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7380,
-  "last_updated": "2026-11-28T16:02:44.443Z",
+  "version": 7381,
+  "last_updated": "2026-11-28T16:02:53.458Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3SbeHhYAu3FYLFR9zpvnaj",
+      "title": "Hijaz",
+      "artist": "Bubble",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:53.458Z"
+    },
     {
       "id": "3gvpG8zLVtwgpe8SDLIIa5",
       "title": "Duduk",
