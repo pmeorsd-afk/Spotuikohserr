@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7355,
-  "last_updated": "2026-11-28T16:00:38.320Z",
+  "version": 7356,
+  "last_updated": "2026-11-28T16:00:41.946Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ITeo2r9IGAE6D1OPwIhGu",
+      "title": "Nightwatch",
+      "artist": "Dekel, Freedom Fighters",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:41.946Z"
+    },
     {
       "id": "3IXvKUVmyaqqw7gkav0XUm",
       "title": "את שומעת - קאבר",
