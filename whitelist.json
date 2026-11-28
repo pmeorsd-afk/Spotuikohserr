@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7402,
-  "last_updated": "2026-11-28T16:05:14.358Z",
+  "version": 7403,
+  "last_updated": "2026-11-28T16:05:18.526Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "75ZYF3nN8Uil0CEsd6zceE",
+      "title": "Ami San Kho - Aardvarkk Remix",
+      "artist": "Parasense, Aardvarkk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:18.526Z"
+    },
     {
       "id": "6aNPeFPHrmHTYfdW1yKsra",
       "title": "להינשא הלילה & תפילות",
