@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7570,
-  "last_updated": "2026-11-28T21:26:49.734Z",
+  "version": 7571,
+  "last_updated": "2026-11-28T21:26:53.501Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "392New8zC94iVvPfp2iSEh",
+      "title": "אוצ אוצ",
+      "artist": "מלכים א ומלכים ב, Organic Soup",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:53.501Z"
+    },
     {
       "id": "1bbdc3y7eeUORjh7xxIgKb",
       "title": "Adir bamarom",
