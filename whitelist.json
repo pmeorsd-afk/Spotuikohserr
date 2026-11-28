@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7359,
-  "last_updated": "2026-11-28T16:00:52.923Z",
+  "version": 7361,
+  "last_updated": "2026-11-28T16:00:56.714Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7373WHGxYygvhyOv2SbWGt",
+      "title": "את יפה & מספרת לי עולם",
+      "artist": "אלקנה מרציאנו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:56.714Z"
+    },
+    {
+      "id": "0qqDAAtvbyI33B1yzHIkf1",
+      "title": "Golden Hour",
+      "artist": "Dekel, Modus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:56.714Z"
+    },
     {
       "id": "6PTQi1R0q321gPQxGcAHtD",
       "title": "מטייל בדמיון",
