@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7395,
-  "last_updated": "2026-11-28T16:04:38.196Z",
+  "version": 7396,
+  "last_updated": "2026-11-28T16:04:42.100Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "091k57HL6VXPUBIQ2TOf4l",
+      "title": "תגידי ת'אמת",
+      "artist": "גיל אוליאל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:04:42.100Z"
+    },
     {
       "id": "5zLdDJPBi3hUTJUFIrU7Vk",
       "title": "Hasparnua",
