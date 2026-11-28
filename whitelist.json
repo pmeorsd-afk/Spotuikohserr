@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7449,
-  "last_updated": "2026-11-28T16:12:17.512Z",
+  "version": 7450,
+  "last_updated": "2026-11-28T16:12:26.704Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7FiBAcs19ygwCxG0YpowUx",
+      "title": "Midnight",
+      "artist": "The Shadows",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:26.704Z"
+    },
     {
       "id": "3ZfgpguQ2cqSRBZx7TdzPS",
       "title": "Oh Mein Papa",
