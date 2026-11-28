@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7427,
-  "last_updated": "2026-11-28T16:09:48.917Z",
+  "version": 7428,
+  "last_updated": "2026-11-28T16:10:13.998Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29h65sDHYEl2ni8iWHjpU8",
+      "title": "אשקלוני רווק",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:10:13.998Z"
+    },
     {
       "id": "3VkMJMaEYM2tcjv4uFMk1E",
       "title": "Hatuna",
