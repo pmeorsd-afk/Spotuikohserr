@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7462,
-  "last_updated": "2026-11-28T16:15:10.707Z",
+  "version": 7463,
+  "last_updated": "2026-11-28T16:15:14.378Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IsffpfJ1SHEu4EEiyAjng",
+      "title": "קפה וסיגריה",
+      "artist": "טל בן גיגי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:14.378Z"
+    },
     {
       "id": "1LzQKhZ2wcNCJm8qRpOpOy",
       "title": "חץ וסוכריה",
