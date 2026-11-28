@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7411,
-  "last_updated": "2026-11-28T16:05:56.230Z",
+  "version": 7412,
+  "last_updated": "2026-11-28T16:05:59.742Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sXlHi2li6ol7a2zXNY44q",
+      "title": "צלקות וציורים",
+      "artist": "מיתר רובין, כפיר עזרן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:59.742Z"
+    },
     {
       "id": "58pWWWIePapqY8IjRdGauf",
       "title": "Move Ya Body",
