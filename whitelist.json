@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7494,
-  "last_updated": "2026-11-28T17:18:15.108Z",
+  "version": 7495,
+  "last_updated": "2026-11-28T17:18:20.629Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HBNPc1jQp1wb2Y31vI3Gq",
+      "title": "ניע זשוריטצי",
+      "artist": "Nerya Moyal, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:18:20.629Z"
+    },
     {
       "id": "0Zq0ehT6tn0xwM8QDn6tp5",
       "title": "מחרוזת עם ישראל - מתוך המופע בהיכל מנורה",
