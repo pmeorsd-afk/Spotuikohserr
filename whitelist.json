@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7561,
-  "last_updated": "2026-11-28T20:50:09.700Z",
+  "version": 7562,
+  "last_updated": "2026-11-28T20:50:13.944Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "59ZKsSvEz3ymaR5lm5t6mh",
+      "title": "אתם תשבו ואני אספר",
+      "artist": "Beit Habubot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:50:13.944Z"
+    },
     {
       "id": "182QlFODx3kM2oa0enQeEb",
       "title": "ניגון ארבע בבות",
