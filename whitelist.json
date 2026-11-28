@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7477,
-  "last_updated": "2026-11-28T16:16:52.130Z",
+  "version": 7478,
+  "last_updated": "2026-11-28T16:16:55.879Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gvCZMiIfFpNDs0nVgVtnf",
+      "title": "השמיים שומרים",
+      "artist": "Yuval Dayan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:16:55.879Z"
+    },
     {
       "id": "1o9p6BfR2lYxPhoWsU6uMv",
       "title": "Jump - 2015 Remaster",
