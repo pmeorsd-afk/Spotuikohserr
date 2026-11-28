@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7491,
-  "last_updated": "2026-11-28T17:17:58.629Z",
+  "version": 7492,
+  "last_updated": "2026-11-28T17:18:08.098Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1yup47v52PbNKCZzNHLC55",
+      "title": "נשיקות ושתיקות",
+      "artist": "Idan Bakshi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:18:08.098Z"
+    },
     {
       "id": "0e7ipj03S05BNilyu5bRzt",
       "title": "rockstar (feat. 21 Savage)",
