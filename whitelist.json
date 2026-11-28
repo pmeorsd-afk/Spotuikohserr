@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7564,
-  "last_updated": "2026-11-28T20:50:18.257Z",
+  "version": 7565,
+  "last_updated": "2026-11-28T20:50:21.548Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3WV84efU8ZFfNw05ElEpKA",
+      "title": "אפשר לנשום",
+      "artist": "יושי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:50:21.548Z"
+    },
     {
       "id": "7xwuR4c38rnzR7EuomD1TJ",
       "title": "אל הנער",
