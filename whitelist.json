@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7345,
-  "last_updated": "2026-11-28T15:59:40.484Z",
+  "version": 7346,
+  "last_updated": "2026-11-28T15:59:44.447Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mAez3iUdjoEiFVRfbOlP9",
+      "title": "מיטה ריקה",
+      "artist": "Dudi Buzaglo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:59:44.447Z"
+    },
     {
       "id": "4CjY57Uip3Kc1mK62LyWh8",
       "title": "הכל עליי",
