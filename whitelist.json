@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7418,
-  "last_updated": "2026-11-28T16:06:58.422Z",
+  "version": 7419,
+  "last_updated": "2026-11-28T16:07:03.819Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Qj8zCMTozLpL1tmVcuGKs",
+      "title": "Day 'n' Night",
+      "artist": "Paakman, RBØR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:07:03.819Z"
+    },
     {
       "id": "7l1j5T3Js9oexcsu6wmbfA",
       "title": "Rhythm Is a Dancer - Radio Edit",
