@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7323,
-  "last_updated": "2026-11-28T15:57:27.617Z",
+  "version": 7324,
+  "last_updated": "2026-11-28T15:57:31.397Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jCAwxwhHIrtWzGeF6WfJ7",
+      "title": "פחד אלוהים",
+      "artist": "Kfir Tsafrir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:57:31.397Z"
+    },
     {
       "id": "1KCuQgIOuj4CPOxgEiV1iQ",
       "title": "צעקתי בלילה",
