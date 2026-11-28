@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7369,
-  "last_updated": "2026-11-28T16:01:43.614Z",
+  "version": 7370,
+  "last_updated": "2026-11-28T16:01:51.477Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7JkZzoSGyeImBpwZZEMd5i",
+      "title": "Magneto",
+      "artist": "Dekel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:01:51.477Z"
+    },
     {
       "id": "2os3IAtOKjGPhdsTMXKkCi",
       "title": "מי ישמע אותי",
