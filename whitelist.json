@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7400,
-  "last_updated": "2026-11-28T16:05:06.178Z",
+  "version": 7401,
+  "last_updated": "2026-11-28T16:05:10.115Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1AmsVE0TxmAKPpKgoUmkae",
+      "title": "Daws of Perception",
+      "artist": "Tristan, Aardvarkk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:10.115Z"
+    },
     {
       "id": "7KvKyP3l4lYjB0VVrOsEPr",
       "title": "Vertige (Goa Gil Burning Man Mix)",
