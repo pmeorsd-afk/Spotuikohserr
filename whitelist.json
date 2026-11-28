@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7481,
-  "last_updated": "2026-11-28T16:25:16.838Z",
+  "version": 7482,
+  "last_updated": "2026-11-28T16:25:20.886Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1uUwxjjO833TMWiwgjKDTc",
+      "title": "אהבה ממבט ראשון (כאן 11 מונדיאל 2026)",
+      "artist": "Noam Bettan, כאן - תאגיד השידור הישראלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:25:20.886Z"
+    },
     {
       "id": "2BRFVDz6J5p422Sr8EYtGT",
       "title": "אעופה אשכונה",
