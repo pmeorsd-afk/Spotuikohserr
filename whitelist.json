@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7394,
-  "last_updated": "2026-11-28T16:04:34.287Z",
+  "version": 7395,
+  "last_updated": "2026-11-28T16:04:38.196Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zLdDJPBi3hUTJUFIrU7Vk",
+      "title": "Hasparnua",
+      "artist": "Crocoloko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:04:38.196Z"
+    },
     {
       "id": "2Tqz8szU6lEX7VZ8P91Sf9",
       "title": "Halalit Balagan",
