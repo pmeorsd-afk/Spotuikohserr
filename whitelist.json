@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7478,
-  "last_updated": "2026-11-28T16:16:55.879Z",
+  "version": 7479,
+  "last_updated": "2026-11-28T16:17:00.097Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5T7ywazdGIydr6JCW6t02j",
+      "title": "Smooth Criminal - 2012 Remaster",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:17:00.097Z"
+    },
     {
       "id": "3gvCZMiIfFpNDs0nVgVtnf",
       "title": "השמיים שומרים",
