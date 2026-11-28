@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7319,
-  "last_updated": "2026-11-28T15:57:10.112Z",
+  "version": 7320,
+  "last_updated": "2026-11-28T15:57:15.440Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7q40jR7vLHky0IKFTJWJ4K",
+      "title": "שלום אהובתי",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:57:15.440Z"
+    },
     {
       "id": "2KBtuxA73fMKyj37wr1XKM",
       "title": "סטלות",
