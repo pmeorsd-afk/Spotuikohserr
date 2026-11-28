@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7511,
-  "last_updated": "2026-11-28T17:52:58.425Z",
+  "version": 7512,
+  "last_updated": "2026-11-28T17:53:02.373Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5VYhL1H2kAoXjWt8m2MKVl",
+      "title": "שינויי מזג האוויר",
+      "artist": "התזמורת האנדלוסית הישראלית אשדוד, Patrick Sebag, בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:53:02.373Z"
+    },
     {
       "id": "5XPdfIB7O524RhrkHQgL5g",
       "title": "איפה העוגה",
