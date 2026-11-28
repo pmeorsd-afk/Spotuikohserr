@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7508,
-  "last_updated": "2026-11-28T17:51:32.601Z",
+  "version": 7509,
+  "last_updated": "2026-11-28T17:51:36.737Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Mv0SHKOC9PjCHFdK6mwgx",
+      "title": "Fragile - Live In Berlin/2010",
+      "artist": "Sting, Royal Philharmonic Concert Orchestra, Steven Mercurio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:51:36.737Z"
+    },
     {
       "id": "4aSYwoEt26WqLvOCvxFzGW",
       "title": "Lev Sameach",
