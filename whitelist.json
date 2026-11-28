@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7485,
-  "last_updated": "2026-11-28T16:46:09.202Z",
+  "version": 7486,
+  "last_updated": "2026-11-28T16:46:12.714Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1JSTJqkT5qHq8MDJnJbRE1",
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:46:12.714Z"
+    },
     {
       "id": "4DMKwE2E2iYDKY01C335Uw",
       "title": "Carry on Wayward Son",
