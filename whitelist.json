@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7404,
-  "last_updated": "2026-11-28T16:05:22.081Z",
+  "version": 7405,
+  "last_updated": "2026-11-28T16:05:30.174Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5CiBbrUKWr6em5GiY0YCiM",
+      "title": "Ancient Aum",
+      "artist": "Electric Universe, Ace Ventura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:30.174Z"
+    },
     {
       "id": "2QvLNo4crbTlG4XLESWBKL",
       "title": "מחרוזת שירי דיכאון",
