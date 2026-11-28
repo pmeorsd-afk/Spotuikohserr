@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7550,
-  "last_updated": "2026-11-28T19:50:53.896Z",
+  "version": 7551,
+  "last_updated": "2026-11-28T20:02:12.891Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HghEbcnlau89q7TwhJpiV",
+      "title": "יה",
+      "artist": "Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:02:12.891Z"
+    },
     {
       "id": "7vr7rSdhDhP3R4cHHstxU0",
       "title": "תשאירי לי פרח",
