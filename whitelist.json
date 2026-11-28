@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7389,
-  "last_updated": "2026-11-28T16:04:15.485Z",
+  "version": 7390,
+  "last_updated": "2026-11-28T16:04:18.994Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VCB3fiBkzu9mkOM5ggzCC",
+      "title": "Sex Drugs Goa Trance",
+      "artist": "Crocoloko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:04:18.994Z"
+    },
     {
       "id": "3SEbtUizfVgPdYnHct8TK5",
       "title": "Sticks & Stones",
