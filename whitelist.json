@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7314,
-  "last_updated": "2026-11-28T15:56:41.573Z",
+  "version": 7315,
+  "last_updated": "2026-11-28T15:56:48.230Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2xtGFPXdUnH7Kqfw9sbIZQ",
+      "title": "דרישת שלום מחיים אחרים (מילי) Drishat Shalom Me'Chaim Acherim (Mili)",
+      "artist": "Idan Raichel, שירה בן שמחון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:48.230Z"
+    },
     {
       "id": "3d47mMmqtQ1p81PllnXOme",
       "title": "תמיד יחכו לך - 2023",
