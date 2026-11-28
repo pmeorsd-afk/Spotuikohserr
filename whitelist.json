@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7301,
-  "last_updated": "2026-11-27T13:09:22.670Z",
+  "version": 7302,
+  "last_updated": "2026-11-28T15:55:55.408Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3nfsIXOFxwVKjul3cddIMq",
+      "title": "De Rebbe Is Gezunt",
+      "artist": "Shea Kaller Band, Shloime Daskal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:55:55.408Z"
+    },
     {
       "id": "4McgrQq4cgdEX4Ohvkc843",
       "title": "הזמן עושה את שלו",
