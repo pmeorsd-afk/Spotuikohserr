@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7352,
-  "last_updated": "2026-11-28T16:00:29.333Z",
+  "version": 7354,
+  "last_updated": "2026-11-28T16:00:33.183Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4SaU5LnTjJJCazZKll2UoR",
+      "title": "Sol",
+      "artist": "Dekel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:33.183Z"
+    },
+    {
+      "id": "18vfgZJQZYQwUOUxblXBJD",
+      "title": "שיכור איתך",
+      "artist": "Yossi Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:00:33.183Z"
+    },
     {
       "id": "1OE6jyIoCVFjU8FOCdNE2g",
       "title": "Bloom",
