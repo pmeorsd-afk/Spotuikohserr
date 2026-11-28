@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7316,
-  "last_updated": "2026-11-28T15:56:52.285Z",
+  "version": 7317,
+  "last_updated": "2026-11-28T15:56:57.786Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5mLPXmoS6TRowuBh2NzGwV",
+      "title": "נגה בדידות",
+      "artist": "Harel Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:57.786Z"
+    },
     {
       "id": "5WA1Wlh2P3JqdkeYE1wd85",
       "title": "פגישה לאין קיץ",
