@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7304,
-  "last_updated": "2026-11-28T15:56:02.894Z",
+  "version": 7305,
+  "last_updated": "2026-11-28T15:56:06.395Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1tliUAs9t4MgxTFQhoX1yY",
+      "title": "אבן על אבן (רגע של אושר) - Even Al Even (Rega Shel Osher)",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:06.395Z"
+    },
     {
       "id": "4FOil7dB2naveo0DgI0oi1",
       "title": "בדחונס של מוישה",
