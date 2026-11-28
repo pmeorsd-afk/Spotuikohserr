@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7401,
-  "last_updated": "2026-11-28T16:05:10.115Z",
+  "version": 7402,
+  "last_updated": "2026-11-28T16:05:14.358Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6aNPeFPHrmHTYfdW1yKsra",
+      "title": "להינשא הלילה & תפילות",
+      "artist": "Naor Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:05:14.358Z"
+    },
     {
       "id": "1AmsVE0TxmAKPpKgoUmkae",
       "title": "Daws of Perception",
