@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7373,
-  "last_updated": "2026-11-28T16:02:03.644Z",
+  "version": 7374,
+  "last_updated": "2026-11-28T16:02:25.090Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7kCKjjDP6fVfRu1RqyYD3t",
+      "title": "Discotek",
+      "artist": "Shtuby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:25.090Z"
+    },
     {
       "id": "35WX8A6Moz3IDd7VdOYZXM",
       "title": "Weekend",
