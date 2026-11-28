@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7470,
-  "last_updated": "2026-11-28T16:15:39.895Z",
+  "version": 7471,
+  "last_updated": "2026-11-28T16:15:45.451Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pvtUKIAGdgy5HmOF4cJSC",
+      "title": "#תמונה לסטורי",
+      "artist": "Zohar Ashirov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:45.451Z"
+    },
     {
       "id": "2BqiGMervKDw4MvGOgrtej",
       "title": "אורזת X אהבה שלי",
