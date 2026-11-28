@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7461,
-  "last_updated": "2026-11-28T16:15:06.467Z",
+  "version": 7462,
+  "last_updated": "2026-11-28T16:15:10.707Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LzQKhZ2wcNCJm8qRpOpOy",
+      "title": "חץ וסוכריה",
+      "artist": "אבירם עמר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:15:10.707Z"
+    },
     {
       "id": "6qzWyeBxVU5Copg6o8e9PW",
       "title": "קלאנג",
