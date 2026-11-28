@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7426,
-  "last_updated": "2026-11-28T16:09:30.183Z",
+  "version": 7427,
+  "last_updated": "2026-11-28T16:09:48.917Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VkMJMaEYM2tcjv4uFMk1E",
+      "title": "Hatuna",
+      "artist": "Yossi Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:09:48.917Z"
+    },
     {
       "id": "1m9QQafn8Mfab5OtJZ60s5",
       "title": "גולגול מנקות",
