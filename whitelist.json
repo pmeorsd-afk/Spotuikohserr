@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7533,
-  "last_updated": "2026-11-28T19:04:50.313Z",
+  "version": 7534,
+  "last_updated": "2026-11-28T19:04:54.407Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4zLeN6RUtzSFs3GaJF1xpa",
+      "title": "מחרוזת: לינדה, ג'ייגולי",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:04:54.407Z"
+    },
     {
       "id": "2S8cgUAbnIh1xKPItlnZK1",
       "title": "Lovesong",
