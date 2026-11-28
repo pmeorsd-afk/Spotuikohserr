@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7318,
-  "last_updated": "2026-11-28T15:57:01.817Z",
+  "version": 7319,
+  "last_updated": "2026-11-28T15:57:10.112Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -53446,6 +53446,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-11-27T12:46:52.308Z"
+    },
+    {
+      "id": "e66ab801ad5a496b826777cc6ddfdac4f2615935b7fd78a8",
+      "url": "https://charts-images.scdn.co/assets_generated/locale_iw/regional/weekly/region_us_default.jpg",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-11-28T15:57:10.112Z"
     }
   ],
   "search_images": [
