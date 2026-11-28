@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7558,
-  "last_updated": "2026-11-28T20:34:20.258Z",
+  "version": 7560,
+  "last_updated": "2026-11-28T20:34:23.936Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jlbL2OTD5YmIunYzgQTAN",
+      "title": "Live Your Life",
+      "artist": "T.I., Rihanna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:34:23.936Z"
+    },
+    {
+      "id": "60XCXC9trhacZLBDL07gVL",
+      "title": "מתגעגע - The Raichel Session",
+      "artist": "Mooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:34:23.936Z"
+    },
     {
       "id": "4kbj5MwxO1bq9wjT5g9HaA",
       "title": "Shut Up and Dance",
