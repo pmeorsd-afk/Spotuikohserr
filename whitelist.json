@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7308,
-  "last_updated": "2026-11-28T15:56:22.214Z",
+  "version": 7310,
+  "last_updated": "2026-11-28T15:56:26.720Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Ewn5mhYSEA6LbaUFwKatc",
+      "title": "שיר המונדיאל 2014",
+      "artist": "Srutonim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:26.720Z"
+    },
+    {
+      "id": "2LGNlsFbufs6T6no1w8kfZ",
+      "title": "Corazón mágico",
+      "artist": "Dyango",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:26.720Z"
+    },
     {
       "id": "6EFUviNUbbdS45Ay0Y6BPN",
       "title": "איך מגיעים לעולם",
