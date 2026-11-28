@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7374,
-  "last_updated": "2026-11-28T16:02:25.090Z",
+  "version": 7375,
+  "last_updated": "2026-11-28T16:02:28.780Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3G4P4AqAJlz3fw3ZpiBjHt",
+      "title": "אתן לך שנותיי",
+      "artist": "Idan Bakshi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:02:28.780Z"
+    },
     {
       "id": "7kCKjjDP6fVfRu1RqyYD3t",
       "title": "Discotek",
