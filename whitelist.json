@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7486,
-  "last_updated": "2026-11-28T16:46:12.714Z",
+  "version": 7487,
+  "last_updated": "2026-11-28T16:46:16.228Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39shmbIHICJ2Wxnk1fPSdz",
+      "title": "Should I Stay or Should I Go - Remastered",
+      "artist": "The Clash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:46:16.228Z"
+    },
     {
       "id": "1JSTJqkT5qHq8MDJnJbRE1",
       "title": "Every Breath You Take",
