@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7422,
-  "last_updated": "2026-11-28T16:07:21.857Z",
+  "version": 7423,
+  "last_updated": "2026-11-28T16:08:56.585Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2mIvSBC4cA3gih48b6zJca",
+      "title": "דוקטורט",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:08:56.585Z"
+    },
     {
       "id": "1Vmq3QZYRRBEqRy9vAPXJA",
       "title": "La Isla Bonita",
