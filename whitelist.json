@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7438,
-  "last_updated": "2026-11-28T16:11:09.800Z",
+  "version": 7439,
+  "last_updated": "2026-11-28T16:11:21.158Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7eD0yw1bGhEjjhb2BQZJg6",
+      "title": "אול אין על הלב",
+      "artist": "אריאל אזולאי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:11:21.158Z"
+    },
     {
       "id": "3ttElmaDKyDJNxqpT7Ptap",
       "title": "לא משנה מה תגיד",
