@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7384,
-  "last_updated": "2026-11-28T16:03:09.204Z",
+  "version": 7385,
+  "last_updated": "2026-11-28T16:03:12.926Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6k4lVl9DdzCL34ox4EGfIL",
+      "title": "תמיד ידעתי",
+      "artist": "Ben El",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:03:12.926Z"
+    },
     {
       "id": "3y0P0b4QQkoxBYyc6UW8MI",
       "title": "Elements",
