@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7471,
-  "last_updated": "2026-11-28T16:15:45.451Z",
+  "version": 7472,
+  "last_updated": "2026-11-28T16:16:15.571Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0hjOTZdpZ2fvJYLxc7mASF",
+      "title": "מאמי",
+      "artist": "מושיקו ינגילוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:16:15.571Z"
+    },
     {
       "id": "4pvtUKIAGdgy5HmOF4cJSC",
       "title": "#תמונה לסטורי",
