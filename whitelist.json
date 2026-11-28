@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7544,
-  "last_updated": "2026-11-28T19:42:05.899Z",
+  "version": 7545,
+  "last_updated": "2026-11-28T19:42:12.647Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ttb9BhW6H9pFgwfpkUz9k",
+      "title": "שמש",
+      "artist": "Beit Habubot, אמיר אטיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T19:42:12.647Z"
+    },
     {
       "id": "3TieIQTlipul7oxGldyX09",
       "title": "Big in Japan - Single Version; 2019 Remaster",
