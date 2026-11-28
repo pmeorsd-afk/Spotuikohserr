@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7312,
-  "last_updated": "2026-11-28T15:56:31.465Z",
+  "version": 7313,
+  "last_updated": "2026-11-28T15:56:36.178Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6RVtni3IioG8NlH62a94yh",
+      "title": "בדיוק כמוני",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:36.178Z"
+    },
     {
       "id": "40xQHmOXKXYVBs6zk1og2z",
       "title": "Paper Houses",
