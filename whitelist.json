@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7437,
-  "last_updated": "2026-11-28T16:11:06.121Z",
+  "version": 7438,
+  "last_updated": "2026-11-28T16:11:09.800Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ttElmaDKyDJNxqpT7Ptap",
+      "title": "לא משנה מה תגיד",
+      "artist": "דן ביטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:11:09.800Z"
+    },
     {
       "id": "01nkyblqk7T28IhGt8M0II",
       "title": "הבטחות שלנו",
