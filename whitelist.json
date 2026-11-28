@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7442,
-  "last_updated": "2026-11-28T16:11:57.636Z",
+  "version": 7444,
+  "last_updated": "2026-11-28T16:12:01.892Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DLbzaXY1sH2W5Aq6MjmFT",
+      "title": "כמה הייתי רוצה",
+      "artist": "Cookie Levanna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:01.892Z"
+    },
+    {
+      "id": "4pJ86MzAZrtPi1PMJB6YAj",
+      "title": "Petite Fleur",
+      "artist": "Chris Barber's Jazz Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:12:01.892Z"
+    },
     {
       "id": "0E8KUiFZSrie1kDdteUdNv",
       "title": "Dolannes Melody",
