@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7483,
-  "last_updated": "2026-11-28T16:46:01.467Z",
+  "version": 7484,
+  "last_updated": "2026-11-28T16:46:05.153Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hV8BiT0KsEIOqtd6xEs0Y",
+      "title": "רחוק מכאן",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:46:05.153Z"
+    },
     {
       "id": "085SUVeqlqZtGx5o4EiOmj",
       "title": "תל אביב",
