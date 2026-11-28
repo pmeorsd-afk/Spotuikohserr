@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7553,
-  "last_updated": "2026-11-28T20:11:07.650Z",
+  "version": 7554,
+  "last_updated": "2026-11-28T20:11:11.703Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Be05rg4kXLVXnAn6HrLTO",
+      "title": "לבד יושבת",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:11:11.703Z"
+    },
     {
       "id": "5If7m0YFFp0eGw1X38OJWw",
       "title": "באו הצלילים",
