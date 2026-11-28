@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7552,
-  "last_updated": "2026-11-28T20:02:16.605Z",
+  "version": 7553,
+  "last_updated": "2026-11-28T20:11:07.650Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5If7m0YFFp0eGw1X38OJWw",
+      "title": "באו הצלילים",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:11:07.650Z"
+    },
     {
       "id": "1qmvFRX84cALAVse2VD798",
       "title": "מחרוזת: היא לא יודעת",
