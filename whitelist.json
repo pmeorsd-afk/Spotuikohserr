@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7502,
-  "last_updated": "2026-11-28T17:39:53.115Z",
+  "version": 7503,
+  "last_updated": "2026-11-28T17:39:57.014Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1aroqT54fyl320wuCJ2NK3",
+      "title": "שנות ה-90",
+      "artist": "סלט גרוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:39:57.014Z"
+    },
     {
       "id": "0QJzNjHLWwsts5MhgomqPw",
       "title": "התמונות שבאלבום",
