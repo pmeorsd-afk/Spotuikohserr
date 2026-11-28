@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7414,
-  "last_updated": "2026-11-28T16:06:03.442Z",
+  "version": 7415,
+  "last_updated": "2026-11-28T16:06:46.735Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6aoSkzhszqo7SBx6ymZtSR",
+      "title": "Ruda Boy - Radio Mix",
+      "artist": "Lanns, KOFA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T16:06:46.735Z"
+    },
     {
       "id": "7tLtX32DPebVlYyOY6LhDw",
       "title": "Crush",
