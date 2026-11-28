@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7568,
-  "last_updated": "2026-11-28T21:26:32.204Z",
+  "version": 7569,
+  "last_updated": "2026-11-28T21:26:46.394Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5D8SzvASRr7V7ZrrXsh6SY",
+      "title": "Serpentskirt",
+      "artist": "Cocteau Twins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:46.394Z"
+    },
     {
       "id": "4csSjpkgRI06CpVeYfIjwM",
       "title": "Cico Buff",
