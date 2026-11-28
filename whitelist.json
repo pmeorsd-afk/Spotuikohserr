@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7317,
-  "last_updated": "2026-11-28T15:56:57.786Z",
+  "version": 7318,
+  "last_updated": "2026-11-28T15:57:01.817Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KBtuxA73fMKyj37wr1XKM",
+      "title": "סטלות",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:57:01.817Z"
+    },
     {
       "id": "5mLPXmoS6TRowuBh2NzGwV",
       "title": "נגה בדידות",
