@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7334,
-  "last_updated": "2026-11-28T15:58:48.422Z",
+  "version": 7335,
+  "last_updated": "2026-11-28T15:58:52.269Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QxVmYegUr1QyMhRJQx08L",
+      "title": "נשיקות ודמעות",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:52.269Z"
+    },
     {
       "id": "1VQtZrybRuCFyf0j4HCjEv",
       "title": "הלכת איתו",
