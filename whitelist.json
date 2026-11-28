@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7310,
-  "last_updated": "2026-11-28T15:56:26.720Z",
+  "version": 7312,
+  "last_updated": "2026-11-28T15:56:31.465Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40xQHmOXKXYVBs6zk1og2z",
+      "title": "Paper Houses",
+      "artist": "Niall Horan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:31.465Z"
+    },
+    {
+      "id": "4rYNrM5Yfi7vAs0PF3WnZW",
+      "title": "Must Be Love",
+      "artist": "Niall Horan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:31.465Z"
+    },
     {
       "id": "5Ewn5mhYSEA6LbaUFwKatc",
       "title": "שיר המונדיאל 2014",
