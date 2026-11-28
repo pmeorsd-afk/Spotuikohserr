@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7554,
-  "last_updated": "2026-11-28T20:11:11.703Z",
+  "version": 7555,
+  "last_updated": "2026-11-28T20:34:04.336Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1j7zkenJoy4dBxQxKndlo5",
+      "title": "ליסה ליסה",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:34:04.336Z"
+    },
     {
       "id": "0Be05rg4kXLVXnAn6HrLTO",
       "title": "לבד יושבת",
