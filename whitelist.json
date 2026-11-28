@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7566,
-  "last_updated": "2026-11-28T21:26:27.768Z",
+  "version": 7568,
+  "last_updated": "2026-11-28T21:26:32.204Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4csSjpkgRI06CpVeYfIjwM",
+      "title": "Cico Buff",
+      "artist": "Cocteau Twins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:32.204Z"
+    },
+    {
+      "id": "3uRFLNHjtjhi8xFmBzc671",
+      "title": "The Last Goodbye",
+      "artist": "Alias Bandetto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:32.204Z"
+    },
     {
       "id": "2I7ywy7dtNuSk1YFtK0pa9",
       "title": "You Only See Green",
