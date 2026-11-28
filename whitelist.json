@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7305,
-  "last_updated": "2026-11-28T15:56:06.395Z",
+  "version": 7306,
+  "last_updated": "2026-11-28T15:56:10.016Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0kUZlcwC8T3G1lGKrIO5hN",
+      "title": "ארץ נהדרת Live",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:56:10.016Z"
+    },
     {
       "id": "1tliUAs9t4MgxTFQhoX1yY",
       "title": "אבן על אבן (רגע של אושר) - Even Al Even (Rega Shel Osher)",
