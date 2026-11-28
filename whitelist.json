@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7524,
-  "last_updated": "2026-11-28T18:50:08.123Z",
+  "version": 7525,
+  "last_updated": "2026-11-28T18:50:11.654Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50PeqUz1BjMw9ayNTk5O4d",
+      "title": "I've Been Thinking About You",
+      "artist": "Londonbeat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T18:50:11.654Z"
+    },
     {
       "id": "4YWW9NrjuECIxqiR3OvglV",
       "title": "למה אל",
