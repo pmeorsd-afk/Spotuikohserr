@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7330,
-  "last_updated": "2026-11-28T15:58:32.877Z",
+  "version": 7331,
+  "last_updated": "2026-11-28T15:58:37.089Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5DZ8C4ECBGxveR31MDq0BV",
+      "title": "אופוריה",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T15:58:37.089Z"
+    },
     {
       "id": "5FABPu5ltfDoKCITdHTdcg",
       "title": "הפרפרים עזבו",
