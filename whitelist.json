@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7510,
-  "last_updated": "2026-11-28T17:51:40.627Z",
+  "version": 7511,
+  "last_updated": "2026-11-28T17:52:58.425Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XPdfIB7O524RhrkHQgL5g",
+      "title": "איפה העוגה",
+      "artist": "Orna & Moshe Datz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T17:52:58.425Z"
+    },
     {
       "id": "3Pgqzb5StnyTpBt8KFhNux",
       "title": "בואו נשיר לארץ יפה",
