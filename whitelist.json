@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7569,
-  "last_updated": "2026-11-28T21:26:46.394Z",
+  "version": 7570,
+  "last_updated": "2026-11-28T21:26:49.734Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1bbdc3y7eeUORjh7xxIgKb",
+      "title": "Adir bamarom",
+      "artist": "Shalsheles Junior",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T21:26:49.734Z"
+    },
     {
       "id": "5D8SzvASRr7V7ZrrXsh6SY",
       "title": "Serpentskirt",
