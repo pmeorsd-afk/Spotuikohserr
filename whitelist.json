@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7562,
-  "last_updated": "2026-11-28T20:50:13.944Z",
+  "version": 7564,
+  "last_updated": "2026-11-28T20:50:18.257Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xwuR4c38rnzR7EuomD1TJ",
+      "title": "אל הנער",
+      "artist": "Shlomo Yehuda Rechnitz, Motty Shteinmetz, Moishe Mendelowitz, Levi Lefkowitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:50:18.257Z"
+    },
+    {
+      "id": "2AN33ss4SDqTZ4igZVPpqh",
+      "title": "עיר האלוהים",
+      "artist": "Hadag Nahash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-28T20:50:18.257Z"
+    },
     {
       "id": "59ZKsSvEz3ymaR5lm5t6mh",
       "title": "אתם תשבו ואני אספר",
