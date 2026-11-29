@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7876,
-  "last_updated": "2026-11-29T19:21:04.056Z",
+  "version": 7877,
+  "last_updated": "2026-11-29T19:21:07.995Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mYMXqqxLjGTjh5ivcfbNL",
+      "title": "Menace fantôme",
+      "artist": "VEN1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:07.995Z"
+    },
     {
       "id": "0bRNszTbTFLNlunAeh7eom",
       "title": "Sharp Dressed Man (2008 Remaster)",
