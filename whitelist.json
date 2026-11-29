@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7879,
-  "last_updated": "2026-11-29T19:21:23.120Z",
+  "version": 7880,
+  "last_updated": "2026-11-29T19:21:27.199Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Td0FSZmmcPRDwxrhM5hLa",
+      "title": "ניגון 770",
+      "artist": "ברק גרוסברג, Simche Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:27.199Z"
+    },
     {
       "id": "7yZWPR60KySEqsdAE2CXrP",
       "title": "ירח קטן מוזיקה מרגיעה לתינוקות",
