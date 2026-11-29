@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7794,
-  "last_updated": "2026-11-29T17:02:31.486Z",
+  "version": 7795,
+  "last_updated": "2026-11-29T17:02:37.264Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4PKNeGD768xTjCoUSCBMdP",
+      "title": "Maki Maki",
+      "artist": "Goran Bregović",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:02:37.264Z"
+    },
     {
       "id": "6LxSe8YmdPxy095Ux6znaQ",
       "title": "Headlines",
