@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7724,
-  "last_updated": "2026-11-29T16:54:18.945Z",
+  "version": 7725,
+  "last_updated": "2026-11-29T16:54:23.358Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ewBoILWX8AdarbcgdlBG0",
+      "title": "Terluka lagi",
+      "artist": "Lima Marlúcia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:23.358Z"
+    },
     {
       "id": "4kUKHdGHEBAMHvshzeV1le",
       "title": "Sway",
