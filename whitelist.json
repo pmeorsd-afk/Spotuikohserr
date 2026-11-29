@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7633,
-  "last_updated": "2026-11-29T07:13:59.843Z",
+  "version": 7635,
+  "last_updated": "2026-11-29T07:14:03.561Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6NKy6UcTcQSAgFOm1t7SHP",
+      "title": "עפרה",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:14:03.561Z"
+    },
+    {
+      "id": "5y4Z9kQXlUPJoDJsq0vHq2",
+      "title": "Kehoda'ato",
+      "artist": "נפתלי קמפה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:14:03.561Z"
+    },
     {
       "id": "6B1ylhhAGaJA48uUDmuzld",
       "title": "מזמור לתודה",
