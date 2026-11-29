@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7833,
-  "last_updated": "2026-11-29T17:05:59.375Z",
+  "version": 7834,
+  "last_updated": "2026-11-29T17:06:04.519Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3i5pCoCGF8445XqitONhi5",
+      "title": "בן בלי בית",
+      "artist": "Avner Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:04.519Z"
+    },
     {
       "id": "3MfWPQIZzbN5JKiwC1Y4ef",
       "title": "ניצוצות",
