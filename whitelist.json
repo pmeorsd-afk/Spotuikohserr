@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7588,
-  "last_updated": "2026-11-29T07:11:22.728Z",
+  "version": 7589,
+  "last_updated": "2026-11-29T07:11:26.015Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zto61V8ySp03Qi6X1LU2X",
+      "title": "Tin Pan Alley (AKA Roughest Place in Town)",
+      "artist": "Stevie Ray Vaughan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:26.015Z"
+    },
     {
       "id": "1ZnXuijpwEBjhNxpEnb8WH",
       "title": "Lorelei",
