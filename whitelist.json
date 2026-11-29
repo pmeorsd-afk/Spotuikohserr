@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7766,
-  "last_updated": "2026-11-29T16:57:44.161Z",
+  "version": 7767,
+  "last_updated": "2026-11-29T16:57:48.680Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zr5aYz9hJJJ25wotnbVzH",
+      "title": "BLIND",
+      "artist": "Alex Sampson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:57:48.680Z"
+    },
     {
       "id": "6GnhWMhgJb7uyiiPEiEkDA",
       "title": "Weekend (feat. Miguel)",
