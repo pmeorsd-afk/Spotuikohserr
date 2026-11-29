@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7695,
-  "last_updated": "2026-11-29T11:39:09.445Z",
+  "version": 7696,
+  "last_updated": "2026-11-29T11:39:15.546Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Ph6L4l8dYUuXFmb71Ajnd",
+      "title": "Livin' la Vida Loca",
+      "artist": "Ricky Martin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:39:15.546Z"
+    },
     {
       "id": "0VqkJGDUVKUZ7u6w5sQkLc",
       "title": "טרמינל לומינלט - Remastered",
