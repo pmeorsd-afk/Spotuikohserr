@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7590,
-  "last_updated": "2026-11-29T07:11:29.208Z",
+  "version": 7591,
+  "last_updated": "2026-11-29T07:11:33.139Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6A3JszVN4CX1hTqC56SZwE",
+      "title": "את לי הנצח",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:33.139Z"
+    },
     {
       "id": "1bdDnkRsG4qhyt6Jl7YLMO",
       "title": "טק טק",
