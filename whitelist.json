@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7675,
-  "last_updated": "2026-11-29T10:21:48.333Z",
+  "version": 7677,
+  "last_updated": "2026-11-29T10:21:52.351Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "508iJgohDzSoRxTdJrzK3i",
+      "title": "אנחנו",
+      "artist": "Guy Mazig",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:21:52.351Z"
+    },
+    {
+      "id": "6SaeXxdt0Id6ZzmX0ZGTQK",
+      "title": "Fastlove, Pt. 1",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:21:52.351Z"
+    },
     {
       "id": "5tq4ALefZRPOwL7l3n3XHp",
       "title": "תודה",
