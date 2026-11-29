@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7899,
-  "last_updated": "2026-11-29T21:55:44.483Z",
+  "version": 7900,
+  "last_updated": "2026-11-29T21:55:50.072Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3bhUATjMyYwG7IkSPlQv2E",
+      "title": "מי שחלם",
+      "artist": "Tzahal Bands",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T21:55:50.072Z"
+    },
     {
       "id": "7fwiBE0B9blI7rr3BpHLCB",
       "title": "על כפות המנעול",
