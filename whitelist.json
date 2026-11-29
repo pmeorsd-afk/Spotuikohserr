@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7842,
-  "last_updated": "2026-11-29T17:06:33.918Z",
+  "version": 7843,
+  "last_updated": "2026-11-29T17:06:39.349Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1WRzux3cJRM9xRNN99QKgR",
+      "title": "M.... She Wrote",
+      "artist": "Tay-K",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:39.349Z"
+    },
     {
       "id": "7DOlaVn3sXqFMP7MIWwAqf",
       "title": "Infatuated",
