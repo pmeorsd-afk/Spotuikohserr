@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7850,
-  "last_updated": "2026-11-29T17:07:15.718Z",
+  "version": 7851,
+  "last_updated": "2026-11-29T17:07:21.052Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2RlgNHKcydI9sayD2Df2xp",
+      "title": "Mr. Blue Sky",
+      "artist": "Electric Light Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:07:21.052Z"
+    },
     {
       "id": "2iP3unJbxZvRuqyrS0ocZy",
       "title": "Heartless (feat. Mustard)",
