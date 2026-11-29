@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7597,
-  "last_updated": "2026-11-29T07:11:53.970Z",
+  "version": 7598,
+  "last_updated": "2026-11-29T07:11:57.111Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2vfYZn9shNCeIkD0ybHU4N",
+      "title": "Fighting Over Nothing",
+      "artist": "Niall Horan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:57.111Z"
+    },
     {
       "id": "4tTb7uAXFqI84T3ZIDBhxf",
       "title": "If You Leave Me",
