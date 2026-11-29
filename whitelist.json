@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7815,
-  "last_updated": "2026-11-29T17:04:24.115Z",
+  "version": 7816,
+  "last_updated": "2026-11-29T17:04:28.599Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kkgnfV983XW8tPWKoDaxC",
+      "title": "טבע",
+      "artist": "Hila Ruach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:04:28.599Z"
+    },
     {
       "id": "0Q6d9NYV08CsZOFmyaRSV4",
       "title": "צ'או בייבי ביי",
