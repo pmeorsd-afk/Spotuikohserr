@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7702,
-  "last_updated": "2026-11-29T12:11:54.572Z",
+  "version": 7704,
+  "last_updated": "2026-11-29T12:11:58.386Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6wsqVwoiVH2kde4k4KKAFU",
+      "title": "I KNOW ?",
+      "artist": "Travis Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:11:58.386Z"
+    },
+    {
+      "id": "4bNqBlJkoueiFla9YsyNg9",
+      "title": "María - Pablo Flores Spanglish Radio Edit",
+      "artist": "Ricky Martin, Pablo Flores, Javier Garza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:11:58.386Z"
+    },
     {
       "id": "1bNYIF1HZlWJe8ZKmTIFfT",
       "title": "You're My Heart, You're My Soul '98",
