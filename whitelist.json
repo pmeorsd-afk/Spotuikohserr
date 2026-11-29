@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7804,
-  "last_updated": "2026-11-29T17:03:24.023Z",
+  "version": 7805,
+  "last_updated": "2026-11-29T17:03:29.425Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4y0sHERvV5yyYDMydm8xW6",
+      "title": "אין עוד יום",
+      "artist": "Ron Shoval",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:03:29.425Z"
+    },
     {
       "id": "24BluVKR33hn4o8AS5rdjl",
       "title": "Bella Ciao",
