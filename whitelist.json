@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7647,
-  "last_updated": "2026-11-29T07:50:23.585Z",
+  "version": 7648,
+  "last_updated": "2026-11-29T07:50:29.388Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2xHdaEkENK1W0gMQC7sE3P",
+      "title": "אנא בחסדך",
+      "artist": "רפאל אוזן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:50:29.388Z"
+    },
     {
       "id": "3BsaRV5QIulYz2lV9WWa8T",
       "title": "Show Me the Meaning of Being Lonely",
