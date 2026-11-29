@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7701,
-  "last_updated": "2026-11-29T12:11:51.064Z",
+  "version": 7702,
+  "last_updated": "2026-11-29T12:11:54.572Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1bNYIF1HZlWJe8ZKmTIFfT",
+      "title": "You're My Heart, You're My Soul '98",
+      "artist": "Modern Talking",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:11:54.572Z"
+    },
     {
       "id": "6XHVuErjQ4XNm6nDPVCxVX",
       "title": "No Guidance (feat. Drake)",
