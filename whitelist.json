@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7897,
-  "last_updated": "2026-11-29T21:55:36.900Z",
+  "version": 7898,
+  "last_updated": "2026-11-29T21:55:40.825Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mwlIdvJJn81jJiuYdAIAS",
+      "title": "על עננים",
+      "artist": "Peled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T21:55:40.825Z"
+    },
     {
       "id": "07ynzrdl3Mn59k9YHAO1pV",
       "title": "העולם שלי",
