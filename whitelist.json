@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7713,
-  "last_updated": "2026-11-29T12:39:18.747Z",
+  "version": 7714,
+  "last_updated": "2026-11-29T12:39:22.664Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2yAVzRiEQooPEJ9SYx11L3",
+      "title": "Blue (Da Ba Dee) - Gabry Ponte Ice Pop Radio",
+      "artist": "Eiffel 65, Gabry Ponte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:39:22.664Z"
+    },
     {
       "id": "01kVVoJQuWVqaOvRgRztJD",
       "title": "Sing Hallelujah!",
