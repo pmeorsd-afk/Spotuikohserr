@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7669,
-  "last_updated": "2026-11-29T09:40:25.437Z",
+  "version": 7670,
+  "last_updated": "2026-11-29T09:40:29.373Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qhDqYoInJK3abPcNW6nTg",
+      "title": "מה ידוע על היום הזה",
+      "artist": "Maor Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T09:40:29.373Z"
+    },
     {
       "id": "5rJG2FszTzvf3r59aKjZti",
       "title": "יושב על הגדר",
