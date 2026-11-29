@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7882,
-  "last_updated": "2026-11-29T19:21:34.584Z",
+  "version": 7883,
+  "last_updated": "2026-11-29T19:21:40.849Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "75pQaKzNGMDp1r7nYMykFj",
+      "title": "קר מדי הלילה",
+      "artist": "כליפי, ליעד מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:40.849Z"
+    },
     {
       "id": "0Z7Zfho9CcOrp3RTXB34S3",
       "title": "גלות השכינה",
