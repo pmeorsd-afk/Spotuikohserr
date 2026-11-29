@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7874,
-  "last_updated": "2026-11-29T19:20:59.465Z",
+  "version": 7876,
+  "last_updated": "2026-11-29T19:21:04.056Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0bRNszTbTFLNlunAeh7eom",
+      "title": "Sharp Dressed Man (2008 Remaster)",
+      "artist": "ZZ Top",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:04.056Z"
+    },
+    {
+      "id": "51rXHuKN8Loc4sUlKPODgH",
+      "title": "King's Dead (with Kendrick Lamar, Future & James Blake)",
+      "artist": "Jay Rock, Kendrick Lamar, Future, James Blake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:04.056Z"
+    },
     {
       "id": "4Iy73U3ZqfhF1cxPDRSMKp",
       "title": "Audi.",
