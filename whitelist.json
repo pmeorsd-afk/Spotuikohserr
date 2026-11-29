@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7743,
-  "last_updated": "2026-11-29T16:55:48.561Z",
+  "version": 7744,
+  "last_updated": "2026-11-29T16:55:52.618Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7EiZI6JVHllARrX9PUvAdX",
+      "title": "Low Life (feat. The Weeknd)",
+      "artist": "Future, The Weeknd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:52.618Z"
+    },
     {
       "id": "5FRbCU0m7DNaXvxfihal0c",
       "title": "באנו חושך לגרש",
