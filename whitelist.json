@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7610,
-  "last_updated": "2026-11-29T07:12:39.578Z",
+  "version": 7611,
+  "last_updated": "2026-11-29T07:12:44.679Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0GmkiJnO9y6FUxWpygHcsu",
+      "title": "Amazing",
+      "artist": "Big Time Rush",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:44.679Z"
+    },
     {
       "id": "21urBIcCt4QXKDq4jshN4e",
       "title": "Blow Your Speakers Out",
