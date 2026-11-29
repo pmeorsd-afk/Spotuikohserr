@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7820,
-  "last_updated": "2026-11-29T17:04:45.843Z",
+  "version": 7821,
+  "last_updated": "2026-11-29T17:04:51.073Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Bw6JjywmCdfytdUaGgIC6",
+      "title": "יותר טוב",
+      "artist": "Noam Tsuriely",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:04:51.073Z"
+    },
     {
       "id": "3cSKw3QKhta0mX0qtraCya",
       "title": "Another Brick in the Wall (Live from Denver 2014)",
