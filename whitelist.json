@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7777,
-  "last_updated": "2026-11-29T16:58:42.966Z",
+  "version": 7778,
+  "last_updated": "2026-11-29T16:58:48.704Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5uDASfU19gDxSjW8cnCaBp",
+      "title": "Chill Bill (feat. J. Davi$ & Spooks)",
+      "artist": "Rob $tone, J. Davi$, J Spooks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:48.704Z"
+    },
     {
       "id": "40oKW22ZNNkEdZLJTScaQI",
       "title": "Roll in Peace (feat. XXXTENTACION)",
