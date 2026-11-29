@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7892,
-  "last_updated": "2026-11-29T19:34:05.638Z",
+  "version": 7893,
+  "last_updated": "2026-11-29T19:38:55.352Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2jE75MG7yzp8gdpmRBguXD",
+      "title": "מחרוזת חנוכה - Live",
+      "artist": "Avi Ilson, Dvir Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:38:55.352Z"
+    },
     {
       "id": "5gmawSwd6OX9ukf9D08fYV",
       "title": "חיפוש עצמי",
