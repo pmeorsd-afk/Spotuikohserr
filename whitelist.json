@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7696,
-  "last_updated": "2026-11-29T11:39:15.546Z",
+  "version": 7697,
+  "last_updated": "2026-11-29T11:39:19.435Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5peHDAc6b6tWP8NDXaaSmS",
+      "title": "לילה שקט עבר על כוחותינו בסואץ",
+      "artist": "Meir Ariel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:39:19.435Z"
+    },
     {
       "id": "0Ph6L4l8dYUuXFmb71Ajnd",
       "title": "Livin' la Vida Loca",
