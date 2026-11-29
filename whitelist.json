@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7845,
-  "last_updated": "2026-11-29T17:06:46.593Z",
+  "version": 7846,
+  "last_updated": "2026-11-29T17:06:50.592Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Rvfj4RiOK4RDYmrYsg0hK",
+      "title": "Pain Away",
+      "artist": "YBN Nahmir, Cordae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:50.592Z"
+    },
     {
       "id": "7zrvP4vK01HgvF4gDCtW3S",
       "title": "נתתי לה חיי",
