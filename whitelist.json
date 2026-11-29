@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7779,
-  "last_updated": "2026-11-29T16:58:53.282Z",
+  "version": 7780,
+  "last_updated": "2026-11-29T16:58:57.902Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6O0rienTisUyriRJj5wXgh",
+      "title": "ס.מ.י.ם",
+      "artist": "מלכים א ומלכים ב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:57.902Z"
+    },
     {
       "id": "5AZXGW0oGTnEJ04FAK4Y18",
       "title": "חתן וכלה",
