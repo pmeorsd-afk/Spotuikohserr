@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7640,
-  "last_updated": "2026-11-29T07:23:19.742Z",
+  "version": 7641,
+  "last_updated": "2026-11-29T07:23:23.728Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4KEQegIZkFG0LVAH9gWQX5",
+      "title": "Ya Ribon",
+      "artist": "Sruli Broncher, Moshe Habusha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:23:23.728Z"
+    },
     {
       "id": "2AT4FMLVyp4NEwege3qFhk",
       "title": "זה מכבר",
