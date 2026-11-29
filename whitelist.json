@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7866,
-  "last_updated": "2026-11-29T19:20:22.987Z",
+  "version": 7867,
+  "last_updated": "2026-11-29T19:20:26.874Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5lw8Mgb4LyhriPIC86gV6e",
+      "title": "RNP (feat. Anderson .Paak)",
+      "artist": "Cordae, Anderson .Paak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:20:26.874Z"
+    },
     {
       "id": "0GwYkXgQdqY4dyRffHw3HT",
       "title": "Have Mercy",
