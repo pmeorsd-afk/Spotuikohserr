@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7677,
-  "last_updated": "2026-11-29T10:21:52.351Z",
+  "version": 7678,
+  "last_updated": "2026-11-29T10:22:18.298Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "623rRTKwGmgjH6sjE9uWLh",
+      "title": "Scatman (ski-ba-bop-ba-dop-bop)",
+      "artist": "Scatman John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:22:18.298Z"
+    },
     {
       "id": "508iJgohDzSoRxTdJrzK3i",
       "title": "אנחנו",
