@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7698,
-  "last_updated": "2026-11-29T12:11:39.275Z",
+  "version": 7699,
+  "last_updated": "2026-11-29T12:11:42.835Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Np19DerN4g7dvZsL7R8KC",
+      "title": "אני אשיר לך שיר",
+      "artist": "Aric Lavie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:11:42.835Z"
+    },
     {
       "id": "7j5TIXPi0cCbSSqItmbyZy",
       "title": "Vogue",
