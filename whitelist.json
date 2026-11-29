@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7738,
-  "last_updated": "2026-11-29T16:55:27.900Z",
+  "version": 7739,
+  "last_updated": "2026-11-29T16:55:31.728Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4geZhCpi6YraWDs6RbELyg",
+      "title": "A MILLION MIDNIGHTS",
+      "artist": "Jonah Marais",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:31.728Z"
+    },
     {
       "id": "2O4dSjNxbAIpQCrcrYXLQM",
       "title": "מחרוזת שירי חנוכה",
