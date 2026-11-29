@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7749,
-  "last_updated": "2026-11-29T16:56:18.130Z",
+  "version": 7750,
+  "last_updated": "2026-11-29T16:56:21.935Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0IDU78Y7gPGLazlfLc9Lrn",
+      "title": "Heart's Back Home",
+      "artist": "Jonah Marais",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:21.935Z"
+    },
     {
       "id": "06RR5ewHedBUC9GRgWLwkK",
       "title": "מוזיקה טובה",
