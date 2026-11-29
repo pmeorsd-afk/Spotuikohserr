@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7706,
-  "last_updated": "2026-11-29T12:12:05.558Z",
+  "version": 7707,
+  "last_updated": "2026-11-29T12:12:18.447Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27a1mYSG5tYg7dmEjWBcmL",
+      "title": "CAN'T SAY",
+      "artist": "Travis Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:12:18.447Z"
+    },
     {
       "id": "4GXl8l1MfZPf2GvpyRPJBf",
       "title": "pick up the phone (feat. Quavo)",
