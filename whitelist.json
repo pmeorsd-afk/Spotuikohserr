@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7626,
-  "last_updated": "2026-11-29T07:13:38.401Z",
+  "version": 7628,
+  "last_updated": "2026-11-29T07:13:41.938Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2bRWpv0cEQjU5AgrrwpeVP",
+      "title": "כשם שאנחנו",
+      "artist": "אפרים מנדלסון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:41.938Z"
+    },
+    {
+      "id": "4ucZdKpqzWRIBZQ3aDE716",
+      "title": "כשאת שותקת",
+      "artist": "Shlomi Shabat, Avi Sinvani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:41.938Z"
+    },
     {
       "id": "4F7mdcysVKkTpunMlDhSHV",
       "title": "K'shem",
