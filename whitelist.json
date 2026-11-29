@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7789,
-  "last_updated": "2026-11-29T16:59:35.294Z",
+  "version": 7790,
+  "last_updated": "2026-11-29T16:59:40.288Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5yhKaacMZGRo4s6evJx9vk",
+      "title": "Bad (feat. Rihanna) - Remix",
+      "artist": "Wale, Rihanna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:40.288Z"
+    },
     {
       "id": "7LrSBxoek6NYRcYlW9F5Qq",
       "title": "Svetino Kolo",
