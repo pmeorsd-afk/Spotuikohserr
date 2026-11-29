@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7631,
-  "last_updated": "2026-11-29T07:13:52.884Z",
+  "version": 7632,
+  "last_updated": "2026-11-29T07:13:56.450Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pvFWUsF1YHXsJcv8QyqJu",
+      "title": "אין עוד יום",
+      "artist": "Gidi Gov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:56.450Z"
+    },
     {
       "id": "5zI5xLUAOAbTBPjMyBfY7h",
       "title": "Ochila",
