@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7864,
-  "last_updated": "2026-11-29T19:19:55.125Z",
+  "version": 7865,
+  "last_updated": "2026-11-29T19:19:58.986Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7EURa2c8uSdDLJRFqCZn7j",
+      "title": "Bereshit",
+      "artist": "Gabi Shoshan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:19:58.986Z"
+    },
     {
       "id": "0sVcnEo2jnUnr3p7uVDZ9o",
       "title": "Walk",
