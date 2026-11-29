@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7606,
-  "last_updated": "2026-11-29T07:12:24.467Z",
+  "version": 7607,
+  "last_updated": "2026-11-29T07:12:28.388Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48FfsXjz8rd8CLhnIwWQNw",
+      "title": "MISS U",
+      "artist": "Henry Moodie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:28.388Z"
+    },
     {
       "id": "5dFXeKDMh0ouOTBVi9fpZF",
       "title": "רעיה",
