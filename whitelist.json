@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7699,
-  "last_updated": "2026-11-29T12:11:42.835Z",
+  "version": 7700,
+  "last_updated": "2026-11-29T12:11:47.732Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7obdw7ZGr6l1GqSBkFiY11",
+      "title": "Macarena - Bayside Boys Remix",
+      "artist": "Los Del Rio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:11:47.732Z"
+    },
     {
       "id": "4Np19DerN4g7dvZsL7R8KC",
       "title": "אני אשיר לך שיר",
