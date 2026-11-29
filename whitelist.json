@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7712,
-  "last_updated": "2026-11-29T12:31:37.449Z",
+  "version": 7713,
+  "last_updated": "2026-11-29T12:39:18.747Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01kVVoJQuWVqaOvRgRztJD",
+      "title": "Sing Hallelujah!",
+      "artist": "Dr. Alban",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:39:18.747Z"
+    },
     {
       "id": "4ih3dyFZoeTdaeJW9mPbOI",
       "title": "Mr. Vain - Original Radio Edit",
