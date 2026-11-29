@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7826,
-  "last_updated": "2026-11-29T17:05:14.644Z",
+  "version": 7827,
+  "last_updated": "2026-11-29T17:05:19.371Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "23wfXwnsPZYe5A1xXRHb3J",
+      "title": "The Way I Am",
+      "artist": "Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:05:19.371Z"
+    },
     {
       "id": "4GIkc2oLkb5jlfbHJXoJpC",
       "title": "Chop Suey!",
