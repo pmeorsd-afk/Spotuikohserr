@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7746,
-  "last_updated": "2026-11-29T16:56:02.755Z",
+  "version": 7747,
+  "last_updated": "2026-11-29T16:56:07.291Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0WjeQTCZrN0FbHuhBieov8",
+      "title": "כד קטן",
+      "artist": "Yaffa Yarkoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:07.291Z"
+    },
     {
       "id": "3e1NZPkmRK1w4DujhS5j7G",
       "title": "Better Place",
