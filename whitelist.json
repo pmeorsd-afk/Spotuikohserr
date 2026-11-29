@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7877,
-  "last_updated": "2026-11-29T19:21:07.995Z",
+  "version": 7878,
+  "last_updated": "2026-11-29T19:21:12.074Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lpygKqzPFtItQ4ss3cgfb",
+      "title": "Cinderella (feat. Ty Dolla $ign)",
+      "artist": "Mac Miller, Ty Dolla $ign",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:12.074Z"
+    },
     {
       "id": "0mYMXqqxLjGTjh5ivcfbNL",
       "title": "Menace fantôme",
