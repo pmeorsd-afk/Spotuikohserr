@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7628,
-  "last_updated": "2026-11-29T07:13:41.938Z",
+  "version": 7629,
+  "last_updated": "2026-11-29T07:13:45.675Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6nh6P7P74eFDuVPyJ6M2iZ",
+      "title": "אשת איש",
+      "artist": "Avi Sinvani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:45.675Z"
+    },
     {
       "id": "2bRWpv0cEQjU5AgrrwpeVP",
       "title": "כשם שאנחנו",
