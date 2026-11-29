@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7816,
-  "last_updated": "2026-11-29T17:04:28.599Z",
+  "version": 7817,
+  "last_updated": "2026-11-29T17:04:33.027Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02A5AZGcWzy6cCUTQ5GDLw",
+      "title": "תדחיק",
+      "artist": "Neta Weiner, רועי דורון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:04:33.027Z"
+    },
     {
       "id": "4kkgnfV983XW8tPWKoDaxC",
       "title": "טבע",
