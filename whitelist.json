@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7765,
-  "last_updated": "2026-11-29T16:57:39.390Z",
+  "version": 7766,
+  "last_updated": "2026-11-29T16:57:44.161Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6GnhWMhgJb7uyiiPEiEkDA",
+      "title": "Weekend (feat. Miguel)",
+      "artist": "Mac Miller, Miguel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:57:44.161Z"
+    },
     {
       "id": "20XE9IRee5UMb03asilcck",
       "title": "Hate Bein' Sober",
