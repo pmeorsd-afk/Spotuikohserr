@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7805,
-  "last_updated": "2026-11-29T17:03:29.425Z",
+  "version": 7806,
+  "last_updated": "2026-11-29T17:03:33.917Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ZA3Q8Dj5BrnmOsT300DCh",
+      "title": "Ice Cream Man",
+      "artist": "Tyga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:03:33.917Z"
+    },
     {
       "id": "4y0sHERvV5yyYDMydm8xW6",
       "title": "אין עוד יום",
