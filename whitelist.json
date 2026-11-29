@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7622,
-  "last_updated": "2026-11-29T07:13:27.608Z",
+  "version": 7624,
+  "last_updated": "2026-11-29T07:13:31.242Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0BQxaJrsaNC9YtvGF5aFwA",
+      "title": "שובה ה'",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:31.242Z"
+    },
+    {
+      "id": "77k6W05ZwUQ8cp0CeK0iN6",
+      "title": "עברתי רק כדי לראות",
+      "artist": "Tomer Yosef, Ben Hendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:31.242Z"
+    },
     {
       "id": "5a1GkW9QjWSNx41OPUR7Oy",
       "title": "תלתלים שחורים",
