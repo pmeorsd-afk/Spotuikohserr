@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7725,
-  "last_updated": "2026-11-29T16:54:23.358Z",
+  "version": 7726,
+  "last_updated": "2026-11-29T16:54:28.399Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ZaUBNWlKA0OINhaymh5Lz",
+      "title": "כוסות ריקות",
+      "artist": "Static & Ben El, ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:28.399Z"
+    },
     {
       "id": "7ewBoILWX8AdarbcgdlBG0",
       "title": "Terluka lagi",
