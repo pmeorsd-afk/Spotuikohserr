@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7895,
-  "last_updated": "2026-11-29T19:54:27.718Z",
+  "version": 7896,
+  "last_updated": "2026-11-29T19:58:35.391Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zegbLZmh3fHzrh4FpeX85",
+      "title": "Toda",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:58:35.391Z"
+    },
     {
       "id": "2Ld4VjqENzUg51expgKnlQ",
       "title": "Happy Chanukah",
