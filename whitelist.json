@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7784,
-  "last_updated": "2026-11-29T16:59:14.332Z",
+  "version": 7785,
+  "last_updated": "2026-11-29T16:59:18.163Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "293mQGfVwgXIOdA1GpiwAt",
+      "title": "Love & War",
+      "artist": "Kodak Black",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:18.163Z"
+    },
     {
       "id": "3Xx0F02m0QhGZuaKMZodap",
       "title": "ליל סמוטריץ' - בצלאל",
