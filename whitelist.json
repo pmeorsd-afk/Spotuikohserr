@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7764,
-  "last_updated": "2026-11-29T16:57:35.057Z",
+  "version": 7765,
+  "last_updated": "2026-11-29T16:57:39.390Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20XE9IRee5UMb03asilcck",
+      "title": "Hate Bein' Sober",
+      "artist": "Chief Keef, 50 Cent, Wiz Khalifa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:57:39.390Z"
+    },
     {
       "id": "4d2ZJ9W7dkQuITwUCTuD5n",
       "title": "never knew a heart could break itself",
