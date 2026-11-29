@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7829,
-  "last_updated": "2026-11-29T17:05:30.664Z",
+  "version": 7830,
+  "last_updated": "2026-11-29T17:05:34.688Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jGQKaSR9BPVVnSXscqUuu",
+      "title": "Death Note (feat. Lil Skies & Craig Xen)",
+      "artist": "Lil Gnar, Craig Xen, Lil Skies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:05:34.688Z"
+    },
     {
       "id": "5sICkBXVmaCQk5aISGR3x1",
       "title": "Enter Sandman",
