@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7880,
-  "last_updated": "2026-11-29T19:21:27.199Z",
+  "version": 7881,
+  "last_updated": "2026-11-29T19:21:30.936Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Gmc91Hl94uLIfkv9Tmemi",
+      "title": "sweet baby dream",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:30.936Z"
+    },
     {
       "id": "6Td0FSZmmcPRDwxrhM5hLa",
       "title": "ניגון 770",
