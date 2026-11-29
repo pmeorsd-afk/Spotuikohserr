@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7771,
-  "last_updated": "2026-11-29T16:58:08.098Z",
+  "version": 7772,
+  "last_updated": "2026-11-29T16:58:11.632Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mapJIPnQ23RTAevUoE0DL",
+      "title": "Swang",
+      "artist": "Rae Sremmurd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:11.632Z"
+    },
     {
       "id": "4nc0yhPiWv9GuUNshWSirt",
       "title": "נמחא כפיים",
