@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7730,
-  "last_updated": "2026-11-29T16:54:48.120Z",
+  "version": 7731,
+  "last_updated": "2026-11-29T16:54:54.276Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02kkprpu81xgJT7Vu2DvnH",
+      "title": "La Bamba",
+      "artist": "Chico & The Gypsies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:54.276Z"
+    },
     {
       "id": "3rOSwuTsUlJp0Pu0MkN8r8",
       "title": "Mask Off",
