@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7679,
-  "last_updated": "2026-11-29T10:22:40.650Z",
+  "version": 7680,
+  "last_updated": "2026-11-29T10:22:44.503Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1oLtkOYhhUZ3jFswE44rz0",
+      "title": "מיכל",
+      "artist": "אליאב זוהר, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:22:44.503Z"
+    },
     {
       "id": "3fbZ0Up6ZCqNtVWECIRosI",
       "title": "על קו הזינוק",
