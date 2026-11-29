@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7807,
-  "last_updated": "2026-11-29T17:03:38.226Z",
+  "version": 7808,
+  "last_updated": "2026-11-29T17:03:42.355Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XNcHJDSq85qSmar5rALpM",
+      "title": "צעקתי בלילה Live - Live",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:03:42.355Z"
+    },
     {
       "id": "2Y89Zqmx0sGcAeSXWjf3AF",
       "title": "Ubicu te",
