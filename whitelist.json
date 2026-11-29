@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7720,
-  "last_updated": "2026-11-29T16:54:02.092Z",
+  "version": 7721,
+  "last_updated": "2026-11-29T16:54:06.211Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "516W2KYxzc7kQgxrs79Hlk",
+      "title": "Kingdom of silence",
+      "artist": "DJ Concito",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:06.211Z"
+    },
     {
       "id": "71LG78sndqawEfEg1pYTup",
       "title": "Sabeinee",
