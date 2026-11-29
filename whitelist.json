@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7727,
-  "last_updated": "2026-11-29T16:54:31.305Z",
+  "version": 7728,
+  "last_updated": "2026-11-29T16:54:36.934Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hxUJevlJJr7QWw3GQka01",
+      "title": "Don't Let Me Be Misunderstood (feat. Leo Rojas)",
+      "artist": "Chico & The Gypsies, Leo Rojas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:36.934Z"
+    },
     {
       "id": "6MF4tRr5lU8qok8IKaFOBE",
       "title": "Under The Sun (with J. Cole & Lute feat. DaBaby)",
