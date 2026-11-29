@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7591,
-  "last_updated": "2026-11-29T07:11:33.139Z",
+  "version": 7592,
+  "last_updated": "2026-11-29T07:11:36.887Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vrfJVif3TZjinfYAQ6zOI",
+      "title": "כל החיילים חוזרים הביתה",
+      "artist": "Benny Elbaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:36.887Z"
+    },
     {
       "id": "6A3JszVN4CX1hTqC56SZwE",
       "title": "את לי הנצח",
