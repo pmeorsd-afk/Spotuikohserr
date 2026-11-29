@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7753,
-  "last_updated": "2026-11-29T16:56:38.220Z",
+  "version": 7754,
+  "last_updated": "2026-11-29T16:56:42.464Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5naYe7rLMZcLfO1DKg48MK",
+      "title": "All Day And Night",
+      "artist": "Jax Jones, Martin Solveig, Madison Beer, Europa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:42.464Z"
+    },
     {
       "id": "7FYH5AW3bVfZHJIQpq3UOA",
       "title": "I Don't Fuck With You",
