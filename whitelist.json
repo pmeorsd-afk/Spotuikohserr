@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7602,
-  "last_updated": "2026-11-29T07:12:08.202Z",
+  "version": 7603,
+  "last_updated": "2026-11-29T07:12:12.946Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ngvUq2vvk3cDQ3zOt4QC4",
+      "title": "מחרוזת כבר עברו שנים",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:12.946Z"
+    },
     {
       "id": "6VUJQqyeQhAZHkQbSDqLtI",
       "title": "La Cintura",
