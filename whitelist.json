@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7629,
-  "last_updated": "2026-11-29T07:13:45.675Z",
+  "version": 7630,
+  "last_updated": "2026-11-29T07:13:49.609Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2pyS1wida5t7tqWXxEdTXJ",
+      "title": "שתי אצבעות מצידון",
+      "artist": "Avi Sinvani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:49.609Z"
+    },
     {
       "id": "6nh6P7P74eFDuVPyJ6M2iZ",
       "title": "אשת איש",
