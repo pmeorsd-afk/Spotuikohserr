@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7847,
-  "last_updated": "2026-11-29T17:06:54.370Z",
+  "version": 7848,
+  "last_updated": "2026-11-29T17:06:59.058Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7nc7mlSdWYeFom84zZ8Wr8",
+      "title": "Tell Em",
+      "artist": "Cochise, $NOT",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:59.058Z"
+    },
     {
       "id": "7zv3hShpGJafhvAm9Jl8Po",
       "title": "זר בעולם",
