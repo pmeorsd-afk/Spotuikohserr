@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7729,
-  "last_updated": "2026-11-29T16:54:40.734Z",
+  "version": 7730,
+  "last_updated": "2026-11-29T16:54:48.120Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3rOSwuTsUlJp0Pu0MkN8r8",
+      "title": "Mask Off",
+      "artist": "Future",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:48.120Z"
+    },
     {
       "id": "1louJpMmzEicAn7lzDalPW",
       "title": "No Promises (feat. Demi Lovato)",
