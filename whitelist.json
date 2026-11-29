@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7691,
-  "last_updated": "2026-11-29T11:00:37.936Z",
+  "version": 7692,
+  "last_updated": "2026-11-29T11:10:14.254Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6CTM0aon2TESJvdeacsqh9",
+      "title": "Outside",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:10:14.254Z"
+    },
     {
       "id": "7bG8DauaeRqi6Nv97A0OME",
       "title": "בראשית",
