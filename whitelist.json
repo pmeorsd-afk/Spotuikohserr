@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7636,
-  "last_updated": "2026-11-29T07:14:08.397Z",
+  "version": 7637,
+  "last_updated": "2026-11-29T07:14:11.860Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17qnnQlLgzlz5OMGQ49jjo",
+      "title": "לנר ולבשמים",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:14:11.860Z"
+    },
     {
       "id": "17VC7rRXco5lUgt2d0NLxl",
       "title": "יודוך רעיוני",
