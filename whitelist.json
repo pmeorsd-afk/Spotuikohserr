@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7593,
-  "last_updated": "2026-11-29T07:11:41.839Z",
+  "version": 7594,
+  "last_updated": "2026-11-29T07:11:45.828Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0FonS8qE2qk3Z4Wum0TyD8",
+      "title": "Casting Shadows",
+      "artist": "Here At Last",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:45.828Z"
+    },
     {
       "id": "14T9MsaDVojqqEyGAZ0Sfb",
       "title": "השיר של נעם 2",
