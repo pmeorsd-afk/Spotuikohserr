@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7769,
-  "last_updated": "2026-11-29T16:57:58.455Z",
+  "version": 7770,
+  "last_updated": "2026-11-29T16:58:03.825Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2G1tXoGBaEMJ7FKGnkf6ud",
+      "title": "Wake Up in the Sky",
+      "artist": "Gucci Mane, Bruno Mars, Kodak Black",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:03.825Z"
+    },
     {
       "id": "1oew3nFNY3vMacJAsvry0S",
       "title": "Me And My Broken Heart",
