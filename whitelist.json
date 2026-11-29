@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7624,
-  "last_updated": "2026-11-29T07:13:31.242Z",
+  "version": 7625,
+  "last_updated": "2026-11-29T07:13:34.990Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0URfXc9hYpU6ersWMiloRu",
+      "title": "כוכבים לא משקרים",
+      "artist": "Avi Sinvani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:34.990Z"
+    },
     {
       "id": "0BQxaJrsaNC9YtvGF5aFwA",
       "title": "שובה ה'",
