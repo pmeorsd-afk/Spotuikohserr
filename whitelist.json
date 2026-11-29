@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7770,
-  "last_updated": "2026-11-29T16:58:03.825Z",
+  "version": 7771,
+  "last_updated": "2026-11-29T16:58:08.098Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4nc0yhPiWv9GuUNshWSirt",
+      "title": "נמחא כפיים",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:08.098Z"
+    },
     {
       "id": "2G1tXoGBaEMJ7FKGnkf6ud",
       "title": "Wake Up in the Sky",
