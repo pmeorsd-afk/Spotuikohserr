@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7686,
-  "last_updated": "2026-11-29T11:00:23.682Z",
+  "version": 7687,
+  "last_updated": "2026-11-29T11:00:27.119Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6HQufVTOFSiFTLc1XScyij",
+      "title": "Middle of Nowhere",
+      "artist": "Zach Hood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:00:27.119Z"
+    },
     {
       "id": "4A6pPKVWcIWIBooH6nwa48",
       "title": "Love to Hate You - 2019 - Remaster",
