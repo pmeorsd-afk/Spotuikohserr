@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7733,
-  "last_updated": "2026-11-29T16:55:05.537Z",
+  "version": 7734,
+  "last_updated": "2026-11-29T16:55:09.357Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20M3FoqLQIwJywHdQkHOjD",
+      "title": "Asturia",
+      "artist": "Travelling Gypsies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:09.357Z"
+    },
     {
       "id": "7kSHfZ00YKfhv5iQF1rSYH",
       "title": "Parallel",
