@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7894,
-  "last_updated": "2026-11-29T19:54:23.562Z",
+  "version": 7895,
+  "last_updated": "2026-11-29T19:54:27.718Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Ld4VjqENzUg51expgKnlQ",
+      "title": "Happy Chanukah",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:54:27.718Z"
+    },
     {
       "id": "4pEAUPobljnCQzzQpBFPvQ",
       "title": "Oy Chanukah",
