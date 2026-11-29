@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7782,
-  "last_updated": "2026-11-29T16:59:06.700Z",
+  "version": 7783,
+  "last_updated": "2026-11-29T16:59:10.302Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IhzGoyf4YJzVNcTUik9fx",
+      "title": "לא רוצה להתבגר",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:10.302Z"
+    },
     {
       "id": "3ZhTT6yjZwpPph5MIJ53XY",
       "title": "Red Roses (feat. Landon Cube)",
