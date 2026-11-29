@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7735,
-  "last_updated": "2026-11-29T16:55:15.129Z",
+  "version": 7736,
+  "last_updated": "2026-11-29T16:55:19.572Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7682vfB8qr6yGwG1gfQjcr",
+      "title": "מחרוזת סליחות לאחדות ישראל",
+      "artist": "ישיבת חולון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:19.572Z"
+    },
     {
       "id": "5tLk1GTFe1Wr8sDYayk7Nm",
       "title": "Not Alone",
