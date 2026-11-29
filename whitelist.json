@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7613,
-  "last_updated": "2026-11-29T07:12:51.733Z",
+  "version": 7614,
+  "last_updated": "2026-11-29T07:12:55.725Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VabBSAkvPVthibSJE3Uqx",
+      "title": "Medusa",
+      "artist": "OMER DEEP",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:55.725Z"
+    },
     {
       "id": "3EoYNnDswdgTG2FIqM5wbA",
       "title": "Count On You (feat. Jordin Sparks)",
