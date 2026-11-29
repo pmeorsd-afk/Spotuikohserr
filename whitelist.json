@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7689,
-  "last_updated": "2026-11-29T11:00:33.993Z",
+  "version": 7691,
+  "last_updated": "2026-11-29T11:00:37.936Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7bG8DauaeRqi6Nv97A0OME",
+      "title": "בראשית",
+      "artist": "כאן - תאגיד השידור הישראלי, Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:00:37.936Z"
+    },
+    {
+      "id": "72Sr6CWzqH8r4fqObErJnL",
+      "title": "PLAY IT SAFE",
+      "artist": "Caleb Hearn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:00:37.936Z"
+    },
     {
       "id": "5amjX6dNhRCa2CMJzV2xAG",
       "title": "There Till The End",
