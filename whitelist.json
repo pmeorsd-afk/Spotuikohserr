@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7774,
-  "last_updated": "2026-11-29T16:58:19.853Z",
+  "version": 7775,
+  "last_updated": "2026-11-29T16:58:25.615Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4b1KXVe48IGmGm4JR1EgDs",
+      "title": "מחרוזת חנוכה 2026",
+      "artist": "ניראל ארגוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:25.615Z"
+    },
     {
       "id": "0ca3QihsEdWxo0Hg7UxGZg",
       "title": "Yamim Al Ymei",
