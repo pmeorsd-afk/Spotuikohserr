@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7714,
-  "last_updated": "2026-11-29T12:39:22.664Z",
+  "version": 7716,
+  "last_updated": "2026-11-29T12:49:39.127Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cbZpgnqWWz83G3xy0OZqz",
+      "title": "El porompompero",
+      "artist": "Enrico Macias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:49:39.127Z"
+    },
+    {
+      "id": "7Jo5e5dk8sbKe4ZO4jJzs6",
+      "title": "caught in the pull",
+      "artist": "Sienna Tides",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:49:39.127Z"
+    },
     {
       "id": "2yAVzRiEQooPEJ9SYx11L3",
       "title": "Blue (Da Ba Dee) - Gabry Ponte Ice Pop Radio",
