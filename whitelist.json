@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7745,
-  "last_updated": "2026-11-29T16:55:56.602Z",
+  "version": 7746,
+  "last_updated": "2026-11-29T16:56:02.755Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3e1NZPkmRK1w4DujhS5j7G",
+      "title": "Better Place",
+      "artist": "Jonah Marais",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:02.755Z"
+    },
     {
       "id": "2Og9OddynPh6twudgQ3K2i",
       "title": "נר לי דקיק",
