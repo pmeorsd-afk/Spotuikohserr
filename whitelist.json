@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7836,
-  "last_updated": "2026-11-29T17:06:13.602Z",
+  "version": 7838,
+  "last_updated": "2026-11-29T17:06:18.055Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5bi7XsyEdz7hq9DDNFpSCD",
+      "title": "עד האושר הבא",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:18.055Z"
+    },
+    {
+      "id": "1hOoLI7psTWFbQ0oCNfcSF",
+      "title": "Lies (feat. Lil Skies)",
+      "artist": "Lil Xan, Lil Skies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:18.055Z"
+    },
     {
       "id": "4xY3w5tcMSBooKCgtqlr62",
       "title": "אל תשכחי אותנו",
