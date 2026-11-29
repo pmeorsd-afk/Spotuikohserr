@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7664,
-  "last_updated": "2026-11-29T09:07:13.185Z",
+  "version": 7665,
+  "last_updated": "2026-11-29T09:27:48.558Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1cDxLeJDeAPOHwLzbYCzjp",
+      "title": "כל הכבוד",
+      "artist": "Yehoram Gaon, The Brilliantines",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T09:27:48.558Z"
+    },
     {
       "id": "2JgH4aj4Afie8gZa4T6vmG",
       "title": "אהבה קצרה",
