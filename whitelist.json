@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7878,
-  "last_updated": "2026-11-29T19:21:12.074Z",
+  "version": 7879,
+  "last_updated": "2026-11-29T19:21:23.120Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yZWPR60KySEqsdAE2CXrP",
+      "title": "ירח קטן מוזיקה מרגיעה לתינוקות",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:23.120Z"
+    },
     {
       "id": "2lpygKqzPFtItQ4ss3cgfb",
       "title": "Cinderella (feat. Ty Dolla $ign)",
