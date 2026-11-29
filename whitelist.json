@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7731,
-  "last_updated": "2026-11-29T16:54:54.276Z",
+  "version": 7732,
+  "last_updated": "2026-11-29T16:55:01.210Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2HbKqm4o0w5wEeEFXm2sD4",
+      "title": "Money Trees",
+      "artist": "Kendrick Lamar, Jay Rock",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:01.210Z"
+    },
     {
       "id": "02kkprpu81xgJT7Vu2DvnH",
       "title": "La Bamba",
