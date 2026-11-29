@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7846,
-  "last_updated": "2026-11-29T17:06:50.592Z",
+  "version": 7847,
+  "last_updated": "2026-11-29T17:06:54.370Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zv3hShpGJafhvAm9Jl8Po",
+      "title": "זר בעולם",
+      "artist": "Gidi Shamor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:54.370Z"
+    },
     {
       "id": "3Rvfj4RiOK4RDYmrYsg0hK",
       "title": "Pain Away",
