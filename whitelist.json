@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7608,
-  "last_updated": "2026-11-29T07:12:32.217Z",
+  "version": 7609,
+  "last_updated": "2026-11-29T07:12:35.667Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2NXbrjsYEijUpKJQ1zC61w",
+      "title": "דניאל",
+      "artist": "Doron Mazar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:35.667Z"
+    },
     {
       "id": "4xPSBabrMDpdmIacsJmMs0",
       "title": "Love Me Better",
