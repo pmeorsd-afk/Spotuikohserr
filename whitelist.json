@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7867,
-  "last_updated": "2026-11-29T19:20:26.874Z",
+  "version": 7868,
+  "last_updated": "2026-11-29T19:20:30.984Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HW5kSQ8M2IQWZhSxERvla",
+      "title": "Spice Girl",
+      "artist": "Aminé",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:20:30.984Z"
+    },
     {
       "id": "5lw8Mgb4LyhriPIC86gV6e",
       "title": "RNP (feat. Anderson .Paak)",
