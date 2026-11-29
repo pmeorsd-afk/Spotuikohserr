@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7889,
-  "last_updated": "2026-11-29T19:27:47.678Z",
+  "version": 7890,
+  "last_updated": "2026-11-29T19:33:58.038Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1oRcOaaQ2qWvHoLc8C0CnE",
+      "title": "Yevanim",
+      "artist": "Belz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:33:58.038Z"
+    },
     {
       "id": "3TvTPga5PKgykfrqfn6H7T",
       "title": "מחרוזת חנוכה",
