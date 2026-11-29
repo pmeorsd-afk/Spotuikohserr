@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7619,
-  "last_updated": "2026-11-29T07:13:14.271Z",
+  "version": 7620,
+  "last_updated": "2026-11-29T07:13:18.586Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0vF70TcDmYyLVktrewpNgY",
+      "title": "Zahav",
+      "artist": "Static & Ben El",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:18.586Z"
+    },
     {
       "id": "01PZ65DIX071DJBkQB5AY5",
       "title": "אמא",
