@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7900,
-  "last_updated": "2026-11-29T21:55:50.072Z",
+  "version": 7901,
+  "last_updated": "2026-11-29T21:55:54.407Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fcFn0EdQleBdarD7yLp95",
+      "title": "מבת ים ועד הנצח",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T21:55:54.407Z"
+    },
     {
       "id": "3bhUATjMyYwG7IkSPlQv2E",
       "title": "מי שחלם",
