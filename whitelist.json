@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7693,
-  "last_updated": "2026-11-29T11:19:25.316Z",
+  "version": 7694,
+  "last_updated": "2026-11-29T11:39:04.356Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0n2BeC9E0M7fC2jbKBYetu",
+      "title": "כאלו מילים",
+      "artist": "Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:39:04.356Z"
+    },
     {
       "id": "3RneZfjPCh4GCk3rPqcxXp",
       "title": "Take a Chance on Me",
