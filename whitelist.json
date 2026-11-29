@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7649,
-  "last_updated": "2026-11-29T07:54:10.859Z",
+  "version": 7650,
+  "last_updated": "2026-11-29T08:22:05.953Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pO9wem4wi61QD2PWFpIJQ",
+      "title": "How Deep Is Your Love",
+      "artist": "Take That",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T08:22:05.953Z"
+    },
     {
       "id": "007zS9D5eVODpGqsEZhPXy",
       "title": "עירומים",
