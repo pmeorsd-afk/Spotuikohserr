@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7760,
-  "last_updated": "2026-11-29T16:57:06.103Z",
+  "version": 7761,
+  "last_updated": "2026-11-29T16:57:10.078Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JJni0yvlvH8vxAjYSAV7a",
+      "title": "תינוק תינוקי שיר שינה מרגיע",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:57:10.078Z"
+    },
     {
       "id": "6yaN0QkXcoQcdS7N3diwrn",
       "title": "מרוב אהבה",
