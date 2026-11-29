@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7683,
-  "last_updated": "2026-11-29T10:33:35.432Z",
+  "version": 7684,
+  "last_updated": "2026-11-29T10:34:05.837Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qD9lD0dabABT6y3Vw3uVX",
+      "title": "We've Got It Goin' On - Radio Edit",
+      "artist": "Backstreet Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:34:05.837Z"
+    },
     {
       "id": "1KuguCIWbcSBn5UWgRw35f",
       "title": "תגידי שטוב",
