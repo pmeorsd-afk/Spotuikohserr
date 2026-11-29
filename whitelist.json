@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7898,
-  "last_updated": "2026-11-29T21:55:40.825Z",
+  "version": 7899,
+  "last_updated": "2026-11-29T21:55:44.483Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fwiBE0B9blI7rr3BpHLCB",
+      "title": "על כפות המנעול",
+      "artist": "Yagel Harush, אנסמבל שיר ידידות, Itamar Shahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T21:55:44.483Z"
+    },
     {
       "id": "7mwlIdvJJn81jJiuYdAIAS",
       "title": "על עננים",
