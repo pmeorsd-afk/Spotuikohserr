@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7860,
-  "last_updated": "2026-11-29T17:07:58.762Z",
+  "version": 7861,
+  "last_updated": "2026-11-29T17:08:02.451Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5hTpBe8h35rJ67eAWHQsJx",
+      "title": "Caroline",
+      "artist": "Aminé",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:08:02.451Z"
+    },
     {
       "id": "5qHirGR7M9tdm6C17DlzSY",
       "title": "REEL IT IN",
