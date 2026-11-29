@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7609,
-  "last_updated": "2026-11-29T07:12:35.667Z",
+  "version": 7610,
+  "last_updated": "2026-11-29T07:12:39.578Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21urBIcCt4QXKDq4jshN4e",
+      "title": "Blow Your Speakers Out",
+      "artist": "Big Time Rush",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:39.578Z"
+    },
     {
       "id": "2NXbrjsYEijUpKJQ1zC61w",
       "title": "דניאל",
