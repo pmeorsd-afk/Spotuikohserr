@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7868,
-  "last_updated": "2026-11-29T19:20:30.984Z",
+  "version": 7869,
+  "last_updated": "2026-11-29T19:20:36.031Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1F1QmI8TMHir9SUFrooq5F",
+      "title": "Buff Baby",
+      "artist": "tobi lou",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:20:36.031Z"
+    },
     {
       "id": "4HW5kSQ8M2IQWZhSxERvla",
       "title": "Spice Girl",
