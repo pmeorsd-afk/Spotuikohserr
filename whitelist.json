@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7803,
-  "last_updated": "2026-11-29T17:03:19.077Z",
+  "version": 7804,
+  "last_updated": "2026-11-29T17:03:24.023Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "24BluVKR33hn4o8AS5rdjl",
+      "title": "Bella Ciao",
+      "artist": "Goran Bregović, Wedding and Funeral Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:03:24.023Z"
+    },
     {
       "id": "40yJGQyEaBbIkXpwMFkXip",
       "title": "One Night",
