@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7763,
-  "last_updated": "2026-11-29T16:57:28.746Z",
+  "version": 7764,
+  "last_updated": "2026-11-29T16:57:35.057Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4d2ZJ9W7dkQuITwUCTuD5n",
+      "title": "never knew a heart could break itself",
+      "artist": "Zach Hood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:57:35.057Z"
+    },
     {
       "id": "2Jj0Qk7rzAxTZUAqK1hlQ8",
       "title": "נד נד",
