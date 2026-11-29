@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7888,
-  "last_updated": "2026-11-29T19:22:11.782Z",
+  "version": 7889,
+  "last_updated": "2026-11-29T19:27:47.678Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TvTPga5PKgykfrqfn6H7T",
+      "title": "מחרוזת חנוכה",
+      "artist": "Yitzchak Meir, הראל טל, יענקי ברוין, יהונתן ניצן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:27:47.678Z"
+    },
     {
       "id": "3FAclTFfvUuQYnEsptbK8w",
       "title": "Back To Black",
