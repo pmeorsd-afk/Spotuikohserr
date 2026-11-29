@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7852,
-  "last_updated": "2026-11-29T17:07:24.998Z",
+  "version": 7853,
+  "last_updated": "2026-11-29T17:07:28.818Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qHNSOvoAZc7SdeJClZJbq",
+      "title": "Kid Cudi - Remix",
+      "artist": "Xavier Wulf",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:07:28.818Z"
+    },
     {
       "id": "3jq1RpStaB1YGyN3rRZGca",
       "title": "Sauce!",
