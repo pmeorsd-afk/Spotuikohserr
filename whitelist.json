@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7592,
-  "last_updated": "2026-11-29T07:11:36.887Z",
+  "version": 7593,
+  "last_updated": "2026-11-29T07:11:41.839Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "14T9MsaDVojqqEyGAZ0Sfb",
+      "title": "השיר של נעם 2",
+      "artist": "Maor Ashkenazi, נעם כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:41.839Z"
+    },
     {
       "id": "1vrfJVif3TZjinfYAQ6zOI",
       "title": "כל החיילים חוזרים הביתה",
