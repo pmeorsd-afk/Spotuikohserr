@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7600,
-  "last_updated": "2026-11-29T07:12:04.382Z",
+  "version": 7602,
+  "last_updated": "2026-11-29T07:12:08.202Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6VUJQqyeQhAZHkQbSDqLtI",
+      "title": "La Cintura",
+      "artist": "Alvaro Soler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:08.202Z"
+    },
+    {
+      "id": "4Iu73sdCNxZXZUIyClMoPZ",
+      "title": "Better Me For You (Brown Eyes)",
+      "artist": "Max McNown",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:08.202Z"
+    },
     {
       "id": "4tif5uslc2gjyZ6LCOKxNV",
       "title": "End of an Era",
