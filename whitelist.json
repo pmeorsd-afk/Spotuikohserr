@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7740,
-  "last_updated": "2026-11-29T16:55:36.354Z",
+  "version": 7741,
+  "last_updated": "2026-11-29T16:55:39.870Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "23wsI9jDnPeMWyhhsCSSs6",
+      "title": "TWISTED LULLABY",
+      "artist": "Jonah Marais",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:39.870Z"
+    },
     {
       "id": "0wHFktze2PHC5jDt3B17DC",
       "title": "First Class",
