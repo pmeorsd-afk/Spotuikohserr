@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7674,
-  "last_updated": "2026-11-29T10:21:44.820Z",
+  "version": 7675,
+  "last_updated": "2026-11-29T10:21:48.333Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tq4ALefZRPOwL7l3n3XHp",
+      "title": "תודה",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:21:48.333Z"
+    },
     {
       "id": "6y9GW1QTXK7z5zQy6nDiJg",
       "title": "שכשנבוא",
