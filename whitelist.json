@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7838,
-  "last_updated": "2026-11-29T17:06:18.055Z",
+  "version": 7839,
+  "last_updated": "2026-11-29T17:06:22.045Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "75sIATEdqHxN7jfNsRCwGl",
+      "title": "ברולטה",
+      "artist": "עידו בן דב, ערן יוסף, SEGA ofc",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:22.045Z"
+    },
     {
       "id": "5bi7XsyEdz7hq9DDNFpSCD",
       "title": "עד האושר הבא",
