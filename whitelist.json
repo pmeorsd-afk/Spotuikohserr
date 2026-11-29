@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7599,
-  "last_updated": "2026-11-29T07:12:00.678Z",
+  "version": 7600,
+  "last_updated": "2026-11-29T07:12:04.382Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4tif5uslc2gjyZ6LCOKxNV",
+      "title": "End of an Era",
+      "artist": "Niall Horan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:12:04.382Z"
+    },
     {
       "id": "5yfUzsKWhiGH6ngpiDzEbQ",
       "title": "Boys Are Fun",
