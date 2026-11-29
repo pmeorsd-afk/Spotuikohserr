@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7586,
-  "last_updated": "2026-11-29T07:11:13.619Z",
+  "version": 7587,
+  "last_updated": "2026-11-29T07:11:17.845Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ZnXuijpwEBjhNxpEnb8WH",
+      "title": "Lorelei",
+      "artist": "Cocteau Twins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:11:17.845Z"
+    },
     {
       "id": "6i18oi8cbvlv9Y2QVBSzkB",
       "title": "Frou-frou Foxes in Midsummer Fires",
