@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7896,
-  "last_updated": "2026-11-29T19:58:35.391Z",
+  "version": 7897,
+  "last_updated": "2026-11-29T21:55:36.900Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "07ynzrdl3Mn59k9YHAO1pV",
+      "title": "העולם שלי",
+      "artist": "Peled, עידו בי צוקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T21:55:36.900Z"
+    },
     {
       "id": "7zegbLZmh3fHzrh4FpeX85",
       "title": "Toda",
