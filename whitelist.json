@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7638,
-  "last_updated": "2026-11-29T07:15:34.620Z",
+  "version": 7639,
+  "last_updated": "2026-11-29T07:23:16.164Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "38sqKtxz8mHbrLdWr4XsbF",
+      "title": "איילת חן",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:23:16.164Z"
+    },
     {
       "id": "242Iq9ljV6zw7nMVwbXFA8",
       "title": "Shesh Esre Malou La'naar",
