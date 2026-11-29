@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7583,
-  "last_updated": "2026-11-29T00:01:49.988Z",
+  "version": 7584,
+  "last_updated": "2026-11-29T00:01:54.287Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Psjd78ZEfhj4z789xZw77",
+      "title": "Birthday",
+      "artist": "Stephane Legar, Ofek Hamalach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T00:01:54.287Z"
+    },
     {
       "id": "7GzjoBxxDIiBx6JFFHY9x5",
       "title": "רובינזון קרוזו",
