@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7721,
-  "last_updated": "2026-11-29T16:54:06.211Z",
+  "version": 7722,
+  "last_updated": "2026-11-29T16:54:10.706Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2wAJTrFhCnQyNSD3oUgTZO",
+      "title": "Work Out",
+      "artist": "J. Cole",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:10.706Z"
+    },
     {
       "id": "516W2KYxzc7kQgxrs79Hlk",
       "title": "Kingdom of silence",
