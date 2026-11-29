@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7778,
-  "last_updated": "2026-11-29T16:58:48.704Z",
+  "version": 7779,
+  "last_updated": "2026-11-29T16:58:53.282Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5AZXGW0oGTnEJ04FAK4Y18",
+      "title": "חתן וכלה",
+      "artist": "פינחס כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:58:53.282Z"
+    },
     {
       "id": "5uDASfU19gDxSjW8cnCaBp",
       "title": "Chill Bill (feat. J. Davi$ & Spooks)",
