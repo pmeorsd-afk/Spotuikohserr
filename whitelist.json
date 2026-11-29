@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7881,
-  "last_updated": "2026-11-29T19:21:30.936Z",
+  "version": 7882,
+  "last_updated": "2026-11-29T19:21:34.584Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Z7Zfho9CcOrp3RTXB34S3",
+      "title": "גלות השכינה",
+      "artist": "יואלי דוידוביץ, שרוליק כהן, סנדי שטיינר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T19:21:34.584Z"
+    },
     {
       "id": "2Gmc91Hl94uLIfkv9Tmemi",
       "title": "sweet baby dream",
