@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7648,
-  "last_updated": "2026-11-29T07:50:29.388Z",
+  "version": 7649,
+  "last_updated": "2026-11-29T07:54:10.859Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "007zS9D5eVODpGqsEZhPXy",
+      "title": "עירומים",
+      "artist": "Shahar Even Tzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:54:10.859Z"
+    },
     {
       "id": "2xHdaEkENK1W0gMQC7sE3P",
       "title": "אנא בחסדך",
