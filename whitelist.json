@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7831,
-  "last_updated": "2026-11-29T17:05:38.757Z",
+  "version": 7832,
+  "last_updated": "2026-11-29T17:05:42.917Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0a2Yk4ORO4MsGaJ4DI03qx",
+      "title": "Whipski (feat. Lil Skies & Internet Money)",
+      "artist": "$NOT, Lil Skies, Internet Money",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:05:42.917Z"
+    },
     {
       "id": "43hGGykDbltr6uJNXjaYfk",
       "title": "Hineni B'yodcho",
