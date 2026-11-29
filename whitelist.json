@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7783,
-  "last_updated": "2026-11-29T16:59:10.302Z",
+  "version": 7784,
+  "last_updated": "2026-11-29T16:59:14.332Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Xx0F02m0QhGZuaKMZodap",
+      "title": "ליל סמוטריץ' - בצלאל",
+      "artist": "מלכים א ומלכים ב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:14.332Z"
+    },
     {
       "id": "7IhzGoyf4YJzVNcTUik9fx",
       "title": "לא רוצה להתבגר",
