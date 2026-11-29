@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7666,
-  "last_updated": "2026-11-29T09:27:52.158Z",
+  "version": 7667,
+  "last_updated": "2026-11-29T09:27:56.637Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4aFoZgoGnqHmxpA4rIU8Fs",
+      "title": "Leave Me Alone",
+      "artist": "Mike Brant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T09:27:56.637Z"
+    },
     {
       "id": "67sFqryGGJMuDX0CGT9jS3",
       "title": "Sealed With A Kiss",
