@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7582,
-  "last_updated": "2026-11-28T23:22:38.195Z",
+  "version": 7583,
+  "last_updated": "2026-11-29T00:01:49.988Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GzjoBxxDIiBx6JFFHY9x5",
+      "title": "רובינזון קרוזו",
+      "artist": "Static & Ben El, Ran Danker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T00:01:49.988Z"
+    },
     {
       "id": "6e6be6hyp6QXrAlzCUFzSL",
       "title": "Roses - Imanbek Remix",
