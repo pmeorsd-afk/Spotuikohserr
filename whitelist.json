@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7781,
-  "last_updated": "2026-11-29T16:59:02.059Z",
+  "version": 7782,
+  "last_updated": "2026-11-29T16:59:06.700Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZhTT6yjZwpPph5MIJ53XY",
+      "title": "Red Roses (feat. Landon Cube)",
+      "artist": "Lil Skies, Landon Cube",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:06.700Z"
+    },
     {
       "id": "5AZXGW0oGTnEJ04FAK4Y18",
       "title": "חתן וכלה",
