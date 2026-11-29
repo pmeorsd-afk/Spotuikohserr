@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7681,
-  "last_updated": "2026-11-29T10:31:39.188Z",
+  "version": 7682,
+  "last_updated": "2026-11-29T10:31:43.047Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4TeGZLhI6hIKCwiRCvEkwK",
+      "title": "Total Eclipse of the Heart - Alternative 7 Inch",
+      "artist": "Nicki French",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:31:43.047Z"
+    },
     {
       "id": "7i0VzkW8m5ad813qKkapkR",
       "title": "מה שקשה להגיד",
