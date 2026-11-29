@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7616,
-  "last_updated": "2026-11-29T07:13:03.343Z",
+  "version": 7617,
+  "last_updated": "2026-11-29T07:13:07.168Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GaFYUqP2WdR4KTPk7cXoP",
+      "title": "Let Me Love You",
+      "artist": "Mario",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T07:13:07.168Z"
+    },
     {
       "id": "0Csm7Nu5pLRc0BT915tlh0",
       "title": "מחרוזת עלם חמודות",
