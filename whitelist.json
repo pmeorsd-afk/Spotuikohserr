@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7750,
-  "last_updated": "2026-11-29T16:56:21.935Z",
+  "version": 7751,
+  "last_updated": "2026-11-29T16:56:26.185Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OQbzB8TXF5gZNOP2FleZf",
+      "title": "עכשיו אני",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:26.185Z"
+    },
     {
       "id": "0IDU78Y7gPGLazlfLc9Lrn",
       "title": "Heart's Back Home",
