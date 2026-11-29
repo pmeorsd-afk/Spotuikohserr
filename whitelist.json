@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7716,
-  "last_updated": "2026-11-29T12:49:39.127Z",
+  "version": 7717,
+  "last_updated": "2026-11-29T16:53:36.305Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2N3U8uTYhjX2KwGT0pf5x0",
+      "title": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
+      "artist": "A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:53:36.305Z"
+    },
     {
       "id": "5cbZpgnqWWz83G3xy0OZqz",
       "title": "El porompompero",
