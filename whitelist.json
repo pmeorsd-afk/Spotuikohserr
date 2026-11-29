@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7785,
-  "last_updated": "2026-11-29T16:59:18.163Z",
+  "version": 7786,
+  "last_updated": "2026-11-29T16:59:22.326Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0f2dXUIZ7Y2HcLIme52spz",
+      "title": "White Girl",
+      "artist": "Shy Glizzy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:59:22.326Z"
+    },
     {
       "id": "293mQGfVwgXIOdA1GpiwAt",
       "title": "Love & War",
