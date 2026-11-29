@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7722,
-  "last_updated": "2026-11-29T16:54:10.706Z",
+  "version": 7723,
+  "last_updated": "2026-11-29T16:54:14.876Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7kdiBgQ7f3hX4hO55aF7Rb",
+      "title": "Danza Kuduro 2019 - Diamont Dr",
+      "artist": "Lucenzo, Don Omar, Big Ali, Luigi Ramirez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:54:14.876Z"
+    },
     {
       "id": "2wAJTrFhCnQyNSD3oUgTZO",
       "title": "Work Out",
