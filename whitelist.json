@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7670,
-  "last_updated": "2026-11-29T09:40:29.373Z",
+  "version": 7671,
+  "last_updated": "2026-11-29T09:43:28.177Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1GeszH3DWCOKwK0d8D5gEZ",
+      "title": "Et si tu n'existais pas",
+      "artist": "Joe Dassin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T09:43:28.177Z"
+    },
     {
       "id": "0qhDqYoInJK3abPcNW6nTg",
       "title": "מה ידוע על היום הזה",
