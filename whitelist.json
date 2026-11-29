@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7748,
-  "last_updated": "2026-11-29T16:56:11.713Z",
+  "version": 7749,
+  "last_updated": "2026-11-29T16:56:18.130Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06RR5ewHedBUC9GRgWLwkK",
+      "title": "מוזיקה טובה",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:18.130Z"
+    },
     {
       "id": "6z7izJkNfhl0U8xvt6BLTS",
       "title": "סביבון סוב סוב סוב",
