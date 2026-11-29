@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7840,
-  "last_updated": "2026-11-29T17:06:26.268Z",
+  "version": 7841,
+  "last_updated": "2026-11-29T17:06:30.140Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6NWl2m8asvH83xjuXVNsuG",
+      "title": "Betrayed",
+      "artist": "Lil Xan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:06:30.140Z"
+    },
     {
       "id": "5wADbNhN1gzLutJdYVZUlL",
       "title": "והאר עינינו",
