@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7678,
-  "last_updated": "2026-11-29T10:22:18.298Z",
+  "version": 7679,
+  "last_updated": "2026-11-29T10:22:40.650Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fbZ0Up6ZCqNtVWECIRosI",
+      "title": "על קו הזינוק",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:22:40.650Z"
+    },
     {
       "id": "623rRTKwGmgjH6sjE9uWLh",
       "title": "Scatman (ski-ba-bop-ba-dop-bop)",
