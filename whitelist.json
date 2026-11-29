@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7673,
-  "last_updated": "2026-11-29T09:53:12.996Z",
+  "version": 7674,
+  "last_updated": "2026-11-29T10:21:44.820Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6y9GW1QTXK7z5zQy6nDiJg",
+      "title": "שכשנבוא",
+      "artist": "Arik Einstein, Miki Gavrielov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T10:21:44.820Z"
+    },
     {
       "id": "3xPNasHy69FFGxyxYApJPS",
       "title": "Laisse moi t'aimer",
