@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7660,
-  "last_updated": "2026-11-29T08:44:55.604Z",
+  "version": 7661,
+  "last_updated": "2026-11-29T08:54:09.458Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fenHIxXuuzKB55wY4WCHP",
+      "title": "God Is A Dancer (with Mabel)",
+      "artist": "Tiësto, Mabel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T08:54:09.458Z"
+    },
     {
       "id": "6KrSrwbRhZMROjb3odNyjl",
       "title": "המתוקות האחרונות",
