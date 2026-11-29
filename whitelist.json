@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7663,
-  "last_updated": "2026-11-29T09:07:09.527Z",
+  "version": 7664,
+  "last_updated": "2026-11-29T09:07:13.185Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JgH4aj4Afie8gZa4T6vmG",
+      "title": "אהבה קצרה",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T09:07:13.185Z"
+    },
     {
       "id": "5CI1FP2Volc9wjz2MBZsGx",
       "title": "Fame",
