@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7861,
-  "last_updated": "2026-11-29T17:08:02.451Z",
+  "version": 7862,
+  "last_updated": "2026-11-29T17:08:05.733Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0FjqOitsnu29GVp8yuzeLq",
+      "title": "הבלדה על חדוה ושלומיק",
+      "artist": "Miri Aloni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:08:05.733Z"
+    },
     {
       "id": "5hTpBe8h35rJ67eAWHQsJx",
       "title": "Caroline",
