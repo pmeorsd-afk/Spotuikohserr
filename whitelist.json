@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7798,
-  "last_updated": "2026-11-29T17:02:53.203Z",
+  "version": 7799,
+  "last_updated": "2026-11-29T17:03:00.381Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2sVglRPwk24KNcX5FFNo84",
+      "title": "Ya ya (Ringe ringe raja)",
+      "artist": "Goran Bregović",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T17:03:00.381Z"
+    },
     {
       "id": "0jF2AdhsalO1L7KkhK4LE5",
       "title": "Practice",
