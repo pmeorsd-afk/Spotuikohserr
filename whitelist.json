@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7751,
-  "last_updated": "2026-11-29T16:56:26.185Z",
+  "version": 7752,
+  "last_updated": "2026-11-29T16:56:34.405Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5hdCU94m69fZtQbl4FD31S",
+      "title": "מתנות קטנות - נעימה",
+      "artist": "Rami Kleinstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:56:34.405Z"
+    },
     {
       "id": "4OQbzB8TXF5gZNOP2FleZf",
       "title": "עכשיו אני",
