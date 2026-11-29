@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7707,
-  "last_updated": "2026-11-29T12:12:18.447Z",
+  "version": 7708,
+  "last_updated": "2026-11-29T12:31:21.371Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29TPjc8wxfz4XMn21O7VsZ",
+      "title": "Sky",
+      "artist": "Playboi Carti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T12:31:21.371Z"
+    },
     {
       "id": "27a1mYSG5tYg7dmEjWBcmL",
       "title": "CAN'T SAY",
