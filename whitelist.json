@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7650,
-  "last_updated": "2026-11-29T08:22:05.953Z",
+  "version": 7651,
+  "last_updated": "2026-11-29T08:22:09.575Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78COds50fwGYIsgZgL4ySQ",
+      "title": "הזמנה לחתונה",
+      "artist": "Uri Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T08:22:09.575Z"
+    },
     {
       "id": "0pO9wem4wi61QD2PWFpIJQ",
       "title": "How Deep Is Your Love",
