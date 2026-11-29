@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7692,
-  "last_updated": "2026-11-29T11:10:14.254Z",
+  "version": 7693,
+  "last_updated": "2026-11-29T11:19:25.316Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3RneZfjPCh4GCk3rPqcxXp",
+      "title": "Take a Chance on Me",
+      "artist": "Erasure",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T11:19:25.316Z"
+    },
     {
       "id": "6CTM0aon2TESJvdeacsqh9",
       "title": "Outside",
