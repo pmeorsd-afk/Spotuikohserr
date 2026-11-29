@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7739,
-  "last_updated": "2026-11-29T16:55:31.728Z",
+  "version": 7740,
+  "last_updated": "2026-11-29T16:55:36.354Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0wHFktze2PHC5jDt3B17DC",
+      "title": "First Class",
+      "artist": "Jack Harlow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-29T16:55:36.354Z"
+    },
     {
       "id": "4geZhCpi6YraWDs6RbELyg",
       "title": "A MILLION MIDNIGHTS",
