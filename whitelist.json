@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7945,
-  "last_updated": "2026-11-30T11:54:04.958Z",
+  "version": 7946,
+  "last_updated": "2026-11-30T11:54:08.750Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0p3P6yB7aIfec3GjzQmbgm",
+      "title": "תן סימן",
+      "artist": "Daniel Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:54:08.750Z"
+    },
     {
       "id": "5IIpu7uNLJLzIgNOvassyJ",
       "title": "We Can Go",
