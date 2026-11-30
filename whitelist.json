@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7906,
-  "last_updated": "2026-11-30T11:49:23.709Z",
+  "version": 7907,
+  "last_updated": "2026-11-30T11:50:11.555Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cxtihzKlPhIvc1pmpAVSu",
+      "title": "כל כלב בא יומו",
+      "artist": "אנדרדוג, Galdi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:50:11.555Z"
+    },
     {
       "id": "1YadArsrM2u0oizA4qaJVL",
       "title": "בית",
