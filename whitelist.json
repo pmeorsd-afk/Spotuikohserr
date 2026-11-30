@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7958,
-  "last_updated": "2026-11-30T11:55:27.762Z",
+  "version": 7959,
+  "last_updated": "2026-11-30T11:59:52.368Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0YinJ0BorqfyWkzqwVPoa5",
+      "title": "אביב בחוץ",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:59:52.368Z"
+    },
     {
       "id": "6ppDfWuvMhA4c1iFyjAiui",
       "title": "I Wanna Play - Sped Up",
