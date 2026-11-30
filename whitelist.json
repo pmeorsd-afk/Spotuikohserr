@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8017,
-  "last_updated": "2026-11-30T23:15:16.521Z",
+  "version": 8018,
+  "last_updated": "2026-11-30T23:15:20.501Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2m9xDZkjr24jHhDEzjL2jl",
+      "title": "מנורה, הגידי",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:20.501Z"
+    },
     {
       "id": "4C9pt7uIP1QGFbPyG6KkVP",
       "title": "בית המקדש",
