@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8000,
-  "last_updated": "2026-11-30T23:14:05.653Z",
+  "version": 8001,
+  "last_updated": "2026-11-30T23:14:09.684Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Mrvnrae5K2lA7OqyXikLm",
+      "title": "אתה בחרתנו",
+      "artist": "Benyamin Dan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:09.684Z"
+    },
     {
       "id": "6FRWf6mL0Xc3HXTuJn47az",
       "title": "בא באלגנט",
