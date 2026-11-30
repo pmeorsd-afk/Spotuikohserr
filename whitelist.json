@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7933,
-  "last_updated": "2026-11-30T11:52:57.135Z",
+  "version": 7934,
+  "last_updated": "2026-11-30T11:53:01.451Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Os4QW4NfldZ4ZTY2c74ws",
+      "title": "מה לאהובי",
+      "artist": "The Piyut Ensemble, Yagel Harush, רעות עמאר, סהר דוד, מתן גולדמן, חנני זית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:53:01.451Z"
+    },
     {
       "id": "436mBNgGTWV9exxQJCp2Dn",
       "title": "Caravan",
