@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7929,
-  "last_updated": "2026-11-30T11:52:23.297Z",
+  "version": 7930,
+  "last_updated": "2026-11-30T11:52:27.569Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39lnzOIUCSNaQmgBHoz7rt",
+      "title": "Everyday",
+      "artist": "Buddy Holly, The Crickets",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:52:27.569Z"
+    },
     {
       "id": "63TAXlZRzFrucviSAEFHgp",
       "title": "ראפ מאסטר",
