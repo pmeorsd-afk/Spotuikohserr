@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8037,
-  "last_updated": "2026-11-30T23:16:32.841Z",
+  "version": 8038,
+  "last_updated": "2026-11-30T23:16:37.223Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1YuAJcqWqXfaTcWvziHAsL",
+      "title": "מחרוזת שירי אלול - ואני תפילתי",
+      "artist": "שילה אתיאס, להקת נהורא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:37.223Z"
+    },
     {
       "id": "6aJcG8tFWZ0BFGbFGsWAWK",
       "title": "מחרוזת שירי אלול",
