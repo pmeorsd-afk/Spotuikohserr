@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7998,
-  "last_updated": "2026-11-30T23:13:58.155Z",
+  "version": 7999,
+  "last_updated": "2026-11-30T23:14:01.821Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1e1MXib3OogLGttRfwYemb",
+      "title": "Aoufa Eshkona",
+      "artist": "Avi Delevanti, Sinay Aviel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:01.821Z"
+    },
     {
       "id": "7zkyd6JnirEEJjVhUqyEqJ",
       "title": "שאלות",
