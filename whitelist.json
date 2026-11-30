@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8007,
-  "last_updated": "2026-11-30T23:14:30.611Z",
+  "version": 8009,
+  "last_updated": "2026-11-30T23:14:35.116Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2SrZFPP3qgR6t08E46v8jc",
+      "title": "מי מקיש בדלת?",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:35.116Z"
+    },
+    {
+      "id": "5FQIL0lKuFnOJ16X1w0zvz",
+      "title": "סיפור החנוכה",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:35.116Z"
+    },
     {
       "id": "5bnXHRRT71oZebHcU0LBqh",
       "title": "שירו של שפשף",
