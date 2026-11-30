@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7924,
-  "last_updated": "2026-11-30T11:52:02.301Z",
+  "version": 7925,
+  "last_updated": "2026-11-30T11:52:06.093Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0RNxWy0PC3AyH4ThH3aGK6",
+      "title": "Mack the Knife",
+      "artist": "Louis Armstrong",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:52:06.093Z"
+    },
     {
       "id": "5VCmLVE95QIt4LiJhYnmmj",
       "title": "בעולם מתוקן",
