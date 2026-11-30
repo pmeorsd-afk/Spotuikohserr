@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7965,
-  "last_updated": "2026-11-30T15:43:02.243Z",
+  "version": 7966,
+  "last_updated": "2026-11-30T15:43:32.821Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3zUt89aD72FVL2DdXUxLk0",
+      "title": "תמיד אוהב אותי",
+      "artist": "יאיר אלייצור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T15:43:32.821Z"
+    },
     {
       "id": "",
       "title": "תורה, עם וארץ | שיחה מיוחדת עם הרב אליעזר מלמד על ספרו החדש",
