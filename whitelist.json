@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7991,
-  "last_updated": "2026-11-30T23:13:09.171Z",
+  "version": 7992,
+  "last_updated": "2026-11-30T23:13:13.423Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "326UHTGBskXsTCH8Wk63nq",
+      "title": "חלפו ימי ולילותי",
+      "artist": "Avner Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:13:13.423Z"
+    },
     {
       "id": "7EB09TN27OyfSzUNKGqtFL",
       "title": "לוגם לוגם",
