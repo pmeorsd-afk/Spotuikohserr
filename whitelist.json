@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7935,
-  "last_updated": "2026-11-30T11:53:05.197Z",
+  "version": 7936,
+  "last_updated": "2026-11-30T11:53:09.229Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3irPN6KUz4syXF6CVSm9jt",
+      "title": "אני אוהב אותך לאה",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:53:09.229Z"
+    },
     {
       "id": "1RrXeI0D4XJrbdgB4Z6x02",
       "title": "אף אחת אחרת",
