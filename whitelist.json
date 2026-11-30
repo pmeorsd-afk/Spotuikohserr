@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8031,
-  "last_updated": "2026-11-30T23:16:13.242Z",
+  "version": 8032,
+  "last_updated": "2026-11-30T23:16:17.501Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3pPR77bsGy2nlUe1mjtbQd",
+      "title": "מתקרב",
+      "artist": "יוסף חיים בוסקילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:17.501Z"
+    },
     {
       "id": "7rZltiTbIEwr89HwkieNtQ",
       "title": "מאוהב בך",
