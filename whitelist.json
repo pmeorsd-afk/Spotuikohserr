@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7964,
-  "last_updated": "2026-11-30T12:47:53.578Z",
+  "version": 7965,
+  "last_updated": "2026-11-30T15:43:02.243Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "",
+      "title": "תורה, עם וארץ | שיחה מיוחדת עם הרב אליעזר מלמד על ספרו החדש",
+      "artist": "ישיבת הר ברכהישיבת הר ברכה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T15:43:02.243Z"
+    },
     {
       "id": "0M9E0hfrH44KPVX6AJoVnn",
       "title": "She Makes Me Go (feat. Sean Paul) - Radio Edit",
