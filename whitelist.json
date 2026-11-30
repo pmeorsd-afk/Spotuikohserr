@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8027,
-  "last_updated": "2026-11-30T23:15:55.901Z",
+  "version": 8028,
+  "last_updated": "2026-11-30T23:15:59.631Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "74MhXyxiQ9x1Epw1ApSjtp",
+      "title": "ירח מלא",
+      "artist": "The Ultras, Static, Eli Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:59.631Z"
+    },
     {
       "id": "youtube:Aje0fKfU6hU",
       "title": "עדן חסון - איש של לילה | Eden hason - Ish shel layla (קאבר)",
