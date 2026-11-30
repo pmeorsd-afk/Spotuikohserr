@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7942,
-  "last_updated": "2026-11-30T11:53:41.076Z",
+  "version": 7943,
+  "last_updated": "2026-11-30T11:53:53.708Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vjg3gMgqwS4kfTuEJs4Gs",
+      "title": "עד הזריחה",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:53:53.708Z"
+    },
     {
       "id": "2T3WMwS4TRgejnRbvRDMgZ",
       "title": "Where Do I Go",
