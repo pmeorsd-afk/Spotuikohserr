@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7948,
-  "last_updated": "2026-11-30T11:54:16.058Z",
+  "version": 7949,
+  "last_updated": "2026-11-30T11:54:22.543Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vTVrYErMEixGuPZFZGg6C",
+      "title": "רוק 30",
+      "artist": "Tuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:54:22.543Z"
+    },
     {
       "id": "7vu6ybPQYHIKfrqg73ZI2d",
       "title": "Sitting Down Here (feat. Lilly Ahlberg)",
