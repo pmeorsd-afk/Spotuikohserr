@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7983,
-  "last_updated": "2026-11-30T23:12:18.044Z",
+  "version": 7984,
+  "last_updated": "2026-11-30T23:12:22.613Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "698U4v0zHVoWCg7tldgl8J",
+      "title": "אולי הפעם",
+      "artist": "ואלרי חמאתי, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:12:22.613Z"
+    },
     {
       "id": "4MsmgGPTHMFFTsPaK4pZ5J",
       "title": "מי המציא את המילה",
