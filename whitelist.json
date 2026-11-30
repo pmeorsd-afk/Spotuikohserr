@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8005,
-  "last_updated": "2026-11-30T23:14:22.089Z",
+  "version": 8006,
+  "last_updated": "2026-11-30T23:14:26.521Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FKdRyjmrs2qvGG9TpuRpF",
+      "title": "חג שמח ילדים - חלק 2",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:26.521Z"
+    },
     {
       "id": "1JI4nBu8CZjKYjyADy8kAv",
       "title": "Give A Little Bit",
