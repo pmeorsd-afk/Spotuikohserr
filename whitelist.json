@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7952,
-  "last_updated": "2026-11-30T11:54:54.210Z",
+  "version": 7953,
+  "last_updated": "2026-11-30T11:55:04.519Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2vOyukU7kgZDewvaLj0eQ8",
+      "title": "Track 2",
+      "artist": "Zrilly Werzberger",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:55:04.519Z"
+    },
     {
       "id": "6bR0KGOpDo7rYujFF1D9im",
       "title": "לא יכול להיות שזה הסוף",
