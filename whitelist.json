@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8021,
-  "last_updated": "2026-11-30T23:15:31.954Z",
+  "version": 8023,
+  "last_updated": "2026-11-30T23:15:35.611Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qvQOMpDfGxA4PbvMZFY08",
+      "title": "ארץ צבי",
+      "artist": "שי אברמסון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:35.611Z"
+    },
+    {
+      "id": "2GOVLMW4SmZM14nMRtnhx3",
+      "title": "אחד עומד ונואם",
+      "artist": "Tamir Bar, שם טוב האבי, Arkadi Duchin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:35.611Z"
+    },
     {
       "id": "32e1TSilG0YxwhaaMzeHJk",
       "title": "בזכותו של כד קטן",
