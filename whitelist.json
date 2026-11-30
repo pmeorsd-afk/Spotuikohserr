@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7904,
-  "last_updated": "2026-11-30T11:48:46.568Z",
+  "version": 7905,
+  "last_updated": "2026-11-30T11:49:12.225Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7nGKCarW0RILAklOiMO3C6",
+      "title": "קשה לי לספר",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:49:12.225Z"
+    },
     {
       "id": "2VsihNYeb8uCaxmpr7L0GZ",
       "title": "יעשו לנו כבוד",
