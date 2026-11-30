@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7968,
-  "last_updated": "2026-11-30T23:10:48.810Z",
+  "version": 7969,
+  "last_updated": "2026-11-30T23:11:04.030Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ZsKftVwyoC3Hi1RAYvqp8",
+      "title": "קטנה",
+      "artist": "מאור אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:11:04.030Z"
+    },
     {
       "id": "7HWYbGc84BTV4BG0g8MPge",
       "title": "ולעורר ליבי",
