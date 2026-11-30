@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7970,
-  "last_updated": "2026-11-30T23:11:12.139Z",
+  "version": 7971,
+  "last_updated": "2026-11-30T23:11:16.142Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DK5lNmIVnw2xYlJdyhySq",
+      "title": "Forget Me",
+      "artist": "ERIIXN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:11:16.142Z"
+    },
     {
       "id": "0xPwwRKT6Nok0dtrbJTKOb",
       "title": "Take Your Time",
