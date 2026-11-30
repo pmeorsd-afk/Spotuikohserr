@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7947,
-  "last_updated": "2026-11-30T11:54:12.406Z",
+  "version": 7948,
+  "last_updated": "2026-11-30T11:54:16.058Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vu6ybPQYHIKfrqg73ZI2d",
+      "title": "Sitting Down Here (feat. Lilly Ahlberg)",
+      "artist": "Albi, Lilly Ahlberg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:54:16.058Z"
+    },
     {
       "id": "4qMlXuPaslqSGtE7IHf6i4",
       "title": "If I Could Turn Back Time",
