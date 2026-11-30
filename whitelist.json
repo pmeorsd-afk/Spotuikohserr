@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7966,
-  "last_updated": "2026-11-30T15:43:32.821Z",
+  "version": 7967,
+  "last_updated": "2026-11-30T23:10:44.950Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Feq7e8PVbd2Cnl71V12OK",
+      "title": "Havtucha - דעם רבי׳נס הבטחה",
+      "artist": "Hershy Weinberger, יואלי קליין, Suscher Guttman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:10:44.950Z"
+    },
     {
       "id": "3zUt89aD72FVL2DdXUxLk0",
       "title": "תמיד אוהב אותי",
