@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7907,
-  "last_updated": "2026-11-30T11:50:11.555Z",
+  "version": 7909,
+  "last_updated": "2026-11-30T11:50:15.861Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qH6stYoiSWErrzIvkiN1W",
+      "title": "שני משוגעים",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:50:15.861Z"
+    },
+    {
+      "id": "3ot138USh8V5aKdxkqjGiz",
+      "title": "64 בארז",
+      "artist": "חן פורתי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:50:15.861Z"
+    },
     {
       "id": "5cxtihzKlPhIvc1pmpAVSu",
       "title": "כל כלב בא יומו",
