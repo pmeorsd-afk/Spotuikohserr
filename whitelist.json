@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8025,
-  "last_updated": "2026-11-30T23:15:47.666Z",
+  "version": 8026,
+  "last_updated": "2026-11-30T23:15:52.165Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5vrzcGVyLeru7vHm89EvRr",
+      "title": "אין מרחק בינינו",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:52.165Z"
+    },
     {
       "id": "youtube:M7yaVDBeXYk",
       "title": "Baby Shark doo doo doo | Baby shark Song and dance | Nursery Rhymes & Kids song #babyshark#kidssongs",
