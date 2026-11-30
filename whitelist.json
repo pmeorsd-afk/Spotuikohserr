@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8034,
-  "last_updated": "2026-11-30T23:16:24.767Z",
+  "version": 8035,
+  "last_updated": "2026-11-30T23:16:28.772Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4nU6HrKmdZKbCNgnjwF2Lw",
+      "title": "Breslev Dance Niggun",
+      "artist": "SimplyTsfat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:28.772Z"
+    },
     {
       "id": "6feDL66K4O3klKE4H8L93D",
       "title": "ועמדתי בשתיקה",
