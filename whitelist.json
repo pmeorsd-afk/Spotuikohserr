@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8026,
-  "last_updated": "2026-11-30T23:15:52.165Z",
+  "version": 8027,
+  "last_updated": "2026-11-30T23:15:55.901Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Aje0fKfU6hU",
+      "title": "עדן חסון - איש של לילה | Eden hason - Ish shel layla (קאבר)",
+      "artist": "עדן חסון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:55.901Z"
+    },
     {
       "id": "5vrzcGVyLeru7vHm89EvRr",
       "title": "אין מרחק בינינו",
