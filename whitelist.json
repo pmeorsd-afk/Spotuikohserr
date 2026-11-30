@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7928,
-  "last_updated": "2026-11-30T11:52:19.530Z",
+  "version": 7929,
+  "last_updated": "2026-11-30T11:52:23.297Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63TAXlZRzFrucviSAEFHgp",
+      "title": "ראפ מאסטר",
+      "artist": "Hoodyman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:52:23.297Z"
+    },
     {
       "id": "281sULovMWzGqqEU6zH1qA",
       "title": "Night Bridge",
