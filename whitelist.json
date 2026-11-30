@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8020,
-  "last_updated": "2026-11-30T23:15:27.873Z",
+  "version": 8021,
+  "last_updated": "2026-11-30T23:15:31.954Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "32e1TSilG0YxwhaaMzeHJk",
+      "title": "בזכותו של כד קטן",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:31.954Z"
+    },
     {
       "id": "769nwPK0crLy5FIqbDMzQz",
       "title": "בפינה עומד לו כד",
