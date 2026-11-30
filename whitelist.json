@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8014,
-  "last_updated": "2026-11-30T23:15:00.396Z",
+  "version": 8015,
+  "last_updated": "2026-11-30T23:15:04.912Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DAAUcDg0datzFy0vz6UrK",
+      "title": "לפני הרבה שנים",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:15:04.912Z"
+    },
     {
       "id": "2RxeVvBFQFrur410NOhRNQ",
       "title": "אנטיוכוס",
