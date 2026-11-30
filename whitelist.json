@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7995,
-  "last_updated": "2026-11-30T23:13:30.221Z",
+  "version": 7996,
+  "last_updated": "2026-11-30T23:13:37.777Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ayV8lTNWL5BsYJQWjOr7I",
+      "title": "אין עוד מלבדו",
+      "artist": "Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:13:37.777Z"
+    },
     {
       "id": "1Ir7VBAek5ocT97tneXMcB",
       "title": "ישמח חתני",
