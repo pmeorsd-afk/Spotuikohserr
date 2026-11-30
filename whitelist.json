@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7997,
-  "last_updated": "2026-11-30T23:13:41.872Z",
+  "version": 7998,
+  "last_updated": "2026-11-30T23:13:58.155Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zkyd6JnirEEJjVhUqyEqJ",
+      "title": "שאלות",
+      "artist": "שרקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:13:58.155Z"
+    },
     {
       "id": "17vUXWH5DrZi961ZobcElf",
       "title": "לשטוף את העיניים",
