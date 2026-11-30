@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7913,
-  "last_updated": "2026-11-30T11:50:31.633Z",
+  "version": 7915,
+  "last_updated": "2026-11-30T11:50:35.888Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EM9zpAc7PVeoAydmbfVIL",
+      "title": "La Camisa Negra",
+      "artist": "Juanes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:50:35.888Z"
+    },
+    {
+      "id": "0SFZ2bE1hVX3k5tECWziYm",
+      "title": "Con la Misma Piedra",
+      "artist": "Julio Iglesias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:50:35.888Z"
+    },
     {
       "id": "6M8horg7h52MPTxY0I3dQJ",
       "title": "La Bilirrubina",
