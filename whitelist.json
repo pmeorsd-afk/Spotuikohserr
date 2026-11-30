@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8041,
-  "last_updated": "2026-11-30T23:17:04.861Z",
+  "version": 8042,
+  "last_updated": "2026-11-30T23:17:31.388Z",
   "artists": [
+    {
+      "id": "7ioI1dFIokIQ75aGeUQsZF",
+      "canonical_name": "עֹצֶם",
+      "aliases": [
+        "עֹצֶם"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:17:31.388Z"
+    },
     {
       "id": "6DQjypVu4w07ffjCMMF4fW",
       "canonical_name": "Ovadia Hamama",
