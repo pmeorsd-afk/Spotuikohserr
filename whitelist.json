@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7996,
-  "last_updated": "2026-11-30T23:13:37.777Z",
+  "version": 7997,
+  "last_updated": "2026-11-30T23:13:41.872Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17vUXWH5DrZi961ZobcElf",
+      "title": "לשטוף את העיניים",
+      "artist": "Static, Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:13:41.872Z"
+    },
     {
       "id": "0ayV8lTNWL5BsYJQWjOr7I",
       "title": "אין עוד מלבדו",
