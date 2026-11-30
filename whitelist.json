@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8039,
-  "last_updated": "2026-11-30T23:16:41.115Z",
+  "version": 8040,
+  "last_updated": "2026-11-30T23:16:45.015Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3PBrFu8CndYPfuuuIaHROQ",
+      "title": "אנא בכח",
+      "artist": "Ovadia Hamama",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:45.015Z"
+    },
     {
       "id": "3mYoT0mGpumhKy8E6ZlNz1",
       "title": "רק הד קולך",
