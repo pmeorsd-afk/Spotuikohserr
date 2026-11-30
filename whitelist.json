@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7972,
-  "last_updated": "2026-11-30T23:11:19.743Z",
+  "version": 7973,
+  "last_updated": "2026-11-30T23:11:23.421Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0bH098f8yP931jhGATqKax",
+      "title": "been gone too long..",
+      "artist": "natt3ravn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:11:23.421Z"
+    },
     {
       "id": "3fFhUYzPh8xKV0qELCm29i",
       "title": "I Hate Goodbyes",
