@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8002,
-  "last_updated": "2026-11-30T23:14:14.562Z",
+  "version": 8004,
+  "last_updated": "2026-11-30T23:14:18.385Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gdewACMIVMEWVbyb8O9sY",
+      "title": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:18.385Z"
+    },
+    {
+      "id": "4BVcVEp6Df9VQN5qFwxDn3",
+      "title": "Mon amour",
+      "artist": "Slimane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:14:18.385Z"
+    },
     {
       "id": "3ZQu4VumTQ6U8vB2sOGO4l",
       "title": "ישיש עליך",
