@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7971,
-  "last_updated": "2026-11-30T23:11:16.142Z",
+  "version": 7972,
+  "last_updated": "2026-11-30T23:11:19.743Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fFhUYzPh8xKV0qELCm29i",
+      "title": "I Hate Goodbyes",
+      "artist": "Matthew Zeitler, Hailey Haus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:11:19.743Z"
+    },
     {
       "id": "0DK5lNmIVnw2xYlJdyhySq",
       "title": "Forget Me",
