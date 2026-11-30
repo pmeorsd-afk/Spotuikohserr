@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8035,
-  "last_updated": "2026-11-30T23:16:28.772Z",
+  "version": 8037,
+  "last_updated": "2026-11-30T23:16:32.841Z",
   "artists": [
     {
       "id": "0p09HOXZPMfJ3ntDOkcYBr",
@@ -4291,6 +4291,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6aJcG8tFWZ0BFGbFGsWAWK",
+      "title": "מחרוזת שירי אלול",
+      "artist": "ישראל סוסנה ותזמורתו, Moshe Louk, אבי אילסון, פיני איינהורן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:32.841Z"
+    },
+    {
+      "id": "3SefbySIti3JugsVZYxcJX",
+      "title": "דרוש נא",
+      "artist": "Yitzchak Meir, דביר שנרב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:16:32.841Z"
+    },
     {
       "id": "4nU6HrKmdZKbCNgnjwF2Lw",
       "title": "Breslev Dance Niggun",
