@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7953,
-  "last_updated": "2026-11-30T11:55:04.519Z",
+  "version": 7954,
+  "last_updated": "2026-11-30T11:55:08.559Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1B6qAMPiD7sv3WNI90ELMz",
+      "title": "אור הירח",
+      "artist": "Jasmin Moallem, Tuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:55:08.559Z"
+    },
     {
       "id": "2vOyukU7kgZDewvaLj0eQ8",
       "title": "Track 2",
