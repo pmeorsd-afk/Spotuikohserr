@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7978,
-  "last_updated": "2026-11-30T23:11:55.019Z",
+  "version": 7979,
+  "last_updated": "2026-11-30T23:11:58.916Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1cLGcUZjEqU1kgir4U2nvM",
+      "title": "R' Shloime's Hits - ר׳ שלמה׳ס היטס",
+      "artist": "Shloime Taussig, Zanvil Weinberger, Ahrele Samet, Malchus Choir, Tzviki Rubin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:11:58.916Z"
+    },
     {
       "id": "6CNGxZgUBYqPXRNTCuXe6m",
       "title": "Day After Day",
