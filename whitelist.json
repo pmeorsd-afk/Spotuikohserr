@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7989,
-  "last_updated": "2026-11-30T23:13:01.076Z",
+  "version": 7990,
+  "last_updated": "2026-11-30T23:13:04.966Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5SicgPyl7pfoqjCHNXnY14",
+      "title": "שדים בעיניים",
+      "artist": "אליאב זוהר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:13:04.966Z"
+    },
     {
       "id": "0S8prkpZlQcduFGUqW3xME",
       "title": "מחרוזת: לילות כנען",
