@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7934,
-  "last_updated": "2026-11-30T11:53:01.451Z",
+  "version": 7935,
+  "last_updated": "2026-11-30T11:53:05.197Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1RrXeI0D4XJrbdgB4Z6x02",
+      "title": "אף אחת אחרת",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:53:05.197Z"
+    },
     {
       "id": "3Os4QW4NfldZ4ZTY2c74ws",
       "title": "מה לאהובי",
