@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7943,
-  "last_updated": "2026-11-30T11:53:53.708Z",
+  "version": 7944,
+  "last_updated": "2026-11-30T11:54:00.978Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YQ6o215rpMvB8W8RMb2gu",
+      "title": "Shut Up and Dance - House",
+      "artist": "Honey Daze",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:54:00.978Z"
+    },
     {
       "id": "1vjg3gMgqwS4kfTuEJs4Gs",
       "title": "עד הזריחה",
