@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7938,
-  "last_updated": "2026-11-30T11:53:16.428Z",
+  "version": 7939,
+  "last_updated": "2026-11-30T11:53:20.942Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gxiAiKoup8sHTnKmz7JqS",
+      "title": "אל תשליכני",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:53:20.942Z"
+    },
     {
       "id": "7vPnLG51cpB3upif1tDniy",
       "title": "You're The Only Place I Need",
