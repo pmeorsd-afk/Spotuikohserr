@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7985,
-  "last_updated": "2026-11-30T23:12:26.413Z",
+  "version": 7986,
+  "last_updated": "2026-11-30T23:12:30.008Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2psOZte9DrksGDVntvWNWJ",
+      "title": "פשוט תזרום",
+      "artist": "חן פורתי, סטילה, בן גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T23:12:30.008Z"
+    },
     {
       "id": "1WcXdZOoIN1apxXQ2iTPh2",
       "title": "Pull Me Back",
