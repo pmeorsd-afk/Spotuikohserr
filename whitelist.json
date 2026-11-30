@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 7920,
-  "last_updated": "2026-11-30T11:51:04.480Z",
+  "version": 7921,
+  "last_updated": "2026-11-30T11:51:17.473Z",
   "artists": [
     {
       "id": "5UBWBDPChLTiMw4knTCaGi",
@@ -4280,6 +4280,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Jv8tB2yS4EeWIIoFthFpq",
+      "title": "מחרוזת קצבית חלק 2",
+      "artist": "ניר בנילוש, ניסים סבג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-11-30T11:51:17.473Z"
+    },
     {
       "id": "2fpnES9u0dcbxdxJWc5kPQ",
       "title": "לעשות איתך שלום",
