@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8253,
-  "last_updated": "2026-12-01T20:02:04.899Z",
+  "version": 8254,
+  "last_updated": "2026-12-01T20:02:09.584Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "503JUxWNXPd0ARU4HhSFnU",
+      "title": "רבי שמעון בר יוחאי",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:02:09.584Z"
+    },
     {
       "id": "4pIuiVimvzIV5K8IFVuZUE",
       "title": "Etlbny Al Moat",
