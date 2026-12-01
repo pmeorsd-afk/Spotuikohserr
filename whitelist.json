@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8213,
-  "last_updated": "2026-12-01T19:58:57.665Z",
+  "version": 8214,
+  "last_updated": "2026-12-01T19:59:01.423Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6b787OqRJNMtaDF7NVkaGi",
+      "title": "johnny & june",
+      "artist": "Zachary Knowles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:01.423Z"
+    },
     {
       "id": "19FsxX4RthRMZGfXkImdCb",
       "title": "Notorious Thugs - 2014 Remaster",
