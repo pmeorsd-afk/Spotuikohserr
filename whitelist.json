@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8117,
-  "last_updated": "2026-12-01T11:21:47.778Z",
+  "version": 8119,
+  "last_updated": "2026-12-01T11:21:51.800Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2yIJIlqxgh2HnxTkTnEcEt",
+      "title": "Yevanim (Traditional)",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:51.800Z"
+    },
+    {
+      "id": "09b6OsNjukEyvoPitKMW3M",
+      "title": "בדם אהבתי",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:51.800Z"
+    },
     {
       "id": "2ceXFPGe7wFbLHHbBWMv5Q",
       "title": "Yevanim (Chicago)",
