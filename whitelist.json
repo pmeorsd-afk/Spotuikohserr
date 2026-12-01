@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8080,
-  "last_updated": "2026-12-01T11:17:30.351Z",
+  "version": 8081,
+  "last_updated": "2026-12-01T11:17:36.594Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "13l7GHEq1iN9a1rVsdQE53",
+      "title": "חארבו דארב",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:36.594Z"
+    },
     {
       "id": "1lDes77W1mp9v7FyXYUboz",
       "title": "גן מאיר בתל אביב",
