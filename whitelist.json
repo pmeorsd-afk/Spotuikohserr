@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8102,
-  "last_updated": "2026-12-01T11:20:50.518Z",
+  "version": 8103,
+  "last_updated": "2026-12-01T11:20:59.716Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nMBb0jj0Zl1O61hYUTM0c",
+      "title": "מחרוזת: עד חצי מלכות",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:20:59.716Z"
+    },
     {
       "id": "3AMmCfrb6XBTVsjEP8Ze1M",
       "title": "תקסים",
