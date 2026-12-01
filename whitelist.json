@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8069,
-  "last_updated": "2026-12-01T11:16:42.318Z",
+  "version": 8070,
+  "last_updated": "2026-12-01T11:16:46.499Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3NYqUxgU0z8ed9MHzymIqm",
+      "title": "השמלה ממדריד",
+      "artist": "Monica Sex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:46.499Z"
+    },
     {
       "id": "7eo4RKf7d0uif3b7azU3Y8",
       "title": "הרדופים",
