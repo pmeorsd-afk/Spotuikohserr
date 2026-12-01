@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8043,
-  "last_updated": "2026-12-01T11:09:57.571Z",
+  "version": 8044,
+  "last_updated": "2026-12-01T11:10:02.141Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2tR7VKp7EllUGNXcz6hSyv",
+      "title": "ניגון מיוחס לחסידי הצמח צדק",
+      "artist": "Oren Tsor, Nadav Bachar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:10:02.141Z"
+    },
     {
       "id": "5t1cmIOhYrUcIsXPw449SJ",
       "title": "קונצרט של טעויות",
