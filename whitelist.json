@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8203,
-  "last_updated": "2026-12-01T19:58:19.688Z",
+  "version": 8204,
+  "last_updated": "2026-12-01T19:58:23.815Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BuTtASrxociOYeeQM2jyw",
+      "title": "בובה של לילה",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:23.815Z"
+    },
     {
       "id": "3r2VDfRB3RVGkOHPPt9829",
       "title": "Nightfall",
