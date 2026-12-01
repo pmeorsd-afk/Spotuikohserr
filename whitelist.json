@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8264,
-  "last_updated": "2026-12-01T20:22:50.662Z",
+  "version": 8265,
+  "last_updated": "2026-12-01T20:33:13.062Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0opURMDVtr1nfynROz6AJs",
+      "title": "להשתטות (רצועת בונוס)",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:33:13.062Z"
+    },
     {
       "id": "1m2g78ZG3TIKql6JIpMONq",
       "title": "هكر",
