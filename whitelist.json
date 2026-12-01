@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8194,
-  "last_updated": "2026-12-01T19:57:48.516Z",
+  "version": 8196,
+  "last_updated": "2026-12-01T19:57:52.796Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "61KVhMeHlpc1o8XAa7l4c3",
+      "title": "Simeni KeHotam",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:52.796Z"
+    },
+    {
+      "id": "0RcFQdg9QfAvwFocTPgVsP",
+      "title": "Boi BeShalom (Halleluja)",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:52.796Z"
+    },
     {
       "id": "2pUEuehcEbtgpLRkVtEX0s",
       "title": "Mal'achei Hashalom",
