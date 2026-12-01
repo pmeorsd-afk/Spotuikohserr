@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8199,
-  "last_updated": "2026-12-01T19:58:00.864Z",
+  "version": 8200,
+  "last_updated": "2026-12-01T19:58:04.835Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5b2dF902mnS59IFtvXQsKM",
+      "title": "slow summer",
+      "artist": "Zachary Knowles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:04.835Z"
+    },
     {
       "id": "4hMcb6afvdD4zdPhGSJkxX",
       "title": "happiness",
