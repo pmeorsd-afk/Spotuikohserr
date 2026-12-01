@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8176,
-  "last_updated": "2026-12-01T19:55:55.264Z",
+  "version": 8177,
+  "last_updated": "2026-12-01T19:55:59.274Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0UmRz1D79lrflghRclV9WU",
+      "title": "Invincible Pt. II",
+      "artist": "Deaf Kev, Sendi Hoxha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:55:59.274Z"
+    },
     {
       "id": "youtube:9WlTYZbjUUc",
       "title": "\"להקשיב ללב\" - ניגוני הינוקא | Listening to the Heart\" - HaYanuka melodies\"",
