@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8171,
-  "last_updated": "2026-12-01T19:55:07.506Z",
+  "version": 8172,
+  "last_updated": "2026-12-01T19:55:19.041Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2s3H3S1wSFWqiyWABpepcP",
+      "title": "טרמינל 3",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:55:19.041Z"
+    },
     {
       "id": "6IjGHFpHKmI7dIhyd94THv",
       "title": "Breakdown",
