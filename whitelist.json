@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8156,
-  "last_updated": "2026-12-01T19:52:49.988Z",
+  "version": 8157,
+  "last_updated": "2026-12-01T19:52:59.979Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5KMQGErDASymjKq0LDa0MN",
+      "title": "Камин",
+      "artist": "EMIN, JONY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:52:59.979Z"
+    },
     {
       "id": "6LBrMDWTeLH3M1af8q8cXd",
       "title": "יש בינינו בית",
