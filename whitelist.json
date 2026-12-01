@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8223,
-  "last_updated": "2026-12-01T19:59:42.773Z",
+  "version": 8224,
+  "last_updated": "2026-12-01T19:59:46.596Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VE9LJ2W1qhjNBfWQLuA5M",
+      "title": "Drone Wars - Instrumental",
+      "artist": "Alan Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:46.596Z"
+    },
     {
       "id": "4MIPNDbxVPWdLwH6A4nsiY",
       "title": "There's Still A Light In The House",
