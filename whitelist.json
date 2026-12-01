@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8261,
-  "last_updated": "2026-12-01T20:11:22.375Z",
+  "version": 8262,
+  "last_updated": "2026-12-01T20:22:46.244Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0x9NIlCjbKI9bAM5Xrg6hN",
+      "title": "Nader",
+      "artist": "Nader Al Atat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:22:46.244Z"
+    },
     {
       "id": "26Re5hmXtnzj8N6f1ysYI0",
       "title": "Chou Bhebba Ana",
