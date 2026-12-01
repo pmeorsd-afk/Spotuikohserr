@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8189,
-  "last_updated": "2026-12-01T19:57:26.455Z",
+  "version": 8190,
+  "last_updated": "2026-12-01T19:57:30.282Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tfU9ypcgiBwsjOfEjvAkf",
+      "title": "Night Train",
+      "artist": "Mark Eliyahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:30.282Z"
+    },
     {
       "id": "7fn40gtmEmM3a2XntRFM2T",
       "title": "Yafa VeTama",
