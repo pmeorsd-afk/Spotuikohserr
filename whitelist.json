@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8165,
-  "last_updated": "2026-12-01T19:54:09.479Z",
+  "version": 8166,
+  "last_updated": "2026-12-01T19:54:15.618Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:cjdfjTaF9D4",
+      "title": "\"עין טובה\" - ניגוני הינוקא | \"A Good Eye\" - HaYanuka Melodies",
+      "artist": "ניגוני הינוקא - The Yanuka Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:54:15.618Z"
+    },
     {
       "id": "5scrApc4BpR9K25vzMIQKZ",
       "title": "True Love (slowed)",
