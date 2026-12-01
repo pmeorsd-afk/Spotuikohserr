@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8160,
-  "last_updated": "2026-12-01T19:53:12.747Z",
+  "version": 8161,
+  "last_updated": "2026-12-01T19:53:16.834Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2UCjcyQkvkfMEc4O7mKr7v",
+      "title": "Fireplace",
+      "artist": "EMIN, JONY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:53:16.834Z"
+    },
     {
       "id": "44z2d6LZzw6LunS6IvYUyC",
       "title": "הבור",
