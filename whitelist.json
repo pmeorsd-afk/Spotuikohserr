@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8240,
-  "last_updated": "2026-12-01T20:01:02.999Z",
+  "version": 8241,
+  "last_updated": "2026-12-01T20:01:07.524Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5e49INy8CAmgvqU7H8n9C6",
+      "title": "Can't Run Forever",
+      "artist": "Vacation Manor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:07.524Z"
+    },
     {
       "id": "6mZHoMm4EDk6dQQqqPVSE3",
       "title": "נשים וחופשיות",
