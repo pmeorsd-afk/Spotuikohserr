@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8109,
-  "last_updated": "2026-12-01T11:21:23.482Z",
+  "version": 8111,
+  "last_updated": "2026-12-01T11:21:27.503Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VQElIvJVNOHvKW9bSGGbV",
+      "title": "הגשם בעינייך",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:27.503Z"
+    },
+    {
+      "id": "07Aw4Y30HLxvfzBOODjmdj",
+      "title": "תודה לאל",
+      "artist": "Regev Hod",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:27.503Z"
+    },
     {
       "id": "4bTsylWyhC6tfMnAmVD6qL",
       "title": "Shochein Ad - שוכן עד",
