@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8142,
-  "last_updated": "2026-12-01T12:31:23.938Z",
+  "version": 8143,
+  "last_updated": "2026-12-01T12:31:31.164Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DGa7iaidT5s0qnINlwMjJ",
+      "title": "The Spectre",
+      "artist": "Alan Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:31:31.164Z"
+    },
     {
       "id": "49vgT8c1dDqv2YJHyYdpi3",
       "title": "Magical Place - Dj Dark & MD Dj Remix",
