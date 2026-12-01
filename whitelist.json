@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8053,
-  "last_updated": "2026-12-01T11:15:42.112Z",
+  "version": 8054,
+  "last_updated": "2026-12-01T11:15:46.056Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ELMCjh3fLo92vpUconftX",
+      "title": "מחרוזת: אני נוכרי",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:46.056Z"
+    },
     {
       "id": "0O2J2FpV23xFdg3513QrDd",
       "title": "מחרוזת: שני שושנים",
