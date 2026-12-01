@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8044,
-  "last_updated": "2026-12-01T11:10:02.141Z",
+  "version": 8045,
+  "last_updated": "2026-12-01T11:15:14.488Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0yFdf2u4j9Q93Zx6gkLvHT",
+      "title": "בזמן האחרון",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:14.488Z"
+    },
     {
       "id": "2tR7VKp7EllUGNXcz6hSyv",
       "title": "ניגון מיוחס לחסידי הצמח צדק",
