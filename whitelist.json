@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8114,
-  "last_updated": "2026-12-01T11:21:40.133Z",
+  "version": 8116,
+  "last_updated": "2026-12-01T11:21:43.929Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6MBysqs2VA7u3psbR4wXnc",
+      "title": "Oy Yevanim (London)",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:43.929Z"
+    },
+    {
+      "id": "5mGe53EStVyiaPzspXJWz1",
+      "title": "צחוקם של ילדים",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:43.929Z"
+    },
     {
       "id": "1jSqRwbayRkx8gxhD34GWf",
       "title": "Yevanim (Brazil)",
