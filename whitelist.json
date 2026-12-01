@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8073,
-  "last_updated": "2026-12-01T11:16:59.153Z",
+  "version": 8074,
+  "last_updated": "2026-12-01T11:17:03.019Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4wNBMR6bK1rXGDZ10Lc2QY",
+      "title": "איך התאהבתי בך",
+      "artist": "אושר ביטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:03.019Z"
+    },
     {
       "id": "2fuuusd5ayAo1dC5rK04lN",
       "title": "פאנצ'ים",
