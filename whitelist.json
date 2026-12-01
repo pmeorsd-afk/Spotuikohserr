@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8099,
-  "last_updated": "2026-12-01T11:20:35.594Z",
+  "version": 8100,
+  "last_updated": "2026-12-01T11:20:41.632Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33r7kec5wuJc4MuHoYT3kN",
+      "title": "Orian",
+      "artist": "Yaron Pe'er",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:20:41.632Z"
+    },
     {
       "id": "3QPphHrzc8sV7UUpr1RPTK",
       "title": "ניגון לשבת ויום טוב",
