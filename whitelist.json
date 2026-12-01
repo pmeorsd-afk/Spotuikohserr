@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8192,
-  "last_updated": "2026-12-01T19:57:40.985Z",
+  "version": 8193,
+  "last_updated": "2026-12-01T19:57:44.611Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5K9Cvt7ODmVbHxKsrGpG24",
+      "title": "כחליל אהמה",
+      "artist": "The Piyut Ensemble, Yagel Harush, רעות עמאר, סהר דוד, מתן גולדמן, חנני זית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:44.611Z"
+    },
     {
       "id": "0ha8zZkM3ySIKx751bSezH",
       "title": "אם זאת מלחמה / נועצת מבט",
