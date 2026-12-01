@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8266,
-  "last_updated": "2026-12-01T21:21:51.766Z",
+  "version": 8267,
+  "last_updated": "2026-12-01T21:21:56.064Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76CoISvxJYouKFRH6ugNpC",
+      "title": "זה לא כל מה שקרה",
+      "artist": "Beit Habubot, אמיר אטיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:21:56.064Z"
+    },
     {
       "id": "4R8ZG7XVphNpPkkxpCLHkf",
       "title": "הוא לא בשבילך",
