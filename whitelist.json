@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8084,
-  "last_updated": "2026-12-01T11:17:48.629Z",
+  "version": 8086,
+  "last_updated": "2026-12-01T11:17:53.105Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XUdMWyjFkpFz2az3s7b2M",
+      "title": "למה לא עכשיו",
+      "artist": "Tuna, Shlomi Saranga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:53.105Z"
+    },
+    {
+      "id": "2fzcjSKPm1eXt02PdaUAO2",
+      "title": "שיר לערב החג",
+      "artist": "Miri Aloni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:53.105Z"
+    },
     {
       "id": "2BsDel0ppkcM6Um5wgYcpb",
       "title": "אורות - Live",
