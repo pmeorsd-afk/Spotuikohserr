@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8245,
-  "last_updated": "2026-12-01T20:01:20.684Z",
+  "version": 8246,
+  "last_updated": "2026-12-01T20:01:24.471Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xSaPuJjvl0ZU8kdqKYIIF",
+      "title": "איפה את היום",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:24.471Z"
+    },
     {
       "id": "1pFLOatIscuyzEtHLueLIz",
       "title": "Sober Brain",
