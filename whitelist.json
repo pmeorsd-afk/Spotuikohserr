@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8094,
-  "last_updated": "2026-12-01T11:19:12.749Z",
+  "version": 8095,
+  "last_updated": "2026-12-01T11:19:25.421Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1CaUpqR4mzOooFfLavqZbc",
+      "title": "Jane Maryam",
+      "artist": "Evgeny Grinko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:19:25.421Z"
+    },
     {
       "id": "616BsPQ7o9jh8tzwGEhfMX",
       "title": "Freestyle Rap Beat",
