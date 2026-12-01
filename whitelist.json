@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8247,
-  "last_updated": "2026-12-01T20:01:28.222Z",
+  "version": 8248,
+  "last_updated": "2026-12-01T20:01:32.033Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6DmhLevqNDspXTJ5v9QCFF",
+      "title": "רגעים של נחת",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:32.033Z"
+    },
     {
       "id": "4Q5tlC0vlWdMuPT6CmUIgA",
       "title": "מי זה מי",
