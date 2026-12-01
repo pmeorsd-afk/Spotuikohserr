@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8089,
-  "last_updated": "2026-12-01T11:18:04.348Z",
+  "version": 8090,
+  "last_updated": "2026-12-01T11:18:08.061Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3beYUC1H5Sh1NXy5e9GlpA",
+      "title": "חלקת אלוהים",
+      "artist": "Rivka Zohar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:18:08.061Z"
+    },
     {
       "id": "2ozDplWBkK8QTeyzO4B9du",
       "title": "לאון השען",
