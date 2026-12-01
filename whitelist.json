@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8220,
-  "last_updated": "2026-12-01T19:59:34.761Z",
+  "version": 8221,
+  "last_updated": "2026-12-01T19:59:38.638Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nDUpumFqQVca9WvJZfGSu",
+      "title": "והיו למשיסה",
+      "artist": "עמיחי פלסר, חיים אורי קוטלר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:38.638Z"
+    },
     {
       "id": "5Lp5x32wJQwBAOKiuv42At",
       "title": "If Only for Tonight",
