@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8260,
-  "last_updated": "2026-12-01T20:08:23.033Z",
+  "version": 8261,
+  "last_updated": "2026-12-01T20:11:22.375Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "26Re5hmXtnzj8N6f1ysYI0",
+      "title": "Chou Bhebba Ana",
+      "artist": "Rabih Al Asmar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:11:22.375Z"
+    },
     {
       "id": "2lmj0xWgK2UutOr1KCBTyZ",
       "title": "Kafek Bi Kafi",
