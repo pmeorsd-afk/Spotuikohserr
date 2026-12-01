@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8267,
-  "last_updated": "2026-12-01T21:21:56.064Z",
+  "version": 8268,
+  "last_updated": "2026-12-01T21:22:59.547Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Uu0w3Xs23M6sfT84YDqh2",
+      "title": "דיונה",
+      "artist": "Beit Habubot, אמיר אטיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:22:59.547Z"
+    },
     {
       "id": "76CoISvxJYouKFRH6ugNpC",
       "title": "זה לא כל מה שקרה",
