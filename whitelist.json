@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8083,
-  "last_updated": "2026-12-01T11:17:44.762Z",
+  "version": 8084,
+  "last_updated": "2026-12-01T11:17:48.629Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2BsDel0ppkcM6Um5wgYcpb",
+      "title": "אורות - Live",
+      "artist": "Avraham Tal, Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:48.629Z"
+    },
     {
       "id": "63DuwbM8RAdiusbQDvbR9W",
       "title": "אזמר בשבחין",
