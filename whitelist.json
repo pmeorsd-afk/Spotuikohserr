@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8078,
-  "last_updated": "2026-12-01T11:17:19.752Z",
+  "version": 8079,
+  "last_updated": "2026-12-01T11:17:26.505Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0YDXv4vY8sqrarLG4rEjuY",
+      "title": "למה לא אמרת לי",
+      "artist": "Aric Lavie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:26.505Z"
+    },
     {
       "id": "3D9RdO4cMNvmb3B2hNBhba",
       "title": "מה אשיב לך",
