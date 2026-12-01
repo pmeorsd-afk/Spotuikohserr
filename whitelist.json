@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8167,
-  "last_updated": "2026-12-01T19:54:30.198Z",
+  "version": 8168,
+  "last_updated": "2026-12-01T19:54:40.884Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:h8v3IAEUv3U",
+      "title": "\"כשלג ילבינו\" - ניגוני הינוקא | \"White as Snow\" - HaYanuka Melodies",
+      "artist": "ניגוני הינוקא - The Yanuka Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:54:40.884Z"
+    },
     {
       "id": "0hYdGYJqSqFa74Av5j44wz",
       "title": "Where We Started - Sped Up",
