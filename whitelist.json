@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8184,
-  "last_updated": "2026-12-01T19:57:04.122Z",
+  "version": 8185,
+  "last_updated": "2026-12-01T19:57:08.410Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pzGsgrMvEtHZW6XzpY6Cs",
+      "title": "Bring Me Back",
+      "artist": "Miles Away, Claire Ridgely",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:08.410Z"
+    },
     {
       "id": "4dhNXdjwumrlAPOASOoOUp",
       "title": "Horizon",
