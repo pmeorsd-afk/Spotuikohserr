@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8146,
-  "last_updated": "2026-12-01T12:42:18.583Z",
+  "version": 8147,
+  "last_updated": "2026-12-01T12:42:22.811Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67O8CWXxPsfz8orZVGMQwf",
+      "title": "End of Time",
+      "artist": "K-391, Alan Walker, Ahrix",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:42:22.811Z"
+    },
     {
       "id": "37XDxnnvq8PLMW8RADDOgW",
       "title": "גג & כלום לא ממכר כמוך",
