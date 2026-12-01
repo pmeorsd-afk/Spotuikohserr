@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8221,
-  "last_updated": "2026-12-01T19:59:38.638Z",
+  "version": 8223,
+  "last_updated": "2026-12-01T19:59:42.773Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4MIPNDbxVPWdLwH6A4nsiY",
+      "title": "There's Still A Light In The House",
+      "artist": "Valley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:42.773Z"
+    },
+    {
+      "id": "3aJetlit86efUHRHwfHI20",
+      "title": "שים שלום",
+      "artist": "יצחק בן ארזה, דוד בן ארזה, חיים אורי קוטלר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:42.773Z"
+    },
     {
       "id": "1nDUpumFqQVca9WvJZfGSu",
       "title": "והיו למשיסה",
