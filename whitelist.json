@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8269,
-  "last_updated": "2026-12-01T21:27:11.791Z",
+  "version": 8270,
+  "last_updated": "2026-12-01T21:27:15.618Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oRI0As5jB5Rq51XZPfJUp",
+      "title": "מחרוזת: מילים הורגות",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:27:15.618Z"
+    },
     {
       "id": "19J66OwHeaxrf8dEYwWgOZ",
       "title": "אל תשגעי אותי",
