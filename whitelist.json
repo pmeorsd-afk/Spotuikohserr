@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8151,
-  "last_updated": "2026-12-01T12:58:05.140Z",
+  "version": 8152,
+  "last_updated": "2026-12-01T12:58:12.888Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zSHoGCakWjTTe34Xm440W",
+      "title": "בלונים",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:58:12.888Z"
+    },
     {
       "id": "2hGQDYmjkwTS0J7Q2bM2sF",
       "title": "Mind Is A Prison",
