@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8106,
-  "last_updated": "2026-12-01T11:21:14.508Z",
+  "version": 8108,
+  "last_updated": "2026-12-01T11:21:18.774Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "562ouTVOG5G6g90PXk37cP",
+      "title": "כשנהיה",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:18.774Z"
+    },
+    {
+      "id": "0yvhS6uRxlvDUeyAhcSpcw",
+      "title": "תני חיבוק ילדונת",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:18.774Z"
+    },
     {
       "id": "47nWzzTxCMEeWFzW0qyX4B",
       "title": "הכניסיני תחת כנפך",
