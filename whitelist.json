@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8082,
-  "last_updated": "2026-12-01T11:17:40.360Z",
+  "version": 8083,
+  "last_updated": "2026-12-01T11:17:44.762Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63DuwbM8RAdiusbQDvbR9W",
+      "title": "אזמר בשבחין",
+      "artist": "תזמורת אנדלוסאלם, Moshe Louk, Benjamin Bouzaglo, שלומי לוגסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:44.762Z"
+    },
     {
       "id": "4L6x6osQL1pC3djIx2F45G",
       "title": "Late Night Chill Vibes",
