@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8186,
-  "last_updated": "2026-12-01T19:57:12.401Z",
+  "version": 8187,
+  "last_updated": "2026-12-01T19:57:16.537Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4PMLEEYw4mblYsPlDSHKyu",
+      "title": "Get Stüpid",
+      "artist": "bülow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:16.537Z"
+    },
     {
       "id": "1tg28JiXBuaUj5bZ8Ppuum",
       "title": "The One That Got Away",
