@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8232,
-  "last_updated": "2026-12-01T20:00:24.638Z",
+  "version": 8233,
+  "last_updated": "2026-12-01T20:00:39.187Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3eq7kGa3JNDOagR4TCqP4M",
+      "title": "מחרוזת: חלפו ימי",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:39.187Z"
+    },
     {
       "id": "2kUHPCwQ5sbqK3aOcgogsp",
       "title": "Turn You On",
