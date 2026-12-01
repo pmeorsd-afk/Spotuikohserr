@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8130,
-  "last_updated": "2026-12-01T11:56:47.481Z",
+  "version": 8131,
+  "last_updated": "2026-12-01T12:00:49.412Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7pxmszCZYTXisaz64k5xk8",
+      "title": "אין לי אהבה",
+      "artist": "כרמי, Omer Yefet, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:00:49.412Z"
+    },
     {
       "id": "3CBdTxRwQMaJ6kVUfKdMMn",
       "title": "צל עץ תמר",
