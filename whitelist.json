@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8257,
-  "last_updated": "2026-12-01T20:02:20.451Z",
+  "version": 8258,
+  "last_updated": "2026-12-01T20:02:24.429Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "16eQD9NNw2dgL4A4d5hlIk",
+      "title": "Bent Al Akaber",
+      "artist": "Rabih Al Asmar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:02:24.429Z"
+    },
     {
       "id": "6FZxkV3OK9NmlPfjMvJdTb",
       "title": "Khallini Bi Balik",
