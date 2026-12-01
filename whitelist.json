@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8193,
-  "last_updated": "2026-12-01T19:57:44.611Z",
+  "version": 8194,
+  "last_updated": "2026-12-01T19:57:48.516Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2pUEuehcEbtgpLRkVtEX0s",
+      "title": "Mal'achei Hashalom",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:48.516Z"
+    },
     {
       "id": "5K9Cvt7ODmVbHxKsrGpG24",
       "title": "כחליל אהמה",
