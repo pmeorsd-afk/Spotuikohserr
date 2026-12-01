@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8086,
-  "last_updated": "2026-12-01T11:17:53.105Z",
+  "version": 8087,
+  "last_updated": "2026-12-01T11:17:56.681Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1cd7EHsTYlZetrm13c3hca",
+      "title": "מסמרים ונוצות",
+      "artist": "Micha Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:56.681Z"
+    },
     {
       "id": "3XUdMWyjFkpFz2az3s7b2M",
       "title": "למה לא עכשיו",
