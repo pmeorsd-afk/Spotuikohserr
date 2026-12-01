@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8227,
-  "last_updated": "2026-12-01T19:59:59.831Z",
+  "version": 8228,
+  "last_updated": "2026-12-01T20:00:04.415Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5CkILcn5YhXYJ1XDuGwrGN",
+      "title": "Selfish - Alan Walker Remix",
+      "artist": "Madison Beer, Alan Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:04.415Z"
+    },
     {
       "id": "2d8tNdI3OsaAh7JWPvx7PI",
       "title": "Resonant Frequencies",
