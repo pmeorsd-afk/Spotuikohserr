@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8244,
-  "last_updated": "2026-12-01T20:01:16.904Z",
+  "version": 8245,
+  "last_updated": "2026-12-01T20:01:20.684Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pFLOatIscuyzEtHLueLIz",
+      "title": "Sober Brain",
+      "artist": "Troy Ogletree",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:20.684Z"
+    },
     {
       "id": "3SHhyMSnltkrywA0avkfUW",
       "title": "מחרוזת: רחוק רחוק",
