@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8104,
-  "last_updated": "2026-12-01T11:21:05.628Z",
+  "version": 8105,
+  "last_updated": "2026-12-01T11:21:10.251Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "42TsfJMGOgYauuBgGpQcIf",
+      "title": "שומר לך מקום",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:10.251Z"
+    },
     {
       "id": "0nMBb0jj0Zl1O61hYUTM0c",
       "title": "מחרוזת: עד חצי מלכות",
