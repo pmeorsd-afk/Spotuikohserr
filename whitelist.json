@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8105,
-  "last_updated": "2026-12-01T11:21:10.251Z",
+  "version": 8106,
+  "last_updated": "2026-12-01T11:21:14.508Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "47nWzzTxCMEeWFzW0qyX4B",
+      "title": "הכניסיני תחת כנפך",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:14.508Z"
+    },
     {
       "id": "42TsfJMGOgYauuBgGpQcIf",
       "title": "שומר לך מקום",
