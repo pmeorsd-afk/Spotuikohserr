@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8077,
-  "last_updated": "2026-12-01T11:17:15.943Z",
+  "version": 8078,
+  "last_updated": "2026-12-01T11:17:19.752Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3D9RdO4cMNvmb3B2hNBhba",
+      "title": "מה אשיב לך",
+      "artist": "אושר כהן הבת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:19.752Z"
+    },
     {
       "id": "02rLO5l0h3jO7al0D1OHWA",
       "title": "בוקר טוב עולם",
