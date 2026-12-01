@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8120,
-  "last_updated": "2026-12-01T11:21:56.230Z",
+  "version": 8121,
+  "last_updated": "2026-12-01T11:22:00.144Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KVBbxkRIxA3FkDMe3pP0B",
+      "title": "Al Hanissim (Leifer)",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:22:00.144Z"
+    },
     {
       "id": "3Cw0RU0Rwab7yfTnAcbRix",
       "title": "Yevanim (Vizhnitz)",
