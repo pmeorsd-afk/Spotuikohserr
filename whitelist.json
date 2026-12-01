@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8208,
-  "last_updated": "2026-12-01T19:58:41.823Z",
+  "version": 8210,
+  "last_updated": "2026-12-01T19:58:45.389Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2FwP6d7xG5Hch65LBsa7Zi",
+      "title": "cheap sunglasses",
+      "artist": "John K",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:45.389Z"
+    },
+    {
+      "id": "1Ph65gYzHdiNDs9yWh4ePY",
+      "title": "Fake A Smile",
+      "artist": "Alan Walker, salem ilese",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:45.389Z"
+    },
     {
       "id": "6pVOZI7GIruMGwSDSpt08Y",
       "title": "dancing in the kitchen",
