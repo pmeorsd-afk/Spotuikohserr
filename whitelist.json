@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8241,
-  "last_updated": "2026-12-01T20:01:07.524Z",
+  "version": 8243,
+  "last_updated": "2026-12-01T20:01:11.945Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xePMikQnFEHSaxrGZ4nAy",
+      "title": "מחרוזת: זה לא חלום",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:11.945Z"
+    },
+    {
+      "id": "7KwZNVEaqikRSBSpyhXK2j",
+      "title": "Hypnotize - 2014 Remaster",
+      "artist": "The Notorious B.I.G.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:11.945Z"
+    },
     {
       "id": "5e49INy8CAmgvqU7H8n9C6",
       "title": "Can't Run Forever",
