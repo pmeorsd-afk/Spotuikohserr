@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8062,
-  "last_updated": "2026-12-01T11:16:10.082Z",
+  "version": 8063,
+  "last_updated": "2026-12-01T11:16:13.849Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jHRFZHTYtkSgmKdiDb8hm",
+      "title": "מחרוזת: נדם כל עוף",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:13.849Z"
+    },
     {
       "id": "62SYSvz33LJfz6AemSSaqX",
       "title": "משבר אמון",
