@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8191,
-  "last_updated": "2026-12-01T19:57:37.339Z",
+  "version": 8192,
+  "last_updated": "2026-12-01T19:57:40.985Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ha8zZkM3ySIKx751bSezH",
+      "title": "אם זאת מלחמה / נועצת מבט",
+      "artist": "Omer Adam, Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:40.985Z"
+    },
     {
       "id": "3t6OAfGJHcTvsBGja5cC1W",
       "title": "יפה ותמה",
