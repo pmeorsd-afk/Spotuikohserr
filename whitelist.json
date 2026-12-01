@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8237,
-  "last_updated": "2026-12-01T20:00:52.411Z",
+  "version": 8239,
+  "last_updated": "2026-12-01T20:00:57.891Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5SkwfDf3L5ukxNJowYZz5c",
+      "title": "I Like That",
+      "artist": "Adam Turley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:57.891Z"
+    },
+    {
+      "id": "1X6m8nKuqBY8z7jMPF0AwO",
+      "title": "מחרוזת: בין קשת לענן",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:57.891Z"
+    },
     {
       "id": "5Izct3JwwBiqVmgwr5JF1V",
       "title": "Back To You",
