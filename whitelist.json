@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8273,
-  "last_updated": "2026-12-01T21:39:10.143Z",
+  "version": 8274,
+  "last_updated": "2026-12-01T21:39:13.904Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66tkotIhT1SHNtIuBodHtg",
+      "title": "יושב לבד",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:39:13.904Z"
+    },
     {
       "id": "3Oz8KXLNK26rYhCd3wlYPD",
       "title": "היה זה ערב סגריר",
