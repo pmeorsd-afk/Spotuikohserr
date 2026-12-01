@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8158,
-  "last_updated": "2026-12-01T19:53:04.676Z",
+  "version": 8159,
+  "last_updated": "2026-12-01T19:53:08.842Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03T4jRQyNJcvZU0Md1SRDY",
+      "title": "Mortals",
+      "artist": "Warriyo, Laura Brehm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:53:08.842Z"
+    },
     {
       "id": "0HPUcWtR8EHjd120wu2F9m",
       "title": "עומס לב",
