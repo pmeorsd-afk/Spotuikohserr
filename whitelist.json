@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8147,
-  "last_updated": "2026-12-01T12:42:22.811Z",
+  "version": 8148,
+  "last_updated": "2026-12-01T12:44:38.917Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1d9Ve8caYURgqYEVuEHMww",
+      "title": "Cry Over Boys",
+      "artist": "Alexander 23",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:44:38.917Z"
+    },
     {
       "id": "67O8CWXxPsfz8orZVGMQwf",
       "title": "End of Time",
