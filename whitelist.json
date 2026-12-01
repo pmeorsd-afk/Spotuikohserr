@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8065,
-  "last_updated": "2026-12-01T11:16:21.415Z",
+  "version": 8066,
+  "last_updated": "2026-12-01T11:16:25.241Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XM1m6Un7ynOon04DQaDEC",
+      "title": "זאת שמעל לכל המצופה",
+      "artist": "HaGashash HaHiver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:25.241Z"
+    },
     {
       "id": "2XQY54Im8VrO4sd2tAmiv4",
       "title": "Welcome Back",
