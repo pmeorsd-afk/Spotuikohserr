@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8258,
-  "last_updated": "2026-12-01T20:02:24.429Z",
+  "version": 8259,
+  "last_updated": "2026-12-01T20:03:43.285Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2H34EYQ1ugeeE3MjZUVEXi",
+      "title": "Kifo",
+      "artist": "Anwar El Amir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:03:43.285Z"
+    },
     {
       "id": "16eQD9NNw2dgL4A4d5hlIk",
       "title": "Bent Al Akaber",
