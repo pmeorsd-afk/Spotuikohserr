@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8271,
-  "last_updated": "2026-12-01T21:27:20.177Z",
+  "version": 8272,
+  "last_updated": "2026-12-01T21:39:06.637Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2sY356fp4c9xFqjgRzo6Gm",
+      "title": "אבי",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:39:06.637Z"
+    },
     {
       "id": "4vqzA1MvdiK8kGa7qkWRqc",
       "title": "העונה החמה",
