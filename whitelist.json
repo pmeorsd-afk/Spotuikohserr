@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8206,
-  "last_updated": "2026-12-01T19:58:32.742Z",
+  "version": 8207,
+  "last_updated": "2026-12-01T19:58:38.120Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sMUwLVTZwnfCXjmmlfURA",
+      "title": "Broken Angel (This is Lonely Club) - K-391 Remix",
+      "artist": "Alan Walker, Steve Aoki, Lonely Club, Arash, K-391",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:38.120Z"
+    },
     {
       "id": "1jFXZ7Rwmg1t8HSuCL4cig",
       "title": "Tagidu La",
