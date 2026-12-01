@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8224,
-  "last_updated": "2026-12-01T19:59:46.596Z",
+  "version": 8225,
+  "last_updated": "2026-12-01T19:59:50.856Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0dd5fVnl2V03BdZD5dKYgQ",
+      "title": "here comes the sun",
+      "artist": "Christina Perri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:50.856Z"
+    },
     {
       "id": "0VE9LJ2W1qhjNBfWQLuA5M",
       "title": "Drone Wars - Instrumental",
