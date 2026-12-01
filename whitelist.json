@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8161,
-  "last_updated": "2026-12-01T19:53:16.834Z",
+  "version": 8162,
+  "last_updated": "2026-12-01T19:53:20.794Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27xuQRYe7V02wjAd0Qr6SB",
+      "title": "Cold",
+      "artist": "NEFFEX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:53:20.794Z"
+    },
     {
       "id": "2UCjcyQkvkfMEc4O7mKr7v",
       "title": "Fireplace",
