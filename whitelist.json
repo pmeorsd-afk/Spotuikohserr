@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8143,
-  "last_updated": "2026-12-01T12:31:31.164Z",
+  "version": 8144,
+  "last_updated": "2026-12-01T12:31:35.336Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6BjG4NirMgJfC6QAvbfBNG",
+      "title": "Substitution (feat. Julian Perretta)",
+      "artist": "Purple Disco Machine, Kungs, Julian Perretta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:31:35.336Z"
+    },
     {
       "id": "2DGa7iaidT5s0qnINlwMjJ",
       "title": "The Spectre",
