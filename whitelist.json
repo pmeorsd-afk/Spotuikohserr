@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8055,
-  "last_updated": "2026-12-01T11:15:49.841Z",
+  "version": 8057,
+  "last_updated": "2026-12-01T11:15:53.750Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vtv6sXnDHGnoQP4AsAS9z",
+      "title": "שמש עלתה",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:53.750Z"
+    },
+    {
+      "id": "2cSeYzlFv1IfmhxSG5vrHy",
+      "title": "כולם יודעים - Remastered",
+      "artist": "Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:53.750Z"
+    },
     {
       "id": "4mWryCmNGif7RO3hGMXfxX",
       "title": "עת יעלה ירח",
