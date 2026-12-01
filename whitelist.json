@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8057,
-  "last_updated": "2026-12-01T11:15:53.750Z",
+  "version": 8058,
+  "last_updated": "2026-12-01T11:15:57.862Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hDgbg27FPxzNU8PmO5Ura",
+      "title": "ותן בנו",
+      "artist": "הראל טל, ישיבה לצעירים תורת החיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:57.862Z"
+    },
     {
       "id": "1vtv6sXnDHGnoQP4AsAS9z",
       "title": "שמש עלתה",
