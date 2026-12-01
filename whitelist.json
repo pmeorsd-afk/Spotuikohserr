@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8155,
-  "last_updated": "2026-12-01T12:58:27.158Z",
+  "version": 8156,
+  "last_updated": "2026-12-01T19:52:49.988Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LBrMDWTeLH3M1af8q8cXd",
+      "title": "יש בינינו בית",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:52:49.988Z"
+    },
     {
       "id": "0mGJTKRIuCOJtiT4YkJHiv",
       "title": "Came Here for Love",
