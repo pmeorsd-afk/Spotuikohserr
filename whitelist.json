@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8064,
-  "last_updated": "2026-12-01T11:16:17.630Z",
+  "version": 8065,
+  "last_updated": "2026-12-01T11:16:21.415Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XQY54Im8VrO4sd2tAmiv4",
+      "title": "Welcome Back",
+      "artist": "Mase",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:21.415Z"
+    },
     {
       "id": "42SQu1kUEJfcQgpW3gbeyl",
       "title": "שיר לשירה",
