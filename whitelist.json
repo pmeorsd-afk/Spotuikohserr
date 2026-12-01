@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8127,
-  "last_updated": "2026-12-01T11:56:39.683Z",
+  "version": 8128,
+  "last_updated": "2026-12-01T11:56:43.551Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jPtqyNeV0MlKYBJP1iyUz",
+      "title": "ימי החנוכה",
+      "artist": "Makhelat Banot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:56:43.551Z"
+    },
     {
       "id": "1d2KKW1nSSOKEmd9MelKhw",
       "title": "קצב הדרבוקה",
