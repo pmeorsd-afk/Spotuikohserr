@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8072,
-  "last_updated": "2026-12-01T11:16:55.039Z",
+  "version": 8073,
+  "last_updated": "2026-12-01T11:16:59.153Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2fuuusd5ayAo1dC5rK04lN",
+      "title": "פאנצ'ים",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:59.153Z"
+    },
     {
       "id": "1AheBFmVthLZBJLt1Yy2tP",
       "title": "העגורים",
