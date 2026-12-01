@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8188,
-  "last_updated": "2026-12-01T19:57:19.931Z",
+  "version": 8189,
+  "last_updated": "2026-12-01T19:57:26.455Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fn40gtmEmM3a2XntRFM2T",
+      "title": "Yafa VeTama",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:26.455Z"
+    },
     {
       "id": "6b54lYB4fj648np89RI3zp",
       "title": "Breathe In Bleed Out",
