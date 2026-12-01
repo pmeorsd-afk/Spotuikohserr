@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8243,
-  "last_updated": "2026-12-01T20:01:11.945Z",
+  "version": 8244,
+  "last_updated": "2026-12-01T20:01:16.904Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3SHhyMSnltkrywA0avkfUW",
+      "title": "מחרוזת: רחוק רחוק",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:16.904Z"
+    },
     {
       "id": "3xePMikQnFEHSaxrGZ4nAy",
       "title": "מחרוזת: זה לא חלום",
