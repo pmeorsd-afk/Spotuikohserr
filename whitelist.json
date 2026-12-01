@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8049,
-  "last_updated": "2026-12-01T11:15:28.518Z",
+  "version": 8050,
+  "last_updated": "2026-12-01T11:15:33.604Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "19PSjvc0LCn0FUh5n5H2Om",
+      "title": "Homeward Bound",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:33.604Z"
+    },
     {
       "id": "4RrCeaIRmFtmxj9o5FMMxa",
       "title": "צמאה לך נפשי",
