@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8124,
-  "last_updated": "2026-12-01T11:23:49.890Z",
+  "version": 8125,
+  "last_updated": "2026-12-01T11:29:26.021Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2FvkVFF6AHMlIqZ9PVYCGq",
+      "title": "לא אוותר לך",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:29:26.021Z"
+    },
     {
       "id": "7vE1uAGmZSeiQtgUTjp8oy",
       "title": "Geula Energy",
