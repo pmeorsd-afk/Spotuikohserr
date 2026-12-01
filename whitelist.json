@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8177,
-  "last_updated": "2026-12-01T19:55:59.274Z",
+  "version": 8178,
+  "last_updated": "2026-12-01T19:56:04.860Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1FsDJPyTUyRZi64i13F92r",
+      "title": "Home Away",
+      "artist": "david hugo, Breana Raquel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:56:04.860Z"
+    },
     {
       "id": "0UmRz1D79lrflghRclV9WU",
       "title": "Invincible Pt. II",
