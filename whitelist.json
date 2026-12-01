@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8234,
-  "last_updated": "2026-12-01T20:00:43.562Z",
+  "version": 8236,
+  "last_updated": "2026-12-01T20:00:48.007Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3lJSIUIzOPgew0pNpqsOXF",
+      "title": "Friends With Feelings",
+      "artist": "Dillon Davis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:48.007Z"
+    },
+    {
+      "id": "2AUueWQG8cp2CtRSR4jIxd",
+      "title": "summer nights",
+      "artist": "The Millennial Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:48.007Z"
+    },
     {
       "id": "5qI8YxBgJlOBlYy8aaSFAP",
       "title": "גן עדן",
