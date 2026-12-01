@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8116,
-  "last_updated": "2026-12-01T11:21:43.929Z",
+  "version": 8117,
+  "last_updated": "2026-12-01T11:21:47.778Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ceXFPGe7wFbLHHbBWMv5Q",
+      "title": "Yevanim (Chicago)",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:47.778Z"
+    },
     {
       "id": "6MBysqs2VA7u3psbR4wXnc",
       "title": "Oy Yevanim (London)",
