@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8087,
-  "last_updated": "2026-12-01T11:17:56.681Z",
+  "version": 8088,
+  "last_updated": "2026-12-01T11:18:00.389Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "46uZ9wEsWoNSZrh3hpjMRH",
+      "title": "בזמן האחרון",
+      "artist": "Alon Brenner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:18:00.389Z"
+    },
     {
       "id": "1cd7EHsTYlZetrm13c3hca",
       "title": "מסמרים ונוצות",
