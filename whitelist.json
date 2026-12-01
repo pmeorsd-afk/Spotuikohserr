@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8175,
-  "last_updated": "2026-12-01T19:55:50.722Z",
+  "version": 8176,
+  "last_updated": "2026-12-01T19:55:55.264Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:9WlTYZbjUUc",
+      "title": "\"להקשיב ללב\" - ניגוני הינוקא | Listening to the Heart\" - HaYanuka melodies\"",
+      "artist": "ניגוני הינוקא - The Yanuka Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:55:55.264Z"
+    },
     {
       "id": "3D2H0RZzOXziswr9UHbpyb",
       "title": "if we never met",
