@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8075,
-  "last_updated": "2026-12-01T11:17:07.242Z",
+  "version": 8076,
+  "last_updated": "2026-12-01T11:17:11.414Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0p864UMWfdqkEFnQjh5GVD",
+      "title": "מי מפחד מגברת לוין",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:11.414Z"
+    },
     {
       "id": "5NNMV8JBdGv9iLXV3bMd4p",
       "title": "מלנכוליה אהובתי",
