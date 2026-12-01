@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8067,
-  "last_updated": "2026-12-01T11:16:33.736Z",
+  "version": 8068,
+  "last_updated": "2026-12-01T11:16:37.646Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0gucTLf7trAf37Ua1uAyAu",
+      "title": "Smells Like Teen Spirit - Remastered",
+      "artist": "Nirvana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:16:37.646Z"
+    },
     {
       "id": "282wgtQaJ0ElJrxiCoVv8n",
       "title": "אחכה לך בשדות",
