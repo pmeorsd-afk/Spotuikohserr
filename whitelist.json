@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8101,
-  "last_updated": "2026-12-01T11:20:46.653Z",
+  "version": 8102,
+  "last_updated": "2026-12-01T11:20:50.518Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3AMmCfrb6XBTVsjEP8Ze1M",
+      "title": "תקסים",
+      "artist": "Yaron Pe'er",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:20:50.518Z"
+    },
     {
       "id": "06fO6LBsi2siLL8VhnpkMf",
       "title": "Shar Libi",
