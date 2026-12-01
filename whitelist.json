@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8092,
-  "last_updated": "2026-12-01T11:18:51.653Z",
+  "version": 8093,
+  "last_updated": "2026-12-01T11:19:07.722Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5kirsM2q8jjPtsPCZKsGSQ",
+      "title": "שחר חיון",
+      "artist": "שרקי, שחר חיון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:19:07.722Z"
+    },
     {
       "id": "2fkxKuFAXZy8k5Y3kBgxyM",
       "title": "הדרך אל הכפר",
