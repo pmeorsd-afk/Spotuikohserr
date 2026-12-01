@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8251,
-  "last_updated": "2026-12-01T20:01:40.092Z",
+  "version": 8252,
+  "last_updated": "2026-12-01T20:01:44.250Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pIuiVimvzIV5K8IFVuZUE",
+      "title": "Etlbny Al Moat",
+      "artist": "Wafeek Habib",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:44.250Z"
+    },
     {
       "id": "45pUP1b9f1W9u1uTSHuKfe",
       "title": "Peaceful Sleep",
