@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8108,
-  "last_updated": "2026-12-01T11:21:18.774Z",
+  "version": 8109,
+  "last_updated": "2026-12-01T11:21:23.482Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bTsylWyhC6tfMnAmVD6qL",
+      "title": "Shochein Ad - שוכן עד",
+      "artist": "Shia Gefen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:23.482Z"
+    },
     {
       "id": "562ouTVOG5G6g90PXk37cP",
       "title": "כשנהיה",
