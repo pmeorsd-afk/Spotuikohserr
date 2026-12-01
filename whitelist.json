@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8180,
-  "last_updated": "2026-12-01T19:56:31.454Z",
+  "version": 8181,
+  "last_updated": "2026-12-01T19:56:36.027Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NjVCNaYDFM0gCT1hES4dr",
+      "title": "Haunt You",
+      "artist": "Social House",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:56:36.027Z"
+    },
     {
       "id": "6PHTT4XSp2Mqqr1C9dvbPP",
       "title": "Missed Calls (feat. Hayley Kiyoko)",
