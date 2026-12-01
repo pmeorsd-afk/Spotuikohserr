@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8074,
-  "last_updated": "2026-12-01T11:17:03.019Z",
+  "version": 8075,
+  "last_updated": "2026-12-01T11:17:07.242Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NNMV8JBdGv9iLXV3bMd4p",
+      "title": "מלנכוליה אהובתי",
+      "artist": "Hemi Rudner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:17:07.242Z"
+    },
     {
       "id": "4wNBMR6bK1rXGDZ10Lc2QY",
       "title": "איך התאהבתי בך",
