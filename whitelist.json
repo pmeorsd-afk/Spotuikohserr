@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8190,
-  "last_updated": "2026-12-01T19:57:30.282Z",
+  "version": 8191,
+  "last_updated": "2026-12-01T19:57:37.339Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3t6OAfGJHcTvsBGja5cC1W",
+      "title": "יפה ותמה",
+      "artist": "Yagel Harush, אנסמבל שיר ידידות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:57:37.339Z"
+    },
     {
       "id": "6tfU9ypcgiBwsjOfEjvAkf",
       "title": "Night Train",
