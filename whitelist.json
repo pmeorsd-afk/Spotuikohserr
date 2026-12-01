@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8219,
-  "last_updated": "2026-12-01T19:59:26.191Z",
+  "version": 8220,
+  "last_updated": "2026-12-01T19:59:34.761Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Lp5x32wJQwBAOKiuv42At",
+      "title": "If Only for Tonight",
+      "artist": "Vacation Manor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:34.761Z"
+    },
     {
       "id": "5f9ab2QhX1wAKkaoariFqq",
       "title": "סופגניה מתוקה - שיר ילדים לחג חנוכה",
