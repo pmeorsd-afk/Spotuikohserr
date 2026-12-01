@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8205,
-  "last_updated": "2026-12-01T19:58:28.658Z",
+  "version": 8206,
+  "last_updated": "2026-12-01T19:58:32.742Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jFXZ7Rwmg1t8HSuCL4cig",
+      "title": "Tagidu La",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:32.742Z"
+    },
     {
       "id": "3AQXqVgpSgXBkbzyThMlgq",
       "title": "Touch the Sky",
