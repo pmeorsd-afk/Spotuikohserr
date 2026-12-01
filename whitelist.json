@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8122,
-  "last_updated": "2026-12-01T11:22:03.938Z",
+  "version": 8123,
+  "last_updated": "2026-12-01T11:22:07.885Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QA0LmrSTZ9npR1zenWbaM",
+      "title": "לאורך הים",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:22:07.885Z"
+    },
     {
       "id": "52V0zJIrmK3W7Ye7kEb1Xo",
       "title": "צריכים להרחיב",
