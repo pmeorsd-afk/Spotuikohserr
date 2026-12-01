@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8197,
-  "last_updated": "2026-12-01T19:57:56.843Z",
+  "version": 8199,
+  "last_updated": "2026-12-01T19:58:00.864Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hMcb6afvdD4zdPhGSJkxX",
+      "title": "happiness",
+      "artist": "John K",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:00.864Z"
+    },
+    {
+      "id": "4TYa8AlypimlNhifWrGDyd",
+      "title": "שער פתח דודי",
+      "artist": "Yagel Harush, אנסמבל שיר ידידות, Ishay Ribo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:00.864Z"
+    },
     {
       "id": "0gkgld9quIcgzl21nrQjLn",
       "title": "מיליון נשיקות / הטעם הישן / ארוץ עד אלייך / אלף פעמים / בניתי עלייך",
