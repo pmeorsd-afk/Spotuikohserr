@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8148,
-  "last_updated": "2026-12-01T12:44:38.917Z",
+  "version": 8149,
+  "last_updated": "2026-12-01T12:47:20.778Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mxF8svmf9jRaD97Ni2EgD",
+      "title": "Royalty - Slowed + Reverb",
+      "artist": "Egzod, Maestro Chives, Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:47:20.778Z"
+    },
     {
       "id": "1d9Ve8caYURgqYEVuEHMww",
       "title": "Cry Over Boys",
