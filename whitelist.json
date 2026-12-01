@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8135,
-  "last_updated": "2026-12-01T12:02:29.017Z",
+  "version": 8136,
+  "last_updated": "2026-12-01T12:03:03.294Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3NruPEAh9YUTNW0SygZfHm",
+      "title": "דודי ירד לגנו",
+      "artist": "בנימין לוריא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:03:03.294Z"
+    },
     {
       "id": "4TqAoRSW8kOKfO4y5R0GLy",
       "title": "All I Ever Wanted",
