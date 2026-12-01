@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8113,
-  "last_updated": "2026-12-01T11:21:36.287Z",
+  "version": 8114,
+  "last_updated": "2026-12-01T11:21:40.133Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jSqRwbayRkx8gxhD34GWf",
+      "title": "Yevanim (Brazil)",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:40.133Z"
+    },
     {
       "id": "5EQ8KT8bMR6E2xVKTO7Oxf",
       "title": "Shehecheyonu, Pt. 2",
