@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8270,
-  "last_updated": "2026-12-01T21:27:15.618Z",
+  "version": 8271,
+  "last_updated": "2026-12-01T21:27:20.177Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4vqzA1MvdiK8kGa7qkWRqc",
+      "title": "העונה החמה",
+      "artist": "Beit Habubot, אמיר אטיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:27:20.177Z"
+    },
     {
       "id": "0oRI0As5jB5Rq51XZPfJUp",
       "title": "מחרוזת: מילים הורגות",
