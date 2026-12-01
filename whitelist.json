@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8111,
-  "last_updated": "2026-12-01T11:21:27.503Z",
+  "version": 8112,
+  "last_updated": "2026-12-01T11:21:32.180Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7094K5rwq4rRRafGSeXg9T",
+      "title": "Shehecheyonu, Pt. 1",
+      "artist": "Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:21:32.180Z"
+    },
     {
       "id": "0VQElIvJVNOHvKW9bSGGbV",
       "title": "הגשם בעינייך",
