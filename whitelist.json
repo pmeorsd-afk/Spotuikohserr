@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8128,
-  "last_updated": "2026-12-01T11:56:43.551Z",
+  "version": 8130,
+  "last_updated": "2026-12-01T11:56:47.481Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CBdTxRwQMaJ6kVUfKdMMn",
+      "title": "צל עץ תמר",
+      "artist": "מתן לוי, דודו אהרון, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:56:47.481Z"
+    },
+    {
+      "id": "2Q55FlieVRUFZA3yVPrK5s",
+      "title": "פרי גנך",
+      "artist": "אושר ביטון, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:56:47.481Z"
+    },
     {
       "id": "0jPtqyNeV0MlKYBJP1iyUz",
       "title": "ימי החנוכה",
