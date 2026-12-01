@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8248,
-  "last_updated": "2026-12-01T20:01:32.033Z",
+  "version": 8250,
+  "last_updated": "2026-12-01T20:01:36.087Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3UqdA3OSLWjrVVm7JPJEte",
+      "title": "תודה",
+      "artist": "דוד לב ארי, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:36.087Z"
+    },
+    {
+      "id": "0vuEfVj3R5l6KVl12n8PKK",
+      "title": "ריקדי",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:36.087Z"
+    },
     {
       "id": "6DmhLevqNDspXTJ5v9QCFF",
       "title": "רגעים של נחת",
