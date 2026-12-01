@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8268,
-  "last_updated": "2026-12-01T21:22:59.547Z",
+  "version": 8269,
+  "last_updated": "2026-12-01T21:27:11.791Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "19J66OwHeaxrf8dEYwWgOZ",
+      "title": "אל תשגעי אותי",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T21:27:11.791Z"
+    },
     {
       "id": "4Uu0w3Xs23M6sfT84YDqh2",
       "title": "דיונה",
