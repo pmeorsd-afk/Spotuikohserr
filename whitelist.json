@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8259,
-  "last_updated": "2026-12-01T20:03:43.285Z",
+  "version": 8260,
+  "last_updated": "2026-12-01T20:08:23.033Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lmj0xWgK2UutOr1KCBTyZ",
+      "title": "Kafek Bi Kafi",
+      "artist": "Reda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:08:23.033Z"
+    },
     {
       "id": "2H34EYQ1ugeeE3MjZUVEXi",
       "title": "Kifo",
