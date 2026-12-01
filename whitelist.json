@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8045,
-  "last_updated": "2026-12-01T11:15:14.488Z",
+  "version": 8046,
+  "last_updated": "2026-12-01T11:15:18.095Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0c7UqN8SjrHDTd69JKV2Zc",
+      "title": "ניגון שלוש תנועות",
+      "artist": "Daniel Zamir, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:15:18.095Z"
+    },
     {
       "id": "0yFdf2u4j9Q93Zx6gkLvHT",
       "title": "בזמן האחרון",
