@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8250,
-  "last_updated": "2026-12-01T20:01:36.087Z",
+  "version": 8251,
+  "last_updated": "2026-12-01T20:01:40.092Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45pUP1b9f1W9u1uTSHuKfe",
+      "title": "Peaceful Sleep",
+      "artist": "Miles Patrick, Chloe Welch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:01:40.092Z"
+    },
     {
       "id": "3UqdA3OSLWjrVVm7JPJEte",
       "title": "תודה",
