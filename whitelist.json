@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8252,
-  "last_updated": "2026-12-01T20:01:44.250Z",
+  "version": 8253,
+  "last_updated": "2026-12-01T20:02:04.899Z",
   "artists": [
+    {
+      "id": "3QYcCg6y3s37YyGnsJrtar",
+      "canonical_name": "הזולה של חצרוני",
+      "aliases": [
+        "הזולה של חצרוני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:02:04.899Z"
+    },
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
       "canonical_name": "דרור כהן",
