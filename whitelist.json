@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8100,
-  "last_updated": "2026-12-01T11:20:41.632Z",
+  "version": 8101,
+  "last_updated": "2026-12-01T11:20:46.653Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06fO6LBsi2siLL8VhnpkMf",
+      "title": "Shar Libi",
+      "artist": "Orot, Orka, Uria Tsur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:20:46.653Z"
+    },
     {
       "id": "33r7kec5wuJc4MuHoYT3kN",
       "title": "Orian",
