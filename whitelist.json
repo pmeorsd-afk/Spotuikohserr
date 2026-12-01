@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8230,
-  "last_updated": "2026-12-01T20:00:15.016Z",
+  "version": 8231,
+  "last_updated": "2026-12-01T20:00:18.725Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40NJp5nUH3CmyIcNFblxot",
+      "title": "שמח נפשי",
+      "artist": "Yechiel Nahari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T20:00:18.725Z"
+    },
     {
       "id": "5NrXRwyYLVqegs73CRCUzY",
       "title": "The Way You Feel",
