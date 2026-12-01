@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8042,
-  "last_updated": "2026-11-30T23:17:31.388Z",
+  "version": 8043,
+  "last_updated": "2026-12-01T11:09:57.571Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5t1cmIOhYrUcIsXPw449SJ",
+      "title": "קונצרט של טעויות",
+      "artist": "Adir Getz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:09:57.571Z"
+    },
     {
       "id": "3PBrFu8CndYPfuuuIaHROQ",
       "title": "אנא בכח",
