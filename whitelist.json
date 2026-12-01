@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8226,
-  "last_updated": "2026-12-01T19:59:55.843Z",
+  "version": 8227,
+  "last_updated": "2026-12-01T19:59:59.831Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2d8tNdI3OsaAh7JWPvx7PI",
+      "title": "Resonant Frequencies",
+      "artist": "Lonely Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:59.831Z"
+    },
     {
       "id": "7fFGiFc2UkTbyLxwM5bgLM",
       "title": "LA in Two (ft. Valley)",
