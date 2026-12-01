@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8210,
-  "last_updated": "2026-12-01T19:58:45.389Z",
+  "version": 8211,
+  "last_updated": "2026-12-01T19:58:49.457Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0GYjlsMiLhspkDFB6y7HDU",
+      "title": "Wave of You",
+      "artist": "Surfaces",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:58:49.457Z"
+    },
     {
       "id": "2FwP6d7xG5Hch65LBsa7Zi",
       "title": "cheap sunglasses",
