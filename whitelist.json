@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8150,
-  "last_updated": "2026-12-01T12:58:00.846Z",
+  "version": 8151,
+  "last_updated": "2026-12-01T12:58:05.140Z",
   "artists": [
     {
       "id": "1QGgorFgRaE1dQtBSNpyUS",
@@ -4324,6 +4324,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2hGQDYmjkwTS0J7Q2bM2sF",
+      "title": "Mind Is A Prison",
+      "artist": "Alec Benjamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T12:58:05.140Z"
+    },
     {
       "id": "5aJ0ycZPzav9AHRwI2vyIb",
       "title": "מטומטמת",
