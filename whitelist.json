@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8098,
-  "last_updated": "2026-12-01T11:19:48.861Z",
+  "version": 8099,
+  "last_updated": "2026-12-01T11:20:35.594Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QPphHrzc8sV7UUpr1RPTK",
+      "title": "ניגון לשבת ויום טוב",
+      "artist": "Oren Tsor, Nadav Bachar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:20:35.594Z"
+    },
     {
       "id": "66orjI5vOkyxOZLHWrPklh",
       "title": "X Gon' Give It To Ya - Int'l Bonus track",
