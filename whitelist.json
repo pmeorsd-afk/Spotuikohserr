@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8225,
-  "last_updated": "2026-12-01T19:59:50.856Z",
+  "version": 8226,
+  "last_updated": "2026-12-01T19:59:55.843Z",
   "artists": [
     {
       "id": "0HlBWU3AxkCHxmkjrFnbOx",
@@ -4335,6 +4335,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fFGiFc2UkTbyLxwM5bgLM",
+      "title": "LA in Two (ft. Valley)",
+      "artist": "ELIO, Valley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T19:59:55.843Z"
+    },
     {
       "id": "0dd5fVnl2V03BdZD5dKYgQ",
       "title": "here comes the sun",
