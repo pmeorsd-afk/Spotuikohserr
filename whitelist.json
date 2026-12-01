@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8096,
-  "last_updated": "2026-12-01T11:19:29.906Z",
+  "version": 8097,
+  "last_updated": "2026-12-01T11:19:40.261Z",
   "artists": [
     {
       "id": "7ioI1dFIokIQ75aGeUQsZF",
@@ -4313,6 +4313,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hMefc2fz7O2VTirFv2w3e",
+      "title": "Bizim Cəbiş Müəllim",
+      "artist": "Baylarlii",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-01T11:19:40.261Z"
+    },
     {
       "id": "331MLgqKx3qF9pO2COoCiH",
       "title": "Afili Aşk (Charango Vers.)",
