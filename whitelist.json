@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8284,
-  "last_updated": "2026-12-02T10:45:16.872Z",
+  "version": 8285,
+  "last_updated": "2026-12-02T10:45:20.786Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0e7962d8npnCf6frCNhxes",
+      "title": "הנה זה מגיע",
+      "artist": "ההרכב של גיל ויין, Gil Vain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:20.786Z"
+    },
     {
       "id": "3NWBejATQEZ3GrkzYoJxlF",
       "title": "במחשבה תחילה",
