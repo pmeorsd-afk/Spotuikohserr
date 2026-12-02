@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8301,
-  "last_updated": "2026-12-02T10:46:19.997Z",
+  "version": 8302,
+  "last_updated": "2026-12-02T10:46:24.127Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48Z8pgX7zHDTVmt5VUNzvp",
+      "title": "בעין הסערה",
+      "artist": "Eran Tzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:24.127Z"
+    },
     {
       "id": "586otlcraH6xmNNHvpoQwp",
       "title": "סיפור זמנים עברו",
