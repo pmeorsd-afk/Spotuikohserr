@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8316,
-  "last_updated": "2026-12-02T10:47:10.218Z",
+  "version": 8318,
+  "last_updated": "2026-12-02T10:47:14.432Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1becPCMy0E7WevPjtPr1PO",
+      "title": "גבר משתגע",
+      "artist": "Lior Farhi, משה דץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:14.432Z"
+    },
+    {
+      "id": "5SOcNvSycezi5v4vKBDDjb",
+      "title": "חוף זהב",
+      "artist": "Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:14.432Z"
+    },
     {
       "id": "0lyp22DmDHajJDi7BHh8HV",
       "title": "נפלת חזק",
