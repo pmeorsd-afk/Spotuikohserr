@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8415,
-  "last_updated": "2026-12-02T12:31:53.983Z",
+  "version": 8416,
+  "last_updated": "2026-12-02T12:36:58.656Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00ApSqlVLYMOA4XsKXQ15z",
+      "title": "זרים מכירים",
+      "artist": "יושי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:36:58.656Z"
+    },
     {
       "id": "2JLlktQl4cwDsEXacpfKtc",
       "title": "היה חזק",
