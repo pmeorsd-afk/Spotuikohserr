@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8481,
-  "last_updated": "2026-12-02T19:41:54.753Z",
+  "version": 8482,
+  "last_updated": "2026-12-02T19:42:00.536Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3MN0pucJbbFmqgvPcoC1Eb",
+      "title": "She's Not Afraid",
+      "artist": "One Direction",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:42:00.536Z"
+    },
     {
       "id": "6KM3yHDEEDcYHIBr16yiuk",
       "title": "מלי מלי",
