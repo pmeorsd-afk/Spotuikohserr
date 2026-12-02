@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8471,
-  "last_updated": "2026-12-02T19:39:14.761Z",
+  "version": 8472,
+  "last_updated": "2026-12-02T19:39:19.597Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18ZkUuF86nkuyC96WuK2bu",
+      "title": "איך ייראה מחר - The Raichel Session",
+      "artist": "Mooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:39:19.597Z"
+    },
     {
       "id": "5g97PyNqrHNjnhaZVfAftd",
       "title": "פצצות לחיבורים",
