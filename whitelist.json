@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8297,
-  "last_updated": "2026-12-02T10:46:08.716Z",
+  "version": 8298,
+  "last_updated": "2026-12-02T10:46:12.503Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2VO2HDW84d9DUYmieRpKSs",
+      "title": "חוזרת אליי",
+      "artist": "חובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:12.503Z"
+    },
     {
       "id": "7GoYOlPLLCrDAxPZgDoRLW",
       "title": "La Danse de Zorba",
