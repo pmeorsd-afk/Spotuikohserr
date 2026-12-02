@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8410,
-  "last_updated": "2026-12-02T12:07:01.962Z",
+  "version": 8411,
+  "last_updated": "2026-12-02T12:11:25.984Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "302x4u1VAgemTBBJxY7dHW",
+      "title": "הזיות",
+      "artist": "יונתן יופה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:11:25.984Z"
+    },
     {
       "id": "3wKKkGVn7cVSfgPeYYIiXG",
       "title": "Kiss Kiss (feat. T-Pain)",
