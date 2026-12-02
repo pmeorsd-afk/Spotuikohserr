@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8398,
-  "last_updated": "2026-12-02T11:46:28.482Z",
+  "version": 8400,
+  "last_updated": "2026-12-02T11:46:32.927Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0emmhnxz0Eed8IGvxwzl4R",
+      "title": "Al Ein Mowaleyten",
+      "artist": "Mehmet Fatih",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:46:32.927Z"
+    },
+    {
+      "id": "2NRw5mnZVWc5Mw1YZGMnUH",
+      "title": "פתאום כשלא באת",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:46:32.927Z"
+    },
     {
       "id": "3cAadzeEPHeT1ev6yl3TZP",
       "title": "בסלון של סלומון",
