@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8370,
-  "last_updated": "2026-12-02T10:51:05.629Z",
+  "version": 8372,
+  "last_updated": "2026-12-02T10:51:09.493Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4e90ndPU30D1KO0GLpqKnk",
+      "title": "Only You",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:09.493Z"
+    },
+    {
+      "id": "5beWLUyy3XP5Uuber7XYGc",
+      "title": "On the Sunny Side of the Street",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:09.493Z"
+    },
     {
       "id": "3XilRG6jHgxqW10R9HNfi8",
       "title": "עמק הפרחים",
