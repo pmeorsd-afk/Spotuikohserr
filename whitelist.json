@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8466,
-  "last_updated": "2026-12-02T19:38:38.751Z",
+  "version": 8467,
+  "last_updated": "2026-12-02T19:38:45.257Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4h7qcXBtaOJnmrapxoWxGf",
+      "title": "Isis (feat. Logic)",
+      "artist": "Joyner Lucas, Logic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:38:45.257Z"
+    },
     {
       "id": "76aRbPb18fpmUnpA4hpcwa",
       "title": "Shir Hasevivon",
