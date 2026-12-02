@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8490,
-  "last_updated": "2026-12-02T20:29:13.031Z",
+  "version": 8491,
+  "last_updated": "2026-12-02T20:29:18.289Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5E8pTC8WT9j8ovxJxUtq75",
+      "title": "עוד נוסעים (כשאהוד שר) - בהופעה",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:29:18.289Z"
+    },
     {
       "id": "6Pz9hpUJIzRSrg4KZ0Huqe",
       "title": "Unicorn - Hope Version",
