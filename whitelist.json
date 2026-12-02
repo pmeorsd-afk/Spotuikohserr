@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8512,
-  "last_updated": "2026-12-02T21:42:41.388Z",
+  "version": 8514,
+  "last_updated": "2026-12-02T21:42:45.829Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ks6AZmFcm3Y6PGGxGSmlB",
+      "title": "Where Them Girls At (feat. Nicki Minaj & Flo Rida)",
+      "artist": "David Guetta, Flo Rida, Nicki Minaj",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:45.829Z"
+    },
+    {
+      "id": "youtube:nTWGVgNAkao",
+      "title": "We Found Love - Rihanna (feat. Calvin Harris) (Cover by Ryan Shubert)",
+      "artist": "Ryan Shubert",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:45.829Z"
+    },
     {
       "id": "youtube:LJxHHMsduQg",
       "title": "Rihanna - Disturbia (Lyrics)",
