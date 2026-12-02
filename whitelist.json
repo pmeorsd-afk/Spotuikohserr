@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8432,
-  "last_updated": "2026-12-02T19:30:21.818Z",
+  "version": 8434,
+  "last_updated": "2026-12-02T19:30:26.505Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7clUVcSOtkNWa58Gw5RfD4",
+      "title": "Speed of Sound",
+      "artist": "Coldplay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:30:26.505Z"
+    },
+    {
+      "id": "0QhzV0wGDhWvBfvTpvVL5m",
+      "title": "Face My Fears",
+      "artist": "Isak Danielson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:30:26.505Z"
+    },
     {
       "id": "5QJXdHKTVglShe9WiaEdgR",
       "title": "שעות של אמת",
