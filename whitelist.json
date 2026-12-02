@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8352,
-  "last_updated": "2026-12-02T10:49:42.787Z",
+  "version": 8353,
+  "last_updated": "2026-12-02T10:49:49.079Z",
   "artists": [
+    {
+      "id": "6apjgmzI3DPe1n4SiHI0Tn",
+      "canonical_name": "Dani & Aryeh Kunstler",
+      "aliases": [
+        "Dani & Aryeh Kunstler"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:49.079Z"
+    },
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
       "canonical_name": "Benny Friedman",
