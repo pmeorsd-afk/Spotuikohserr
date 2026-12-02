@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8419,
-  "last_updated": "2026-12-02T12:46:47.252Z",
+  "version": 8420,
+  "last_updated": "2026-12-02T12:46:51.283Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JeGNxnPxt4fB4glV6ssv6",
+      "title": "For A Lifetime",
+      "artist": "EMIN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:46:51.283Z"
+    },
     {
       "id": "5gQ3c3wVyHQ77Fmf2PbB1X",
       "title": "מה עוד ביקשת",
