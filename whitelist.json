@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8448,
-  "last_updated": "2026-12-02T19:34:40.648Z",
+  "version": 8449,
+  "last_updated": "2026-12-02T19:34:44.481Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0FnfL5B1ucnvrap7tMQHEO",
+      "title": "Pretty Baby",
+      "artist": "Alex Sampson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:34:44.481Z"
+    },
     {
       "id": "3L9kLezoxoQckfXGQKfZEr",
       "title": "תמיד אוהב אותי (DJ Kraz Remix)",
