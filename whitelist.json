@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8453,
-  "last_updated": "2026-12-02T19:35:00.460Z",
+  "version": 8454,
+  "last_updated": "2026-12-02T19:35:05.867Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5AQdGVg5wVF3Ebkp5fGSXj",
+      "title": "Pump It Up - Remix",
+      "artist": "The Shadow, KYD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:35:05.867Z"
+    },
     {
       "id": "3LUlycFjD20nBuNdl44uv9",
       "title": "Comme Ci Comme Ca",
