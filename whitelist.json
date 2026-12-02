@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8402,
-  "last_updated": "2026-12-02T11:57:08.112Z",
+  "version": 8404,
+  "last_updated": "2026-12-02T11:57:12.199Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ZPxBoDhkMnHykPVrAw0Wv",
+      "title": "חיים בסרט",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:57:12.199Z"
+    },
+    {
+      "id": "5ljCWsDlSyJ41kwqym2ORw",
+      "title": "03' Bonnie & Clyde",
+      "artist": "JAŸ-Z, Beyoncé",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:57:12.199Z"
+    },
     {
       "id": "5oRV4szU01MPNKVcELTiz9",
       "title": "Rüzgarın Yeli",
