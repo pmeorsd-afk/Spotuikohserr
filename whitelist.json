@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8497,
-  "last_updated": "2026-12-02T21:41:45.452Z",
+  "version": 8499,
+  "last_updated": "2026-12-02T21:41:49.460Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3yxVfUZVDHPFX76ggATO9Z",
+      "title": "depictions of the future 2006",
+      "artist": "Dead Monsieur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:49.460Z"
+    },
+    {
+      "id": "3bvjUvr6duxHlxGH7FStj2",
+      "title": "ימים אחרים",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:49.460Z"
+    },
     {
       "id": "1T0CdfKPKb1gJi4vCKpZ9C",
       "title": "I Talk To The Wind",
