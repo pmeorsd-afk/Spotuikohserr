@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8334,
-  "last_updated": "2026-12-02T10:48:45.962Z",
+  "version": 8335,
+  "last_updated": "2026-12-02T10:48:50.634Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20I8RduZC2PWMWTDCZuuAN",
+      "title": "Take Me Out",
+      "artist": "Franz Ferdinand",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:50.634Z"
+    },
     {
       "id": "1pVV0iig5S1k3uDS83jyq7",
       "title": "מחרוזת: דברי אליי",
