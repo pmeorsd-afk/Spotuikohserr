@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8489,
-  "last_updated": "2026-12-02T20:21:49.626Z",
+  "version": 8490,
+  "last_updated": "2026-12-02T20:29:13.031Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Pz9hpUJIzRSrg4KZ0Huqe",
+      "title": "Unicorn - Hope Version",
+      "artist": "Noa Kirel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:29:13.031Z"
+    },
     {
       "id": "54pzcFXtHV81nJhB4TJbuQ",
       "title": "מלאכית לבנה (מאי נעים ז\"ל)",
