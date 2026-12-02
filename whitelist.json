@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8304,
-  "last_updated": "2026-12-02T10:46:32.225Z",
+  "version": 8306,
+  "last_updated": "2026-12-02T10:46:36.063Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5CtEXy5BMHOssb4jLIIUr2",
+      "title": "אני גיטרה",
+      "artist": "עמוס עבר הדני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:36.063Z"
+    },
+    {
+      "id": "1yW6TZYyBucAFNyUTFYk27",
+      "title": "מי האיש",
+      "artist": "Ori Harpaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:36.063Z"
+    },
     {
       "id": "2NQ3MAvucYb5FpAQ9WhQm6",
       "title": "הכעס",
