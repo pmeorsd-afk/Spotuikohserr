@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8321,
-  "last_updated": "2026-12-02T10:47:29.899Z",
+  "version": 8322,
+  "last_updated": "2026-12-02T10:47:34.242Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ntohJ8cTpeBB00PGXMR7x",
+      "title": "Father - DOB Version",
+      "artist": "Daler OB",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:34.242Z"
+    },
     {
       "id": "2YtiaTMQRD6Br65qHz4Hx4",
       "title": "מחרוזת שירים רוסים",
