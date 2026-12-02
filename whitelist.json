@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8477,
-  "last_updated": "2026-12-02T19:41:21.942Z",
+  "version": 8478,
+  "last_updated": "2026-12-02T19:41:29.142Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53I3JGQQblRqJi9amxGAOj",
+      "title": "חשבונות שמיים",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:41:29.142Z"
+    },
     {
       "id": "5leopTHDj8jQFMfvgiHSJW",
       "title": "אמא",
