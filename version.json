@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "3.0",
-  "title": "יצא עדכון חדש לאפליקציה! (גרסה 3.0) 🎉",
-  "message": "עדכון גרסה 3.0: איכות מוזיקה משופרת (עד כ-160kbps ויותר), ייבוא כל המועדפים מחשבון ספוטיפיי, תיקון מסך שירים שאהבתם, ועיצובים חדשים למסכים ולמסך התור בנגן.",
+  "versionCode": 31,
+  "versionName": "3.1",
+  "title": "יצא עדכון חדש לאפליקציה! (גרסה 3.1) 🎉",
+  "message": "עדכון גרסה 3.1: תוקנה בעיית הכניסה לחשבון ספוטיפיי, אפשר להתחבר לכמה חשבונות ולעבור ביניהם, אפליקציה מהירה ויציבה יותר, מצב Mix משודרג, מסך בית חדש וכלים חדשים לפלייליסטים שלכם. ולחנוכה: פלייליסט חג, חנוכייה שנדלקת כל ערב ומתנה מיוחדת 🕎",
   "downloadUrl": "https://mitmachim.top/post/1271543",
-  "apkUrl": "https://github.com/pmeorsd-afk/Spotuikohserr/releases/download/v3.0/Spotify-Kosher.apk",
-  "apkSha256": "C1DEB7DD88E266305D4207BB37603B58F8FCE679BBB2243243A89E35E4ACE016",
+  "apkUrl": "https://github.com/pmeorsd-afk/Spotuikohserr/releases/download/v3.1/Spotify-Kosher.apk",
+  "apkSha256": "BA6DAA11C71C16D329C1A3A26C886EB60F3D73FB689D26DE9A5DB0DECBB7C14C",
   "forceUpdate": false,
   "updateButtonText": "הורד עדכון עכשיו",
   "cancelButtonText": "הזכר לי מאוחר יותר"
