@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8362,
-  "last_updated": "2026-12-02T10:50:40.615Z",
+  "version": 8363,
+  "last_updated": "2026-12-02T10:50:44.561Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6UelLqGlWMcVH1E5c4H7lY",
+      "title": "Watermelon Sugar",
+      "artist": "Harry Styles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:50:44.561Z"
+    },
     {
       "id": "3UJsTIFyVU5iOj4bYwqDhm",
       "title": "סימן טוב ומזל טוב",
