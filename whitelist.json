@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8407,
-  "last_updated": "2026-12-02T11:57:24.694Z",
+  "version": 8408,
+  "last_updated": "2026-12-02T11:58:55.302Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2wGSgTmgSF3xjRrHkTc25R",
+      "title": "Hate It Or Love It",
+      "artist": "The Game, 50 Cent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:58:55.302Z"
+    },
     {
       "id": "030OCtLMrljNhp8OWHBWW3",
       "title": "Hey Daddy (Daddy's Home)",
