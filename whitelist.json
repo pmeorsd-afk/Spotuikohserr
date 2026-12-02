@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8322,
-  "last_updated": "2026-12-02T10:47:34.242Z",
+  "version": 8323,
+  "last_updated": "2026-12-02T10:47:38.500Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XLjyTygZPHh9kEMXWDSiL",
+      "title": "מחרוזת אלה - מנורה לייב 2026",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:38.500Z"
+    },
     {
       "id": "1ntohJ8cTpeBB00PGXMR7x",
       "title": "Father - DOB Version",
