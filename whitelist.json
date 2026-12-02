@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8395,
-  "last_updated": "2026-12-02T11:46:20.023Z",
+  "version": 8397,
+  "last_updated": "2026-12-02T11:46:24.702Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Z4glMgWU9yLyfzE0ruKZM",
+      "title": "עדיין ילד",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:46:24.702Z"
+    },
+    {
+      "id": "70mUA7WqblNept2CJbrgg2",
+      "title": "לאט לאט",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:46:24.702Z"
+    },
     {
       "id": "2lMGJ4SH7PfmhgHEjAPZCP",
       "title": "אני לא מלך",
