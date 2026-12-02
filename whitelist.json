@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8500,
-  "last_updated": "2026-12-02T21:41:54.411Z",
+  "version": 8502,
+  "last_updated": "2026-12-02T21:41:58.567Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "319tL3hbwqzuNWeSSAhRAn",
+      "title": "לא כחול, לא לבן",
+      "artist": "Amir Benayoun",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:58.567Z"
+    },
+    {
+      "id": "0WEkACvSGLloPHO7UL51DK",
+      "title": "סמבה סתיו",
+      "artist": "HaDorbanim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:58.567Z"
+    },
     {
       "id": "0c3fcHjdMi4Y8ecOdyHJNl",
       "title": "אחד מי יודע",
