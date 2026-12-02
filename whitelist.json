@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8332,
-  "last_updated": "2026-12-02T10:48:41.784Z",
+  "version": 8334,
+  "last_updated": "2026-12-02T10:48:45.962Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pVV0iig5S1k3uDS83jyq7",
+      "title": "מחרוזת: דברי אליי",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:45.962Z"
+    },
+    {
+      "id": "7KIvikXK2jeYnJsiZBN97q",
+      "title": "ילד גדול",
+      "artist": "Eli Luzon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:45.962Z"
+    },
     {
       "id": "6eMvLa5ERiXjwWjRlt4OfS",
       "title": "מחרוזת: שלום עליכם",
