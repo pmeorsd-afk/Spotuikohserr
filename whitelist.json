@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8308,
-  "last_updated": "2026-12-02T10:46:43.435Z",
+  "version": 8310,
+  "last_updated": "2026-12-02T10:46:47.883Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "10xogNUq97v0AsfcBknIQ4",
+      "title": "מחרוזת: מטורף בלילות",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:47.883Z"
+    },
+    {
+      "id": "0xaL4nzUQ9FbNWemstRNIa",
+      "title": "חור בלבנה",
+      "artist": "Rockfour",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:47.883Z"
+    },
     {
       "id": "6bab1n7sWghyt9RzNIUTXm",
       "title": "מחרוזת: כל העולם כולו",
