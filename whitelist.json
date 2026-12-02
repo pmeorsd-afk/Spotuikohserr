@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8468,
-  "last_updated": "2026-12-02T19:39:00.026Z",
+  "version": 8469,
+  "last_updated": "2026-12-02T19:39:05.897Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ujT2z8Pz9Z4PPdLSYsuw1",
+      "title": "Need You",
+      "artist": "Horizon Blue, S3DA, Coulson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:39:05.897Z"
+    },
     {
       "id": "7fnfQrO2u0duSsWHxDpgAt",
       "title": "בת של מלך",
