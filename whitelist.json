@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8279,
-  "last_updated": "2026-12-02T10:44:59.527Z",
+  "version": 8280,
+  "last_updated": "2026-12-02T10:45:03.554Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ln8NO0f3JtAO2VYLQmJIK",
+      "title": "לבד",
+      "artist": "Roee Sendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:03.554Z"
+    },
     {
       "id": "0c51luZPdpEVW1uixc9pNE",
       "title": "סליחה",
