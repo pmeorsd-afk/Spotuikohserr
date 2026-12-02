@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8421,
-  "last_updated": "2026-12-02T12:46:55.141Z",
+  "version": 8422,
+  "last_updated": "2026-12-02T12:50:00.966Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6yUkO3tKZJZYmYWME7GYHz",
+      "title": "What Heroes Do",
+      "artist": "Michael Schulte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:50:00.966Z"
+    },
     {
       "id": "11IzgLRXV7Cgek3tEgGgjw",
       "title": "Under Pressure - Remastered 2011",
