@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8300,
-  "last_updated": "2026-12-02T10:46:16.252Z",
+  "version": 8301,
+  "last_updated": "2026-12-02T10:46:19.997Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "586otlcraH6xmNNHvpoQwp",
+      "title": "סיפור זמנים עברו",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:19.997Z"
+    },
     {
       "id": "6kxnzJ1HG5UKt7kF26SpZz",
       "title": "נוף ילדות",
