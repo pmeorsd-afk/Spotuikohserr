@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8320,
-  "last_updated": "2026-12-02T10:47:22.971Z",
+  "version": 8321,
+  "last_updated": "2026-12-02T10:47:29.899Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YtiaTMQRD6Br65qHz4Hx4",
+      "title": "מחרוזת שירים רוסים",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:29.899Z"
+    },
     {
       "id": "7t9tzzQOaxN4CHQ8qisbHw",
       "title": "למה שוב אינך עמי",
