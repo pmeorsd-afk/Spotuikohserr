@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8292,
-  "last_updated": "2026-12-02T10:45:48.080Z",
+  "version": 8293,
+  "last_updated": "2026-12-02T10:45:51.782Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Na0h5zgtK4PmJxXEnOKqh",
+      "title": "מפרץ שלמה",
+      "artist": "Yehuda Keisar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:51.782Z"
+    },
     {
       "id": "3y9BBbiyFnVgLPSSWq0SQX",
       "title": "עינייך החומות",
