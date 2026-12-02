@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8515,
-  "last_updated": "2026-12-02T21:42:51.492Z",
+  "version": 8516,
+  "last_updated": "2026-12-02T21:44:37.543Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fzKFjfQLrihk5hDdDZ9gr",
+      "title": "לא ידעתי שתלכי ממני",
+      "artist": "Danny Littany",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:44:37.543Z"
+    },
     {
       "id": "1rd6tchDftnEBI9fbqsn57",
       "title": "מסע משוגע",
