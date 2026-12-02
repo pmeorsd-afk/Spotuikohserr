@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8314,
-  "last_updated": "2026-12-02T10:47:01.783Z",
+  "version": 8315,
+  "last_updated": "2026-12-02T10:47:05.962Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Dmr1JqHf1LBR2JRiTsGoJ",
+      "title": "אל תתפשטי לי",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:05.962Z"
+    },
     {
       "id": "7K6ACR2J4SDIbn2fDldaRm",
       "title": "תחת שמי ים התיכון",
