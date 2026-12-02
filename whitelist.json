@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8422,
-  "last_updated": "2026-12-02T12:50:00.966Z",
+  "version": 8423,
+  "last_updated": "2026-12-02T12:50:45.545Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7lQ8MOhq6IN2w8EYcFNSUk",
+      "title": "Without Me",
+      "artist": "Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:50:45.545Z"
+    },
     {
       "id": "6yUkO3tKZJZYmYWME7GYHz",
       "title": "What Heroes Do",
