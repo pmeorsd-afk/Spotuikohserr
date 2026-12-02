@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8409,
-  "last_updated": "2026-12-02T12:06:58.181Z",
+  "version": 8410,
+  "last_updated": "2026-12-02T12:07:01.962Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wKKkGVn7cVSfgPeYYIiXG",
+      "title": "Kiss Kiss (feat. T-Pain)",
+      "artist": "Chris Brown, T-Pain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:07:01.962Z"
+    },
     {
       "id": "2DnWxQCNgg5LH7yauGJiG5",
       "title": "רק שלך",
