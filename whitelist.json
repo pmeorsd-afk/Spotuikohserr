@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8430,
-  "last_updated": "2026-12-02T12:58:33.692Z",
+  "version": 8431,
+  "last_updated": "2026-12-02T19:30:17.561Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1xUZ6CgfpXspcQuEIOhf2v",
+      "title": "Do It All for You",
+      "artist": "Alan Walker, Trevor Guthrie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:30:17.561Z"
+    },
     {
       "id": "2eEAa5fTLQpyBghVJfCIBv",
       "title": "Waiting for You",
