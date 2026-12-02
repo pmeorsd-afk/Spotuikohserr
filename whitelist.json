@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8378,
-  "last_updated": "2026-12-02T10:51:26.004Z",
+  "version": 8379,
+  "last_updated": "2026-12-02T10:51:29.746Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5KGdgoNxjkYlz1FztQDVWp",
+      "title": "Nightingale",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:29.746Z"
+    },
     {
       "id": "0MggAHNnOjB5YXjpBRRIDM",
       "title": "Sentimental Journey",
