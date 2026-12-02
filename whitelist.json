@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8298,
-  "last_updated": "2026-12-02T10:46:12.503Z",
+  "version": 8300,
+  "last_updated": "2026-12-02T10:46:16.252Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6kxnzJ1HG5UKt7kF26SpZz",
+      "title": "נוף ילדות",
+      "artist": "ניצן עין הבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:16.252Z"
+    },
+    {
+      "id": "7GcAiNJYFWqg3GNnvzzcwf",
+      "title": "ניצוצות",
+      "artist": "Fortisakharof, Rami Fortis, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:16.252Z"
+    },
     {
       "id": "2VO2HDW84d9DUYmieRpKSs",
       "title": "חוזרת אליי",
