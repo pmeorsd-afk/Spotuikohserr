@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8375,
-  "last_updated": "2026-12-02T10:51:17.527Z",
+  "version": 8376,
+  "last_updated": "2026-12-02T10:51:21.592Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "28hZBIplVJSYv3VBQr1Ozc",
+      "title": "Crying in the Chappel",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:21.592Z"
+    },
     {
       "id": "6u2FYbCkqBrbnrwkXnmtIG",
       "title": "מחרוזת: אך בלילה",
