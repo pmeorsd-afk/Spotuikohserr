@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8475,
-  "last_updated": "2026-12-02T19:41:03.061Z",
+  "version": 8476,
+  "last_updated": "2026-12-02T19:41:09.572Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "32Z4pEqUtmLUSszzupbgUC",
+      "title": "ציון",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:41:09.572Z"
+    },
     {
       "id": "2APkSeWgFz5jmaFCeKmHuC",
       "title": "רבה אמונתך בי",
