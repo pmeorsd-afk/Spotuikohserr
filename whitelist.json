@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8484,
-  "last_updated": "2026-12-02T20:07:05.281Z",
+  "version": 8485,
+  "last_updated": "2026-12-02T20:07:09.139Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2hS3lUN4yrsHYpAQ9XRPhP",
+      "title": "את",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:07:09.139Z"
+    },
     {
       "id": "3AoZ1W11B3gm8vhFSpHDjh",
       "title": "ביחד איתי",
