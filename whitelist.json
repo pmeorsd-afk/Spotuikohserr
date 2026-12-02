@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8465,
-  "last_updated": "2026-12-02T19:37:07.411Z",
+  "version": 8466,
+  "last_updated": "2026-12-02T19:38:38.751Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76aRbPb18fpmUnpA4hpcwa",
+      "title": "Shir Hasevivon",
+      "artist": "Rebbe Alter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:38:38.751Z"
+    },
     {
       "id": "1rylJ0VXvhOzLGNm401iaI",
       "title": "Keep Their Heads Ringin'",
