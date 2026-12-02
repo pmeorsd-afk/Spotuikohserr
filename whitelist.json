@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8400,
-  "last_updated": "2026-12-02T11:46:32.927Z",
+  "version": 8401,
+  "last_updated": "2026-12-02T11:49:08.659Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nl3Yepc8PhrnlPqHi4cH7",
+      "title": "קובלנה על מפלגות ישראל",
+      "artist": "Hadag Nahash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:49:08.659Z"
+    },
     {
       "id": "0emmhnxz0Eed8IGvxwzl4R",
       "title": "Al Ein Mowaleyten",
