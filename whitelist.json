@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8451,
-  "last_updated": "2026-12-02T19:34:53.081Z",
+  "version": 8452,
+  "last_updated": "2026-12-02T19:34:56.827Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4BEB3ub8SoaSSIoPUwMdus",
+      "title": "רבי נחמן",
+      "artist": "Eve And Lear",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:34:56.827Z"
+    },
     {
       "id": "1XyUR86vAsqPutJAoghpbX",
       "title": "לונה פארק",
