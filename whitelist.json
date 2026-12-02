@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8323,
-  "last_updated": "2026-12-02T10:47:38.500Z",
+  "version": 8324,
+  "last_updated": "2026-12-02T10:47:42.153Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sUnbpyTPZcHYOjyv9IobO",
+      "title": "אני שוב מתאהב",
+      "artist": "Gidi Gov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:42.153Z"
+    },
     {
       "id": "6XLjyTygZPHh9kEMXWDSiL",
       "title": "מחרוזת אלה - מנורה לייב 2026",
