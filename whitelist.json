@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8485,
-  "last_updated": "2026-12-02T20:07:09.139Z",
+  "version": 8487,
+  "last_updated": "2026-12-02T20:07:18.855Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4qKDfUTog1bdJIrcNgC9C1",
+      "title": "אמא אמרה",
+      "artist": "Kevin Rubin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:07:18.855Z"
+    },
+    {
+      "id": "60UdbrOrl7X8sR3xQu9kzN",
+      "title": "דם של גיבורים",
+      "artist": "אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:07:18.855Z"
+    },
     {
       "id": "2hS3lUN4yrsHYpAQ9XRPhP",
       "title": "את",
