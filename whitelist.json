@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8368,
-  "last_updated": "2026-12-02T10:51:01.155Z",
+  "version": 8370,
+  "last_updated": "2026-12-02T10:51:05.629Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XilRG6jHgxqW10R9HNfi8",
+      "title": "עמק הפרחים",
+      "artist": "Sagiv Cohen, Daklon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:05.629Z"
+    },
+    {
+      "id": "7yk1ZNXKifB53CShCXg1nR",
+      "title": "דוד יפה עיניים",
+      "artist": "Daklon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:05.629Z"
+    },
     {
       "id": "4EV9aNTfxud6iH1ov9jlj6",
       "title": "מחרוזת אבבאי",
