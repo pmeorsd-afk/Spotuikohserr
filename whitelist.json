@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8493,
-  "last_updated": "2026-12-02T21:41:33.061Z",
+  "version": 8494,
+  "last_updated": "2026-12-02T21:41:36.947Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1rs4Oca0FTeOeftkpHG3D6",
+      "title": "אל תדאגי אמא",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:36.947Z"
+    },
     {
       "id": "04Px9lLiHlKdmxQbE3uTa5",
       "title": "All you are going to want to do is get back there",
