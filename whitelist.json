@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8363,
-  "last_updated": "2026-12-02T10:50:44.561Z",
+  "version": 8365,
+  "last_updated": "2026-12-02T10:50:48.403Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5baEP1SMxrnUwJ638H6UyA",
+      "title": "חתונה של השמחות",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:50:48.403Z"
+    },
+    {
+      "id": "2aq0mvAiUT20QGhrnF9qGK",
+      "title": "תני לי אוויר",
+      "artist": "Sagiv Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:50:48.403Z"
+    },
     {
       "id": "6UelLqGlWMcVH1E5c4H7lY",
       "title": "Watermelon Sugar",
