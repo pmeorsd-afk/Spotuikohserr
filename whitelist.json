@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8360,
-  "last_updated": "2026-12-02T10:50:28.531Z",
+  "version": 8361,
+  "last_updated": "2026-12-02T10:50:36.639Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5aiWYuLzqrDLK8Gsid8vWv",
+      "title": "סימן טוב ומזל טוב",
+      "artist": "Shloime Daskal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:50:36.639Z"
+    },
     {
       "id": "4wdufzCFTzHwxVt48gTJzC",
       "title": "Kavatza",
