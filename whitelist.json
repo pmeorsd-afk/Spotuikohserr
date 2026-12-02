@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8504,
-  "last_updated": "2026-12-02T21:42:03.363Z",
+  "version": 8505,
+  "last_updated": "2026-12-02T21:42:08.749Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OC9dlvfd4fBkciKxPNKBi",
+      "title": "צב",
+      "artist": "Adi Ran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:08.749Z"
+    },
     {
       "id": "0F845nujLVqCb0XMZCh5Pc",
       "title": "I Fall In Love Too Easily",
