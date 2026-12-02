@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8330,
-  "last_updated": "2026-12-02T10:48:05.454Z",
+  "version": 8331,
+  "last_updated": "2026-12-02T10:48:37.352Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eMvLa5ERiXjwWjRlt4OfS",
+      "title": "מחרוזת: שלום עליכם",
+      "artist": "Ori Harpaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:37.352Z"
+    },
     {
       "id": "2JxFU0AXqR5yfXH5H8ztmf",
       "title": "ליאורה",
