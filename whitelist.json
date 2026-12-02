@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8335,
-  "last_updated": "2026-12-02T10:48:50.634Z",
+  "version": 8336,
+  "last_updated": "2026-12-02T10:48:54.455Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6BIvF6bP33kUnztgxTrWiW",
+      "title": "Are You Gonna Be My Girl? - iTunes Originals Version",
+      "artist": "Jet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:54.455Z"
+    },
     {
       "id": "20I8RduZC2PWMWTDCZuuAN",
       "title": "Take Me Out",
