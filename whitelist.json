@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8392,
-  "last_updated": "2026-12-02T11:25:27.880Z",
+  "version": 8393,
+  "last_updated": "2026-12-02T11:28:25.007Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ucmBZvgDnTBSKUxUumFkM",
+      "title": "אין לך מה לדאוג",
+      "artist": "הלהקות הצבאיות, DJ Malka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:28:25.007Z"
+    },
     {
       "id": "4uq46anNHlhO5bQqxxBJga",
       "title": "ספינת הזכרונות",
