@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8502,
-  "last_updated": "2026-12-02T21:41:58.567Z",
+  "version": 8504,
+  "last_updated": "2026-12-02T21:42:03.363Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0F845nujLVqCb0XMZCh5Pc",
+      "title": "I Fall In Love Too Easily",
+      "artist": "Chet Baker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:03.363Z"
+    },
+    {
+      "id": "7k6GN8g31hVQjwS4XTQLpg",
+      "title": "מחרוזת: אלינור",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:03.363Z"
+    },
     {
       "id": "319tL3hbwqzuNWeSSAhRAn",
       "title": "לא כחול, לא לבן",
