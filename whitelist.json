@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8511,
-  "last_updated": "2026-12-02T21:42:37.111Z",
+  "version": 8512,
+  "last_updated": "2026-12-02T21:42:41.388Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:LJxHHMsduQg",
+      "title": "Rihanna - Disturbia (Lyrics)",
+      "artist": "Popular Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:41.388Z"
+    },
     {
       "id": "youtube:WRz2MxhAdJo",
       "title": "Without You “Audio”",
