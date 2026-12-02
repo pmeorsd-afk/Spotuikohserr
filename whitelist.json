@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8388,
-  "last_updated": "2026-12-02T11:15:27.731Z",
+  "version": 8389,
+  "last_updated": "2026-12-02T11:16:42.021Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0idFvD61GEbvejBjavgO5E",
+      "title": "לא חשוב לי לאן",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:16:42.021Z"
+    },
     {
       "id": "50uspwzqbMxkpyHzMLwUVy",
       "title": "לירז",
