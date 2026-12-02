@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8331,
-  "last_updated": "2026-12-02T10:48:37.352Z",
+  "version": 8332,
+  "last_updated": "2026-12-02T10:48:41.784Z",
   "artists": [
+    {
+      "id": "4aTDB7CQyMNOLQsCpAS9EW",
+      "canonical_name": "Benny Friedman",
+      "aliases": [
+        "Benny Friedman"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:41.784Z"
+    },
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
       "canonical_name": "משפחת הרטום",
