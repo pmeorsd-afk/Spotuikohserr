@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8337,
-  "last_updated": "2026-12-02T10:48:58.487Z",
+  "version": 8339,
+  "last_updated": "2026-12-02T10:49:02.644Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kNoR26IUHdGkpLUXSWUKg",
+      "title": "לבן בחלום שחור",
+      "artist": "Eifo HaYeled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:02.644Z"
+    },
+    {
+      "id": "7w87IxuO7BDcJ3YUqCyMTT",
+      "title": "Pumped Up Kicks",
+      "artist": "Foster The People",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:02.644Z"
+    },
     {
       "id": "65jfeGkNWqSVnGJRRGLM4l",
       "title": "מחרוזת הפרטיזן",
