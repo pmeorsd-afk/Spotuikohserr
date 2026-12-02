@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8310,
-  "last_updated": "2026-12-02T10:46:47.883Z",
+  "version": 8311,
+  "last_updated": "2026-12-02T10:46:52.989Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZZ9bchfnqODoesK7ydiyB",
+      "title": "כמו סירה טרופה",
+      "artist": "Aviva Avidan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:52.989Z"
+    },
     {
       "id": "10xogNUq97v0AsfcBknIQ4",
       "title": "מחרוזת: מטורף בלילות",
