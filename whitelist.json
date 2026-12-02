@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8443,
-  "last_updated": "2026-12-02T19:34:14.398Z",
+  "version": 8444,
+  "last_updated": "2026-12-02T19:34:18.417Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YjQIbfkni1FxQ8jzabXWG",
+      "title": "את טעם נרכש",
+      "artist": "Eric Berman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:34:18.417Z"
+    },
     {
       "id": "7HCmx5aItfj3w0oamVhdjS",
       "title": "Wasting Love",
