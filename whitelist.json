@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8444,
-  "last_updated": "2026-12-02T19:34:18.417Z",
+  "version": 8445,
+  "last_updated": "2026-12-02T19:34:24.135Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6b4TUFoi2p6G0HPP2YKhv6",
+      "title": "בא לי לדבר",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:34:24.135Z"
+    },
     {
       "id": "2YjQIbfkni1FxQ8jzabXWG",
       "title": "את טעם נרכש",
