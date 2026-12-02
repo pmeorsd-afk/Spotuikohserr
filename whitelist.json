@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8408,
-  "last_updated": "2026-12-02T11:58:55.302Z",
+  "version": 8409,
+  "last_updated": "2026-12-02T12:06:58.181Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DnWxQCNgg5LH7yauGJiG5",
+      "title": "רק שלך",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:06:58.181Z"
+    },
     {
       "id": "2wGSgTmgSF3xjRrHkTc25R",
       "title": "Hate It Or Love It",
