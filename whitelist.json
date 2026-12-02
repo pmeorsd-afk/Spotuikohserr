@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8345,
-  "last_updated": "2026-12-02T10:49:18.987Z",
+  "version": 8346,
+  "last_updated": "2026-12-02T10:49:24.318Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3dB5RqfM4Jo3aPi2cXwYxe",
+      "title": "Uprising",
+      "artist": "Muse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:24.318Z"
+    },
     {
       "id": "3BE1LYTJ9je3xGhxYlmkn6",
       "title": "בשמלה אדומה",
