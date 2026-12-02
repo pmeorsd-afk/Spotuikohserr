@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8376,
-  "last_updated": "2026-12-02T10:51:21.592Z",
+  "version": 8378,
+  "last_updated": "2026-12-02T10:51:26.004Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0MggAHNnOjB5YXjpBRRIDM",
+      "title": "Sentimental Journey",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:26.004Z"
+    },
+    {
+      "id": "13KpewdeaDxCt9GelYYzrn",
+      "title": "Red Roses for a Blue Lady",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:26.004Z"
+    },
     {
       "id": "28hZBIplVJSYv3VBQr1Ozc",
       "title": "Crying in the Chappel",
