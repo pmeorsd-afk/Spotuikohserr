@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8346,
-  "last_updated": "2026-12-02T10:49:24.318Z",
+  "version": 8347,
+  "last_updated": "2026-12-02T10:49:28.620Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1q3EEhsQWpJPAPRXBDT4XV",
+      "title": "מחרוזת רועים",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:28.620Z"
+    },
     {
       "id": "3dB5RqfM4Jo3aPi2cXwYxe",
       "title": "Uprising",
