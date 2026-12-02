@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8383,
-  "last_updated": "2026-12-02T10:52:15.196Z",
+  "version": 8384,
+  "last_updated": "2026-12-02T10:55:03.477Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0knnNhKF8T28loHPVvQKIo",
+      "title": "Fix You",
+      "artist": "תמיר גרינברג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:55:03.477Z"
+    },
     {
       "id": "41PGjzzEygrg3Jc64J0O3C",
       "title": "Cheek to Cheek",
