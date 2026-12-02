@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8397,
-  "last_updated": "2026-12-02T11:46:24.702Z",
+  "version": 8398,
+  "last_updated": "2026-12-02T11:46:28.482Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cAadzeEPHeT1ev6yl3TZP",
+      "title": "בסלון של סלומון",
+      "artist": "Hadag Nahash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:46:28.482Z"
+    },
     {
       "id": "0Z4glMgWU9yLyfzE0ruKZM",
       "title": "עדיין ילד",
