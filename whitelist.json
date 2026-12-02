@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8478,
-  "last_updated": "2026-12-02T19:41:29.142Z",
+  "version": 8479,
+  "last_updated": "2026-12-02T19:41:33.094Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6A4yxpnxUdCtnq4m00Il18",
+      "title": "Bubblegum Bitch",
+      "artist": "Marina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:41:33.094Z"
+    },
     {
       "id": "53I3JGQQblRqJi9amxGAOj",
       "title": "חשבונות שמיים",
