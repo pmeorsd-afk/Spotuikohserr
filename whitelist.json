@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8280,
-  "last_updated": "2026-12-02T10:45:03.554Z",
+  "version": 8282,
+  "last_updated": "2026-12-02T10:45:07.368Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ZiWOeU5eEMurN5QvgzMsS",
+      "title": "Jerusalem of Gold",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:07.368Z"
+    },
+    {
+      "id": "5yRTN4vebXqyIbHnFp0QDU",
+      "title": "Boi BeShalom (Gladiator)",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:07.368Z"
+    },
     {
       "id": "0ln8NO0f3JtAO2VYLQmJIK",
       "title": "לבד",
