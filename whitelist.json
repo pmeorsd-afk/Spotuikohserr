@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8479,
-  "last_updated": "2026-12-02T19:41:33.094Z",
+  "version": 8480,
+  "last_updated": "2026-12-02T19:41:50.365Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Ij7wcTdreZ302OeiTprqe",
+      "title": "ויקיפדיה",
+      "artist": "הכוכב הבא, די נמהר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:41:50.365Z"
+    },
     {
       "id": "6A4yxpnxUdCtnq4m00Il18",
       "title": "Bubblegum Bitch",
