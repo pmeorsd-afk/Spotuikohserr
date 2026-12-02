@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8303,
-  "last_updated": "2026-12-02T10:46:28.310Z",
+  "version": 8304,
+  "last_updated": "2026-12-02T10:46:32.225Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2NQ3MAvucYb5FpAQ9WhQm6",
+      "title": "הכעס",
+      "artist": "Rockfour",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:32.225Z"
+    },
     {
       "id": "2rrxpudWcMTqcadEawKwkC",
       "title": "אין לי ארץ אחרת",
