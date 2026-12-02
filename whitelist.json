@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8277,
-  "last_updated": "2026-12-02T10:44:44.635Z",
+  "version": 8278,
+  "last_updated": "2026-12-02T10:44:55.279Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0c1xSzWZ8CcCJOyvKtoUCO",
+      "title": "באמונה שלי הכל מסתדר",
+      "artist": "Roee Sendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:44:55.279Z"
+    },
     {
       "id": "youtube:YbG7CKIOJjc",
       "title": "שלום הלל - תימנית + מזרחית - יא יומא, ערוס טייד חאדרא, סך הכל נשיקה",
