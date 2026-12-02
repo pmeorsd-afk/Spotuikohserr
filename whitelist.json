@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8487,
-  "last_updated": "2026-12-02T20:07:18.855Z",
+  "version": 8488,
+  "last_updated": "2026-12-02T20:12:43.380Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "54pzcFXtHV81nJhB4TJbuQ",
+      "title": "מלאכית לבנה (מאי נעים ז\"ל)",
+      "artist": "אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T20:12:43.380Z"
+    },
     {
       "id": "4qKDfUTog1bdJIrcNgC9C1",
       "title": "אמא אמרה",
