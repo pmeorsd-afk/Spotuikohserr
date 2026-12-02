@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8296,
-  "last_updated": "2026-12-02T10:46:04.581Z",
+  "version": 8297,
+  "last_updated": "2026-12-02T10:46:08.716Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GoYOlPLLCrDAxPZgDoRLW",
+      "title": "La Danse de Zorba",
+      "artist": "Aris San",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:08.716Z"
+    },
     {
       "id": "58CovghtRA19Xo5ozeekwO",
       "title": "אדיוס",
