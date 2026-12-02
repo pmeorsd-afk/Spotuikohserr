@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8319,
-  "last_updated": "2026-12-02T10:47:18.525Z",
+  "version": 8320,
+  "last_updated": "2026-12-02T10:47:22.971Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7t9tzzQOaxN4CHQ8qisbHw",
+      "title": "למה שוב אינך עמי",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:22.971Z"
+    },
     {
       "id": "7dD9e6AVVPGIUkJKRepKUi",
       "title": "Romios Agapise Romia - Instrumental",
