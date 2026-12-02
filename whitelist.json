@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8313,
-  "last_updated": "2026-12-02T10:46:57.776Z",
+  "version": 8314,
+  "last_updated": "2026-12-02T10:47:01.783Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7K6ACR2J4SDIbn2fDldaRm",
+      "title": "תחת שמי ים התיכון",
+      "artist": "ניצן עין הבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:01.783Z"
+    },
     {
       "id": "5YFdjNCgtWo9dos305596i",
       "title": "ואיך שלא",
