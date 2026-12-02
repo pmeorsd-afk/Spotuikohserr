@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8509,
-  "last_updated": "2026-12-02T21:42:25.848Z",
+  "version": 8510,
+  "last_updated": "2026-12-02T21:42:33.172Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41XGv6kZMaTE65uKApcY4y",
+      "title": "Part Of Me - Radio Edit Version",
+      "artist": "Chris Cornell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:33.172Z"
+    },
     {
       "id": "7221xIgOnuakPdLqT0F3nP",
       "title": "I Had Some Help (Feat. Morgan Wallen)",
