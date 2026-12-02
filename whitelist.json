@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8404,
-  "last_updated": "2026-12-02T11:57:12.199Z",
+  "version": 8405,
+  "last_updated": "2026-12-02T11:57:17.079Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4tx3xrSKc7jG09zOTO7mAV",
+      "title": "יום יפה?",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:57:17.079Z"
+    },
     {
       "id": "1ZPxBoDhkMnHykPVrAw0Wv",
       "title": "חיים בסרט",
