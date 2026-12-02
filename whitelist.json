@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8326,
-  "last_updated": "2026-12-02T10:47:50.015Z",
+  "version": 8327,
+  "last_updated": "2026-12-02T10:47:53.882Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6QQN5iSb0RC3TicAarCMsx",
+      "title": "אשא עיני",
+      "artist": "Danny Weissfeld",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:53.882Z"
+    },
     {
       "id": "4NwZYypWvyp3nXgiTYWkXL",
       "title": "לעוף איתך",
