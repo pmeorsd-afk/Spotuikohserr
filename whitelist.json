@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8416,
-  "last_updated": "2026-12-02T12:36:58.656Z",
+  "version": 8417,
+  "last_updated": "2026-12-02T12:46:43.515Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ehcf6UL1TkwozB386cRAp",
+      "title": "Don't Stop Believin' (2024 Remaster)",
+      "artist": "Journey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:46:43.515Z"
+    },
     {
       "id": "00ApSqlVLYMOA4XsKXQ15z",
       "title": "זרים מכירים",
