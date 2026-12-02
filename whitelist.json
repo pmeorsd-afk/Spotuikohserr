@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8472,
-  "last_updated": "2026-12-02T19:39:19.597Z",
+  "version": 8473,
+  "last_updated": "2026-12-02T19:39:34.884Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1dBHvHldQbyYDrWZ4dBI0f",
+      "title": "או שיט",
+      "artist": "ליעד מאיר, Big Sezo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:39:34.884Z"
+    },
     {
       "id": "18ZkUuF86nkuyC96WuK2bu",
       "title": "איך ייראה מחר - The Raichel Session",
