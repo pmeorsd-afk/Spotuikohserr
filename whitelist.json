@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8506,
-  "last_updated": "2026-12-02T21:42:12.882Z",
+  "version": 8507,
+  "last_updated": "2026-12-02T21:42:17.613Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7opmgOCksesnD0c5GrRMpw",
+      "title": "Goodbye",
+      "artist": "Meyo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:17.613Z"
+    },
     {
       "id": "016HKF7A4O7tatoJ9BgZM1",
       "title": "Say It (Over And Over Again)",
