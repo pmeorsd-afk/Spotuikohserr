@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8436,
-  "last_updated": "2026-12-02T19:31:48.432Z",
+  "version": 8438,
+  "last_updated": "2026-12-02T19:31:53.045Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "05AnoCqzAXUOe90PvyGMEV",
+      "title": "מר עגבניה",
+      "artist": "יובל המבולבל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:31:53.045Z"
+    },
+    {
+      "id": "5rN1Cact5Da2xE8Tboc8bP",
+      "title": "הלב שלי עומד להתפוצץ",
+      "artist": "Yoni Bloch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:31:53.045Z"
+    },
     {
       "id": "0WyPFByM1wcsaTwNMvqOIY",
       "title": "אל תעשי מזה עניין",
