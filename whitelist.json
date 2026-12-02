@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8282,
-  "last_updated": "2026-12-02T10:45:07.368Z",
+  "version": 8283,
+  "last_updated": "2026-12-02T10:45:13.107Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xo3UkN9brEFrPB6EVXPMA",
+      "title": "Boi Kala (Time to Say Goobye)",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:13.107Z"
+    },
     {
       "id": "0ZiWOeU5eEMurN5QvgzMsS",
       "title": "Jerusalem of Gold",
