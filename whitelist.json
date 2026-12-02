@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8455,
-  "last_updated": "2026-12-02T19:35:11.991Z",
+  "version": 8456,
+  "last_updated": "2026-12-02T19:35:16.081Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "093Xn7BRMty5hISHgIJnCe",
+      "title": "Journey",
+      "artist": "Mark Eliyahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:35:16.081Z"
+    },
     {
       "id": "1lfKV0D5M2J0XLyAE2E5kC",
       "title": "Longings",
