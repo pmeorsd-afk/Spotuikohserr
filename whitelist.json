@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8329,
-  "last_updated": "2026-12-02T10:47:58.055Z",
+  "version": 8330,
+  "last_updated": "2026-12-02T10:48:05.454Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JxFU0AXqR5yfXH5H8ztmf",
+      "title": "ליאורה",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:05.454Z"
+    },
     {
       "id": "0dReQqCJWAxx05XgFDQUbF",
       "title": "חיפשתי שירים לצאת לעולם",
