@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8496,
-  "last_updated": "2026-12-02T21:41:41.242Z",
+  "version": 8497,
+  "last_updated": "2026-12-02T21:41:45.452Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1T0CdfKPKb1gJi4vCKpZ9C",
+      "title": "I Talk To The Wind",
+      "artist": "King Crimson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:45.452Z"
+    },
     {
       "id": "3BK92WIon3qnlaMaTKNa05",
       "title": "כשאהוד שר",
