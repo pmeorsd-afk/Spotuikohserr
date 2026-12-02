@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8438,
-  "last_updated": "2026-12-02T19:31:53.045Z",
+  "version": 8439,
+  "last_updated": "2026-12-02T19:33:57.250Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:VFH6mJHFILc",
+      "title": "עשר רמות מעליו",
+      "artist": "אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:33:57.250Z"
+    },
     {
       "id": "05AnoCqzAXUOe90PvyGMEV",
       "title": "מר עגבניה",
