@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8339,
-  "last_updated": "2026-12-02T10:49:02.644Z",
+  "version": 8341,
+  "last_updated": "2026-12-02T10:49:07.112Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3NKWA6PFapBITFVjmEzTA8",
+      "title": "מחרוזת: אחת ויחידה",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:07.112Z"
+    },
+    {
+      "id": "5QgOryysHIVBHYDmiswzJa",
+      "title": "לאהוב אם אפשר",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:07.112Z"
+    },
     {
       "id": "4kNoR26IUHdGkpLUXSWUKg",
       "title": "לבן בחלום שחור",
