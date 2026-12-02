@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8351,
-  "last_updated": "2026-12-02T10:49:36.337Z",
+  "version": 8352,
+  "last_updated": "2026-12-02T10:49:42.787Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KnEfn8Gv3nAhfrcqIVxoZ",
+      "title": "שרונה",
+      "artist": "Avner Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:42.787Z"
+    },
     {
       "id": "4gA6WqqWBMZHHoGaGkhy2J",
       "title": "בסוף של יום",
