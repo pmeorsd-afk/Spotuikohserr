@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8286,
-  "last_updated": "2026-12-02T10:45:27.126Z",
+  "version": 8287,
+  "last_updated": "2026-12-02T10:45:35.900Z",
   "artists": [
     {
       "id": "3QYcCg6y3s37YyGnsJrtar",
@@ -4346,6 +4346,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4EaODBbvB3q4vLyLdTrRlX",
+      "title": "Ein Od Milvado",
+      "artist": "Elior Itzkovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:45:35.900Z"
+    },
     {
       "id": "1vGeClyN725iZeaOk3KgGJ",
       "title": "תראי אותי",
