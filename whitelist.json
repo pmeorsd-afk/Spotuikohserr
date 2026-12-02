@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8367,
-  "last_updated": "2026-12-02T10:50:56.785Z",
+  "version": 8368,
+  "last_updated": "2026-12-02T10:51:01.155Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4EV9aNTfxud6iH1ov9jlj6",
+      "title": "מחרוזת אבבאי",
+      "artist": "מאור אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:01.155Z"
+    },
     {
       "id": "6jreFSOTUAViWjKyzOC4Kg",
       "title": "REMEDY",
