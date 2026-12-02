@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8424,
-  "last_updated": "2026-12-02T12:50:49.566Z",
+  "version": 8425,
+  "last_updated": "2026-12-02T12:53:12.561Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Wn65jj0lBy080sJtiO1bx",
+      "title": "עגל הזהב",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:53:12.561Z"
+    },
     {
       "id": "0ssser65lIbryBjGT5AuGR",
       "title": "ג´וני",
