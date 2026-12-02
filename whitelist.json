@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8439,
-  "last_updated": "2026-12-02T19:33:57.250Z",
+  "version": 8440,
+  "last_updated": "2026-12-02T19:34:02.147Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rR4IJx094UF6oXuqS5wS5",
+      "title": "די",
+      "artist": "ניר כנען",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:34:02.147Z"
+    },
     {
       "id": "youtube:VFH6mJHFILc",
       "title": "עשר רמות מעליו",
