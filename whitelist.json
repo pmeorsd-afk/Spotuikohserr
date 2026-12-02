@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8507,
-  "last_updated": "2026-12-02T21:42:17.613Z",
+  "version": 8508,
+  "last_updated": "2026-12-02T21:42:22.136Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "200x8ONbPfFzByUr3fVz46",
+      "title": "She Had Me At Heads Carolina",
+      "artist": "Cole Swindell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:42:22.136Z"
+    },
     {
       "id": "7opmgOCksesnD0c5GrRMpw",
       "title": "Goodbye",
