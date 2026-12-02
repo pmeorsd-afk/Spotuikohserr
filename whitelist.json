@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8469,
-  "last_updated": "2026-12-02T19:39:05.897Z",
+  "version": 8470,
+  "last_updated": "2026-12-02T19:39:10.087Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2t2I8Aj3wQnrYiKRzuL9Yk",
+      "title": "סטיבי",
+      "artist": "NUMI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:39:10.087Z"
+    },
     {
       "id": "0ujT2z8Pz9Z4PPdLSYsuw1",
       "title": "Need You",
