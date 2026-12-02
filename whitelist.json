@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8372,
-  "last_updated": "2026-12-02T10:51:09.493Z",
+  "version": 8373,
+  "last_updated": "2026-12-02T10:51:13.656Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ahSdaIY2MfVgDqROTvosg",
+      "title": "Unforgettable",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:13.656Z"
+    },
     {
       "id": "4e90ndPU30D1KO0GLpqKnk",
       "title": "Only You",
