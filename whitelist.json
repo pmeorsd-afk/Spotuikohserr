@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8341,
-  "last_updated": "2026-12-02T10:49:07.112Z",
+  "version": 8342,
+  "last_updated": "2026-12-02T10:49:11.296Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4EOE9xvZRFIlx7UUoUr0AX",
+      "title": "החדר האינטימי שלי",
+      "artist": "Taarovet Eskot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:11.296Z"
+    },
     {
       "id": "3NKWA6PFapBITFVjmEzTA8",
       "title": "מחרוזת: אחת ויחידה",
