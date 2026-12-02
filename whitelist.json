@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8470,
-  "last_updated": "2026-12-02T19:39:10.087Z",
+  "version": 8471,
+  "last_updated": "2026-12-02T19:39:14.761Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5g97PyNqrHNjnhaZVfAftd",
+      "title": "פצצות לחיבורים",
+      "artist": "Moshik Afia, Yishay Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:39:14.761Z"
+    },
     {
       "id": "2t2I8Aj3wQnrYiKRzuL9Yk",
       "title": "סטיבי",
