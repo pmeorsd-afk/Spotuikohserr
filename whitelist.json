@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8386,
-  "last_updated": "2026-12-02T11:15:23.601Z",
+  "version": 8388,
+  "last_updated": "2026-12-02T11:15:27.731Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50uspwzqbMxkpyHzMLwUVy",
+      "title": "לירז",
+      "artist": "Static",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:15:27.731Z"
+    },
+    {
+      "id": "39DbSdYZxG1xSMA7YeNYSZ",
+      "title": "אם אתה בסביבה",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T11:15:27.731Z"
+    },
     {
       "id": "4N89GQLLoQXWgQRpY4ytK1",
       "title": "It's On",
