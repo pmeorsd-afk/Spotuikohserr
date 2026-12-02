@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8417,
-  "last_updated": "2026-12-02T12:46:43.515Z",
+  "version": 8419,
+  "last_updated": "2026-12-02T12:46:47.252Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gQ3c3wVyHQ77Fmf2PbB1X",
+      "title": "מה עוד ביקשת",
+      "artist": "Eric Berman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:46:47.252Z"
+    },
+    {
+      "id": "3YhKrbfajDs49xwfTduSjn",
+      "title": "One And Only",
+      "artist": "Chanin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T12:46:47.252Z"
+    },
     {
       "id": "5ehcf6UL1TkwozB386cRAp",
       "title": "Don't Stop Believin' (2024 Remaster)",
