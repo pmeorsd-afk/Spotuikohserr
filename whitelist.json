@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8382,
-  "last_updated": "2026-12-02T10:51:41.590Z",
+  "version": 8383,
+  "last_updated": "2026-12-02T10:52:15.196Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41PGjzzEygrg3Jc64J0O3C",
+      "title": "Cheek to Cheek",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:52:15.196Z"
+    },
     {
       "id": "4znbNWD3GEZbo4dgSXZOOT",
       "title": "תן לזמן ללכת",
