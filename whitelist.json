@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8435,
-  "last_updated": "2026-12-02T19:31:43.309Z",
+  "version": 8436,
+  "last_updated": "2026-12-02T19:31:48.432Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0WyPFByM1wcsaTwNMvqOIY",
+      "title": "אל תעשי מזה עניין",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:31:48.432Z"
+    },
     {
       "id": "1u4fkDTnSo7OchwOTzvwWj",
       "title": "Airplane Mode",
