@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8307,
-  "last_updated": "2026-12-02T10:46:39.731Z",
+  "version": 8308,
+  "last_updated": "2026-12-02T10:46:43.435Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6bab1n7sWghyt9RzNIUTXm",
+      "title": "מחרוזת: כל העולם כולו",
+      "artist": "Ori Harpaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:43.435Z"
+    },
     {
       "id": "6WnNzX5qJioE9ZDy1bpfJB",
       "title": "עוד ישמע",
