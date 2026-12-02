@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8311,
-  "last_updated": "2026-12-02T10:46:52.989Z",
+  "version": 8313,
+  "last_updated": "2026-12-02T10:46:57.776Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YFdjNCgtWo9dos305596i",
+      "title": "ואיך שלא",
+      "artist": "Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:57.776Z"
+    },
+    {
+      "id": "4yF6ksCCgCKdJGMpZgovIj",
+      "title": "אשה יפה",
+      "artist": "Pini Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:46:57.776Z"
+    },
     {
       "id": "3ZZ9bchfnqODoesK7ydiyB",
       "title": "כמו סירה טרופה",
