@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8458,
-  "last_updated": "2026-12-02T19:35:28.365Z",
+  "version": 8459,
+  "last_updated": "2026-12-02T19:36:13.794Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4boSUcXu6bWhFdWpRC0nA0",
+      "title": "בני היכלא - ישיבה קדם צבאית ברוכין & הרב מאיר הילביץ",
+      "artist": "ישיבה קדם צבאית ברוכין",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T19:36:13.794Z"
+    },
     {
       "id": "5eV1VZ5IV3vRZ5yM0GNRKg",
       "title": "מחרוזת חנוכה",
