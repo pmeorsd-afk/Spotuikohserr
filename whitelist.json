@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8379,
-  "last_updated": "2026-12-02T10:51:29.746Z",
+  "version": 8381,
+  "last_updated": "2026-12-02T10:51:33.531Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2RqJhGPNp7C9syZcUmQUPU",
+      "title": "Sweetlips",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:33.531Z"
+    },
+    {
+      "id": "1zJZPEhUkypWc8ZCeaIItG",
+      "title": "Somewhere over the Rainbow",
+      "artist": "Frank Davis Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:51:33.531Z"
+    },
     {
       "id": "5KGdgoNxjkYlz1FztQDVWp",
       "title": "Nightingale",
