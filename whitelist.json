@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8336,
-  "last_updated": "2026-12-02T10:48:54.455Z",
+  "version": 8337,
+  "last_updated": "2026-12-02T10:48:58.487Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65jfeGkNWqSVnGJRRGLM4l",
+      "title": "מחרוזת הפרטיזן",
+      "artist": "צלילי שבזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:48:58.487Z"
+    },
     {
       "id": "6BIvF6bP33kUnztgxTrWiW",
       "title": "Are You Gonna Be My Girl? - iTunes Originals Version",
