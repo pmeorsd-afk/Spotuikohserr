@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8327,
-  "last_updated": "2026-12-02T10:47:53.882Z",
+  "version": 8329,
+  "last_updated": "2026-12-02T10:47:58.055Z",
   "artists": [
     {
       "id": "0XVN5fp5v62dp34jiJQVhJ",
@@ -4357,6 +4357,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0dReQqCJWAxx05XgFDQUbF",
+      "title": "חיפשתי שירים לצאת לעולם",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:58.055Z"
+    },
+    {
+      "id": "0BGBf6JPbBQzkVQkIJl2VU",
+      "title": "פגישה לאין קץ - ארץ ישראל הישנה והטובה חלק ב - רימאסטרינג",
+      "artist": "Arik Einstein, Avner Kenner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:47:58.055Z"
+    },
     {
       "id": "6QQN5iSb0RC3TicAarCMsx",
       "title": "אשא עיני",
