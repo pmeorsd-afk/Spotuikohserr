@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8494,
-  "last_updated": "2026-12-02T21:41:36.947Z",
+  "version": 8496,
+  "last_updated": "2026-12-02T21:41:41.242Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BK92WIon3qnlaMaTKNa05",
+      "title": "כשאהוד שר",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:41.242Z"
+    },
+    {
+      "id": "6FfLg6FFqhCsrFOaHIGkg0",
+      "title": "Honeypie",
+      "artist": "JAWNY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T21:41:41.242Z"
+    },
     {
       "id": "1rs4Oca0FTeOeftkpHG3D6",
       "title": "אל תדאגי אמא",
