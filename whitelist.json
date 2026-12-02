@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8349,
-  "last_updated": "2026-12-02T10:49:32.733Z",
+  "version": 8351,
+  "last_updated": "2026-12-02T10:49:36.337Z",
   "artists": [
     {
       "id": "4aTDB7CQyMNOLQsCpAS9EW",
@@ -4368,6 +4368,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4gA6WqqWBMZHHoGaGkhy2J",
+      "title": "בסוף של יום",
+      "artist": "Fortisakharof, Rami Fortis, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:36.337Z"
+    },
+    {
+      "id": "2Ra3RHxd70yRqVJaelhhjk",
+      "title": "הדפוק הזה",
+      "artist": "Yermi Kaplan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-02T10:49:36.337Z"
+    },
     {
       "id": "4xkOaSrkexMciUUogZKVTS",
       "title": "Till I Collapse",
