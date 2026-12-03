@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8637,
-  "last_updated": "2026-12-03T14:38:00.039Z",
+  "version": 8638,
+  "last_updated": "2026-12-03T14:38:03.996Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QvT5yNfq0ZyvjgVPKwqpY",
+      "title": "הימים שעוד נכונו לנו",
+      "artist": "Hanan Yovel, Dudu Elharar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:03.996Z"
+    },
     {
       "id": "7A1eqPiX6pS3g1nJ8M49UT",
       "title": "Magic Moment (feat. Chris de Sarandy)",
