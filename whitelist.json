@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8592,
-  "last_updated": "2026-12-03T11:18:42.894Z",
+  "version": 8594,
+  "last_updated": "2026-12-03T11:18:47.007Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20NzX3FqDGBMvYMulHCNGC",
+      "title": "The Miracle Is Moving",
+      "artist": "John Drolet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:47.007Z"
+    },
+    {
+      "id": "4pJ99QidCVcxDLQkGBWA5N",
+      "title": "בך לא נוגע",
+      "artist": "Keren Peles, Alon Eder",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:47.007Z"
+    },
     {
       "id": "2excCXgzKrYKqw5S1KH2xq",
       "title": "אשם",
