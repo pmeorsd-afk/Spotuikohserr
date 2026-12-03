@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8730,
-  "last_updated": "2026-12-03T19:04:11.465Z",
+  "version": 8731,
+  "last_updated": "2026-12-03T19:04:16.489Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BMs1GubxKxZzUAxJOpj2x",
+      "title": "חי ונושם",
+      "artist": "Anat Malamud, Adam Ben Amitai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T19:04:16.489Z"
+    },
     {
       "id": "0s6TCrfi5wymtEWAn5Xfhh",
       "title": "'טוב להודות לה",
