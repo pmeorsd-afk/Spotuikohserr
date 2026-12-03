@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8524,
-  "last_updated": "2026-12-03T08:03:29.277Z",
+  "version": 8525,
+  "last_updated": "2026-12-03T08:03:33.303Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08OYwCz4dTzAAtqrcFe8VS",
+      "title": "סטלות",
+      "artist": "שרקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:33.303Z"
+    },
     {
       "id": "6hPf8IHpJXzRzAjDblTFKW",
       "title": "אלוהי עוז",
