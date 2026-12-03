@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8594,
-  "last_updated": "2026-12-03T11:18:47.007Z",
+  "version": 8595,
+  "last_updated": "2026-12-03T11:18:50.777Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3bfqkspKABT4pPicm6wC9F",
+      "title": "Ass Back Home (feat. Neon Hitch)",
+      "artist": "Gym Class Heroes, Neon Hitch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:50.777Z"
+    },
     {
       "id": "20NzX3FqDGBMvYMulHCNGC",
       "title": "The Miracle Is Moving",
