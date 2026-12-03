@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8571,
-  "last_updated": "2026-12-03T09:23:33.135Z",
+  "version": 8572,
+  "last_updated": "2026-12-03T09:40:27.426Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7wfxf9QXBIWgBx1aG5QWhR",
+      "title": "ROOM FOR 2",
+      "artist": "Benson Boone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:40:27.426Z"
+    },
     {
       "id": "57sAhrN90APL8WXBihfXwg",
       "title": "26",
