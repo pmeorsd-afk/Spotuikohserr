@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8570,
-  "last_updated": "2026-12-03T09:14:08.218Z",
+  "version": 8571,
+  "last_updated": "2026-12-03T09:23:33.135Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "57sAhrN90APL8WXBihfXwg",
+      "title": "26",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:23:33.135Z"
+    },
     {
       "id": "6YWs9qseBE6FsV9uVNXlDw",
       "title": "ביום ההוא",
