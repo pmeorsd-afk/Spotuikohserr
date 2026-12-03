@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8553,
-  "last_updated": "2026-12-03T08:05:13.720Z",
+  "version": 8554,
+  "last_updated": "2026-12-03T08:05:17.770Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "64U3boQtTTo5uY39BRksHU",
+      "title": "ומנותר",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:17.770Z"
+    },
     {
       "id": "6JbAYOg4g8WgTmZzRNocbK",
       "title": "מעוז צור 2",
