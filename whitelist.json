@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8554,
-  "last_updated": "2026-12-03T08:05:17.770Z",
+  "version": 8555,
+  "last_updated": "2026-12-03T08:05:22.717Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Y5cWH9fHgHGoL54RpBusV",
+      "title": "לילות",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:22.717Z"
+    },
     {
       "id": "64U3boQtTTo5uY39BRksHU",
       "title": "ומנותר",
