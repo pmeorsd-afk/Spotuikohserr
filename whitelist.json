@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8655,
-  "last_updated": "2026-12-03T14:39:55.355Z",
+  "version": 8656,
+  "last_updated": "2026-12-03T14:39:59.082Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1n1y2kFPISpF9WGD3JaFo5",
+      "title": "Suzume",
+      "artist": "RADWIMPS, Toaka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:39:59.082Z"
+    },
     {
       "id": "0AUyNF6iFxMNQsNx2nhtrw",
       "title": "Blood // Water",
