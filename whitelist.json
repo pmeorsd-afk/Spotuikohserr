@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8711,
-  "last_updated": "2026-12-03T17:39:56.673Z",
+  "version": 8712,
+  "last_updated": "2026-12-03T17:53:11.388Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2H0s28N3rendfnepsj48C6",
+      "title": "Take It All",
+      "artist": "Danielle Nicole",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:11.388Z"
+    },
     {
       "id": "7adOEfDQlHRIwzexYGHZiT",
       "title": "You Can't Hurt Me Anymore",
