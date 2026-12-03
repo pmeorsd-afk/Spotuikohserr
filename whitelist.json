@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8699,
-  "last_updated": "2026-12-03T16:48:45.974Z",
+  "version": 8700,
+  "last_updated": "2026-12-03T17:37:29.206Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2LSoW3453SH2BK3tDmbwos",
+      "title": "התנערי מלכה",
+      "artist": "שמעון ראובן, פורת נוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:37:29.206Z"
+    },
     {
       "id": "38Cicd3nx7ZzmDesKhcFbt",
       "title": "לא אבקש את ידך",
