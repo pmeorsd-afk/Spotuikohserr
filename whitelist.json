@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8725,
-  "last_updated": "2026-12-03T18:06:07.776Z",
+  "version": 8726,
+  "last_updated": "2026-12-03T18:19:41.312Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6EcioTckMHiNN7QkC4l7IG",
+      "title": "שקט",
+      "artist": "הלם תרבות, חן פורתי, אנדרדוג, סטילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:19:41.312Z"
+    },
     {
       "id": "6juTviLSQLPMZHc1jt1UQ6",
       "title": "Rhapsody In E - Remastered",
