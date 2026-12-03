@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8686,
-  "last_updated": "2026-12-03T16:28:53.158Z",
+  "version": 8687,
+  "last_updated": "2026-12-03T16:28:56.873Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29faQz3MUpIZmCMLxqM8gs",
+      "title": "שמעתי תפילתך",
+      "artist": "Shimon Lev Tahor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:28:56.873Z"
+    },
     {
       "id": "0sMIqkhsrKaIU3G1WwlY2X",
       "title": "I Need a Girl (Pt. Two) feat. Ginuwine, Loon, Mario Winans & Tammy Ruggieri",
