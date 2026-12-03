@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8562,
-  "last_updated": "2026-12-03T08:06:03.808Z",
+  "version": 8563,
+  "last_updated": "2026-12-03T08:06:12.584Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zBDKzqa6sdxeI0fC6OWIC",
+      "title": "Fly Away",
+      "artist": "Tones And I",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:06:12.584Z"
+    },
     {
       "id": "6PGrxnUtKwECgWaW7jAgLB",
       "title": "מהן המילים?",
