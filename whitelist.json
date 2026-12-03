@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8669,
-  "last_updated": "2026-12-03T16:27:31.923Z",
+  "version": 8670,
+  "last_updated": "2026-12-03T16:27:35.532Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "11VGp1AFdhZnLVyOH8r8qG",
+      "title": "יומולדת",
+      "artist": "Avihai Hollender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:35.532Z"
+    },
     {
       "id": "0XQ39JCh0I9tsKEmwMEH5F",
       "title": "אין מאושר ממני",
