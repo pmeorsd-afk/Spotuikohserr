@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8540,
-  "last_updated": "2026-12-03T08:04:36.801Z",
+  "version": 8541,
+  "last_updated": "2026-12-03T08:04:40.471Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2jAE28Pve26Rjh3IyBTsUd",
+      "title": "הלוואי",
+      "artist": "Boaz Sharabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:40.471Z"
+    },
     {
       "id": "1bw4kgw6DDNHcu6LU7e35u",
       "title": "מנהג קבוע",
