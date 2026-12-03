@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8735,
-  "last_updated": "2026-12-03T20:11:57.751Z",
+  "version": 8736,
+  "last_updated": "2026-12-03T20:12:03.023Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Ds1B1FruxxY",
+      "title": "פרחי ירושלים - סט מחרוזת חנוכה | Jerusalem boy’s choir - The Jerusalem String",
+      "artist": "א.מ תוכן יהודי כשר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:12:03.023Z"
+    },
     {
       "id": "6KWmqgKr1tTZiAh6658ix1",
       "title": "God הביא",
