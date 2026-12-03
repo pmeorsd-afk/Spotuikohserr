@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8528,
-  "last_updated": "2026-12-03T08:03:40.821Z",
+  "version": 8529,
+  "last_updated": "2026-12-03T08:03:48.502Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4LkVcw3XgNyzQbvP7CT8ek",
+      "title": "עיישה",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:48.502Z"
+    },
     {
       "id": "1Vj7ZZgVpNIKqkC2bA9mpx",
       "title": "He's A Pirate (Save Me)",
