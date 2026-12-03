@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8581,
-  "last_updated": "2026-12-03T11:17:57.013Z",
+  "version": 8582,
+  "last_updated": "2026-12-03T11:18:03.016Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CgYZqkbm5SjQVxjwVF9AE",
+      "title": "לצפון באהבה",
+      "artist": "Lehakat Pikud Tzafon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:03.016Z"
+    },
     {
       "id": "6St9lR6dhV2tpCNVz7qfrS",
       "title": "In My Head",
