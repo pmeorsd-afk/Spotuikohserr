@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8606,
-  "last_updated": "2026-12-03T12:38:56.221Z",
+  "version": 8607,
+  "last_updated": "2026-12-03T12:39:00.250Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5vXTArFpG0hB1fdlVsf28f",
+      "title": "Warrior of the Mind",
+      "artist": "Jorge Rivera-Herrans, Teagan Earley, Cast of EPIC: The Musical",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:00.250Z"
+    },
     {
       "id": "0UXXAYRUrknaz6FuaPKtFW",
       "title": "מיכל",
