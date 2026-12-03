@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8577,
-  "last_updated": "2026-12-03T11:17:39.678Z",
+  "version": 8578,
+  "last_updated": "2026-12-03T11:17:43.912Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5fi31Nk2fV6Y6YdTDySAza",
+      "title": "השמש תזרח",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:17:43.912Z"
+    },
     {
       "id": "1aLQqpo08JwAhjohgu6I0v",
       "title": "24/7, 365",
