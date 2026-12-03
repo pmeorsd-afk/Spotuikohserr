@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8645,
-  "last_updated": "2026-12-03T14:38:36.137Z",
+  "version": 8646,
+  "last_updated": "2026-12-03T14:38:40.035Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J1uxwnxfQLu4APicE5Rnj",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:40.035Z"
+    },
     {
       "id": "6GIRtKNXokeu25nn7U6Hu8",
       "title": "Easier - Seeb Remix",
