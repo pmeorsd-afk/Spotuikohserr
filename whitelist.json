@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8636,
-  "last_updated": "2026-12-03T14:37:55.864Z",
+  "version": 8637,
+  "last_updated": "2026-12-03T14:38:00.039Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7A1eqPiX6pS3g1nJ8M49UT",
+      "title": "Magic Moment (feat. Chris de Sarandy)",
+      "artist": "Glockenbach, Chris de Sarandy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:00.039Z"
+    },
     {
       "id": "0qODLyd99ldgvBHMVsScye",
       "title": "What We Know (feat. Conor Byrne)",
