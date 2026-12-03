@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8671,
-  "last_updated": "2026-12-03T16:27:39.206Z",
+  "version": 8672,
+  "last_updated": "2026-12-03T16:27:43.241Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IaHxYsIUhTY5EyfQkt4Xl",
+      "title": "Fly Away",
+      "artist": "TheFatRat, Anjulie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:43.241Z"
+    },
     {
       "id": "3cqQJ6JXh52sb9qiXboJRu",
       "title": "שעון בן חיל",
