@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8626,
-  "last_updated": "2026-12-03T13:13:10.608Z",
+  "version": 8627,
+  "last_updated": "2026-12-03T13:18:34.917Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4INDnStGtzhEIyQEXKLXT2",
+      "title": "Grow",
+      "artist": "Joakim Lundell, Tom Noah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T13:18:34.917Z"
+    },
     {
       "id": "3i4cqv5kDL8yrtDh0nhLOt",
       "title": "Chemical",
