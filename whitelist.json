@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8629,
-  "last_updated": "2026-12-03T13:23:27.993Z",
+  "version": 8630,
+  "last_updated": "2026-12-03T13:25:28.732Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3U7pqcZePqk0ssupTC37NK",
+      "title": "Control",
+      "artist": "Unknown Brain, Rival, Jex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T13:25:28.732Z"
+    },
     {
       "id": "0Q0jy3W5Cjy0RpsEsVZOhl",
       "title": "We Should Be Sorry",
