@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8607,
-  "last_updated": "2026-12-03T12:39:00.250Z",
+  "version": 8609,
+  "last_updated": "2026-12-03T12:39:04.829Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tlBmHj1KqCVdhA3hXDUYm",
+      "title": "שובה אלינו בהמון רחמיך",
+      "artist": "ברוך צורי נוקד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:04.829Z"
+    },
+    {
+      "id": "3f1CUDEOjaPIfLhXG71h71",
+      "title": "I Can't Get Enough of Lovin' you",
+      "artist": "The Vintage Explosion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:04.829Z"
+    },
     {
       "id": "5vXTArFpG0hB1fdlVsf28f",
       "title": "Warrior of the Mind",
