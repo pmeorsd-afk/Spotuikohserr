@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8559,
-  "last_updated": "2026-12-03T08:05:42.335Z",
+  "version": 8560,
+  "last_updated": "2026-12-03T08:05:46.768Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wV4SEFgwU834eI1jq69ne",
+      "title": "עדיין מנסה",
+      "artist": "יהונתן אבידני, עילי אבידני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:46.768Z"
+    },
     {
       "id": "2ojAMFSLZNRtTtr4oOv0Ki",
       "title": "שקוף",
