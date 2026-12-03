@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8672,
-  "last_updated": "2026-12-03T16:27:43.241Z",
+  "version": 8673,
+  "last_updated": "2026-12-03T16:27:48.594Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2U13ulzFtWJQ8BHWAZawYK",
+      "title": "בגדי המלך החדשים",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:48.594Z"
+    },
     {
       "id": "1IaHxYsIUhTY5EyfQkt4Xl",
       "title": "Fly Away",
