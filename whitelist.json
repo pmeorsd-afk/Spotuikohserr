@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8618,
-  "last_updated": "2026-12-03T12:39:41.108Z",
+  "version": 8619,
+  "last_updated": "2026-12-03T12:39:45.137Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ChrqJu0QYtSRDfwtErbuq",
+      "title": "כי תעבור במים",
+      "artist": "Shivi Keller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:45.137Z"
+    },
     {
       "id": "4OMu5a8sFpcRCPCcsoEaov",
       "title": "Babe I'm Gonna Leave You - 1990 Remaster",
