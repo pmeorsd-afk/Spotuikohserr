@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8520,
-  "last_updated": "2026-12-03T08:03:16.548Z",
+  "version": 8522,
+  "last_updated": "2026-12-03T08:03:20.647Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "36vMAltCcmycVKyjUR2FW7",
+      "title": "פרוקוקו",
+      "artist": "Big Sezo, Liron Dahan, שרקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:20.647Z"
+    },
+    {
+      "id": "3LtZV8yXyjp1Crua36P732",
+      "title": "אין צדק בעולם",
+      "artist": "Udi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:20.647Z"
+    },
     {
       "id": "6x8e20z31zAwCokxD33hNs",
       "title": "חברים בגדו",
