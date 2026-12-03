@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8561,
-  "last_updated": "2026-12-03T08:05:51.476Z",
+  "version": 8562,
+  "last_updated": "2026-12-03T08:06:03.808Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6PGrxnUtKwECgWaW7jAgLB",
+      "title": "מהן המילים?",
+      "artist": "Kobi Aflalo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:06:03.808Z"
+    },
     {
       "id": "7zhslVNbP4hsvYBPhuu3gl",
       "title": "רוקסטאר",
