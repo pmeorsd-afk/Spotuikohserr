@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8585,
-  "last_updated": "2026-12-03T11:18:18.474Z",
+  "version": 8586,
+  "last_updated": "2026-12-03T11:18:22.523Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jUhodriWI7nb4i3kDxNBH",
+      "title": "Heartbeat",
+      "artist": "KSHMR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:22.523Z"
+    },
     {
       "id": "5B9p6wTWv1TE4ZwVBPWO4K",
       "title": "Forever",
