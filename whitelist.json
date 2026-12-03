@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8628,
-  "last_updated": "2026-12-03T13:18:38.806Z",
+  "version": 8629,
+  "last_updated": "2026-12-03T13:23:27.993Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Q0jy3W5Cjy0RpsEsVZOhl",
+      "title": "We Should Be Sorry",
+      "artist": "Axel Johansson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T13:23:27.993Z"
+    },
     {
       "id": "5dDkX66Ov8pqr1l9Cyk02l",
       "title": "מלאך של כבוד",
