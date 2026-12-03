@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8726,
-  "last_updated": "2026-12-03T18:19:41.312Z",
+  "version": 8727,
+  "last_updated": "2026-12-03T18:19:45.407Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0y1QJc3SJVPKJ1OvFmFqe6",
+      "title": "Way down We Go",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:19:45.407Z"
+    },
     {
       "id": "6EcioTckMHiNN7QkC4l7IG",
       "title": "שקט",
