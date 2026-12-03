@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8516,
-  "last_updated": "2026-12-02T21:44:37.543Z",
+  "version": 8517,
+  "last_updated": "2026-12-03T08:03:04.183Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7LdBpPypaspi2P4Th44K1Y",
+      "title": "תן לי כח",
+      "artist": "Netta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:04.183Z"
+    },
     {
       "id": "3fzKFjfQLrihk5hDdDZ9gr",
       "title": "לא ידעתי שתלכי ממני",
