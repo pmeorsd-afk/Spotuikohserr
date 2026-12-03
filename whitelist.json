@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8658,
-  "last_updated": "2026-12-03T14:40:21.032Z",
+  "version": 8659,
+  "last_updated": "2026-12-03T14:41:00.071Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fh4rarBaLB8l5ALt1UvPv",
+      "title": "WONDERLAND",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:41:00.071Z"
+    },
     {
       "id": "5xXB7wVgRmBHoMBmcfEE3C",
       "title": "MAYDAY",
