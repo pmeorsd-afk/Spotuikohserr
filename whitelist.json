@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8530,
-  "last_updated": "2026-12-03T08:03:52.405Z",
+  "version": 8531,
+  "last_updated": "2026-12-03T08:03:56.149Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4EYpOdL69yWuIRc49AyeZa",
+      "title": "Sick of It",
+      "artist": "Skillet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:56.149Z"
+    },
     {
       "id": "3Te8uLyit6X3ncNW8Fp3K2",
       "title": "Immortals",
