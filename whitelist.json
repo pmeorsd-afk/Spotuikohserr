@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8727,
-  "last_updated": "2026-12-03T18:19:45.407Z",
+  "version": 8728,
+  "last_updated": "2026-12-03T18:22:04.302Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5w40ZYhbBMAlHYNDaVJIUu",
+      "title": "Chemical",
+      "artist": "Post Malone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:22:04.302Z"
+    },
     {
       "id": "0y1QJc3SJVPKJ1OvFmFqe6",
       "title": "Way down We Go",
