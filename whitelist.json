@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8630,
-  "last_updated": "2026-12-03T13:25:28.732Z",
+  "version": 8631,
+  "last_updated": "2026-12-03T14:37:32.966Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jwmCZW0KLkPF6ioxUWBCS",
+      "title": "Peter Pan",
+      "artist": "Alan Walker, ANDREWBATES",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:37:32.966Z"
+    },
     {
       "id": "3U7pqcZePqk0ssupTC37NK",
       "title": "Control",
