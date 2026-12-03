@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8660,
-  "last_updated": "2026-12-03T14:47:40.601Z",
+  "version": 8661,
+  "last_updated": "2026-12-03T16:26:52.063Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fujklziTHa8uoM5OQSfIo",
+      "title": "Black Beatles",
+      "artist": "Rae Sremmurd, Gucci Mane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:26:52.063Z"
+    },
     {
       "id": "2cLdVeD6j86F4prt9Qphjk",
       "title": "שמיים",
