@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8717,
-  "last_updated": "2026-12-03T17:53:28.865Z",
+  "version": 8718,
+  "last_updated": "2026-12-03T17:53:33.265Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60yXt21TgW1YJhTfBr0xRa",
+      "title": "By My Side",
+      "artist": "The Alex Lucero Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:33.265Z"
+    },
     {
       "id": "7GDv5BD4vCji0bhAPLEHFX",
       "title": "אל נקמות הופיע",
