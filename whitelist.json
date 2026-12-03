@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8732,
-  "last_updated": "2026-12-03T20:11:44.304Z",
+  "version": 8733,
+  "last_updated": "2026-12-03T20:11:49.131Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00nIQU6jVGbqeKazxlSrw7",
+      "title": "מחרוזת מרלן",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:11:49.131Z"
+    },
     {
       "id": "3poWZHNMnl8Ox5exYIxswv",
       "title": "מחרוזת ערבית - Live",
