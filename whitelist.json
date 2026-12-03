@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8621,
-  "last_updated": "2026-12-03T12:53:14.362Z",
+  "version": 8622,
+  "last_updated": "2026-12-03T12:58:49.807Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21ugcKQyclYBZvzmCXsZ9x",
+      "title": "Got 2 Luv U (feat. Alexis Jordan)",
+      "artist": "Sean Paul, Alexis Jordan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:58:49.807Z"
+    },
     {
       "id": "6Uj8ru7TNLDIelbuQ8eBd6",
       "title": "Turn Around (5,4,3,2,1)",
