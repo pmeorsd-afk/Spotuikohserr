@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8635,
-  "last_updated": "2026-12-03T14:37:51.892Z",
+  "version": 8636,
+  "last_updated": "2026-12-03T14:37:55.864Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qODLyd99ldgvBHMVsScye",
+      "title": "What We Know (feat. Conor Byrne)",
+      "artist": "Lucas & Steve, Conor Byrne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:37:55.864Z"
+    },
     {
       "id": "1kTDSTMF8HjHy3wCmayxGc",
       "title": "שיר המעלות",
