@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8656,
-  "last_updated": "2026-12-03T14:39:59.082Z",
+  "version": 8657,
+  "last_updated": "2026-12-03T14:40:16.503Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3lI8cR7hwuulGQCzhm85dN",
+      "title": "Yavo",
+      "artist": "A.K.A. Pella",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:40:16.503Z"
+    },
     {
       "id": "1n1y2kFPISpF9WGD3JaFo5",
       "title": "Suzume",
