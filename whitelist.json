@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8712,
-  "last_updated": "2026-12-03T17:53:11.388Z",
+  "version": 8713,
+  "last_updated": "2026-12-03T17:53:15.403Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3X4sZAcxVdrHe2kxw3X5gP",
+      "title": "סופר פליי",
+      "artist": "Ori Shochat, שרקי, Tzukush",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:15.403Z"
+    },
     {
       "id": "2H0s28N3rendfnepsj48C6",
       "title": "Take It All",
