@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8573,
-  "last_updated": "2026-12-03T09:48:59.019Z",
+  "version": 8574,
+  "last_updated": "2026-12-03T09:49:02.664Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7gB1HZ38vcGRfkC04q4rIw",
+      "title": "Nice To Meet You",
+      "artist": "Myles Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:49:02.664Z"
+    },
     {
       "id": "5KXR2bqnTU5bHreOhkKXIp",
       "title": "8 Days",
