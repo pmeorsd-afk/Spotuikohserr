@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8578,
-  "last_updated": "2026-12-03T11:17:43.912Z",
+  "version": 8579,
+  "last_updated": "2026-12-03T11:17:48.242Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6g7RLjcRcO1tcCbKwhsoH2",
+      "title": "אל תשטה באהבה",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:17:48.242Z"
+    },
     {
       "id": "5fi31Nk2fV6Y6YdTDySAza",
       "title": "השמש תזרח",
