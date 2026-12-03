@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8588,
-  "last_updated": "2026-12-03T11:18:30.423Z",
+  "version": 8589,
+  "last_updated": "2026-12-03T11:18:34.182Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3E7NvHQfe0GNagcVW3fzlm",
+      "title": "Down",
+      "artist": "Tujamo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:34.182Z"
+    },
     {
       "id": "7IK3KVQE8HWWAGtt0aYCQ8",
       "title": "Vegas",
