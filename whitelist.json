@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8729,
-  "last_updated": "2026-12-03T18:42:49.610Z",
+  "version": 8730,
+  "last_updated": "2026-12-03T19:04:11.465Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0s6TCrfi5wymtEWAn5Xfhh",
+      "title": "'טוב להודות לה",
+      "artist": "Nigun Yerushalmi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T19:04:11.465Z"
+    },
     {
       "id": "1I237F5xBjYvhe4o4yKoxg",
       "title": "מלא מלא",
