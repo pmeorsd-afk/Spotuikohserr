@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8529,
-  "last_updated": "2026-12-03T08:03:48.502Z",
+  "version": 8530,
+  "last_updated": "2026-12-03T08:03:52.405Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Te8uLyit6X3ncNW8Fp3K2",
+      "title": "Immortals",
+      "artist": "Fall Out Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:52.405Z"
+    },
     {
       "id": "4LkVcw3XgNyzQbvP7CT8ek",
       "title": "עיישה",
