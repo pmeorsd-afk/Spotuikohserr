@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8619,
-  "last_updated": "2026-12-03T12:39:45.137Z",
+  "version": 8620,
+  "last_updated": "2026-12-03T12:39:50.283Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60X2mQuSWxoXWaEuNhw5Qe",
+      "title": "FADE",
+      "artist": "Alesso, Pendulum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:50.283Z"
+    },
     {
       "id": "0ChrqJu0QYtSRDfwtErbuq",
       "title": "כי תעבור במים",
