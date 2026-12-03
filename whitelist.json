@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8700,
-  "last_updated": "2026-12-03T17:37:29.206Z",
+  "version": 8702,
+  "last_updated": "2026-12-03T17:37:33.961Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "77BCj2vCFhRLAXF4BsFGYp",
+      "title": "מקום ראשון",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:37:33.961Z"
+    },
+    {
+      "id": "5t3ZsCRBREaKi1Wz18WkBV",
+      "title": "חי השם",
+      "artist": "מאיר קליינר, אביאל סולטן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:37:33.961Z"
+    },
     {
       "id": "2LSoW3453SH2BK3tDmbwos",
       "title": "התנערי מלכה",
