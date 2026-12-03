@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8582,
-  "last_updated": "2026-12-03T11:18:03.016Z",
+  "version": 8583,
+  "last_updated": "2026-12-03T11:18:07.346Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6oVQO9TPBFqk3GvI85NrUy",
+      "title": "עשה למען ירושלים",
+      "artist": "חיים אורי קוטלר, ביני לנדאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:07.346Z"
+    },
     {
       "id": "3CgYZqkbm5SjQVxjwVF9AE",
       "title": "לצפון באהבה",
