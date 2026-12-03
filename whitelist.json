@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8638,
-  "last_updated": "2026-12-03T14:38:03.996Z",
+  "version": 8639,
+  "last_updated": "2026-12-03T14:38:07.789Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1AFbrYSmcfR6XuKaW6HHcL",
+      "title": "Chubina - Re-recorded",
+      "artist": "East Duo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:07.789Z"
+    },
     {
       "id": "3QvT5yNfq0ZyvjgVPKwqpY",
       "title": "הימים שעוד נכונו לנו",
