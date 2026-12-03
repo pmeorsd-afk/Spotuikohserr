@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8708,
-  "last_updated": "2026-12-03T17:37:59.541Z",
+  "version": 8710,
+  "last_updated": "2026-12-03T17:38:04.802Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39y5MJcKfu6nv1WXLzRHev",
+      "title": "Perfect (Blues)",
+      "artist": "Dimnish Horse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:38:04.802Z"
+    },
+    {
+      "id": "3eAywT6TCNONDHgDiypQea",
+      "title": "הר המור",
+      "artist": "פורת נוב, אילן נוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:38:04.802Z"
+    },
     {
       "id": "4DmJUNY2LJhbl4ClUpa38T",
       "title": "Be Alright",
