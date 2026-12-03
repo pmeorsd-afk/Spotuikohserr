@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8555,
-  "last_updated": "2026-12-03T08:05:22.717Z",
+  "version": 8556,
+  "last_updated": "2026-12-03T08:05:26.902Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nuP9nCHHPhjm9RtOdVh6O",
+      "title": "לא לבד",
+      "artist": "Rotem Cohen, בן צור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:26.902Z"
+    },
     {
       "id": "1Y5cWH9fHgHGoL54RpBusV",
       "title": "לילות",
