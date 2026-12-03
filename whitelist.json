@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8694,
-  "last_updated": "2026-12-03T16:48:32.969Z",
+  "version": 8696,
+  "last_updated": "2026-12-03T16:48:37.382Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2HRgqmZQC0MC7GeNuDIXHN",
+      "title": "Seven (feat. Latto) (Explicit Ver.)",
+      "artist": "Jung Kook, Latto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:48:37.382Z"
+    },
+    {
+      "id": "31geSJkcSQJOEP4NjgmLwl",
+      "title": "אל אדון - ווקאלי",
+      "artist": "Yoni Genut, Arik Sinai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:48:37.382Z"
+    },
     {
       "id": "4RFu1bTvuc1kYsrQsJFg1q",
       "title": "Shabbos",
