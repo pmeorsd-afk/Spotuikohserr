@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8598,
-  "last_updated": "2026-12-03T11:21:25.387Z",
+  "version": 8599,
+  "last_updated": "2026-12-03T11:21:29.178Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6OPZtIV3uoZQT1YkoiEQH9",
+      "title": "The Other Side",
+      "artist": "Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:21:29.178Z"
+    },
     {
       "id": "4oCWAv1wVeJ3Wk3irk8e5o",
       "title": "Let It Be For Love",
