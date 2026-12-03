@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8684,
-  "last_updated": "2026-12-03T16:28:45.262Z",
+  "version": 8685,
+  "last_updated": "2026-12-03T16:28:48.923Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66KxDVMUHeV3gv4F3KTp2n",
+      "title": "לחזור הביתה",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:28:48.923Z"
+    },
     {
       "id": "4ojwGTehgBRAg52jbFgzJg",
       "title": "Me Reclama",
