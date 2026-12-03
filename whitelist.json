@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8589,
-  "last_updated": "2026-12-03T11:18:34.182Z",
+  "version": 8590,
+  "last_updated": "2026-12-03T11:18:37.925Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7e1h7rqNB0BBC2fUuWEEFe",
+      "title": "Who's That Chick? (feat. Rihanna)",
+      "artist": "David Guetta, Rihanna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:37.925Z"
+    },
     {
       "id": "3E7NvHQfe0GNagcVW3fzlm",
       "title": "Down",
