@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8613,
-  "last_updated": "2026-12-03T12:39:19.640Z",
+  "version": 8614,
+  "last_updated": "2026-12-03T12:39:24.120Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3T4UodGkfZObJ43RtA5KFU",
+      "title": "Connection",
+      "artist": "OneRepublic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:24.120Z"
+    },
     {
       "id": "1pGLxrMywB6WqDFnNyRlu5",
       "title": "היושבת בגנים",
