@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8547,
-  "last_updated": "2026-12-03T08:04:56.946Z",
+  "version": 8549,
+  "last_updated": "2026-12-03T08:05:01.042Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5mMDY3LiIWk7u1b1cZSSJZ",
+      "title": "יונים 3",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:01.042Z"
+    },
+    {
+      "id": "7wR2xavmTH3cnUHAiMhI10",
+      "title": "יונים 2",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:01.042Z"
+    },
     {
       "id": "2PwJTffCpb6XYTz2FSHDEl",
       "title": "יונים 1",
