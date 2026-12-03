@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8544,
-  "last_updated": "2026-12-03T08:04:48.480Z",
+  "version": 8546,
+  "last_updated": "2026-12-03T08:04:53.218Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0bRCCPUkLOVAZS8BoZslAe",
+      "title": "מעוז צור",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:53.218Z"
+    },
+    {
+      "id": "5vIIyzjlIUqGn7exBEiLFs",
+      "title": "ממזרח שמש",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:53.218Z"
+    },
     {
       "id": "6TKk1FHRs8IpfoDHgtqSQI",
       "title": "מי ידע שכך יהיה",
