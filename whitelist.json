@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8644,
-  "last_updated": "2026-12-03T14:38:32.483Z",
+  "version": 8645,
+  "last_updated": "2026-12-03T14:38:36.137Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6GIRtKNXokeu25nn7U6Hu8",
+      "title": "Easier - Seeb Remix",
+      "artist": "5 Seconds of Summer, Seeb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:36.137Z"
+    },
     {
       "id": "6Z1IBgysq1FfSzhQWUdvAc",
       "title": "pick up the phone",
