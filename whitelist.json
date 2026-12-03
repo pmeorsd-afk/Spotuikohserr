@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8657,
-  "last_updated": "2026-12-03T14:40:16.503Z",
+  "version": 8658,
+  "last_updated": "2026-12-03T14:40:21.032Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xXB7wVgRmBHoMBmcfEE3C",
+      "title": "MAYDAY",
+      "artist": "TheFatRat, Laura Brehm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:40:21.032Z"
+    },
     {
       "id": "3lI8cR7hwuulGQCzhm85dN",
       "title": "Yavo",
