@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8736,
-  "last_updated": "2026-12-03T20:12:03.023Z",
+  "version": 8737,
+  "last_updated": "2026-12-03T20:12:09.235Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:4njRvET52jg",
+      "title": "מחרוזת שירי חנוכה I גלעד פוטולסקי ותזמורת שלהבת * Hanukkah songs Shalhevet Orchestra",
+      "artist": "יאיר פוטולסקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:12:09.235Z"
+    },
     {
       "id": "youtube:Ds1B1FruxxY",
       "title": "פרחי ירושלים - סט מחרוזת חנוכה | Jerusalem boy’s choir - The Jerusalem String",
