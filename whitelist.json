@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8569,
-  "last_updated": "2026-12-03T09:08:29.939Z",
+  "version": 8570,
+  "last_updated": "2026-12-03T09:14:08.218Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6YWs9qseBE6FsV9uVNXlDw",
+      "title": "ביום ההוא",
+      "artist": "אברהם לגסה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:14:08.218Z"
+    },
     {
       "id": "0jqaCF2t97857Z49GeR2fh",
       "title": "בודד עם אלוקים",
