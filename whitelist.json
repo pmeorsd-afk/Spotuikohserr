@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8710,
-  "last_updated": "2026-12-03T17:38:04.802Z",
+  "version": 8711,
+  "last_updated": "2026-12-03T17:39:56.673Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7adOEfDQlHRIwzexYGHZiT",
+      "title": "You Can't Hurt Me Anymore",
+      "artist": "The Vintage Explosion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:39:56.673Z"
+    },
     {
       "id": "39y5MJcKfu6nv1WXLzRHev",
       "title": "Perfect (Blues)",
