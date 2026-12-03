@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8738,
-  "last_updated": "2026-12-03T20:12:20.231Z",
+  "version": 8739,
+  "last_updated": "2026-12-03T20:12:25.875Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oX16PbPuUirRmXpeTopHe",
+      "title": "סוף השבוע",
+      "artist": "Eliad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:12:25.875Z"
+    },
     {
       "id": "02rwU0Ct8qahwEOKihLlkI",
       "title": "בולבול ממוצע",
