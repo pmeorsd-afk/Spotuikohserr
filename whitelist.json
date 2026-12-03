@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8567,
-  "last_updated": "2026-12-03T09:08:25.320Z",
+  "version": 8569,
+  "last_updated": "2026-12-03T09:08:29.939Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jqaCF2t97857Z49GeR2fh",
+      "title": "בודד עם אלוקים",
+      "artist": "ינון אליה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:08:29.939Z"
+    },
+    {
+      "id": "4z1FWFvB8DD1Hv45d0TQRU",
+      "title": "כל זה בשביל מה",
+      "artist": "משה כורסיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:08:29.939Z"
+    },
     {
       "id": "1LzrGdub1CS3i9lxq0HcUy",
       "title": "בטח בקרוב",
