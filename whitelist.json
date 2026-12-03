@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8517,
-  "last_updated": "2026-12-03T08:03:04.183Z",
+  "version": 8518,
+  "last_updated": "2026-12-03T08:03:08.647Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4eb2ZbHpGhxMh6pKOpBfhC",
+      "title": "Вороны",
+      "artist": "Xcho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:08.647Z"
+    },
     {
       "id": "7LdBpPypaspi2P4Th44K1Y",
       "title": "תן לי כח",
