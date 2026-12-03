@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8543,
-  "last_updated": "2026-12-03T08:04:44.234Z",
+  "version": 8544,
+  "last_updated": "2026-12-03T08:04:48.480Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TKk1FHRs8IpfoDHgtqSQI",
+      "title": "מי ידע שכך יהיה",
+      "artist": "Boaz Sharabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:48.480Z"
+    },
     {
       "id": "29B4WbbZRholb3GQvxfBjp",
       "title": "תודה לאבא",
