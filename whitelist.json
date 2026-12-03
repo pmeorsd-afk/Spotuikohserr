@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8602,
-  "last_updated": "2026-12-03T12:38:43.837Z",
+  "version": 8603,
+  "last_updated": "2026-12-03T12:38:47.623Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ID6jmTBTWs6zs6mean2yW",
+      "title": "Wicked Game",
+      "artist": "SilkandStones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:38:47.623Z"
+    },
     {
       "id": "7pB0NZuggjYNGXipzdTMff",
       "title": "רכבת לצפון",
