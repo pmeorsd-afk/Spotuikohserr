@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8663,
-  "last_updated": "2026-12-03T16:27:00.431Z",
+  "version": 8665,
+  "last_updated": "2026-12-03T16:27:04.161Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1RagpNpkD3KcjXMLGMe99V",
+      "title": "Fr Fr (feat. Lil Skies)",
+      "artist": "Wiz Khalifa, Lil Skies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:04.161Z"
+    },
+    {
+      "id": "7w8SYlPLA9bqj7vRHvYNDz",
+      "title": "Alive (with Offset & 2 Chainz)",
+      "artist": "Lil Jon, Offset, 2 Chainz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:04.161Z"
+    },
     {
       "id": "4OsSMiSSdUkjGnD41M0Y9u",
       "title": "PUNANI",
