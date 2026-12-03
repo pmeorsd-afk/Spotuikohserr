@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8713,
-  "last_updated": "2026-12-03T17:53:15.403Z",
+  "version": 8715,
+  "last_updated": "2026-12-03T17:53:20.352Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fOEztLCQFQrTTFiynrtc2",
+      "title": "אליה פרץ - צביה",
+      "artist": "אליה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:20.352Z"
+    },
+    {
+      "id": "59Exage1VIb24e1lML1UHb",
+      "title": "טבע - בארבי Live",
+      "artist": "Hila Ruach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:20.352Z"
+    },
     {
       "id": "3X4sZAcxVdrHe2kxw3X5gP",
       "title": "סופר פליי",
