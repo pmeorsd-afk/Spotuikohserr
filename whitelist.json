@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8696,
-  "last_updated": "2026-12-03T16:48:37.382Z",
+  "version": 8698,
+  "last_updated": "2026-12-03T16:48:41.454Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4RWX30VGjSxYgSz3WWjnec",
+      "title": "עוקד והנעקד",
+      "artist": "ברוך צורי נוקד, יהוידע כהן, סיני תור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:48:41.454Z"
+    },
+    {
+      "id": "0Do0itQlgDeOB4XeiePwr2",
+      "title": "הגלה נא",
+      "artist": "מאיר קליינר, אברימי רוט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:48:41.454Z"
+    },
     {
       "id": "2HRgqmZQC0MC7GeNuDIXHN",
       "title": "Seven (feat. Latto) (Explicit Ver.)",
