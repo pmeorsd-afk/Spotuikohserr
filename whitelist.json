@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8550,
-  "last_updated": "2026-12-03T08:05:05.222Z",
+  "version": 8552,
+  "last_updated": "2026-12-03T08:05:08.929Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3AAiwalLIOwRAvDFbtRaKI",
+      "title": "כי לך",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:08.929Z"
+    },
+    {
+      "id": "2Jr2cNujlv2W39wX7esEdd",
+      "title": "חשוף 1",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:08.929Z"
+    },
     {
       "id": "0DjUEoSwovPPirjsvqfvze",
       "title": "פמלה - Live",
