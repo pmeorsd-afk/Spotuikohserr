@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8600,
-  "last_updated": "2026-12-03T11:23:18.491Z",
+  "version": 8601,
+  "last_updated": "2026-12-03T11:23:38.630Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1MbzwzTMo5bAuJOsNEuDvd",
+      "title": "Wait",
+      "artist": "Kastra, Josh Rubin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:23:38.630Z"
+    },
     {
       "id": "0zcATb7zOIdVkvLzUDDE9e",
       "title": "מרפקים",
