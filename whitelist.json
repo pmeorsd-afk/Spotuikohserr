@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8522,
-  "last_updated": "2026-12-03T08:03:20.647Z",
+  "version": 8523,
+  "last_updated": "2026-12-03T08:03:24.959Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "38Ev0qWD6PP2W74QHUGOJ4",
+      "title": "חרטא",
+      "artist": "Tzukush, שרקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:24.959Z"
+    },
     {
       "id": "36vMAltCcmycVKyjUR2FW7",
       "title": "פרוקוקו",
