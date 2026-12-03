@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8687,
-  "last_updated": "2026-12-03T16:28:56.873Z",
+  "version": 8688,
+  "last_updated": "2026-12-03T16:29:03.134Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Unxrz0jj0Yy7JpcmPwEO7",
+      "title": "Menucha Vesimcha",
+      "artist": "Yitzchak Fuchs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:29:03.134Z"
+    },
     {
       "id": "29faQz3MUpIZmCMLxqM8gs",
       "title": "שמעתי תפילתך",
