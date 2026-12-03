@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8703,
-  "last_updated": "2026-12-03T17:37:38.126Z",
+  "version": 8704,
+  "last_updated": "2026-12-03T17:37:43.760Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2i57wFE78BRQnY4RkFhyUa",
+      "title": "אין לזה לאן",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:37:43.760Z"
+    },
     {
       "id": "1vyitFdhP2wHPrWccCen4j",
       "title": "שערים",
