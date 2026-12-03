@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8566,
-  "last_updated": "2026-12-03T09:08:20.017Z",
+  "version": 8567,
+  "last_updated": "2026-12-03T09:08:25.320Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LzrGdub1CS3i9lxq0HcUy",
+      "title": "בטח בקרוב",
+      "artist": "מתן ורד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:08:25.320Z"
+    },
     {
       "id": "76cS4SWzi1AY4fSnzO88x6",
       "title": "משאיר אותי ערה",
