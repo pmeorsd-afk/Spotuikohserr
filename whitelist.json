@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8689,
-  "last_updated": "2026-12-03T16:29:07.338Z",
+  "version": 8690,
+  "last_updated": "2026-12-03T16:29:11.929Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6DKC0mAYsVBfSLDZNP85SP",
+      "title": "Kiddush",
+      "artist": "Sruly Lipschitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:29:11.929Z"
+    },
     {
       "id": "5l6hpyTGBK0LAAxgPnqTQL",
       "title": "Look After You",
