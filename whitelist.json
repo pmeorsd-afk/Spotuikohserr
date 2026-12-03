@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8652,
-  "last_updated": "2026-12-03T14:39:02.505Z",
+  "version": 8653,
+  "last_updated": "2026-12-03T14:39:21.627Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3qAZVMRCVuJoL8I11Ldt6S",
+      "title": "התורה והאומות",
+      "artist": "אברהם פריד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:39:21.627Z"
+    },
     {
       "id": "3KJ0YAbiD277B1ACsGj8mY",
       "title": "Ezel Guitar",
