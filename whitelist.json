@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8587,
-  "last_updated": "2026-12-03T11:18:26.611Z",
+  "version": 8588,
+  "last_updated": "2026-12-03T11:18:30.423Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IK3KVQE8HWWAGtt0aYCQ8",
+      "title": "Vegas",
+      "artist": "Richie Krisak, Ivar Lisinski",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:30.423Z"
+    },
     {
       "id": "36askPcPD3GM0cuM4DRvNh",
       "title": "ברחובות של תל אביב",
