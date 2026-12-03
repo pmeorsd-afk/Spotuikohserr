@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8535,
-  "last_updated": "2026-12-03T08:04:15.753Z",
+  "version": 8536,
+  "last_updated": "2026-12-03T08:04:20.401Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6bALPdN7luel6EgBov25i4",
+      "title": "הללו את השם - אינסטרומנטלי",
+      "artist": "Asaph Neve Shalom",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:20.401Z"
+    },
     {
       "id": "2oIwlCLMTmNm21n1V16phB",
       "title": "CAROUSEL",
