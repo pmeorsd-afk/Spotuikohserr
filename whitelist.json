@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8650,
-  "last_updated": "2026-12-03T14:38:54.267Z",
+  "version": 8651,
+  "last_updated": "2026-12-03T14:38:58.385Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "05WC9MzJ6PDggbD6D8Ifzr",
+      "title": "After Dark x Sweater Weather",
+      "artist": "mikeeysmind",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:58.385Z"
+    },
     {
       "id": "0TMBBoWlNEmfwKtRgBHTrP",
       "title": "Bir Sır Var",
