@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8722,
-  "last_updated": "2026-12-03T18:05:54.061Z",
+  "version": 8723,
+  "last_updated": "2026-12-03T18:05:59.210Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3IFnfDSLN8PdS6R978izbX",
+      "title": "Surrounded",
+      "artist": "Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:05:59.210Z"
+    },
     {
       "id": "5b52yqQaIXc2MKUxJycVw5",
       "title": "Choir in the Sky",
