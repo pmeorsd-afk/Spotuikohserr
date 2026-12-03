@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8678,
-  "last_updated": "2026-12-03T16:28:14.034Z",
+  "version": 8679,
+  "last_updated": "2026-12-03T16:28:17.743Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VizocTcohIDVmZmAtl4HT",
+      "title": "כד קטן",
+      "artist": "חג ועוד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:28:17.743Z"
+    },
     {
       "id": "43VXG87ajppI8mO1Mxo8vu",
       "title": "FEFE (feat. Nicki Minaj & Murda Beatz)",
