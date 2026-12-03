@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8572,
-  "last_updated": "2026-12-03T09:40:27.426Z",
+  "version": 8573,
+  "last_updated": "2026-12-03T09:48:59.019Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5KXR2bqnTU5bHreOhkKXIp",
+      "title": "8 Days",
+      "artist": "Crash Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T09:48:59.019Z"
+    },
     {
       "id": "7wfxf9QXBIWgBx1aG5QWhR",
       "title": "ROOM FOR 2",
