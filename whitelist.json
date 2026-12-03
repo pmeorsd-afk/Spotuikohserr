@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8634,
-  "last_updated": "2026-12-03T14:37:48.161Z",
+  "version": 8635,
+  "last_updated": "2026-12-03T14:37:51.892Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kTDSTMF8HjHy3wCmayxGc",
+      "title": "שיר המעלות",
+      "artist": "Simcha Abramczik, Sruly Green, שרוליק מנדלסון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:37:51.892Z"
+    },
     {
       "id": "0CSLSbNaWiSnaXQ5h5lmWm",
       "title": "Yesterday",
