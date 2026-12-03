@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8706,
-  "last_updated": "2026-12-03T17:37:52.192Z",
+  "version": 8707,
+  "last_updated": "2026-12-03T17:37:56.207Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ytjmz5sUsNFLWpvPW8bia",
+      "title": "צדיק",
+      "artist": "Shivi Keller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:37:56.207Z"
+    },
     {
       "id": "3vpXclZrJxC8Zlj7N7OyfN",
       "title": "One Love",
