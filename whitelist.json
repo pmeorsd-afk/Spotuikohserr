@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8639,
-  "last_updated": "2026-12-03T14:38:07.789Z",
+  "version": 8641,
+  "last_updated": "2026-12-03T14:38:11.943Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7I5WT7DtpwSAhEeDLpZEfm",
+      "title": "All 4 Nothing (I'm So In Love)",
+      "artist": "Lauv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:11.943Z"
+    },
+    {
+      "id": "16sB1OSkbruPehV9vXD2Np",
+      "title": "Itcha Ani",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:38:11.943Z"
+    },
     {
       "id": "1AFbrYSmcfR6XuKaW6HHcL",
       "title": "Chubina - Re-recorded",
