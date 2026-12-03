@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8584,
-  "last_updated": "2026-12-03T11:18:13.259Z",
+  "version": 8585,
+  "last_updated": "2026-12-03T11:18:18.474Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5B9p6wTWv1TE4ZwVBPWO4K",
+      "title": "Forever",
+      "artist": "EBEN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:18.474Z"
+    },
     {
       "id": "1eo5EOM8O8nFWiiNPKsav9",
       "title": "Stay",
