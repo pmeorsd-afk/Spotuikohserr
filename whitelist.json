@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8734,
-  "last_updated": "2026-12-03T20:11:53.386Z",
+  "version": 8735,
+  "last_updated": "2026-12-03T20:11:57.751Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6KWmqgKr1tTZiAh6658ix1",
+      "title": "God הביא",
+      "artist": "Ron Sky Nesher, Boomerang, Omri 69 Segal, Erez Shapira, Kasey, מנגיסטו, Vic Ohana Jan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:11:57.751Z"
+    },
     {
       "id": "554p4ro2rs7dHqGPwQX67H",
       "title": "Some of Your Love",
