@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8590,
-  "last_updated": "2026-12-03T11:18:37.925Z",
+  "version": 8592,
+  "last_updated": "2026-12-03T11:18:42.894Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2excCXgzKrYKqw5S1KH2xq",
+      "title": "אשם",
+      "artist": "Synergia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:42.894Z"
+    },
+    {
+      "id": "2XI1oczyrtHmyZ5daThTwk",
+      "title": "Surrender Your Love - Progressive Edit",
+      "artist": "TELYKAST, Steerner, Sam Gray",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:42.894Z"
+    },
     {
       "id": "7e1h7rqNB0BBC2fUuWEEFe",
       "title": "Who's That Chick? (feat. Rihanna)",
