@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8579,
-  "last_updated": "2026-12-03T11:17:48.242Z",
+  "version": 8580,
+  "last_updated": "2026-12-03T11:17:53.256Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2oENJa1T33GJ0w8dC167G4",
+      "title": "Fire Burning",
+      "artist": "Sean Kingston",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:17:53.256Z"
+    },
     {
       "id": "6g7RLjcRcO1tcCbKwhsoH2",
       "title": "אל תשטה באהבה",
