@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8525,
-  "last_updated": "2026-12-03T08:03:33.303Z",
+  "version": 8526,
+  "last_updated": "2026-12-03T08:03:36.970Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0OXdfW3Q6VJGpg1k5Ik1SW",
+      "title": "Give Me a Kiss",
+      "artist": "Crash Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:03:36.970Z"
+    },
     {
       "id": "08OYwCz4dTzAAtqrcFe8VS",
       "title": "סטלות",
