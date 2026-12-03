@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8536,
-  "last_updated": "2026-12-03T08:04:20.401Z",
+  "version": 8537,
+  "last_updated": "2026-12-03T08:04:25.184Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70FCugJxa7XW04Np6iYJdI",
+      "title": "21 Questions",
+      "artist": "50 Cent, Nate Dogg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:25.184Z"
+    },
     {
       "id": "6bALPdN7luel6EgBov25i4",
       "title": "הללו את השם - אינסטרומנטלי",
