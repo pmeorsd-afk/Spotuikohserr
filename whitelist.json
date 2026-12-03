@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8538,
-  "last_updated": "2026-12-03T08:04:29.129Z",
+  "version": 8539,
+  "last_updated": "2026-12-03T08:04:32.809Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pBBfP3EX2HJHe6ZBw4Kmd",
+      "title": "אושר מנייר",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:32.809Z"
+    },
     {
       "id": "youtube:Rpn5s235RTk",
       "title": "מערב ראשון",
