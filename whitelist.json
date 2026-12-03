@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8611,
-  "last_updated": "2026-12-03T12:39:15.396Z",
+  "version": 8613,
+  "last_updated": "2026-12-03T12:39:19.640Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pGLxrMywB6WqDFnNyRlu5",
+      "title": "היושבת בגנים",
+      "artist": "Shivi Keller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:19.640Z"
+    },
+    {
+      "id": "5i9vIka2dUar0CsRmANKeA",
+      "title": "It's Okay",
+      "artist": "Audien, Mike Williams, RYVM",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:19.640Z"
+    },
     {
       "id": "1KgJRylZs5mUJYItTMPgMl",
       "title": "A Change is Gonna Come - Viral Version",
