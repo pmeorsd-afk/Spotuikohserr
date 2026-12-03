@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8603,
-  "last_updated": "2026-12-03T12:38:47.623Z",
+  "version": 8605,
+  "last_updated": "2026-12-03T12:38:51.827Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2WzQbiXKpmRNLWXbqo8Z7b",
+      "title": "Liberian Girl - 2012 Remastered Version",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:38:51.827Z"
+    },
+    {
+      "id": "4rUrLtVL3Van0Bu2JLvF2M",
+      "title": "אגדלך",
+      "artist": "משה לוי, פורת נוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:38:51.827Z"
+    },
     {
       "id": "1ID6jmTBTWs6zs6mean2yW",
       "title": "Wicked Game",
