@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8627,
-  "last_updated": "2026-12-03T13:18:34.917Z",
+  "version": 8628,
+  "last_updated": "2026-12-03T13:18:38.806Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5dDkX66Ov8pqr1l9Cyk02l",
+      "title": "מלאך של כבוד",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T13:18:38.806Z"
+    },
     {
       "id": "4INDnStGtzhEIyQEXKLXT2",
       "title": "Grow",
