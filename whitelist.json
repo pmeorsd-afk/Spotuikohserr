@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8610,
-  "last_updated": "2026-12-03T12:39:10.550Z",
+  "version": 8611,
+  "last_updated": "2026-12-03T12:39:15.396Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1KgJRylZs5mUJYItTMPgMl",
+      "title": "A Change is Gonna Come - Viral Version",
+      "artist": "The Vintage Explosion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:15.396Z"
+    },
     {
       "id": "2nLEkjYnBSbDhofW8VA7UO",
       "title": "Sweet Love (Unplugged)",
