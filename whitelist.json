@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8617,
-  "last_updated": "2026-12-03T12:39:33.071Z",
+  "version": 8618,
+  "last_updated": "2026-12-03T12:39:41.108Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OMu5a8sFpcRCPCcsoEaov",
+      "title": "Babe I'm Gonna Leave You - 1990 Remaster",
+      "artist": "Led Zeppelin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:41.108Z"
+    },
     {
       "id": "2qezNIISrJwAmKAPhMA07i",
       "title": "בחסדך",
