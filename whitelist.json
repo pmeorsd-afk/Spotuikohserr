@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8674,
-  "last_updated": "2026-12-03T16:27:52.396Z",
+  "version": 8675,
+  "last_updated": "2026-12-03T16:27:57.228Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vguMCv8uVuZLiQJ156u3Z",
+      "title": "Play with Fire (feat. Yacht Money)",
+      "artist": "Sam Tinnesz, Yacht Money",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:57.228Z"
+    },
     {
       "id": "2tSwWnxlOVuLXvK1aSJzbx",
       "title": "פיטר פן",
