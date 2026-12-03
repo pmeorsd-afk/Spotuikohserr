@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8534,
-  "last_updated": "2026-12-03T08:04:11.994Z",
+  "version": 8535,
+  "last_updated": "2026-12-03T08:04:15.753Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2oIwlCLMTmNm21n1V16phB",
+      "title": "CAROUSEL",
+      "artist": "Neoni, AViVA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:15.753Z"
+    },
     {
       "id": "3EIkslmNPYIbHqRLS6zcxQ",
       "title": "Suzume",
