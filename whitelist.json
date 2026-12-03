@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8716,
-  "last_updated": "2026-12-03T17:53:24.827Z",
+  "version": 8717,
+  "last_updated": "2026-12-03T17:53:28.865Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GDv5BD4vCji0bhAPLEHFX",
+      "title": "אל נקמות הופיע",
+      "artist": "ברוך צורי נוקד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T17:53:28.865Z"
+    },
     {
       "id": "3KiRQLg6mxMxnmyXJa2HT4",
       "title": "Hotel California",
