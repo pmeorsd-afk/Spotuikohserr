@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8532,
-  "last_updated": "2026-12-03T08:03:59.954Z",
+  "version": 8533,
+  "last_updated": "2026-12-03T08:04:07.617Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1FS5NKoVndvSWPWTz5qxuX",
+      "title": "HORROR MOVIES",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:07.617Z"
+    },
     {
       "id": "2DgdHcjWmO3qd50RzuBLgZ",
       "title": "House of Memories",
