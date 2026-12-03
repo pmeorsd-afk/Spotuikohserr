@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8552,
-  "last_updated": "2026-12-03T08:05:08.929Z",
+  "version": 8553,
+  "last_updated": "2026-12-03T08:05:13.720Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JbAYOg4g8WgTmZzRNocbK",
+      "title": "מעוז צור 2",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:13.720Z"
+    },
     {
       "id": "3AAiwalLIOwRAvDFbtRaKI",
       "title": "כי לך",
