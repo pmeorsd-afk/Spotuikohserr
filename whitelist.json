@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8659,
-  "last_updated": "2026-12-03T14:41:00.071Z",
+  "version": 8660,
+  "last_updated": "2026-12-03T14:47:40.601Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2cLdVeD6j86F4prt9Qphjk",
+      "title": "שמיים",
+      "artist": "Eliad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T14:47:40.601Z"
+    },
     {
       "id": "1fh4rarBaLB8l5ALt1UvPv",
       "title": "WONDERLAND",
