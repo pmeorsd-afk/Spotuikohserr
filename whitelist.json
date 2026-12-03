@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8533,
-  "last_updated": "2026-12-03T08:04:07.617Z",
+  "version": 8534,
+  "last_updated": "2026-12-03T08:04:11.994Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3EIkslmNPYIbHqRLS6zcxQ",
+      "title": "Suzume",
+      "artist": "New Beat Order, Seeko, Javi Guzman, KROMA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:11.994Z"
+    },
     {
       "id": "1FS5NKoVndvSWPWTz5qxuX",
       "title": "HORROR MOVIES",
