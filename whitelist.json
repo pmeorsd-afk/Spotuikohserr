@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8728,
-  "last_updated": "2026-12-03T18:22:04.302Z",
+  "version": 8729,
+  "last_updated": "2026-12-03T18:42:49.610Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1I237F5xBjYvhe4o4yKoxg",
+      "title": "מלא מלא",
+      "artist": "Jasmin Moallem, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:42:49.610Z"
+    },
     {
       "id": "5w40ZYhbBMAlHYNDaVJIUu",
       "title": "Chemical",
