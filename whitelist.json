@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8537,
-  "last_updated": "2026-12-03T08:04:25.184Z",
+  "version": 8538,
+  "last_updated": "2026-12-03T08:04:29.129Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Rpn5s235RTk",
+      "title": "מערב ראשון",
+      "artist": "איתי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:29.129Z"
+    },
     {
       "id": "70FCugJxa7XW04Np6iYJdI",
       "title": "21 Questions",
