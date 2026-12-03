@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8597,
-  "last_updated": "2026-12-03T11:18:59.356Z",
+  "version": 8598,
+  "last_updated": "2026-12-03T11:21:25.387Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oCWAv1wVeJ3Wk3irk8e5o",
+      "title": "Let It Be For Love",
+      "artist": "Armin van Buuren, JAI RYU",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:21:25.387Z"
+    },
     {
       "id": "1ORAf04NWqfo4yZv07yJLg",
       "title": "The Sting Within Me",
