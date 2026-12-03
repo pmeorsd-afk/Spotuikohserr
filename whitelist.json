@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8541,
-  "last_updated": "2026-12-03T08:04:40.471Z",
+  "version": 8543,
+  "last_updated": "2026-12-03T08:04:44.234Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29B4WbbZRholb3GQvxfBjp",
+      "title": "תודה לאבא",
+      "artist": "Harel Moyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:44.234Z"
+    },
+    {
+      "id": "1IapmO0wsWLMvNYospvtxf",
+      "title": "שיר געגועים",
+      "artist": "Kobi Aflalo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:04:44.234Z"
+    },
     {
       "id": "2jAE28Pve26Rjh3IyBTsUd",
       "title": "הלוואי",
