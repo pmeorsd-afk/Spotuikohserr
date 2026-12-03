@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8609,
-  "last_updated": "2026-12-03T12:39:04.829Z",
+  "version": 8610,
+  "last_updated": "2026-12-03T12:39:10.550Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2nLEkjYnBSbDhofW8VA7UO",
+      "title": "Sweet Love (Unplugged)",
+      "artist": "The Vintage Explosion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:39:10.550Z"
+    },
     {
       "id": "7tlBmHj1KqCVdhA3hXDUYm",
       "title": "שובה אלינו בהמון רחמיך",
