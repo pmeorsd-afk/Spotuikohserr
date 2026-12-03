@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8583,
-  "last_updated": "2026-12-03T11:18:07.346Z",
+  "version": 8584,
+  "last_updated": "2026-12-03T11:18:13.259Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eo5EOM8O8nFWiiNPKsav9",
+      "title": "Stay",
+      "artist": "NOME.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T11:18:13.259Z"
+    },
     {
       "id": "6oVQO9TPBFqk3GvI85NrUy",
       "title": "עשה למען ירושלים",
