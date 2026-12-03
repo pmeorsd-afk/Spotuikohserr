@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8623,
-  "last_updated": "2026-12-03T12:58:54.066Z",
+  "version": 8624,
+  "last_updated": "2026-12-03T12:58:57.874Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0xHQuV3c496RjG7ocxBINZ",
+      "title": "Bromance - Avicii's Radio Edit",
+      "artist": "Tim Berg, Avicii",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T12:58:57.874Z"
+    },
     {
       "id": "1r3myKmjWoOqRip99CmSj1",
       "title": "Don't Wanna Go Home",
