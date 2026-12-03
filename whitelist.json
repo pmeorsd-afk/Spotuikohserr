@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8742,
-  "last_updated": "2026-12-03T20:12:42.147Z",
+  "version": 8743,
+  "last_updated": "2026-12-03T20:12:46.480Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4lLtanYk6tkMvooU0tWzG8",
+      "title": "Grenade",
+      "artist": "Bruno Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T20:12:46.480Z"
+    },
     {
       "id": "3dYD57lRAUcMHufyqn9GcI",
       "title": "Take Me To Church",
