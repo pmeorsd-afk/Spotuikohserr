@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8549,
-  "last_updated": "2026-12-03T08:05:01.042Z",
+  "version": 8550,
+  "last_updated": "2026-12-03T08:05:05.222Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DjUEoSwovPPirjsvqfvze",
+      "title": "פמלה - Live",
+      "artist": "Boaz Sharabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T08:05:05.222Z"
+    },
     {
       "id": "5mMDY3LiIWk7u1b1cZSSJZ",
       "title": "יונים 3",
