@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8665,
-  "last_updated": "2026-12-03T16:27:04.161Z",
+  "version": 8666,
+  "last_updated": "2026-12-03T16:27:08.499Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6AF7mRG0OxqQJVQxLwgUqE",
+      "title": "להינשא הלילה",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:27:08.499Z"
+    },
     {
       "id": "1RagpNpkD3KcjXMLGMe99V",
       "title": "Fr Fr (feat. Lil Skies)",
