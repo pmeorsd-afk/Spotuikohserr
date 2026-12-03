@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8719,
-  "last_updated": "2026-12-03T17:53:38.056Z",
+  "version": 8720,
+  "last_updated": "2026-12-03T18:05:49.749Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0uTL7DcOPs7e8ieSeotJXQ",
+      "title": "I've Been Loving You Too Long",
+      "artist": "Marc Broussard",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T18:05:49.749Z"
+    },
     {
       "id": "5WDOoSvczXpqMacbshDnwH",
       "title": "כוכב אחר",
