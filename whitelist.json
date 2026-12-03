@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8677,
-  "last_updated": "2026-12-03T16:28:09.986Z",
+  "version": 8678,
+  "last_updated": "2026-12-03T16:28:14.034Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43VXG87ajppI8mO1Mxo8vu",
+      "title": "FEFE (feat. Nicki Minaj & Murda Beatz)",
+      "artist": "6ix9ine, Nicki Minaj, Murda Beatz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-03T16:28:14.034Z"
+    },
     {
       "id": "109w5hk4ezymLbJVqmhQ5J",
       "title": "Home Run",
