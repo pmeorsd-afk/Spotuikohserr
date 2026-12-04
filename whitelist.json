@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8763,
-  "last_updated": "2026-12-04T08:59:43.264Z",
+  "version": 8764,
+  "last_updated": "2026-12-04T08:59:48.680Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ElxgNV28RmVZ9eX3XfrEr",
+      "title": "מלאכי השלום",
+      "artist": "אליסף פיניש, Aviel Sultan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:48.680Z"
+    },
     {
       "id": "0cIysrez3hcaELZ3PJMLb7",
       "title": "להרפות",
