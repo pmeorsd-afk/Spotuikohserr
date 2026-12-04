@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8750,
-  "last_updated": "2026-12-04T08:58:32.728Z",
+  "version": 8751,
+  "last_updated": "2026-12-04T08:58:42.952Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1uyVzjeMKcBesyPp0Dy8W0",
+      "title": "בין כל האבודים",
+      "artist": "Akiva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:58:42.952Z"
+    },
     {
       "id": "1TEAKjLj9sJDhktwmk2BXd",
       "title": "Eden - Album Mix",
