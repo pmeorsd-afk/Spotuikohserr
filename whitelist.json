@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8881,
-  "last_updated": "2026-12-04T13:14:52.711Z",
+  "version": 8883,
+  "last_updated": "2026-12-04T13:14:56.729Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:IKJ-T4K9nwU",
+      "title": "עץ הרימון - מקאם חיג'אז. לחן - עממי בוכרי. ביצוע - לאה סיטין 1945.",
+      "artist": "הטיבו נגן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:56.729Z"
+    },
+    {
+      "id": "06gBLsTEwhzPwx5h1UJFgo",
+      "title": "לבקש רחמים",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:56.729Z"
+    },
     {
       "id": "0DAnPY4sW2iDCc37CkRPrT",
       "title": "אל האור",
