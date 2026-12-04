@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8890,
-  "last_updated": "2026-12-04T13:15:20.511Z",
+  "version": 8891,
+  "last_updated": "2026-12-04T13:15:24.401Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lkBWNf98tfthAaNovqiVq",
+      "title": "RISE",
+      "artist": "League of Legends, Mako, The Word Alive, The Glitch Mob",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:15:24.401Z"
+    },
     {
       "id": "7eEwpaePRDOxOWMDAhqQwS",
       "title": "Comatose",
