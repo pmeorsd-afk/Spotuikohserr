@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8846,
-  "last_updated": "2026-12-04T11:01:17.633Z",
+  "version": 8847,
+  "last_updated": "2026-12-04T11:01:21.575Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Y39yKpfTJe8SY9s98iXql",
+      "title": "שיר בבוקר בבוקר",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:21.575Z"
+    },
     {
       "id": "1OvDFLoXn1vKKBJ4eUFvXj",
       "title": "שוב",
