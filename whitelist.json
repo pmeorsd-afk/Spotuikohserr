@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8781,
-  "last_updated": "2026-12-04T09:01:03.633Z",
+  "version": 8782,
+  "last_updated": "2026-12-04T09:01:07.697Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1T4xNwkAbL7xmIpFjpIiLx",
+      "title": "בא קליל",
+      "artist": "Ido B & Zooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:07.697Z"
+    },
     {
       "id": "0sk8REkbmADPxN7abH0ZWW",
       "title": "Echoes",
