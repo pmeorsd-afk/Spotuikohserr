@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8796,
-  "last_updated": "2026-12-04T09:02:05.495Z",
+  "version": 8797,
+  "last_updated": "2026-12-04T09:02:16.163Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6RcTTHWHpAFfqqzPpabh9m",
+      "title": "בית",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:16.163Z"
+    },
     {
       "id": "1Nfo3aWTrcoJvRtAyX6lBY",
       "title": "Stridulation",
