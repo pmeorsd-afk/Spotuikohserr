@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8765,
-  "last_updated": "2026-12-04T08:59:52.570Z",
+  "version": 8766,
+  "last_updated": "2026-12-04T08:59:56.700Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:TXqbceYGY2k",
+      "title": "\"רָזָא דְשַׁבָּת\" אבי ריימי & יאיר בודנר מארחים את משה דוד ווייסמנדל מתוך פרוייקט \"ממתק לשבת\"",
+      "artist": "ממתק לשבת - Mamtak LeShabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:56.700Z"
+    },
     {
       "id": "2UI9JYRUcvdsBS8rXY3jwJ",
       "title": "את אני והילדים",
