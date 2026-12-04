@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8866,
-  "last_updated": "2026-12-04T11:34:32.871Z",
+  "version": 8867,
+  "last_updated": "2026-12-04T11:34:36.509Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3bCyTvHJcTDgOHwg9P57dN",
+      "title": "Senorita",
+      "artist": "אלה לי להב, Orr Amrami Brockman, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:34:36.509Z"
+    },
     {
       "id": "4zhLkKlDMv96l8iZOO4I7x",
       "title": "קבלת שבת",
