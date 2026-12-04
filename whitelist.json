@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8860,
-  "last_updated": "2026-12-04T11:14:50.505Z",
+  "version": 8861,
+  "last_updated": "2026-12-04T11:14:54.192Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YgWCrPiC4O5jtqMu1cHXv",
+      "title": "אז יאללה",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:14:54.192Z"
+    },
     {
       "id": "6EimJsKtk7a6XsERJpa3Bb",
       "title": "יעלה ויבוא // שהחיינו // ובאו זרים // על הניסים - להקת אור גדול במחרוזת חנוכה עם ישיבת ההסדר מודיעין",
