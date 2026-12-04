@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8766,
-  "last_updated": "2026-12-04T08:59:56.700Z",
+  "version": 8768,
+  "last_updated": "2026-12-04T09:00:01.498Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3I0Rt273cTrAua9oPpgW47",
+      "title": "בדרך לעמדה",
+      "artist": "Akiva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:00:01.498Z"
+    },
+    {
+      "id": "youtube:ft7YwIsdBlE",
+      "title": "מוטי ויזל, מקהלת נשמה - נשמה יתירה | Motti Vizel - Neshamah Choir - Neshamah Yeseira",
+      "artist": "shiezoli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:00:01.498Z"
+    },
     {
       "id": "youtube:TXqbceYGY2k",
       "title": "\"רָזָא דְשַׁבָּת\" אבי ריימי & יאיר בודנר מארחים את משה דוד ווייסמנדל מתוך פרוייקט \"ממתק לשבת\"",
