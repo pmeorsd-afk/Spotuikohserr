@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8852,
-  "last_updated": "2026-12-04T11:01:37.171Z",
+  "version": 8853,
+  "last_updated": "2026-12-04T11:01:40.913Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QnJseSTZjdEO3Sbl9EoA1",
+      "title": "אלוקי אל תעזבני",
+      "artist": "Itzik Kala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:40.913Z"
+    },
     {
       "id": "5RkujnH3L2ypDyjSBCrB0f",
       "title": "Hallel - הלל - Upmix",
