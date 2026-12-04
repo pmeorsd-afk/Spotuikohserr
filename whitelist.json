@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8808,
-  "last_updated": "2026-12-04T09:03:00.558Z",
+  "version": 8809,
+  "last_updated": "2026-12-04T09:03:04.497Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LokAT0p2Ai8H0I9GYo7Nk",
+      "title": "המכבים",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:04.497Z"
+    },
     {
       "id": "5rkBXFDDwqcBEIhVCe45rh",
       "title": "נעבור את המדבר",
