@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8826,
-  "last_updated": "2026-12-04T10:04:05.169Z",
+  "version": 8827,
+  "last_updated": "2026-12-04T10:06:53.507Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QTWOk0pEe7S7fv93yyDAN",
+      "title": "לב אחרון",
+      "artist": "ים רפאלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T10:06:53.507Z"
+    },
     {
       "id": "6925RZXUTS7pqur6LVfpWQ",
       "title": "תגיד לה",
