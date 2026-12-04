@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8854,
-  "last_updated": "2026-12-04T11:01:44.765Z",
+  "version": 8855,
+  "last_updated": "2026-12-04T11:01:48.406Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CzPM98CiN49dFPOSR2r9x",
+      "title": "הכרתי נערה",
+      "artist": "מאיר רובין",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:48.406Z"
+    },
     {
       "id": "4mtqXik2f4S2T3fFOsxLoy",
       "title": "Chanukah Upmix",
