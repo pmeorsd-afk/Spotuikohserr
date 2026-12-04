@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8869,
-  "last_updated": "2026-12-04T11:35:44.626Z",
+  "version": 8870,
+  "last_updated": "2026-12-04T11:37:06.040Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03QSMqtHmyIdiij9OVwdKt",
+      "title": "אין סוף מחשבות",
+      "artist": "Orr Amrami Brockman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:37:06.040Z"
+    },
     {
       "id": "17IoueMKVjhPK6aFhhTdOe",
       "title": "מה אתה רוצה ממני",
