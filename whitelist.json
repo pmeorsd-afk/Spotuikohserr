@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8855,
-  "last_updated": "2026-12-04T11:01:48.406Z",
+  "version": 8856,
+  "last_updated": "2026-12-04T11:07:30.290Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nBGHmnbRktCR8CesMUaTu",
+      "title": "בחור רגיש",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:07:30.290Z"
+    },
     {
       "id": "7CzPM98CiN49dFPOSR2r9x",
       "title": "הכרתי נערה",
