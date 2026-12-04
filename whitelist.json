@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8779,
-  "last_updated": "2026-12-04T09:00:59.716Z",
+  "version": 8781,
+  "last_updated": "2026-12-04T09:01:03.633Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0sk8REkbmADPxN7abH0ZWW",
+      "title": "Echoes",
+      "artist": "Mark Eliyahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:03.633Z"
+    },
+    {
+      "id": "18TUMGh6X3BjFqqh4C57dj",
+      "title": "עזוב אותי מטכנו",
+      "artist": "Doli & Penn, ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:03.633Z"
+    },
     {
       "id": "4pvizEHkg4UBBVPLDRr77s",
       "title": "Ballet",
