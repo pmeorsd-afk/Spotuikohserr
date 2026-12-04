@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8851,
-  "last_updated": "2026-12-04T11:01:33.143Z",
+  "version": 8852,
+  "last_updated": "2026-12-04T11:01:37.171Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5RkujnH3L2ypDyjSBCrB0f",
+      "title": "Hallel - הלל - Upmix",
+      "artist": "Thank You Hashem, DJ Farbreng, Mendy Worch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:37.171Z"
+    },
     {
       "id": "7djqlU6jhbGGB8QK6QWszS",
       "title": "יוונים נקבצו עלי",
