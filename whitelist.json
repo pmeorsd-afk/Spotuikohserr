@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8859,
-  "last_updated": "2026-12-04T11:14:20.204Z",
+  "version": 8860,
+  "last_updated": "2026-12-04T11:14:50.505Z",
   "artists": [
+    {
+      "id": "2BRs4cHeeIb0rzVwg3trHt",
+      "canonical_name": "אור גדול - הלהקה | OrGadolBand",
+      "aliases": [
+        "אור גדול - הלהקה | OrGadolBand"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:14:50.505Z"
+    },
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
       "canonical_name": "Dani & Aryeh Kunstler",
