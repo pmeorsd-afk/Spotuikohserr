@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8837,
-  "last_updated": "2026-12-04T11:00:51.067Z",
+  "version": 8838,
+  "last_updated": "2026-12-04T11:00:54.575Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06PB01Msj1QthShnpvcUar",
+      "title": "אני וסימון ומואיז הקטן",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:00:54.575Z"
+    },
     {
       "id": "2pYaGdqXBrl8MdvuwgtBb7",
       "title": "Legendary",
