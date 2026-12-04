@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8862,
-  "last_updated": "2026-12-04T11:20:40.371Z",
+  "version": 8863,
+  "last_updated": "2026-12-04T11:34:24.757Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3DR2iCjmEmejVeOlMKfNvt",
+      "title": "וויסקי",
+      "artist": "Noifeld's Glasses, Orr Amrami Brockman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:34:24.757Z"
+    },
     {
       "id": "25O3BQVUX5Xa1YDhUAOqTy",
       "title": "איפה את היום",
