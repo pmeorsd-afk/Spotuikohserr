@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8839,
-  "last_updated": "2026-12-04T11:00:58.053Z",
+  "version": 8840,
+  "last_updated": "2026-12-04T11:01:02.023Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5JdDr77dCRUALvhmlXCxVR",
+      "title": "You Make a Home",
+      "artist": "Adam Knight",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:02.023Z"
+    },
     {
       "id": "4AQRou2h5dgi8aBPencmhw",
       "title": "Let You Go",
