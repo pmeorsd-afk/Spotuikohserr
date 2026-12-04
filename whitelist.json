@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8872,
-  "last_updated": "2026-12-04T13:14:15.997Z",
+  "version": 8873,
+  "last_updated": "2026-12-04T13:14:19.773Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0p6iJTfV3egZx0JyKjF3xu",
+      "title": "מחרוזת שירי שבת - Live",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:19.773Z"
+    },
     {
       "id": "youtube:xJ6DfDfzYeM",
       "title": "היכלו היכלו - שיר לחנוכה. מקאם ביאת. לחן - האי כאלו. ביצוע - משה אליהו.",
