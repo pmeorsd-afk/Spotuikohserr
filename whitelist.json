@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8798,
-  "last_updated": "2026-12-04T09:02:24.071Z",
+  "version": 8799,
+  "last_updated": "2026-12-04T09:02:28.304Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eNSwqtnEMrlCp6wS6XObJ",
+      "title": "תיק תק",
+      "artist": "דודא, Big Sezo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:28.304Z"
+    },
     {
       "id": "4oVMLxxYpQLYx8gx4JjuuY",
       "title": "SPIDER",
