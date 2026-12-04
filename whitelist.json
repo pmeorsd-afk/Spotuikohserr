@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8877,
-  "last_updated": "2026-12-04T13:14:40.923Z",
+  "version": 8878,
+  "last_updated": "2026-12-04T13:14:44.908Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4w1wUJPcAkhWGVTDCiPqhB",
+      "title": "מחרוזת הודיה ואמונה",
+      "artist": "שילה אתיאס, להקת נהורא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:44.908Z"
+    },
     {
       "id": "0xL6jJmeBoGFvAWjF6Hb3R",
       "title": "שלח לי כח",
