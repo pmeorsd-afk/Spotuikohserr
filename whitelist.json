@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8782,
-  "last_updated": "2026-12-04T09:01:07.697Z",
+  "version": 8783,
+  "last_updated": "2026-12-04T09:01:11.941Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1N1sPA4HRLkFUxN1L2eIgB",
+      "title": "Derinlerde - Instrumental",
+      "artist": "Mark Eliyahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:11.941Z"
+    },
     {
       "id": "1T4xNwkAbL7xmIpFjpIiLx",
       "title": "בא קליל",
