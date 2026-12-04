@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8792,
-  "last_updated": "2026-12-04T09:01:51.933Z",
+  "version": 8793,
+  "last_updated": "2026-12-04T09:01:56.730Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rInrcvK7G1CSm49n9bB5p",
+      "title": "A Paradox Of Witches",
+      "artist": "Younger Brother",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:56.730Z"
+    },
     {
       "id": "03OwtAUSgyrsvcEPmHMkOa",
       "title": "בת שרמוטה!",
