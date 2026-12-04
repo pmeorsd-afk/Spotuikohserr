@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8807,
-  "last_updated": "2026-12-04T09:02:55.650Z",
+  "version": 8808,
+  "last_updated": "2026-12-04T09:03:00.558Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5rkBXFDDwqcBEIhVCe45rh",
+      "title": "נעבור את המדבר",
+      "artist": "Alon Eder",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:00.558Z"
+    },
     {
       "id": "2JNGP2PbUIW6cMcEUEYXwP",
       "title": "Betelgeuse",
