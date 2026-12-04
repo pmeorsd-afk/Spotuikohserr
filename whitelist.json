@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8756,
-  "last_updated": "2026-12-04T08:59:04.803Z",
+  "version": 8757,
+  "last_updated": "2026-12-04T08:59:08.599Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dvRKfxw3L7EheFCnrBFfR",
+      "title": "מעוז צור",
+      "artist": "Yaffa Yarkoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:08.599Z"
+    },
     {
       "id": "15EIoS8v3ZLF018wg6UquV",
       "title": "שמפניה",
