@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 8873,
-  "last_updated": "2026-12-04T13:14:19.773Z",
+  "version": 8875,
+  "last_updated": "2026-12-04T13:14:23.497Z",
   "artists": [
+    {
+      "id": "5GCh3ZazIVWg8eKb5Akv0q",
+      "canonical_name": "Avraham Fried",
+      "aliases": [
+        "Avraham Fried"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:23.497Z"
+    },
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
       "canonical_name": "אור גדול - הלהקה | OrGadolBand",
@@ -4390,6 +4401,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0xL6jJmeBoGFvAWjF6Hb3R",
+      "title": "שלח לי כח",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:23.497Z"
+    },
     {
       "id": "0p6iJTfV3egZx0JyKjF3xu",
       "title": "מחרוזת שירי שבת - Live",
