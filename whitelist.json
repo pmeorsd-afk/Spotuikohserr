@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8880,
-  "last_updated": "2026-12-04T13:14:48.543Z",
+  "version": 8881,
+  "last_updated": "2026-12-04T13:14:52.711Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DAnPY4sW2iDCc37CkRPrT",
+      "title": "אל האור",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:52.711Z"
+    },
     {
       "id": "2oKENnzVmO3ivuxWafxZv1",
       "title": "ילד מגושם",
