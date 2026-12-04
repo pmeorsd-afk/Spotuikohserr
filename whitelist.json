@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8771,
-  "last_updated": "2026-12-04T09:00:10.635Z",
+  "version": 8772,
+  "last_updated": "2026-12-04T09:00:15.538Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Iu6TQ3BJ5F6tBPEDAc4bF",
+      "title": "בואי",
+      "artist": "Avihai Hollender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:00:15.538Z"
+    },
     {
       "id": "6fayXbXPkjeji3Hs34MWoZ",
       "title": "ידיים ודממה",
