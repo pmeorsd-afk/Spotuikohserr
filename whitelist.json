@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8818,
-  "last_updated": "2026-12-04T09:03:40.409Z",
+  "version": 8819,
+  "last_updated": "2026-12-04T09:03:43.969Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0S1TUCtuQcMtFoEpcsTRAN",
+      "title": "על סף דלתך",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:43.969Z"
+    },
     {
       "id": "5X3T8jHNIJSXviiDmiBdz0",
       "title": "Enemy",
