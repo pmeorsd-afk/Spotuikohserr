@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8871,
-  "last_updated": "2026-12-04T13:14:12.025Z",
+  "version": 8872,
+  "last_updated": "2026-12-04T13:14:15.997Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:xJ6DfDfzYeM",
+      "title": "היכלו היכלו - שיר לחנוכה. מקאם ביאת. לחן - האי כאלו. ביצוע - משה אליהו.",
+      "artist": "הטיבו נגן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:15.997Z"
+    },
     {
       "id": "7t3offnmK3s6OcVQLPJPm6",
       "title": "שמש מעלייך",
