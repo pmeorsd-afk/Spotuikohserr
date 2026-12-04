@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8804,
-  "last_updated": "2026-12-04T09:02:47.295Z",
+  "version": 8806,
+  "last_updated": "2026-12-04T09:02:51.568Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tcKo8TRIO6UHWZtQ4A3Nb",
+      "title": "Normalised - Original Mix",
+      "artist": "Logic Bomb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:51.568Z"
+    },
+    {
+      "id": "4V6OwX4KXIxtuzYwXB9mA7",
+      "title": "Cheyy Pie",
+      "artist": "Prometheus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:51.568Z"
+    },
     {
       "id": "2qfsWA2aBH0Hk0z9iHMNQ6",
       "title": "9th- [The Man Who Swam Though A Speaker]",
