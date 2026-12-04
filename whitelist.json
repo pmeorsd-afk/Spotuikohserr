@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8828,
-  "last_updated": "2026-12-04T10:07:20.195Z",
+  "version": 8829,
+  "last_updated": "2026-12-04T10:07:25.259Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,15 +4379,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "274DoPsQMkBAfGrUR9MBfq",
-      "title": "אש",
-      "artist": "ליאור נרקיס",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-04T10:07:20.195Z"
-    },
     {
       "id": "3QTWOk0pEe7S7fv93yyDAN",
       "title": "לב אחרון",
