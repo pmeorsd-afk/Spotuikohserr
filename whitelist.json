@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8758,
-  "last_updated": "2026-12-04T08:59:21.558Z",
+  "version": 8759,
+  "last_updated": "2026-12-04T08:59:26.241Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5RWgEBKOSfCxtUcr5Iz9Cm",
+      "title": "פרדס",
+      "artist": "גיא גבעתי, פז דמארי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:26.241Z"
+    },
     {
       "id": "5f5Z12AD8WmDff4rZQi0kL",
       "title": "ארץ אהבתי",
