@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8885,
-  "last_updated": "2026-12-04T13:15:04.491Z",
+  "version": 8886,
+  "last_updated": "2026-12-04T13:15:08.707Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:tPFTuvRFNU4",
+      "title": "סט חנוכה 2027 מקפיץ אששש 💥 • יצחק כהן",
+      "artist": "יצחק כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:15:08.707Z"
+    },
     {
       "id": "0eLg8wn57PFLF26n6P5xpw",
       "title": "OUTLAW",
