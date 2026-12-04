@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8814,
-  "last_updated": "2026-12-04T09:03:25.091Z",
+  "version": 8815,
+  "last_updated": "2026-12-04T09:03:28.787Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1De425SCFJULIHbcmeebUw",
+      "title": "LET THE WORLD BURN",
+      "artist": "Chris Grey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:28.787Z"
+    },
     {
       "id": "3MnAsEBBsEj86d03RgO4EM",
       "title": "Fairytale",
