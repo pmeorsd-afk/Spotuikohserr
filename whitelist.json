@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8748,
-  "last_updated": "2026-12-04T08:58:06.993Z",
+  "version": 8749,
+  "last_updated": "2026-12-04T08:58:28.544Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XutyZ6ykMzIxDP2Wt7VHJ",
+      "title": "רואים רחוק רואים שקוף",
+      "artist": "The Voice Israel, David Shaul, Jacko Eisenberg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:58:28.544Z"
+    },
     {
       "id": "5YWwwdu0eVlkhdwn1mB0CT",
       "title": "מנגן ושר",
