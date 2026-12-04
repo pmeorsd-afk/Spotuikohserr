@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8803,
-  "last_updated": "2026-12-04T09:02:43.349Z",
+  "version": 8804,
+  "last_updated": "2026-12-04T09:02:47.295Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qfsWA2aBH0Hk0z9iHMNQ6",
+      "title": "9th- [The Man Who Swam Though A Speaker]",
+      "artist": "Prometheus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:47.295Z"
+    },
     {
       "id": "2XXD31RNOPQnDF4g4pZn9L",
       "title": "Rush",
