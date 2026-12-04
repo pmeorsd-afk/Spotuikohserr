@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8840,
-  "last_updated": "2026-12-04T11:01:02.023Z",
+  "version": 8842,
+  "last_updated": "2026-12-04T11:01:06.187Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08smfYiDzkHxO6SkOC7KI4",
+      "title": "A.P.C.H.",
+      "artist": "Chuck Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:06.187Z"
+    },
+    {
+      "id": "7a5ECuVkGyPLAltQAziqi5",
+      "title": "Taking The Risk",
+      "artist": "Johnny Woods",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:06.187Z"
+    },
     {
       "id": "5JdDr77dCRUALvhmlXCxVR",
       "title": "You Make a Home",
