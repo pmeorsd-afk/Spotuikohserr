@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 8875,
-  "last_updated": "2026-12-04T13:14:23.497Z",
+  "version": 8877,
+  "last_updated": "2026-12-04T13:14:40.923Z",
   "artists": [
+    {
+      "id": "7pQPeMmCsb98GMq6gkFlZu",
+      "canonical_name": "להקת נהורא",
+      "aliases": [
+        "להקת נהורא"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:40.923Z"
+    },
+    {
+      "id": "4JbAK6UW9bTnsmUYRUHcVa",
+      "canonical_name": "שילה אתיאס",
+      "aliases": [
+        "שילה אתיאס"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:40.923Z"
+    },
     {
       "id": "5GCh3ZazIVWg8eKb5Akv0q",
       "canonical_name": "Avraham Fried",
