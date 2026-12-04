@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8850,
-  "last_updated": "2026-12-04T11:01:29.323Z",
+  "version": 8851,
+  "last_updated": "2026-12-04T11:01:33.143Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7djqlU6jhbGGB8QK6QWszS",
+      "title": "יוונים נקבצו עלי",
+      "artist": "Erez Lev Ari, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:33.143Z"
+    },
     {
       "id": "1KujxI4iwCiuarX5G6xtE4",
       "title": "חופשי ומאושר",
