@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8863,
-  "last_updated": "2026-12-04T11:34:24.757Z",
+  "version": 8864,
+  "last_updated": "2026-12-04T11:34:28.889Z",
   "artists": [
     {
       "id": "2BRs4cHeeIb0rzVwg3trHt",
@@ -4390,6 +4390,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "12OJRmdN9v3BVoYmgxDMRO",
+      "title": "ורוד זוהר",
+      "artist": "Orr Amrami Brockman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:34:28.889Z"
+    },
     {
       "id": "3DR2iCjmEmejVeOlMKfNvt",
       "title": "וויסקי",
