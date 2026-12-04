@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8788,
-  "last_updated": "2026-12-04T09:01:35.058Z",
+  "version": 8789,
+  "last_updated": "2026-12-04T09:01:38.606Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4tCZm1Vm9gqCHUoy5LVCmP",
+      "title": "לכל הבליינים",
+      "artist": "חן פורתי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:01:38.606Z"
+    },
     {
       "id": "66FCUSBQardIWjqTSflo2u",
       "title": "One Cell Short Of A Brain",
