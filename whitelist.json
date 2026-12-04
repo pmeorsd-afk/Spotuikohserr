@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8821,
-  "last_updated": "2026-12-04T09:03:51.527Z",
+  "version": 8823,
+  "last_updated": "2026-12-04T09:03:55.731Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Ljo7cSkIKRRueMtQn52xX",
+      "title": "ניקוטין ואלכוהול",
+      "artist": "ים רפאלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:55.731Z"
+    },
+    {
+      "id": "0Kj0be8AR3u1mqfovtXjhH",
+      "title": "מחכים לאור",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:55.731Z"
+    },
     {
       "id": "2OrRNaIqxnMWmIVGzUObqT",
       "title": "אין אמת במזלות",
