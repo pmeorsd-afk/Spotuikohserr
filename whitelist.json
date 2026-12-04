@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8847,
-  "last_updated": "2026-12-04T11:01:21.575Z",
+  "version": 8849,
+  "last_updated": "2026-12-04T11:01:25.824Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6q4BQHr0e9GsgstimZxdue",
+      "title": "הגבירה בחום",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:25.824Z"
+    },
+    {
+      "id": "4GMj7lWco0YmjulTLBaTJo",
+      "title": "צליל מיתר - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:25.824Z"
+    },
     {
       "id": "2Y39yKpfTJe8SY9s98iXql",
       "title": "שיר בבוקר בבוקר",
