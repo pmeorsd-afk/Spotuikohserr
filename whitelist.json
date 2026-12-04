@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8745,
-  "last_updated": "2026-12-04T08:57:54.122Z",
+  "version": 8746,
+  "last_updated": "2026-12-04T08:57:58.446Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qaEfEh1AtSdrdrByCP7qR",
+      "title": "Demons",
+      "artist": "Imagine Dragons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:57:58.446Z"
+    },
     {
       "id": "4fzulYz5HKtSDQMB6TL6Yi",
       "title": "כלבויניקית",
