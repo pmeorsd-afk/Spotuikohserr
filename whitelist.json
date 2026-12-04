@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8883,
-  "last_updated": "2026-12-04T13:14:56.729Z",
+  "version": 8884,
+  "last_updated": "2026-12-04T13:15:00.472Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Dm90f4XZblXp4aVEAz2we",
+      "title": "עובר מה שעובר",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:15:00.472Z"
+    },
     {
       "id": "youtube:IKJ-T4K9nwU",
       "title": "עץ הרימון - מקאם חיג'אז. לחן - עממי בוכרי. ביצוע - לאה סיטין 1945.",
