@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8824,
-  "last_updated": "2026-12-04T09:03:59.743Z",
+  "version": 8825,
+  "last_updated": "2026-12-04T10:04:01.066Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5UNMBsup3h96fym0AiiqJ3",
+      "title": "מגדל קלפים",
+      "artist": "ים רפאלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T10:04:01.066Z"
+    },
     {
       "id": "6BDSnNny7KBY7KbCKex3a6",
       "title": "היא לקחה אותי",
