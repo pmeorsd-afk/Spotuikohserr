@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8857,
-  "last_updated": "2026-12-04T11:14:07.921Z",
+  "version": 8858,
+  "last_updated": "2026-12-04T11:14:12.399Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GngId5HsSX1RuXwtJa2fu",
+      "title": "Ani Af Elaich",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:14:12.399Z"
+    },
     {
       "id": "1nYNf3ORfVZYU85HxjWZcg",
       "title": "Hatyja",
