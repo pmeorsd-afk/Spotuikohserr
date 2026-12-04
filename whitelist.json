@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8754,
-  "last_updated": "2026-12-04T08:58:56.376Z",
+  "version": 8755,
+  "last_updated": "2026-12-04T08:59:00.195Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:1WS1pNl46Fk",
+      "title": "רובי בנט מוטי שטיינמץ ומקהלת החבורה ויהיו רחמיך | Ruvi Bannet & Motty Steinmetz",
+      "artist": "רובי בנט הערוץ הרשמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:00.195Z"
+    },
     {
       "id": "youtube:B9nkUAiDrpI",
       "title": "שלום עליכם  לשבת.  דרור מקוננט, אילן אלמשט מהרט. צילום ועריכה, גדי גטה מלאכו",
