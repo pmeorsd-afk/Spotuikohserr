@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8887,
-  "last_updated": "2026-12-04T13:15:12.599Z",
+  "version": 8888,
+  "last_updated": "2026-12-04T13:15:16.467Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3oELxRDbAzyvOodhd5FQzB",
+      "title": "Past Lives",
+      "artist": "sapientdream, Slushii",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:15:16.467Z"
+    },
     {
       "id": "youtube:BZo6PMeJJMk",
       "title": "יום שישי הגיע",
