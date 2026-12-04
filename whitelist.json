@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8832,
-  "last_updated": "2026-12-04T11:00:30.205Z",
+  "version": 8833,
+  "last_updated": "2026-12-04T11:00:34.540Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6irGNPMTBfTR98BqEIPckn",
+      "title": "MACHINE",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:00:34.540Z"
+    },
     {
       "id": "48L9g1mfLeofszvPGFQyJU",
       "title": "ממה אתה בורח",
