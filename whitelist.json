@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8747,
-  "last_updated": "2026-12-04T08:58:02.906Z",
+  "version": 8748,
+  "last_updated": "2026-12-04T08:58:06.993Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YWwwdu0eVlkhdwn1mB0CT",
+      "title": "מנגן ושר",
+      "artist": "The Voice Israel, Yali Akunis, Ido Mosseri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:58:06.993Z"
+    },
     {
       "id": "3dcPawylcoAbcYvt74YT2Z",
       "title": "באתי לחלום",
