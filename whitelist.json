@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8845,
-  "last_updated": "2026-12-04T11:01:13.659Z",
+  "version": 8846,
+  "last_updated": "2026-12-04T11:01:17.633Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1OvDFLoXn1vKKBJ4eUFvXj",
+      "title": "שוב",
+      "artist": "Shmulik Kraus, Josie Katz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:17.633Z"
+    },
     {
       "id": "1hafRoNDoRTLPJJxsuEsjA",
       "title": "איך היא רוקדת",
