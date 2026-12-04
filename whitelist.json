@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8842,
-  "last_updated": "2026-12-04T11:01:06.187Z",
+  "version": 8844,
+  "last_updated": "2026-12-04T11:01:09.868Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2i6veFyjDIodH3hgpkwxK6",
+      "title": "The Present",
+      "artist": "Cherries & Daydreams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:09.868Z"
+    },
+    {
+      "id": "1wuyX9V2wUnhVpq8Jlm8oR",
+      "title": "פגישה",
+      "artist": "Hanan Yovel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:09.868Z"
+    },
     {
       "id": "08smfYiDzkHxO6SkOC7KI4",
       "title": "A.P.C.H.",
