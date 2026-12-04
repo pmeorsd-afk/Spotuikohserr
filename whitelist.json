@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8833,
-  "last_updated": "2026-12-04T11:00:34.540Z",
+  "version": 8835,
+  "last_updated": "2026-12-04T11:00:38.956Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ARC1gqsiDqbv2RogmIG01",
+      "title": "אתן לך שנים",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:00:38.956Z"
+    },
+    {
+      "id": "371chTckonMXurpMBfabWk",
+      "title": "להיות זמר",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:00:38.956Z"
+    },
     {
       "id": "6irGNPMTBfTR98BqEIPckn",
       "title": "MACHINE",
