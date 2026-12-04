@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8768,
-  "last_updated": "2026-12-04T09:00:01.498Z",
+  "version": 8769,
+  "last_updated": "2026-12-04T09:00:06.485Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ItbJkgbW454",
+      "title": "דורשי ה' וחברים - קבלת שבת",
+      "artist": "דורשי ה'",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:00:06.485Z"
+    },
     {
       "id": "3I0Rt273cTrAua9oPpgW47",
       "title": "בדרך לעמדה",
