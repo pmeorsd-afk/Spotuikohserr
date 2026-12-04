@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8825,
-  "last_updated": "2026-12-04T10:04:01.066Z",
+  "version": 8826,
+  "last_updated": "2026-12-04T10:04:05.169Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6925RZXUTS7pqur6LVfpWQ",
+      "title": "תגיד לה",
+      "artist": "Tamir Gal, Kfir Atiya",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T10:04:05.169Z"
+    },
     {
       "id": "5UNMBsup3h96fym0AiiqJ3",
       "title": "מגדל קלפים",
