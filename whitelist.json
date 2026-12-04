@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8853,
-  "last_updated": "2026-12-04T11:01:40.913Z",
+  "version": 8854,
+  "last_updated": "2026-12-04T11:01:44.765Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4mtqXik2f4S2T3fFOsxLoy",
+      "title": "Chanukah Upmix",
+      "artist": "Thank You Hashem, DJ Farbreng, Afiko.man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:01:44.765Z"
+    },
     {
       "id": "4QnJseSTZjdEO3Sbl9EoA1",
       "title": "אלוקי אל תעזבני",
