@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8830,
-  "last_updated": "2026-12-04T10:18:36.481Z",
+  "version": 8831,
+  "last_updated": "2026-12-04T11:00:23.252Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7nw8MSHuAns1FF1asI2fZi",
+      "title": "אהבנו",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:00:23.252Z"
+    },
     {
       "id": "274DoPsQMkBAfGrUR9MBfq",
       "title": "אש",
