@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8858,
-  "last_updated": "2026-12-04T11:14:12.399Z",
+  "version": 8859,
+  "last_updated": "2026-12-04T11:14:20.204Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6EimJsKtk7a6XsERJpa3Bb",
+      "title": "יעלה ויבוא // שהחיינו // ובאו זרים // על הניסים - להקת אור גדול במחרוזת חנוכה עם ישיבת ההסדר מודיעין",
+      "artist": "אור גדול - הלהקה | OrGadolBand",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T11:14:20.204Z"
+    },
     {
       "id": "5GngId5HsSX1RuXwtJa2fu",
       "title": "Ani Af Elaich",
