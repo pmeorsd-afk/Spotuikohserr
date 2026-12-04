@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8793,
-  "last_updated": "2026-12-04T09:01:56.730Z",
+  "version": 8795,
+  "last_updated": "2026-12-04T09:02:01.488Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Q6fh8OEhBYepJaORz9lxe",
+      "title": "Daddy Issues (Remix) feat. Syd",
+      "artist": "The Neighbourhood, Syd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:01.488Z"
+    },
+    {
+      "id": "0sEMUtD7frNpWoRpj9RVKj",
+      "title": "wThin",
+      "artist": "Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:02:01.488Z"
+    },
     {
       "id": "6rInrcvK7G1CSm49n9bB5p",
       "title": "A Paradox Of Witches",
