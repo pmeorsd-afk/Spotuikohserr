@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8744,
-  "last_updated": "2026-12-03T20:12:50.780Z",
+  "version": 8745,
+  "last_updated": "2026-12-04T08:57:54.122Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fzulYz5HKtSDQMB6TL6Yi",
+      "title": "כלבויניקית",
+      "artist": "E-Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:57:54.122Z"
+    },
     {
       "id": "7fZNOOx8f5YTqU07O3VLAl",
       "title": "בהיאחזות הנח\"ל בסיני",
