@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8759,
-  "last_updated": "2026-12-04T08:59:26.241Z",
+  "version": 8761,
+  "last_updated": "2026-12-04T08:59:30.791Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4O11JJnaAv0wSxg2nWvjRX",
+      "title": "חסדי ה'",
+      "artist": "יקיר כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:30.791Z"
+    },
+    {
+      "id": "5gNXX2oZMkvVKd7WW5y336",
+      "title": "געגועים",
+      "artist": "יקיר כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:30.791Z"
+    },
     {
       "id": "5RWgEBKOSfCxtUcr5Iz9Cm",
       "title": "פרדס",
