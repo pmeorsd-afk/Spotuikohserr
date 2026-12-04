@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8762,
-  "last_updated": "2026-12-04T08:59:36.520Z",
+  "version": 8763,
+  "last_updated": "2026-12-04T08:59:43.264Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0cIysrez3hcaELZ3PJMLb7",
+      "title": "להרפות",
+      "artist": "Akiva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:43.264Z"
+    },
     {
       "id": "youtube:kzF2pvTT1Yc",
       "title": "לכה דודי - מלכות, זאנוויל וינברגר, נפתלי קמפה, לוי פולקוביץ, דובי מיזעלס, אהרן רזאל, יהודה גלילי-צפת",
