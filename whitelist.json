@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8878,
-  "last_updated": "2026-12-04T13:14:44.908Z",
+  "version": 8880,
+  "last_updated": "2026-12-04T13:14:48.543Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2oKENnzVmO3ivuxWafxZv1",
+      "title": "ילד מגושם",
+      "artist": "Eden Meiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:48.543Z"
+    },
+    {
+      "id": "03c9WF2VKQWrmETcf4YxTG",
+      "title": "Keep Climbing",
+      "artist": "Avraham Fried",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T13:14:48.543Z"
+    },
     {
       "id": "4w1wUJPcAkhWGVTDCiPqhB",
       "title": "מחרוזת הודיה ואמונה",
