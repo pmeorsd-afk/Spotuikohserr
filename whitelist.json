@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8823,
-  "last_updated": "2026-12-04T09:03:55.731Z",
+  "version": 8824,
+  "last_updated": "2026-12-04T09:03:59.743Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6BDSnNny7KBY7KbCKex3a6",
+      "title": "היא לקחה אותי",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T09:03:59.743Z"
+    },
     {
       "id": "6Ljo7cSkIKRRueMtQn52xX",
       "title": "ניקוטין ואלכוהול",
