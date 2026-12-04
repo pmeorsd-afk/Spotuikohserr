@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8751,
-  "last_updated": "2026-12-04T08:58:42.952Z",
+  "version": 8752,
+  "last_updated": "2026-12-04T08:58:47.728Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4TZRsrOVvps5c76FOkgCVV",
+      "title": "מת לחבק אותך",
+      "artist": "Ben Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:58:47.728Z"
+    },
     {
       "id": "1uyVzjeMKcBesyPp0Dy8W0",
       "title": "בין כל האבודים",
