@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8764,
-  "last_updated": "2026-12-04T08:59:48.680Z",
+  "version": 8765,
+  "last_updated": "2026-12-04T08:59:52.570Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2UI9JYRUcvdsBS8rXY3jwJ",
+      "title": "את אני והילדים",
+      "artist": "Akiva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:59:52.570Z"
+    },
     {
       "id": "6ElxgNV28RmVZ9eX3XfrEr",
       "title": "מלאכי השלום",
