@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8753,
-  "last_updated": "2026-12-04T08:58:51.968Z",
+  "version": 8754,
+  "last_updated": "2026-12-04T08:58:56.376Z",
   "artists": [
     {
       "id": "6apjgmzI3DPe1n4SiHI0Tn",
@@ -4379,6 +4379,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:B9nkUAiDrpI",
+      "title": "שלום עליכם  לשבת.  דרור מקוננט, אילן אלמשט מהרט. צילום ועריכה, גדי גטה מלאכו",
+      "artist": "Gadi Geta גטה גדי מלאכו Melaku",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-04T08:58:56.376Z"
+    },
     {
       "id": "4TZRsrOVvps5c76FOkgCVV",
       "title": "מת לחבק אותך",
