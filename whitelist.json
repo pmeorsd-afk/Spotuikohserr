@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8975,
-  "last_updated": "2026-12-05T16:19:59.171Z",
+  "version": 8976,
+  "last_updated": "2026-12-05T16:20:05.111Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Qf3VgYKrm3rACSxGW9F2p",
+      "title": "מענה קולי",
+      "artist": "The Backyard, Tomer Yosef, Itamar Ziegler, Gedy Ronen, יענקל'ה רוטבליט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:05.111Z"
+    },
     {
       "id": "0h5eHZnJ4LRtBo9uwlFM0U",
       "title": "את חכי לי ואחזור",
