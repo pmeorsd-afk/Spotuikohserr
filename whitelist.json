@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8958,
-  "last_updated": "2026-12-05T16:18:32.494Z",
+  "version": 8959,
+  "last_updated": "2026-12-05T16:18:36.120Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0NUqi0ps17YpLUC3kgsZq0",
+      "title": "DIE TRYING",
+      "artist": "PARTYNEXTDOOR, Drake, Yebba",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:36.120Z"
+    },
     {
       "id": "1UDHre6s0QYylS1uDggWnF",
       "title": "שירים פשוטים",
