@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8955,
-  "last_updated": "2026-12-05T16:18:20.461Z",
+  "version": 8956,
+  "last_updated": "2026-12-05T16:18:25.080Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6qMKuZNMDT3JhPQrPNX3QR",
+      "title": "צרות טובות",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:25.080Z"
+    },
     {
       "id": "61PxserSGVvBNo1c6XfoWF",
       "title": "האוהבים את האביב",
