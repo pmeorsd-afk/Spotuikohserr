@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8940,
-  "last_updated": "2026-12-05T16:17:15.551Z",
+  "version": 8941,
+  "last_updated": "2026-12-05T16:17:19.286Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6qA45sVowEzHBKicp2dSz0",
+      "title": "אם",
+      "artist": "Shmulik Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:19.286Z"
+    },
     {
       "id": "2htkP0mEFfQA5OlJY6Ho3X",
       "title": "אבל את",
