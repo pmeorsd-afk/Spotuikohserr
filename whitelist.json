@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9013,
-  "last_updated": "2026-12-05T17:27:48.316Z",
+  "version": 9014,
+  "last_updated": "2026-12-05T17:27:52.361Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ry2OE6R2zPQFDO85XkgRb",
+      "title": "Money In The Grave (Drake ft. Rick Ross)",
+      "artist": "Drake, Rick Ross",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:27:52.361Z"
+    },
     {
       "id": "6Xa2q0dapj03CsRzmD0Os5",
       "title": "Fight Night",
