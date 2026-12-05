@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8951,
-  "last_updated": "2026-12-05T16:18:08.337Z",
+  "version": 8953,
+  "last_updated": "2026-12-05T16:18:12.653Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eqc7Ycc2w0wp4HaA9GoMQ",
+      "title": "ספירת מלאי",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:12.653Z"
+    },
+    {
+      "id": "0fzEEB3uPbYZbsTR1j8IRV",
+      "title": "נואבה",
+      "artist": "Shlomo Gronich",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:12.653Z"
+    },
     {
       "id": "6vVChlNm6XKSvBJUF8Lqwc",
       "title": "איך הגלגל מסתובב",
