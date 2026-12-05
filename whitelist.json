@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9017,
-  "last_updated": "2026-12-05T17:40:14.131Z",
+  "version": 9019,
+  "last_updated": "2026-12-05T17:40:18.873Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1d1BNBeoKCGJNg3rHHGcco",
+      "title": "מראה לי את השקט",
+      "artist": "אבנר טואג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:40:18.873Z"
+    },
+    {
+      "id": "4PTG3Z6ehGkBFwjybzWkR8",
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:40:18.873Z"
+    },
     {
       "id": "5zA8vzDGqPl2AzZkEYQGKh",
       "title": "Uptown Girl",
