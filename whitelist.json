@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9036,
-  "last_updated": "2026-12-05T18:35:38.453Z",
+  "version": 9037,
+  "last_updated": "2026-12-05T19:06:43.817Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67E12YIGxUywruGagc8YRK",
+      "title": "חמודים",
+      "artist": "Ofiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T19:06:43.817Z"
+    },
     {
       "id": "6xZzJS888vv6kzWvIjYtgM",
       "title": "מוזיקה זה לא ספורט",
