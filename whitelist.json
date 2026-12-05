@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8954,
-  "last_updated": "2026-12-05T16:18:16.687Z",
+  "version": 8955,
+  "last_updated": "2026-12-05T16:18:20.461Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "61PxserSGVvBNo1c6XfoWF",
+      "title": "האוהבים את האביב",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:20.461Z"
+    },
     {
       "id": "5WpNArOrwE2QpR0FP4kqlI",
       "title": "שיכור ולא מיין",
