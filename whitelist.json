@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8947,
-  "last_updated": "2026-12-05T16:17:49.631Z",
+  "version": 8948,
+  "last_updated": "2026-12-05T16:17:55.007Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4FCcfS1ua7eQBGZbEzTReu",
+      "title": "גן נעול",
+      "artist": "Shuki & Dorit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:55.007Z"
+    },
     {
       "id": "36iXEe417I1EWLfuDYcrkP",
       "title": "שיר אהבה",
