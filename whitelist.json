@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8943,
-  "last_updated": "2026-12-05T16:17:30.492Z",
+  "version": 8944,
+  "last_updated": "2026-12-05T16:17:35.078Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Z1Fbro22feBJEJqSy8Ao6",
+      "title": "הו ארץ אהבתי",
+      "artist": "Shmulik Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:35.078Z"
+    },
     {
       "id": "0JiZM6vd1EveJCLn14GIlR",
       "title": "זה היה סיפור של חורף",
