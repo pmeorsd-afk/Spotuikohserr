@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8959,
-  "last_updated": "2026-12-05T16:18:36.120Z",
+  "version": 8961,
+  "last_updated": "2026-12-05T16:18:39.428Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mLWNwcvwRdEviz6SfYp8A",
+      "title": "GigaChad Theme - Phonk House Version",
+      "artist": "g3ox_em",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:39.428Z"
+    },
+    {
+      "id": "6KJCLlclD13pdwl79BrAuH",
+      "title": "לישון לישון",
+      "artist": "Oshik Levy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:39.428Z"
+    },
     {
       "id": "0NUqi0ps17YpLUC3kgsZq0",
       "title": "DIE TRYING",
