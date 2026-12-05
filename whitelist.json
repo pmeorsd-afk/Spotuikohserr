@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8993,
-  "last_updated": "2026-12-05T16:21:59.909Z",
+  "version": 8994,
+  "last_updated": "2026-12-05T16:22:03.359Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43wgyQXc2M9KmTDUqVzugM",
+      "title": "I Got Love",
+      "artist": "MiyaGi & Endspiel, Rem Digga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:22:03.359Z"
+    },
     {
       "id": "youtube:1cKaIeOoaGY",
       "title": "מחרוזת שירי חנוכה - סט רמיקס מקפיץ למסיבות, הרקדות ואירועים - ה'תשפ\"ו 2026",
