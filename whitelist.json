@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9008,
-  "last_updated": "2026-12-05T17:01:08.540Z",
+  "version": 9009,
+  "last_updated": "2026-12-05T17:01:12.359Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43lSn8RfIaauhwieKb3tBm",
+      "title": "יחידתי",
+      "artist": "Erez Lev Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:01:12.359Z"
+    },
     {
       "id": "6EXDWi38oaSctFVmBbaPkO",
       "title": "Man Out of Me",
