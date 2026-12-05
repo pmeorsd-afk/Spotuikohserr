@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8892,
-  "last_updated": "2026-12-05T16:14:11.716Z",
+  "version": 8893,
+  "last_updated": "2026-12-05T16:14:15.725Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Yqgoh3F5v5RykgCYixvY3",
+      "title": "איפה הן הבחורות ההן",
+      "artist": "Netta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:15.725Z"
+    },
     {
       "id": "5qrSlOut2rNAWv3ubArkNy",
       "title": "Be Alright",
