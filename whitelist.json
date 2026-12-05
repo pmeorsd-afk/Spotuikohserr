@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8931,
-  "last_updated": "2026-12-05T16:16:29.203Z",
+  "version": 8932,
+  "last_updated": "2026-12-05T16:16:33.325Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6y5PQ0Tm6kGqvwzunKhYJP",
+      "title": "ציף ציף מעל הרציף",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:33.325Z"
+    },
     {
       "id": "5IX7tPnozOpHMFf6TuembN",
       "title": "איפה נטשה ופייר",
