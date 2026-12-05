@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8909,
-  "last_updated": "2026-12-05T16:15:08.307Z",
+  "version": 8910,
+  "last_updated": "2026-12-05T16:15:12.343Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ajUl8lBLAXOXNpG4NEPMz",
+      "title": "Sway",
+      "artist": "Michael Bublé",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:12.343Z"
+    },
     {
       "id": "5fdNHVZHbWB1AaXk4RBGVD",
       "title": "Just the Two of Us",
