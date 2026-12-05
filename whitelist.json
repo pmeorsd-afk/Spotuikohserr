@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8994,
-  "last_updated": "2026-12-05T16:22:03.359Z",
+  "version": 8995,
+  "last_updated": "2026-12-05T16:22:06.999Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0hofO37MZvJFm9xuhlPIyx",
+      "title": "ברמות את חסרה",
+      "artist": "בנאל בן ציון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:22:06.999Z"
+    },
     {
       "id": "43wgyQXc2M9KmTDUqVzugM",
       "title": "I Got Love",
