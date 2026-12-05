@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8979,
-  "last_updated": "2026-12-05T16:20:18.325Z",
+  "version": 8980,
+  "last_updated": "2026-12-05T16:20:22.209Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2BBb3Z5hjBOOcjN8lJwaLZ",
+      "title": "שיר שקיעה",
+      "artist": "Ben Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:22.209Z"
+    },
     {
       "id": "7yURqvqri63s44KtRJQ5oW",
       "title": "מאה מדרגות",
