@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9019,
-  "last_updated": "2026-12-05T17:40:18.873Z",
+  "version": 9020,
+  "last_updated": "2026-12-05T17:40:48.065Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "47OCPqYwCd6b4UNVsj64OJ",
+      "title": "ניצן",
+      "artist": "רעש לבן, Daniela Spector",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:40:48.065Z"
+    },
     {
       "id": "1d1BNBeoKCGJNg3rHHGcco",
       "title": "מראה לי את השקט",
