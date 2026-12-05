@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9033,
-  "last_updated": "2026-12-05T18:18:14.057Z",
+  "version": 9034,
+  "last_updated": "2026-12-05T18:24:32.066Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ByEFOBuLXpCqvO1kw8Wdm",
+      "title": "(I Just) Died In Your Arms",
+      "artist": "Cutting Crew",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:24:32.066Z"
+    },
     {
       "id": "72lnxzSpy950mij59qCYXG",
       "title": "All I Do Is Win (feat. T-Pain, Ludacris, Snoop Dogg & Rick Ross)",
