@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8964,
-  "last_updated": "2026-12-05T16:18:47.138Z",
+  "version": 8965,
+  "last_updated": "2026-12-05T16:19:09.733Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JkKxNXtgrSkrJ6SPaBwY7",
+      "title": "כשזה עמוק",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:09.733Z"
+    },
     {
       "id": "5nputbFuOwUc8Fs5SjOXlB",
       "title": "ילדה קטנה",
