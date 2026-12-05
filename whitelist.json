@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8891,
-  "last_updated": "2026-12-04T13:15:24.401Z",
+  "version": 8892,
+  "last_updated": "2026-12-05T16:14:11.716Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qrSlOut2rNAWv3ubArkNy",
+      "title": "Be Alright",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:11.716Z"
+    },
     {
       "id": "6lkBWNf98tfthAaNovqiVq",
       "title": "RISE",
