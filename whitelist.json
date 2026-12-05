@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8917,
-  "last_updated": "2026-12-05T16:15:37.299Z",
+  "version": 8918,
+  "last_updated": "2026-12-05T16:15:40.934Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1lbXEepatjRVjoG8pZMtdp",
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:40.934Z"
+    },
     {
       "id": "5lBI9isMBEHRn5Wxde058W",
       "title": "Nikita",
