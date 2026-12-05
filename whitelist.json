@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8976,
-  "last_updated": "2026-12-05T16:20:05.111Z",
+  "version": 8977,
+  "last_updated": "2026-12-05T16:20:10.450Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7nKP8gyXG0jIKIUdn2Bv7U",
+      "title": "ברזלים אבק",
+      "artist": "Tomer Yeshayahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:10.450Z"
+    },
     {
       "id": "0Qf3VgYKrm3rACSxGW9F2p",
       "title": "מענה קולי",
