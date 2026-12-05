@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8961,
-  "last_updated": "2026-12-05T16:18:39.428Z",
+  "version": 8963,
+  "last_updated": "2026-12-05T16:18:43.226Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7jDZ5IrZCMBSrJxsH3WEOh",
+      "title": "שדות גולדברג",
+      "artist": "Meir Ariel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:43.226Z"
+    },
+    {
+      "id": "2z3LFGkkZ9N8fcQOFagVdh",
+      "title": "אי שם בלב",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:43.226Z"
+    },
     {
       "id": "7mLWNwcvwRdEviz6SfYp8A",
       "title": "GigaChad Theme - Phonk House Version",
