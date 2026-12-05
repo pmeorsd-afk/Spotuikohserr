@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8945,
-  "last_updated": "2026-12-05T16:17:41.652Z",
+  "version": 8946,
+  "last_updated": "2026-12-05T16:17:45.743Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yb3Cep0Vfa1SsOSAntQGP",
+      "title": "לא תתפוס אותי",
+      "artist": "Meir Ariel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:45.743Z"
+    },
     {
       "id": "3gofSUW7Zn2qjfKumSHWKS",
       "title": "הנסיך הקטן",
