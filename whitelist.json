@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8978,
-  "last_updated": "2026-12-05T16:20:14.111Z",
+  "version": 8979,
+  "last_updated": "2026-12-05T16:20:18.325Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yURqvqri63s44KtRJQ5oW",
+      "title": "מאה מדרגות",
+      "artist": "יוגב גלוסמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:18.325Z"
+    },
     {
       "id": "1nkfhZmS2ezI41ynnTkX2s",
       "title": "נורי",
