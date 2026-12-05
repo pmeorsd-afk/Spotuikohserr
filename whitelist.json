@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8996,
-  "last_updated": "2026-12-05T16:22:15.041Z",
+  "version": 8997,
+  "last_updated": "2026-12-05T16:22:18.860Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5A2huHzYiOJemB9017QiBQ",
+      "title": "Concerto Pour Une Jeune Fille Je T'aime",
+      "artist": "Maria Saldo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:22:18.860Z"
+    },
     {
       "id": "3FAOYZtUlvrvs3EgZ3Nyy1",
       "title": "שום דבר לא יפגע בי",
