@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8981,
-  "last_updated": "2026-12-05T16:20:26.088Z",
+  "version": 8982,
+  "last_updated": "2026-12-05T16:20:43.901Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4mwThvrKJPSohg6IoaMwkr",
+      "title": "מפונקת",
+      "artist": "מיתר רובין",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:43.901Z"
+    },
     {
       "id": "5NWWrt8SB9L0Or4lydg07s",
       "title": "חתיכת שמיים",
