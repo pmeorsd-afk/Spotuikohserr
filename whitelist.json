@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9042,
-  "last_updated": "2026-12-05T19:07:47.537Z",
+  "version": 9043,
+  "last_updated": "2026-12-05T19:10:25.059Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67awxiNHNyjMXhVgsHuIrs",
+      "title": "Turn Down for What",
+      "artist": "DJ Snake, Lil Jon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T19:10:25.059Z"
+    },
     {
       "id": "4m6OC8u2rC6LMFtFWsME7d",
       "title": "Time After Time - Vocal Version",
