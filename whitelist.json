@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9023,
-  "last_updated": "2026-12-05T17:56:34.607Z",
+  "version": 9024,
+  "last_updated": "2026-12-05T18:06:43.992Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nfQguNoAfKFjsQHr6qnxc",
+      "title": "m.A.A.d city",
+      "artist": "Kendrick Lamar, MC Eiht",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:06:43.992Z"
+    },
     {
       "id": "6tByydPskASjm9jTPkNQq0",
       "title": "Numb Numb Juice",
