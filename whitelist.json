@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8988,
-  "last_updated": "2026-12-05T16:21:20.667Z",
+  "version": 8989,
+  "last_updated": "2026-12-05T16:21:24.580Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6MZWyeobEP661qxSCM71xP",
+      "title": "החולמים אחר השמש",
+      "artist": "David Lavi, Tamar Philosof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:21:24.580Z"
+    },
     {
       "id": "6OoA9kKD37VeSsCKdNwpNk",
       "title": "מתי יבוא מחר",
