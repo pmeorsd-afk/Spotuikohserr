@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8932,
-  "last_updated": "2026-12-05T16:16:33.325Z",
+  "version": 8933,
+  "last_updated": "2026-12-05T16:16:37.086Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "52yh1nLoNoXOtpjKmg9Lj4",
+      "title": "הייה לי חבר הייה לי אח",
+      "artist": "Lehakat Heil Ha'avir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:37.086Z"
+    },
     {
       "id": "6y5PQ0Tm6kGqvwzunKhYJP",
       "title": "ציף ציף מעל הרציף",
