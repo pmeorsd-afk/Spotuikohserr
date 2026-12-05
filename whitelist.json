@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9039,
-  "last_updated": "2026-12-05T19:06:48.498Z",
+  "version": 9040,
+  "last_updated": "2026-12-05T19:07:26.870Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kVYXfxTWSftIZtmYr6yH8",
+      "title": "Coming In Hot",
+      "artist": "Andy Mineo, Lecrae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T19:07:26.870Z"
+    },
     {
       "id": "4CbKVDZkYKdv69I4bCaKUq",
       "title": "Hero",
