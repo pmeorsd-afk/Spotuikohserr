@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8912,
-  "last_updated": "2026-12-05T16:15:16.413Z",
+  "version": 8913,
+  "last_updated": "2026-12-05T16:15:20.111Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZCKtsKo1YHaVdxonW0sid",
+      "title": "בכל אשר תלכי",
+      "artist": "Netanel, Sagiv Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:20.111Z"
+    },
     {
       "id": "69yn1Px32LzxUYrNsGO13Z",
       "title": "You're a Woman",
