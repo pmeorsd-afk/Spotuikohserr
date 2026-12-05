@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9007,
-  "last_updated": "2026-12-05T16:59:04.968Z",
+  "version": 9008,
+  "last_updated": "2026-12-05T17:01:08.540Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6EXDWi38oaSctFVmBbaPkO",
+      "title": "Man Out of Me",
+      "artist": "8lanco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:01:08.540Z"
+    },
     {
       "id": "7gFkBF6SoWVUSBl8TTcyg1",
       "title": "את במרחבים",
