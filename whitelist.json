@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8908,
-  "last_updated": "2026-12-05T16:15:04.768Z",
+  "version": 8909,
+  "last_updated": "2026-12-05T16:15:08.307Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5fdNHVZHbWB1AaXk4RBGVD",
+      "title": "Just the Two of Us",
+      "artist": "Grover Washington, Jr., Bill Withers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:08.307Z"
+    },
     {
       "id": "3AOcpwgy3V2Fwg7B8PZfKl",
       "title": "Creep",
