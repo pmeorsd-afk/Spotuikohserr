@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8922,
-  "last_updated": "2026-12-05T16:15:51.993Z",
+  "version": 8923,
+  "last_updated": "2026-12-05T16:15:55.620Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "07K5tKWxwiGBlikrkd03zt",
+      "title": "חלומות שמורים",
+      "artist": "Izhar Cohan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:55.620Z"
+    },
     {
       "id": "0RoMr9dKjmHJGVFJjMHYeQ",
       "title": "הו מרגנית",
