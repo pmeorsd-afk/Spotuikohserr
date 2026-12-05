@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8903,
-  "last_updated": "2026-12-05T16:14:47.191Z",
+  "version": 8904,
+  "last_updated": "2026-12-05T16:14:52.690Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5HN7vtUSHVXBoAUBUj1G1m",
+      "title": "בוקר",
+      "artist": "Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:52.690Z"
+    },
     {
       "id": "53IVLbU5eryDK1QYyWWMUC",
       "title": "תמיד תישארי",
