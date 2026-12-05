@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8977,
-  "last_updated": "2026-12-05T16:20:10.450Z",
+  "version": 8978,
+  "last_updated": "2026-12-05T16:20:14.111Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nkfhZmS2ezI41ynnTkX2s",
+      "title": "נורי",
+      "artist": "Shlomi Shaban",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:14.111Z"
+    },
     {
       "id": "7nKP8gyXG0jIKIUdn2Bv7U",
       "title": "ברזלים אבק",
