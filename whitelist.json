@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8967,
-  "last_updated": "2026-12-05T16:19:20.155Z",
+  "version": 8968,
+  "last_updated": "2026-12-05T16:19:25.735Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2aGdgVkKHMKh9ZlLmPVRLP",
+      "title": "לשרוק בחושך",
+      "artist": "The Backyard, Gedy Ronen, יענקל'ה רוטבליט, Itamar Ziegler, Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:25.735Z"
+    },
     {
       "id": "2DTCUGh7l0OY3cQEFbmARA",
       "title": "ברחובות שלנו",
