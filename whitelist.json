@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8984,
-  "last_updated": "2026-12-05T16:20:51.727Z",
+  "version": 8985,
+  "last_updated": "2026-12-05T16:20:56.416Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7l5POBNijPoGw2gHXVri3D",
+      "title": "אקוט שרי",
+      "artist": "Rotem Cohen, Magi Azarzar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:56.416Z"
+    },
     {
       "id": "2hktVz3BlEBSTwUlTuwE9V",
       "title": "היא האחת",
