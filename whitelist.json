@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8997,
-  "last_updated": "2026-12-05T16:22:18.860Z",
+  "version": 8999,
+  "last_updated": "2026-12-05T16:41:13.360Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "358Fg2mouI6x397IhJhFqe",
+      "title": "בעיר שלי - Live",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:41:13.360Z"
+    },
+    {
+      "id": "3OhWQiUdhn4Czp9onYQv64",
+      "title": "לאהוב ולשחרר",
+      "artist": "Erez Lev Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:41:13.360Z"
+    },
     {
       "id": "5A2huHzYiOJemB9017QiBQ",
       "title": "Concerto Pour Une Jeune Fille Je T'aime",
