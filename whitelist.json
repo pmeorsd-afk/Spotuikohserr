@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8934,
-  "last_updated": "2026-12-05T16:16:40.905Z",
+  "version": 8936,
+  "last_updated": "2026-12-05T16:16:44.734Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VAqw1WQnWx6bh1GV5JYnh",
+      "title": "לילי שלי",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:44.734Z"
+    },
+    {
+      "id": "7puskypmjiKqoR1ceTIOhF",
+      "title": "מסביב למדורה",
+      "artist": "Tsevet Havay Chativat Hatsanhanim, Dorit Reuveni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:44.734Z"
+    },
     {
       "id": "6R64UrAM5Eu7miBneWePcV",
       "title": "שלגיה",
