@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8896,
-  "last_updated": "2026-12-05T16:14:27.634Z",
+  "version": 8898,
+  "last_updated": "2026-12-05T16:14:32.238Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gC3hlgNjDj51QP4UKH8QU",
+      "title": "Somewhere Only We Know",
+      "artist": "rhianne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:32.238Z"
+    },
+    {
+      "id": "5LitNYvJdJ8DzBzaXPJ0fh",
+      "title": "NOTORIOUS",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:32.238Z"
+    },
     {
       "id": "2flC7BQCJ11YldlYadqdsx",
       "title": "Agada",
