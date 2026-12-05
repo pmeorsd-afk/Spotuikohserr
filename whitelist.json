@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9028,
-  "last_updated": "2026-12-05T18:06:56.268Z",
+  "version": 9029,
+  "last_updated": "2026-12-05T18:07:00.353Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3SICT49ZlxLPWU9ZSUdb91",
+      "title": "שם קוד",
+      "artist": "Fass, יובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:07:00.353Z"
+    },
     {
       "id": "68vgtRHr7iZHpzGpon6Jlo",
       "title": "My Boo",
