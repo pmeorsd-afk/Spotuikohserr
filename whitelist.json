@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8980,
-  "last_updated": "2026-12-05T16:20:22.209Z",
+  "version": 8981,
+  "last_updated": "2026-12-05T16:20:26.088Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NWWrt8SB9L0Or4lydg07s",
+      "title": "חתיכת שמיים",
+      "artist": "Shlomi Shaban, Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:20:26.088Z"
+    },
     {
       "id": "2BBb3Z5hjBOOcjN8lJwaLZ",
       "title": "שיר שקיעה",
