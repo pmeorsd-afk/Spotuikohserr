@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8910,
-  "last_updated": "2026-12-05T16:15:12.343Z",
+  "version": 8912,
+  "last_updated": "2026-12-05T16:15:16.413Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "69yn1Px32LzxUYrNsGO13Z",
+      "title": "You're a Woman",
+      "artist": "DJ Monster",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:16.413Z"
+    },
+    {
+      "id": "5hctp0idudTOYVxSY9Gb9q",
+      "title": "תודה לך",
+      "artist": "Raz Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:16.413Z"
+    },
     {
       "id": "2ajUl8lBLAXOXNpG4NEPMz",
       "title": "Sway",
