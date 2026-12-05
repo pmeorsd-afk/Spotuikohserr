@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8918,
-  "last_updated": "2026-12-05T16:15:40.934Z",
+  "version": 8919,
+  "last_updated": "2026-12-05T16:15:44.866Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kbA8IxZMtpxt6pSbprbaN",
+      "title": "Im Redet Yom",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:44.866Z"
+    },
     {
       "id": "1lbXEepatjRVjoG8pZMtdp",
       "title": "Dreams",
