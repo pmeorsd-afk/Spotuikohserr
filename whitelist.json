@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8930,
-  "last_updated": "2026-12-05T16:16:25.683Z",
+  "version": 8931,
+  "last_updated": "2026-12-05T16:16:29.203Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IX7tPnozOpHMFf6TuembN",
+      "title": "איפה נטשה ופייר",
+      "artist": "The Three'ngers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:29.203Z"
+    },
     {
       "id": "40EYc5DGU51nzInYFptUYR",
       "title": "הכל בגלל האהבה",
