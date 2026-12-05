@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8926,
-  "last_updated": "2026-12-05T16:16:07.345Z",
+  "version": 8927,
+  "last_updated": "2026-12-05T16:16:12.476Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2yr2HnFYl7XvqJk4fXoQBt",
+      "title": "I Don't Wanna Know (feat. Enya & P. Diddy) - 2016 Remaster",
+      "artist": "Mario Winans, Enya, Diddy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:12.476Z"
+    },
     {
       "id": "4FK9sSwoU0yHOamSlpf6kb",
       "title": "העיר באפור",
