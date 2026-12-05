@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8944,
-  "last_updated": "2026-12-05T16:17:35.078Z",
+  "version": 8945,
+  "last_updated": "2026-12-05T16:17:41.652Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gofSUW7Zn2qjfKumSHWKS",
+      "title": "הנסיך הקטן",
+      "artist": "Shlomo Gronich, Shlomo Ydov, Shem-Tov Levy Ensemble",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:41.652Z"
+    },
     {
       "id": "6Z1Fbro22feBJEJqSy8Ao6",
       "title": "הו ארץ אהבתי",
