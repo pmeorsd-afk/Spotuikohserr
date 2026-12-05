@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8970,
-  "last_updated": "2026-12-05T16:19:33.182Z",
+  "version": 8972,
+  "last_updated": "2026-12-05T16:19:37.117Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0NEv9EPzDvxAjzTiDwto1D",
+      "title": "כל האופציות על השולחן",
+      "artist": "The Backyard, Gedy Ronen, יענקל'ה רוטבליט, Itamar Ziegler, Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:37.117Z"
+    },
+    {
+      "id": "3pY3zaoQxpZEQQqtPCn8e6",
+      "title": "עולה ויורד",
+      "artist": "Noam Rotem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:37.117Z"
+    },
     {
       "id": "6TOEtO45CIhoZW5QOd4CuR",
       "title": "האם נדע להיוולד שוב מחדש",
