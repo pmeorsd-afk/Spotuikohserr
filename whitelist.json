@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8973,
-  "last_updated": "2026-12-05T16:19:48.439Z",
+  "version": 8974,
+  "last_updated": "2026-12-05T16:19:55.823Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0SASG8uq96TJyeUAnOHzEQ",
+      "title": "סוסים יפים",
+      "artist": "David Broza, Tomer Yeshayahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:55.823Z"
+    },
     {
       "id": "6RyVbZlxrgGUnik4WtnHkK",
       "title": "והפעם שיר אהבה",
