@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8899,
-  "last_updated": "2026-12-05T16:14:36.170Z",
+  "version": 8900,
+  "last_updated": "2026-12-05T16:14:40.116Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kV81G1z9GAVdVp1lFTwpp",
+      "title": "Chasof",
+      "artist": "Avi Fine",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:40.116Z"
+    },
     {
       "id": "5o9q3U5KmTPVD1mifTFerX",
       "title": "Maoz Tzur",
