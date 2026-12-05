@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8927,
-  "last_updated": "2026-12-05T16:16:12.476Z",
+  "version": 8928,
+  "last_updated": "2026-12-05T16:16:17.738Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Y77SQxEr1eiofPeUTPHxM",
+      "title": "You",
+      "artist": "Lloyd, Lil Wayne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:17.738Z"
+    },
     {
       "id": "2yr2HnFYl7XvqJk4fXoQBt",
       "title": "I Don't Wanna Know (feat. Enya & P. Diddy) - 2016 Remaster",
