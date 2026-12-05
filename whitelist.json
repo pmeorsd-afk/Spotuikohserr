@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8914,
-  "last_updated": "2026-12-05T16:15:23.850Z",
+  "version": 8915,
+  "last_updated": "2026-12-05T16:15:28.902Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "71yXwcl1PNMmEBWYK6JMDV",
+      "title": "Mad About You",
+      "artist": "Sting",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:28.902Z"
+    },
     {
       "id": "1k1Bqnv2R0uJXQN4u6LKYt",
       "title": "Ain't No Sunshine",
