@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8933,
-  "last_updated": "2026-12-05T16:16:37.086Z",
+  "version": 8934,
+  "last_updated": "2026-12-05T16:16:40.905Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6R64UrAM5Eu7miBneWePcV",
+      "title": "שלגיה",
+      "artist": "Shlishiyat Ha'Teomim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:40.905Z"
+    },
     {
       "id": "52yh1nLoNoXOtpjKmg9Lj4",
       "title": "הייה לי חבר הייה לי אח",
