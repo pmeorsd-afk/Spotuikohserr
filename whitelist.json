@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8905,
-  "last_updated": "2026-12-05T16:14:56.625Z",
+  "version": 8906,
+  "last_updated": "2026-12-05T16:15:00.812Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ictWNmIcUMjvDGTYwZkVJ",
+      "title": "Shelah",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:00.812Z"
+    },
     {
       "id": "6lRU3pKjNnSI9svHzznkC6",
       "title": "Feeling Good",
