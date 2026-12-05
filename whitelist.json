@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8999,
-  "last_updated": "2026-12-05T16:41:13.360Z",
+  "version": 9001,
+  "last_updated": "2026-12-05T16:41:17.507Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1AU2IUjIjqZKv4NgaeFsnx",
+      "title": "יש לך את הכל",
+      "artist": "Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:41:17.507Z"
+    },
+    {
+      "id": "38I3G8gSF4lZtMeAK1NLLZ",
+      "title": "מחשבות על אהבה",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:41:17.507Z"
+    },
     {
       "id": "358Fg2mouI6x397IhJhFqe",
       "title": "בעיר שלי - Live",
