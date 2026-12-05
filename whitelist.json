@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8900,
-  "last_updated": "2026-12-05T16:14:40.116Z",
+  "version": 8901,
+  "last_updated": "2026-12-05T16:14:43.557Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7pT6WSg4PCt4mr5ZFyUfsF",
+      "title": "If We Have Each Other",
+      "artist": "Alec Benjamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:43.557Z"
+    },
     {
       "id": "2kV81G1z9GAVdVp1lFTwpp",
       "title": "Chasof",
