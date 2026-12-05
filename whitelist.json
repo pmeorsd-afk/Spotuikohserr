@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9027,
-  "last_updated": "2026-12-05T18:06:52.206Z",
+  "version": 9028,
+  "last_updated": "2026-12-05T18:06:56.268Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "68vgtRHr7iZHpzGpon6Jlo",
+      "title": "My Boo",
+      "artist": "USHER, Alicia Keys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:06:56.268Z"
+    },
     {
       "id": "6EDkqlIVirHNSM8alz3sbe",
       "title": "אשיר לכבוד חברים",
