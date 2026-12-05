@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8942,
-  "last_updated": "2026-12-05T16:17:24.775Z",
+  "version": 8943,
+  "last_updated": "2026-12-05T16:17:30.492Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JiZM6vd1EveJCLn14GIlR",
+      "title": "זה היה סיפור של חורף",
+      "artist": "Danny Littany, Mazi Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:30.492Z"
+    },
     {
       "id": "1o9NZWN7kEGpuTnXeNRLmg",
       "title": "אין אהבות שמחות",
