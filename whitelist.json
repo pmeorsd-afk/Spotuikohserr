@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9011,
-  "last_updated": "2026-12-05T17:09:31.693Z",
+  "version": 9012,
+  "last_updated": "2026-12-05T17:27:43.924Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4cZHdXh4bvtDripgwzwO81",
+      "title": "We Takin' Over",
+      "artist": "DJ Khaled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:27:43.924Z"
+    },
     {
       "id": "6mgpDO1LlzC1OsI1bpJY46",
       "title": "להיות לדבר",
