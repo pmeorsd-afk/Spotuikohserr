@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8895,
-  "last_updated": "2026-12-05T16:14:23.052Z",
+  "version": 8896,
+  "last_updated": "2026-12-05T16:14:27.634Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2flC7BQCJ11YldlYadqdsx",
+      "title": "Agada",
+      "artist": "Ben El, רמי מור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:27.634Z"
+    },
     {
       "id": "50VNvhzyaSplJCKWchN7a8",
       "title": "Impossible",
