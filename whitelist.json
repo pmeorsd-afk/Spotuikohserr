@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8963,
-  "last_updated": "2026-12-05T16:18:43.226Z",
+  "version": 8964,
+  "last_updated": "2026-12-05T16:18:47.138Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5nputbFuOwUc8Fs5SjOXlB",
+      "title": "ילדה קטנה",
+      "artist": "Gabi Shoshan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:47.138Z"
+    },
     {
       "id": "7jDZ5IrZCMBSrJxsH3WEOh",
       "title": "שדות גולדברג",
