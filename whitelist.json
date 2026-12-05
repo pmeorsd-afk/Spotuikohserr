@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8906,
-  "last_updated": "2026-12-05T16:15:00.812Z",
+  "version": 8908,
+  "last_updated": "2026-12-05T16:15:04.768Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3AOcpwgy3V2Fwg7B8PZfKl",
+      "title": "Creep",
+      "artist": "Postmodern Jukebox, Haley Reinhart",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:04.768Z"
+    },
+    {
+      "id": "6g2BiiVQqY5v1S4HIrM54F",
+      "title": "Tuyo (Narcos Theme) Extended Version - A Netflix Original Series Soundtrack",
+      "artist": "Rodrigo Amarante",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:04.768Z"
+    },
     {
       "id": "0ictWNmIcUMjvDGTYwZkVJ",
       "title": "Shelah",
