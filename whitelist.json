@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8995,
-  "last_updated": "2026-12-05T16:22:06.999Z",
+  "version": 8996,
+  "last_updated": "2026-12-05T16:22:15.041Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FAOYZtUlvrvs3EgZ3Nyy1",
+      "title": "שום דבר לא יפגע בי",
+      "artist": "Knesiyat Hasechel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:22:15.041Z"
+    },
     {
       "id": "0hofO37MZvJFm9xuhlPIyx",
       "title": "ברמות את חסרה",
