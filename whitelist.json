@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8938,
-  "last_updated": "2026-12-05T16:17:07.599Z",
+  "version": 8939,
+  "last_updated": "2026-12-05T16:17:11.333Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6YoBkxxWrvROMGee7gWyqq",
+      "title": "את הלילה שלך מרגיעים",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:11.333Z"
+    },
     {
       "id": "3quvlHAglEnYvwofE40YYz",
       "title": "את עיניך שא מזרחה",
