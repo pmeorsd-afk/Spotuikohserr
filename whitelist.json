@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9020,
-  "last_updated": "2026-12-05T17:40:48.065Z",
+  "version": 9021,
+  "last_updated": "2026-12-05T17:56:26.130Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6SEizXg6WimNyK8NdI9biV",
+      "title": "Time of Our Lives",
+      "artist": "Pitbull, Ne-Yo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:56:26.130Z"
+    },
     {
       "id": "47OCPqYwCd6b4UNVsj64OJ",
       "title": "ניצן",
