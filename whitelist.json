@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9006,
-  "last_updated": "2026-12-05T16:53:03.538Z",
+  "version": 9007,
+  "last_updated": "2026-12-05T16:59:04.968Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7gFkBF6SoWVUSBl8TTcyg1",
+      "title": "את במרחבים",
+      "artist": "Avraham Tal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:59:04.968Z"
+    },
     {
       "id": "39cFQHfY6tsdMRmSbFse3X",
       "title": "The Downeaster 'Alexa'",
