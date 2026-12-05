@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8941,
-  "last_updated": "2026-12-05T16:17:19.286Z",
+  "version": 8942,
+  "last_updated": "2026-12-05T16:17:24.775Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1o9NZWN7kEGpuTnXeNRLmg",
+      "title": "אין אהבות שמחות",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:17:24.775Z"
+    },
     {
       "id": "6qA45sVowEzHBKicp2dSz0",
       "title": "אם",
