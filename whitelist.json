@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8990,
-  "last_updated": "2026-12-05T16:21:28.395Z",
+  "version": 8991,
+  "last_updated": "2026-12-05T16:21:31.974Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6p5z6qZSmwVAQKcNmkAwT5",
+      "title": "חוף מבטחים",
+      "artist": "יוגב גלוסמן, Ninet Tayeb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:21:31.974Z"
+    },
     {
       "id": "4gGGu9QeEBAYXvE3Xk5Sho",
       "title": "ואם היינו",
