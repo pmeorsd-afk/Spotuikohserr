@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8929,
-  "last_updated": "2026-12-05T16:16:21.905Z",
+  "version": 8930,
+  "last_updated": "2026-12-05T16:16:25.683Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40EYc5DGU51nzInYFptUYR",
+      "title": "הכל בגלל האהבה",
+      "artist": "Shlishiyat gesher hayarkon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:16:25.683Z"
+    },
     {
       "id": "1QbGpie09hW4v5h3alrZFw",
       "title": "תנו לגדול בשקט",
