@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8992,
-  "last_updated": "2026-12-05T16:21:43.162Z",
+  "version": 8993,
+  "last_updated": "2026-12-05T16:21:59.909Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:1cKaIeOoaGY",
+      "title": "מחרוזת שירי חנוכה - סט רמיקס מקפיץ למסיבות, הרקדות ואירועים - ה'תשפ\"ו 2026",
+      "artist": "Eitam 1400",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:21:59.909Z"
+    },
     {
       "id": "1920f22Q6JC6HTUehNiUmi",
       "title": "להציל אותי",
