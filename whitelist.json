@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8989,
-  "last_updated": "2026-12-05T16:21:24.580Z",
+  "version": 8990,
+  "last_updated": "2026-12-05T16:21:28.395Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4gGGu9QeEBAYXvE3Xk5Sho",
+      "title": "ואם היינו",
+      "artist": "Alma",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:21:28.395Z"
+    },
     {
       "id": "6MZWyeobEP661qxSCM71xP",
       "title": "החולמים אחר השמש",
