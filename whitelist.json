@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8950,
-  "last_updated": "2026-12-05T16:18:03.892Z",
+  "version": 8951,
+  "last_updated": "2026-12-05T16:18:08.337Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vVChlNm6XKSvBJUF8Lqwc",
+      "title": "איך הגלגל מסתובב",
+      "artist": "Shmulik Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:18:08.337Z"
+    },
     {
       "id": "2Q684K3NdcN9zWWnIYffDC",
       "title": "מותק את אצלי בראש",
