@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8901,
-  "last_updated": "2026-12-05T16:14:43.557Z",
+  "version": 8903,
+  "last_updated": "2026-12-05T16:14:47.191Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53IVLbU5eryDK1QYyWWMUC",
+      "title": "תמיד תישארי",
+      "artist": "Arkadi Duchin, Mor Kashi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:47.191Z"
+    },
+    {
+      "id": "4TqsT1fP1aGygdtxRfyvzt",
+      "title": "את",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:14:47.191Z"
+    },
     {
       "id": "7pT6WSg4PCt4mr5ZFyUfsF",
       "title": "If We Have Each Other",
