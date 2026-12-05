@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8974,
-  "last_updated": "2026-12-05T16:19:55.823Z",
+  "version": 8975,
+  "last_updated": "2026-12-05T16:19:59.171Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0h5eHZnJ4LRtBo9uwlFM0U",
+      "title": "את חכי לי ואחזור",
+      "artist": "Einav Jackson Cohen, כאן 88",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:59.171Z"
+    },
     {
       "id": "0SASG8uq96TJyeUAnOHzEQ",
       "title": "סוסים יפים",
