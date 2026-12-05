@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8915,
-  "last_updated": "2026-12-05T16:15:28.902Z",
+  "version": 8916,
+  "last_updated": "2026-12-05T16:15:33.485Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01emcXTG2iCTFyg8IfRNbp",
+      "title": "כד הקמח",
+      "artist": "Lehakat Pikud Tzafon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:33.485Z"
+    },
     {
       "id": "71yXwcl1PNMmEBWYK6JMDV",
       "title": "Mad About You",
