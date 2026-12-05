@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9025,
-  "last_updated": "2026-12-05T18:06:48.090Z",
+  "version": 9027,
+  "last_updated": "2026-12-05T18:06:52.206Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6EDkqlIVirHNSM8alz3sbe",
+      "title": "אשיר לכבוד חברים",
+      "artist": "Itzik Eshel, מקהלת הילדים -ילדי ניסים אלעד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:06:52.206Z"
+    },
+    {
+      "id": "3ne7uTMEHYteZv9ic5rgvO",
+      "title": "אין לי",
+      "artist": "DJ Mesh, Peled, Michael Swissa, Kathleen Eligado",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T18:06:52.206Z"
+    },
     {
       "id": "37LEkmNdegFwoS55DdL6Ov",
       "title": "Let's Get It Started",
