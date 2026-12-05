@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9010,
-  "last_updated": "2026-12-05T17:09:27.635Z",
+  "version": 9011,
+  "last_updated": "2026-12-05T17:09:31.693Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mgpDO1LlzC1OsI1bpJY46",
+      "title": "להיות לדבר",
+      "artist": "יושי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T17:09:31.693Z"
+    },
     {
       "id": "3j84U36KvLeXNDPv4t5pI8",
       "title": "Pure Water (with Migos)",
