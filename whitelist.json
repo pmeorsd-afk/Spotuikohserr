@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8965,
-  "last_updated": "2026-12-05T16:19:09.733Z",
+  "version": 8966,
+  "last_updated": "2026-12-05T16:19:13.912Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6KgKZ3T8CZ8ELg0mPzEX5c",
+      "title": "אם כבר לבד...",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:13.912Z"
+    },
     {
       "id": "6JkKxNXtgrSkrJ6SPaBwY7",
       "title": "כשזה עמוק",
