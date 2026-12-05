@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8966,
-  "last_updated": "2026-12-05T16:19:13.912Z",
+  "version": 8967,
+  "last_updated": "2026-12-05T16:19:20.155Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DTCUGh7l0OY3cQEFbmARA",
+      "title": "ברחובות שלנו",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:20.155Z"
+    },
     {
       "id": "6KgKZ3T8CZ8ELg0mPzEX5c",
       "title": "אם כבר לבד...",
