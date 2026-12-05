@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8920,
-  "last_updated": "2026-12-05T16:15:48.399Z",
+  "version": 8922,
+  "last_updated": "2026-12-05T16:15:51.993Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0RoMr9dKjmHJGVFJjMHYeQ",
+      "title": "הו מרגנית",
+      "artist": "Mili Miran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:51.993Z"
+    },
+    {
+      "id": "0MBYW7CcBJmsY3HTP05VQg",
+      "title": "Russians",
+      "artist": "Sting",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:51.993Z"
+    },
     {
       "id": "5kJ2GPf624AgKpJAGbNtVD",
       "title": "יד קטנה",
