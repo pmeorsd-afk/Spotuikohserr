@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9003,
-  "last_updated": "2026-12-05T16:47:10.936Z",
+  "version": 9004,
+  "last_updated": "2026-12-05T16:47:51.796Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TAP2Eo3pqCudxx4F8oP5g",
+      "title": "אף פעם לא תלכי לבד",
+      "artist": "Knesiyat Hasechel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:47:51.796Z"
+    },
     {
       "id": "1893glEBU5xmB0OdprHJVt",
       "title": "שבוע טוב",
