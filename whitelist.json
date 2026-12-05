@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8916,
-  "last_updated": "2026-12-05T16:15:33.485Z",
+  "version": 8917,
+  "last_updated": "2026-12-05T16:15:37.299Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5lBI9isMBEHRn5Wxde058W",
+      "title": "Nikita",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:15:37.299Z"
+    },
     {
       "id": "01emcXTG2iCTFyg8IfRNbp",
       "title": "כד הקמח",
