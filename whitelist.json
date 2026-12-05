@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 8969,
-  "last_updated": "2026-12-05T16:19:29.486Z",
+  "version": 8970,
+  "last_updated": "2026-12-05T16:19:33.182Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TOEtO45CIhoZW5QOd4CuR",
+      "title": "האם נדע להיוולד שוב מחדש",
+      "artist": "The Backyard, יענקל'ה רוטבליט, Tomer Yosef, Itamar Ziegler, Gedy Ronen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-05T16:19:33.182Z"
+    },
     {
       "id": "4v71AuPcwotsdny1yb9OPF",
       "title": "זמן פריז",
