@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9185,
-  "last_updated": "2026-12-06T12:53:37.279Z",
+  "version": 9188,
+  "last_updated": "2026-12-06T12:53:41.445Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2phl4xGeVfWAzEEAJiesVV",
+      "title": "I'm Not Famous",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:41.445Z"
+    },
+    {
+      "id": "52fjMvE3YNk7lhaxtmVVKv",
+      "title": "Three-Thirty",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:41.445Z"
+    },
+    {
+      "id": "4CZRLZfFQrgsGp1idffY95",
+      "title": "Call My Dad",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:41.445Z"
+    },
     {
       "id": "5tjgHs2wxXAUnf3PFCDWEB",
       "title": "Turning Out",
