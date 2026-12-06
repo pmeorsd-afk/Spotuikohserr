@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9287,
-  "last_updated": "2026-12-06T17:47:52.731Z",
+  "version": 9288,
+  "last_updated": "2026-12-06T17:47:57.786Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Itz6Ki6IPtLDuKvqSbREv",
+      "title": "Late in the Evening",
+      "artist": "New Rules",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:47:57.786Z"
+    },
     {
       "id": "7Bl29X0qoHmuCSH5XKwo1i",
       "title": "KFC Santería",
