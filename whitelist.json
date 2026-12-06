@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9223,
-  "last_updated": "2026-12-06T15:09:42.272Z",
+  "version": 9224,
+  "last_updated": "2026-12-06T15:09:46.560Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3mTQs6vGPPcKEQDCxntymF",
+      "title": "שעות ריקות",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:09:46.560Z"
+    },
     {
       "id": "583dMdiUquLMenarTp7PQm",
       "title": "Last Night",
