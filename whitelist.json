@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9174,
-  "last_updated": "2026-12-06T12:53:07.987Z",
+  "version": 9175,
+  "last_updated": "2026-12-06T12:53:12.395Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4LI7LqBRuXxLyEZ2fCQnit",
+      "title": "Out of Touch",
+      "artist": "Daryl Hall & John Oates",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:12.395Z"
+    },
     {
       "id": "0nJgIDMnqVuouCgnW8ebOR",
       "title": "לא ידעתי שתלכי ממני",
