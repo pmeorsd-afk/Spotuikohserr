@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9099,
-  "last_updated": "2026-12-06T09:43:55.633Z",
+  "version": 9101,
+  "last_updated": "2026-12-06T09:43:59.719Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:36XlY-_Kwyk",
+      "title": "אל חובי סלח   החזן ציון יחזקאל נתניה 1995",
+      "artist": "תפארת הפיוט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:59.719Z"
+    },
+    {
+      "id": "youtube:JBpypWEtOTo",
+      "title": "יה הצל יונה מחכה פיוט לחג החנוכה החזן משה חבושה בנוסח בגדאד 2014",
+      "artist": "תפארת הפיוט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:59.719Z"
+    },
     {
       "id": "7nqOPmtnQk4BYNs8rQTl6q",
       "title": "סמיר",
