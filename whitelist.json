@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9145,
-  "last_updated": "2026-12-06T09:49:05.319Z",
+  "version": 9146,
+  "last_updated": "2026-12-06T09:49:09.463Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Jsus7N4d8hFB2G9gcRdBv",
+      "title": "NOBLE",
+      "artist": "F3miii",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:49:09.463Z"
+    },
     {
       "id": "3aDXpQUBdu9w2d7hQQlqan",
       "title": "לך ארנן - Live",
