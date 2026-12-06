@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9291,
-  "last_updated": "2026-12-06T17:48:12.232Z",
+  "version": 9292,
+  "last_updated": "2026-12-06T17:48:15.991Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5DPASDOoVakOcD8EIhb46T",
+      "title": "High Right Now (feat. Wiz Khalifa) - Remix",
+      "artist": "Tyla Yaweh, Wiz Khalifa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:48:15.991Z"
+    },
     {
       "id": "5VEX7gI8USHVOWlLsI5qoH",
       "title": "שמלה אדומה",
