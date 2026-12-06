@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9250,
-  "last_updated": "2026-12-06T16:06:06.772Z",
+  "version": 9251,
+  "last_updated": "2026-12-06T16:11:30.543Z",
   "artists": [
     {
       "id": "5ouZV7qUWnsKAYM78gXWnC",
@@ -4500,6 +4500,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TUKtuiD3CLE7IifnZjZkG",
+      "title": "Yevunim 2",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:11:30.543Z"
+    },
     {
       "id": "6ztXKnMM1jGuCS1EkN7wal",
       "title": "מעוז צור",
