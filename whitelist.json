@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9203,
-  "last_updated": "2026-12-06T14:07:05.598Z",
+  "version": 9204,
+  "last_updated": "2026-12-06T14:07:09.724Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZCTVFBt2Brf31RLEnCkWJ",
+      "title": "everything i wanted",
+      "artist": "Billie Eilish",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:07:09.724Z"
+    },
     {
       "id": "2x4JC9TxW2LACuuxbsncfG",
       "title": "Mockingbird",
