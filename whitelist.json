@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9156,
-  "last_updated": "2026-12-06T12:51:38.655Z",
+  "version": 9157,
+  "last_updated": "2026-12-06T12:51:42.920Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "54hF0eVglSJCdEUyEnBTBo",
+      "title": "בחוף של טרפטוני",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:51:42.920Z"
+    },
     {
       "id": "0LlwEENDwlFace2tKyv8OE",
       "title": "מכתב קטן",
