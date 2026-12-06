@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9236,
-  "last_updated": "2026-12-06T15:49:31.806Z",
+  "version": 9237,
+  "last_updated": "2026-12-06T15:49:36.052Z",
   "artists": [
     {
       "id": "0yeHbvaNRSjumJ3AEqosPZ",
@@ -4478,6 +4478,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qbhFj4bVrguIZViOJOs36",
+      "title": "Hold on My Heart - 2007 Remaster",
+      "artist": "Genesis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:36.052Z"
+    },
     {
       "id": "15kc3DJyYixeEEq5kRRrOm",
       "title": "Break It Down Again",
