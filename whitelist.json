@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9198,
-  "last_updated": "2026-12-06T14:06:16.105Z",
+  "version": 9199,
+  "last_updated": "2026-12-06T14:06:20.445Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fLnoXqsxHZFvGKppc7kCr",
+      "title": "Cynical",
+      "artist": "twocolors, Safri Duo, Chris de Sarandy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:06:20.445Z"
+    },
     {
       "id": "5vXPLxljVKyHDHuv3kIuKV",
       "title": "Survive",
