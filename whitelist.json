@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9246,
-  "last_updated": "2026-12-06T16:05:57.771Z",
+  "version": 9247,
+  "last_updated": "2026-12-06T16:06:02.869Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ecmqY2rtCQ0GvG0YQ4Jr8",
+      "title": "It's Over",
+      "artist": "Level 42",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:06:02.869Z"
+    },
     {
       "id": "7khLKRbBpAefZILQN0jp3y",
       "title": "התחלה חדשה - Remastered",
