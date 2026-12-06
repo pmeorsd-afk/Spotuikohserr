@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9081,
-  "last_updated": "2026-12-06T09:43:05.432Z",
+  "version": 9082,
+  "last_updated": "2026-12-06T09:43:09.799Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3UEnF6y5tyHVtMzldS3svp",
+      "title": "Everything Black",
+      "artist": "Unlike Pluto, Mike Taylor, UPxMT",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:09.799Z"
+    },
     {
       "id": "3oLbyze7uimqXEzjchNLDz",
       "title": "שכל העולם יחכה",
