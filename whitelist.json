@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9167,
-  "last_updated": "2026-12-06T12:52:22.215Z",
+  "version": 9168,
+  "last_updated": "2026-12-06T12:52:27.778Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0L4at7R7mhxxtNOZbhyiup",
+      "title": "אין מדינה לאהבה",
+      "artist": "Svika Pick",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:27.778Z"
+    },
     {
       "id": "2EXNOTzIJPmZ9EmSfZQveR",
       "title": "מאמין סתם",
