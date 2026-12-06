@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9200,
-  "last_updated": "2026-12-06T14:06:25.325Z",
+  "version": 9201,
+  "last_updated": "2026-12-06T14:06:29.279Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eJ81GJc3Albvh54fEDoSV",
+      "title": "את חסרה לי + מה פספסתי + בואי נישן על זה - Live",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:06:29.279Z"
+    },
     {
       "id": "3hpaRxH73ciJCuH6QcNWXO",
       "title": "מטפסים על הקירות",
