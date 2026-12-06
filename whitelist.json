@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9065,
-  "last_updated": "2026-12-06T09:40:18.242Z",
+  "version": 9067,
+  "last_updated": "2026-12-06T09:40:23.198Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5eALoO9RRACvoxvLKF9zt4",
+      "title": "Riot",
+      "artist": "Three Days Grace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:23.198Z"
+    },
+    {
+      "id": "4uukXoeAUxow3aV9kVkcjY",
+      "title": "On & On",
+      "artist": "Cartoon, Jéja, Daniel Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:23.198Z"
+    },
     {
       "id": "youtube:JR12IX54V1A",
       "title": "להודות ולהלל 2 | סט שירי חנוכה חסידי | Chanukah Songs Mix 2026 | נחמן פילמר",
