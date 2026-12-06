@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9214,
-  "last_updated": "2026-12-06T15:08:25.378Z",
+  "version": 9216,
+  "last_updated": "2026-12-06T15:08:29.842Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6GoZU6t07Ohcr9dpJo3mWz",
+      "title": "המדומיין",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:08:29.842Z"
+    },
+    {
+      "id": "0wM6aIUoFbPUwakhAsat36",
+      "title": "למה למה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:08:29.842Z"
+    },
     {
       "id": "258ww4uQSwCEAeaQXzoolc",
       "title": "ניגונים",
