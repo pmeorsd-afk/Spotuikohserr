@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9130,
-  "last_updated": "2026-12-06T09:47:44.137Z",
+  "version": 9131,
+  "last_updated": "2026-12-06T09:47:48.136Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DiWol3AO6WpXZgp0goxAV",
+      "title": "One More Time",
+      "artist": "Daft Punk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:48.136Z"
+    },
     {
       "id": "7hZKKOWOAaMtPI84kWTWBk",
       "title": "מחרוזת מתוקים",
