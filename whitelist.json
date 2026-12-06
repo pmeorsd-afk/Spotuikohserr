@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9067,
-  "last_updated": "2026-12-06T09:40:23.198Z",
+  "version": 9069,
+  "last_updated": "2026-12-06T09:40:27.140Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:GpJzYkkFQmw",
+      "title": "להודות ולהלל - סט שירי חנוכה חסידי - Hasidic Hanukkah set",
+      "artist": "נחמן פילמר - הפלייליסט שלי - nachmen filmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:27.140Z"
+    },
+    {
+      "id": "youtube:PhceYkrCH-8",
+      "title": "נחמן פילמר | סט הכנה להדלקת נרות חנוכה",
+      "artist": "נחמן פילמר - הפלייליסט שלי - nachmen filmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:27.140Z"
+    },
     {
       "id": "5eALoO9RRACvoxvLKF9zt4",
       "title": "Riot",
