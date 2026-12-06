@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9234,
-  "last_updated": "2026-12-06T15:49:14.996Z",
+  "version": 9235,
+  "last_updated": "2026-12-06T15:49:27.789Z",
   "artists": [
+    {
+      "id": "0yeHbvaNRSjumJ3AEqosPZ",
+      "canonical_name": "ישי אבן חיים",
+      "aliases": [
+        "ישי אבן חיים"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:27.789Z"
+    },
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
       "canonical_name": "פנחס ביכלר",
