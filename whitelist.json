@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9281,
-  "last_updated": "2026-12-06T17:37:45.380Z",
+  "version": 9283,
+  "last_updated": "2026-12-06T17:37:49.394Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6hVnhN2NMSAYPDPUqKvwsu",
+      "title": "The Fox",
+      "artist": "D Fine Us, Noga Erez, Terry \"BIG T\" Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:37:49.394Z"
+    },
+    {
+      "id": "6nUcTTEgixjwgFRyBx7blf",
+      "title": "באנדו רמיקס",
+      "artist": "Balishag, אל סיי איי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:37:49.394Z"
+    },
     {
       "id": "7hllsrMjop67trZOkhegTV",
       "title": "חי בסרט",
