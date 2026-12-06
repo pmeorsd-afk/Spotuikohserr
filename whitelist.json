@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9309,
-  "last_updated": "2026-12-06T18:21:58.650Z",
+  "version": 9310,
+  "last_updated": "2026-12-06T19:27:31.846Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0xwpfQEwaGWSnuC2jjiylQ",
+      "title": "Lovers",
+      "artist": "Lawson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:27:31.846Z"
+    },
     {
       "id": "0MZjoMEMy6X9sNbymnX4rm",
       "title": "האיש שראה הכל",
