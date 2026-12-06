@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9264,
-  "last_updated": "2026-12-06T17:12:50.727Z",
+  "version": 9266,
+  "last_updated": "2026-12-06T17:12:54.833Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "314i4KM2NFh8hZjNCVf5Cr",
+      "title": "בואי עכשיו",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:12:54.833Z"
+    },
+    {
+      "id": "71ISEuzYpEXEJiqH2a0H5l",
+      "title": "ילד טוב בגוף של ילד רע",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:12:54.833Z"
+    },
     {
       "id": "2PAx0hvyxIekU5TSBCL8If",
       "title": "יש לי סמפטיה",
