@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9044,
-  "last_updated": "2026-12-06T08:03:04.284Z",
+  "version": 9045,
+  "last_updated": "2026-12-06T08:03:15.600Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3vFpZGlSKFonM3rnzYms7R",
+      "title": "That's Rich (For Buddy)",
+      "artist": "Patrick Williams, Peter Erskine, Dan Higgins, Andy Martin, Dave Grusin, Tom Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T08:03:15.600Z"
+    },
     {
       "id": "0pX7grbqpw4o2m9dQfmj5L",
       "title": "Rooftop Run - Night",
