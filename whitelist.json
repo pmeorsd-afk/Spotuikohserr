@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9079,
-  "last_updated": "2026-12-06T09:43:01.319Z",
+  "version": 9081,
+  "last_updated": "2026-12-06T09:43:05.432Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3oLbyze7uimqXEzjchNLDz",
+      "title": "שכל העולם יחכה",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:05.432Z"
+    },
+    {
+      "id": "1dIvijH6OjJ04H4BrtLdUv",
+      "title": "LEVITATE",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:05.432Z"
+    },
     {
       "id": "1ZXu0ib26kWfQQngREMcU2",
       "title": "Giant Steps - 2020 Remaster",
