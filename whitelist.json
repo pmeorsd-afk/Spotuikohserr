@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9127,
-  "last_updated": "2026-12-06T09:47:32.128Z",
+  "version": 9128,
+  "last_updated": "2026-12-06T09:47:36.127Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uCBGNn991AM68fR4tSDco",
+      "title": "Born For This",
+      "artist": "The Score",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:36.127Z"
+    },
     {
       "id": "1zIFgz7SqrcrPJBpoPsgWV",
       "title": "מילים שהייתי אומר רק לך",
