@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9271,
-  "last_updated": "2026-12-06T17:13:12.851Z",
+  "version": 9272,
+  "last_updated": "2026-12-06T17:14:51.156Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jSZqTV777rfYr07D9EV3h",
+      "title": "קונוס",
+      "artist": "זיו שביט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:14:51.156Z"
+    },
     {
       "id": "youtube:F3touqkOQsg",
       "title": "מעוז צור ישועתי לך נאה לשבח - אחינו בביצוע נבחרת זמרי החתונות Maoz Tzur Hanukkah",
