@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9218,
-  "last_updated": "2026-12-06T15:09:14.759Z",
+  "version": 9219,
+  "last_updated": "2026-12-06T15:09:21.007Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Yyw9X42FWHw",
+      "title": "מתוך שינה",
+      "artist": "שולי רנד, ארקדי דוכין",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:09:21.007Z"
+    },
     {
       "id": "2zM6NlO1uUE1WzUxd2V8Hg",
       "title": "העיר החדשה שלי",
