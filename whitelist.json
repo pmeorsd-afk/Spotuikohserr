@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9132,
-  "last_updated": "2026-12-06T09:47:53.698Z",
+  "version": 9133,
+  "last_updated": "2026-12-06T09:48:05.234Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gZrQUBJefVyj2D2nIYnnF",
+      "title": "Lo Kaze Kashe",
+      "artist": "Sruli & Netanel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:48:05.234Z"
+    },
     {
       "id": "76i5k8w8ioQ8IVdnPlNDJb",
       "title": "עוד נפגש",
