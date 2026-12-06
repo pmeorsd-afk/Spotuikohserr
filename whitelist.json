@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9195,
-  "last_updated": "2026-12-06T13:03:15.690Z",
+  "version": 9196,
+  "last_updated": "2026-12-06T13:03:19.656Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JfFFOKHBDdPBQoYoZU84v",
+      "title": "הגיע הזמן לחיות",
+      "artist": "Akiva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T13:03:19.656Z"
+    },
     {
       "id": "4um60fJLDByFZwlTINzcKo",
       "title": "תסביך כריזמטי 4#",
