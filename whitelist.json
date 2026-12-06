@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9239,
-  "last_updated": "2026-12-06T15:49:44.523Z",
+  "version": 9240,
+  "last_updated": "2026-12-06T15:49:50.484Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34QTDDmXjO4s78dT1Md042",
+      "title": "עץ ירוק מפלסטיק- גיא ברש (קאבר)",
+      "artist": "גיא ברש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:50.484Z"
+    },
     {
       "id": "3HFFsTXDFUfZ1cr6VRPN1C",
       "title": "Umar Reb Yochonan - אמר רבי יוחנן",
