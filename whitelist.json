@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9233,
-  "last_updated": "2026-12-06T15:49:10.714Z",
+  "version": 9234,
+  "last_updated": "2026-12-06T15:49:14.996Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4xi9YKUthvmda5c1Dqvotq",
+      "title": "מסיבת חנוכה",
+      "artist": "ישי אבן חיים, ישי לפידות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:14.996Z"
+    },
     {
       "id": "2DrNE3CeyQN4KZZwXqyhyq",
       "title": "זהרה",
