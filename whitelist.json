@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9061,
-  "last_updated": "2026-12-06T09:40:04.984Z",
+  "version": 9062,
+  "last_updated": "2026-12-06T09:40:09.626Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zPANzQTt5Nbkg0eBPb7HI",
+      "title": "There Will Never Be Another You - Vocal Version",
+      "artist": "Chet Baker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:09.626Z"
+    },
     {
       "id": "0F4FejjWi3bf5vGOkuQwPS",
       "title": "On My Own",
