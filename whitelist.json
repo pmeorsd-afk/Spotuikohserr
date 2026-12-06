@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9257,
-  "last_updated": "2026-12-06T16:22:27.050Z",
+  "version": 9258,
+  "last_updated": "2026-12-06T16:33:09.182Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70W7CiR27rdvnQiTaUpPKX",
+      "title": "Iminoisar Chabad",
+      "artist": "Moshy Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:33:09.182Z"
+    },
     {
       "id": "47lFwj5V3msgOcc63DlagM",
       "title": "Happy Chanukah - REMIX",
