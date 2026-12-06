@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9240,
-  "last_updated": "2026-12-06T15:49:50.484Z",
+  "version": 9241,
+  "last_updated": "2026-12-06T15:49:57.626Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33vnr2HwmGIdOQoO9Huwgn",
+      "title": "מחרוזת חנוכה",
+      "artist": "Sruli Broncher, Sruli & Netanel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:57.626Z"
+    },
     {
       "id": "34QTDDmXjO4s78dT1Md042",
       "title": "עץ ירוק מפלסטיק- גיא ברש (קאבר)",
