@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9109,
-  "last_updated": "2026-12-06T09:44:33.360Z",
+  "version": 9110,
+  "last_updated": "2026-12-06T09:44:41.732Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "25AEJOJuNBS9Bgv4mXX7E5",
+      "title": "בשבוע הבא",
+      "artist": "יניב בר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:41.732Z"
+    },
     {
       "id": "3AoiqKCMdbfqvaBuryYZiT",
       "title": "מחרוזת חנוכה ליכט",
