@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9048,
-  "last_updated": "2026-12-06T08:03:31.882Z",
+  "version": 9049,
+  "last_updated": "2026-12-06T08:03:36.216Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4coVl8ux9Hd4fz8eTZTqOf",
+      "title": "סביבון",
+      "artist": "Hop! Channel, Sharonit Children Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T08:03:36.216Z"
+    },
     {
       "id": "2Bwfl6vU99BnywDZAZIUPw",
       "title": "Shir Ha'esh",
