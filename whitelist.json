@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9235,
-  "last_updated": "2026-12-06T15:49:27.789Z",
+  "version": 9236,
+  "last_updated": "2026-12-06T15:49:31.806Z",
   "artists": [
     {
       "id": "0yeHbvaNRSjumJ3AEqosPZ",
@@ -4478,6 +4478,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15kc3DJyYixeEEq5kRRrOm",
+      "title": "Break It Down Again",
+      "artist": "Tears For Fears",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:31.806Z"
+    },
     {
       "id": "4xi9YKUthvmda5c1Dqvotq",
       "title": "מסיבת חנוכה",
