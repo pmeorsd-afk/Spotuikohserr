@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9134,
-  "last_updated": "2026-12-06T09:48:09.363Z",
+  "version": 9135,
+  "last_updated": "2026-12-06T09:48:15.536Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cc2n1qeRJuHjdES0ozj3q",
+      "title": "המנון גבעתי",
+      "artist": "Lehakat Pikud Darom",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:48:15.536Z"
+    },
     {
       "id": "0snQkGI5qnAmohLE7jTsTn",
       "title": "Toxicity",
