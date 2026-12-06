@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9182,
-  "last_updated": "2026-12-06T12:53:29.162Z",
+  "version": 9183,
+  "last_updated": "2026-12-06T12:53:33.206Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45rLsZceWn1sRWpsiFutkh",
+      "title": "LET EM GO",
+      "artist": "Matt Hansen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:33.206Z"
+    },
     {
       "id": "7bXvOMQ3UrcTS1dO9Ppzsg",
       "title": "Sober Up (feat. Rivers Cuomo)",
