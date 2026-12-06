@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9258,
-  "last_updated": "2026-12-06T16:33:09.182Z",
+  "version": 9259,
+  "last_updated": "2026-12-06T16:33:13.129Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pxK12JIrf4vGUVtXC8Ssd",
+      "title": "פוליטיקה וסקס",
+      "artist": "נופיה, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:33:13.129Z"
+    },
     {
       "id": "70W7CiR27rdvnQiTaUpPKX",
       "title": "Iminoisar Chabad",
