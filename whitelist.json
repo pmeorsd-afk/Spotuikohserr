@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9173,
-  "last_updated": "2026-12-06T12:52:56.265Z",
+  "version": 9174,
+  "last_updated": "2026-12-06T12:53:07.987Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nJgIDMnqVuouCgnW8ebOR",
+      "title": "לא ידעתי שתלכי ממני",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:07.987Z"
+    },
     {
       "id": "5zLe70kR4QFIJxo0SaWMxi",
       "title": "I Want to Know What Love Is",
