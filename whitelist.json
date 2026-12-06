@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9071,
-  "last_updated": "2026-12-06T09:42:29.181Z",
+  "version": 9072,
+  "last_updated": "2026-12-06T09:42:40.112Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xfDu8LbvsZYzvBCKH2Eml",
+      "title": "שטח ההפקר",
+      "artist": "Gidi Gov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:42:40.112Z"
+    },
     {
       "id": "0iTI5FTB9iEUtcMdx9YyZS",
       "title": "Stronger",
