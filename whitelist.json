@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9253,
-  "last_updated": "2026-12-06T16:11:38.663Z",
+  "version": 9255,
+  "last_updated": "2026-12-06T16:11:42.714Z",
   "artists": [
+    {
+      "id": "7Em1WVZTqeuEddJ5D4YuAT",
+      "canonical_name": "The Yeshiva Boys Choir",
+      "aliases": [
+        "The Yeshiva Boys Choir"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:11:42.714Z"
+    },
     {
       "id": "138fTRYXeNcwoOFSsQ0qFI",
       "canonical_name": "Moshy Kraus",
@@ -4511,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7L5GAOtR3wptLb4a7Fhnpv",
+      "title": "Yivonim - Live",
+      "artist": "The Yeshiva Boys Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:11:42.714Z"
+    },
     {
       "id": "3QXy7x6SGazZuzzy0XIJ7f",
       "title": "סמי וסומו",
