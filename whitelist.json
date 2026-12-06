@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9088,
-  "last_updated": "2026-12-06T09:43:35.105Z",
+  "version": 9090,
+  "last_updated": "2026-12-06T09:43:38.913Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "14nhoykB6501FOtXur1WCE",
+      "title": "מה אני בלעדייך",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:38.913Z"
+    },
+    {
+      "id": "youtube:iZXd0A4Nzms",
+      "title": "כבוד",
+      "artist": "מאור אשכנזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:38.913Z"
+    },
     {
       "id": "7CeBoMMUsJMt4IWk0ZIjz6",
       "title": "סערה",
