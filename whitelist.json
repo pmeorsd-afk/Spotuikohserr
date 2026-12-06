@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9113,
-  "last_updated": "2026-12-06T09:46:33.390Z",
+  "version": 9114,
+  "last_updated": "2026-12-06T09:46:38.343Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iRGivwOitKOjilyHzrqwE",
+      "title": "תראו תראו",
+      "artist": "נתי ליצ'י",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:46:38.343Z"
+    },
     {
       "id": "5zE2NfNO04DYlvdUrp4tQk",
       "title": "worry - Slowed",
