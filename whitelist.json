@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9202,
-  "last_updated": "2026-12-06T14:06:33.676Z",
+  "version": 9203,
+  "last_updated": "2026-12-06T14:07:05.598Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2x4JC9TxW2LACuuxbsncfG",
+      "title": "Mockingbird",
+      "artist": "Tiësto, Dimitri Vegas & Like Mike, Gabry Ponte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:07:05.598Z"
+    },
     {
       "id": "3VpqFdoAiNJZW8tqjWPl2E",
       "title": "יש לך אותך",
