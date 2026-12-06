@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9165,
-  "last_updated": "2026-12-06T12:52:17.743Z",
+  "version": 9167,
+  "last_updated": "2026-12-06T12:52:22.215Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EXNOTzIJPmZ9EmSfZQveR",
+      "title": "מאמין סתם",
+      "artist": "ענר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:22.215Z"
+    },
+    {
+      "id": "0L0T4tMAaGqLgIVj1MOj9t",
+      "title": "Father Figure - Remastered",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:22.215Z"
+    },
     {
       "id": "4C16x3MbBbJqROAJeTq8gM",
       "title": "יודע",
