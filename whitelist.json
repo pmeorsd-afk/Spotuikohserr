@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9151,
-  "last_updated": "2026-12-06T09:49:36.769Z",
+  "version": 9153,
+  "last_updated": "2026-12-06T09:49:41.330Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mEBkXKJRD655QRZCy4fAJ",
+      "title": "יש מקום",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:49:41.330Z"
+    },
+    {
+      "id": "6RfBL5sRFnPvwJ8dFCyxK0",
+      "title": "MORE THAN YESTERDAY",
+      "artist": "David J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:49:41.330Z"
+    },
     {
       "id": "6ADSaE87h8Y3lccZlBJdXH",
       "title": "With Or Without You",
