@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9176,
-  "last_updated": "2026-12-06T12:53:16.248Z",
+  "version": 9178,
+  "last_updated": "2026-12-06T12:53:20.876Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Nbo5kMP4jpbdFfTmmSg8X",
+      "title": "לתת לך",
+      "artist": "ATAR MAYNER, Dor3",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:20.876Z"
+    },
+    {
+      "id": "7tadbcll7eerkUbFVH4kzR",
+      "title": "שמחת תורה",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:20.876Z"
+    },
     {
       "id": "1qKGkKT4otfiAGdnbOs9G4",
       "title": "ללה פאתימה",
