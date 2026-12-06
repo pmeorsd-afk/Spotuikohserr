@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9115,
-  "last_updated": "2026-12-06T09:46:42.349Z",
+  "version": 9116,
+  "last_updated": "2026-12-06T09:46:51.638Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7eN08UZHsPw5pxbZrYFvrd",
+      "title": "קום והתהלך בארץ",
+      "artist": "Lehakat Pikud Tzafon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:46:51.638Z"
+    },
     {
       "id": "5cxU7eavlrOLcuPvsJJmsP",
       "title": "שובר לבבות מקצועי",
