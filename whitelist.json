@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9175,
-  "last_updated": "2026-12-06T12:53:12.395Z",
+  "version": 9176,
+  "last_updated": "2026-12-06T12:53:16.248Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1qKGkKT4otfiAGdnbOs9G4",
+      "title": "ללה פאתימה",
+      "artist": "יוצאי שפתיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:16.248Z"
+    },
     {
       "id": "4LI7LqBRuXxLyEZ2fCQnit",
       "title": "Out of Touch",
