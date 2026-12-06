@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9193,
-  "last_updated": "2026-12-06T13:03:10.844Z",
+  "version": 9195,
+  "last_updated": "2026-12-06T13:03:15.690Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4um60fJLDByFZwlTINzcKo",
+      "title": "תסביך כריזמטי 4#",
+      "artist": "אל סיי איי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T13:03:15.690Z"
+    },
+    {
+      "id": "4t6qMeHgbxWod2SLokiSQp",
+      "title": "Ordinary - Wedding Version",
+      "artist": "Alex Warren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T13:03:15.690Z"
+    },
     {
       "id": "3NUDYP9jp4xSErrHsi2vf4",
       "title": "Lotus Flower",
