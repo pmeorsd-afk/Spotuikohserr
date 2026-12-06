@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9118,
-  "last_updated": "2026-12-06T09:47:00.444Z",
+  "version": 9120,
+  "last_updated": "2026-12-06T09:47:04.586Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0hy1SOTEn9ifXTzOwnCwEr",
+      "title": "All Eyes on You (feat. Chris Brown & Nicki Minaj)",
+      "artist": "Meek Mill, Chris Brown, Nicki Minaj",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:04.586Z"
+    },
+    {
+      "id": "1UTJyQ4b8DhTySe8WHqPXN",
+      "title": "כל חיי",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:04.586Z"
+    },
     {
       "id": "7FpFhgC9KerfSSCxPC2bMI",
       "title": "עלינו לשבח",
