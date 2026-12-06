@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9299,
-  "last_updated": "2026-12-06T18:21:13.033Z",
+  "version": 9300,
+  "last_updated": "2026-12-06T18:21:17.390Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LnS7aOdOdI1dNKZqdOLz4",
+      "title": "Dua Lipa",
+      "artist": "Jack Harlow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:17.390Z"
+    },
     {
       "id": "2vV4jkfEqASruPUHV4Ieir",
       "title": "Not Alone",
