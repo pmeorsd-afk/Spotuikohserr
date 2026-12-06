@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9043,
-  "last_updated": "2026-12-05T19:10:25.059Z",
+  "version": 9044,
+  "last_updated": "2026-12-06T08:03:04.284Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pX7grbqpw4o2m9dQfmj5L",
+      "title": "Rooftop Run - Night",
+      "artist": "SEGA SOUND TEAM, 大谷智哉",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T08:03:04.284Z"
+    },
     {
       "id": "67awxiNHNyjMXhVgsHuIrs",
       "title": "Turn Down for What",
