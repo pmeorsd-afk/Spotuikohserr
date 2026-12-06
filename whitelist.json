@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9339,
-  "last_updated": "2026-12-06T19:56:17.465Z",
+  "version": 9340,
+  "last_updated": "2026-12-06T20:12:37.322Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rKz4ihTRHCD0RpNaO1ANJ",
+      "title": "Good Day To Die",
+      "artist": "Exodus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T20:12:37.322Z"
+    },
     {
       "id": "1HPJOoIVdUPuaebxzMrVaD",
       "title": "Words - Original Version 1983",
