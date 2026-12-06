@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9298,
-  "last_updated": "2026-12-06T18:21:08.523Z",
+  "version": 9299,
+  "last_updated": "2026-12-06T18:21:13.033Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2vV4jkfEqASruPUHV4Ieir",
+      "title": "Not Alone",
+      "artist": "New Rules",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:13.033Z"
+    },
     {
       "id": "4HZAmZEps1rnI8u3PgPLhT",
       "title": "High Priced Shoes",
