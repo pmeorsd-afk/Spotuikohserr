@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9140,
-  "last_updated": "2026-12-06T09:48:36.444Z",
+  "version": 9141,
+  "last_updated": "2026-12-06T09:48:45.244Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mo7ykbj7kg44IXfCfIEdZ",
+      "title": "ואיך שלא",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:48:45.244Z"
+    },
     {
       "id": "5NQpqLxNwsGwKCDPZbUpL2",
       "title": "פתאום הכל נוסע",
