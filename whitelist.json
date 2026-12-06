@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9084,
-  "last_updated": "2026-12-06T09:43:21.430Z",
+  "version": 9085,
+  "last_updated": "2026-12-06T09:43:25.818Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0BLb9ln9kg9OgO7W1jN3e2",
+      "title": "Light It Up",
+      "artist": "Robin Hustin, TobiMorrow, Jex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:25.818Z"
+    },
     {
       "id": "youtube:7SEvQOtC0dg",
       "title": "א רואיגקייט ביי די חנוכה ליכט  - מוזיקה חסידית מרגיעה לאור הנרות | נחמן פילמר",
