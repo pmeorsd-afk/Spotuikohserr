@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9124,
-  "last_updated": "2026-12-06T09:47:23.957Z",
+  "version": 9126,
+  "last_updated": "2026-12-06T09:47:27.937Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mWM2y8d5r996k0HY1H6nL",
+      "title": "הורה",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:27.937Z"
+    },
+    {
+      "id": "0fz9GT8kADw2b8a03B3lP7",
+      "title": "הידעת את הדרך",
+      "artist": "Efraim Shamir, Shem-Tov Levy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:27.937Z"
+    },
     {
       "id": "2igwFfvr1OAGX9SKDCPBwO",
       "title": "Empire State Of Mind",
