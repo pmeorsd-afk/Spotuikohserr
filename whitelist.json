@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9277,
-  "last_updated": "2026-12-06T17:37:32.710Z",
+  "version": 9278,
+  "last_updated": "2026-12-06T17:37:37.019Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IbOpHY6b9ZY8n2zb9mZYq",
+      "title": "תסחטי אותי",
+      "artist": "Quami, החלבות, Rami Fortis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:37:37.019Z"
+    },
     {
       "id": "0FrwFpb8EGcl1tHvXYkl4H",
       "title": "What Makes You Beautiful",
