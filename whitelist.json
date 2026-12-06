@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9213,
-  "last_updated": "2026-12-06T15:08:19.418Z",
+  "version": 9214,
+  "last_updated": "2026-12-06T15:08:25.378Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "258ww4uQSwCEAeaQXzoolc",
+      "title": "ניגונים",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:08:25.378Z"
+    },
     {
       "id": "youtube:pTUAnYV3pKQ",
       "title": "רפא-אל",
