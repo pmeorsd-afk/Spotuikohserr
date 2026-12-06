@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9204,
-  "last_updated": "2026-12-06T14:07:09.724Z",
+  "version": 9205,
+  "last_updated": "2026-12-06T14:07:18.580Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0RiRZpuVRbi7oqRdSMwhQY",
+      "title": "Sunflower - Spider-Man: Into the Spider-Verse",
+      "artist": "Post Malone, Swae Lee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:07:18.580Z"
+    },
     {
       "id": "3ZCTVFBt2Brf31RLEnCkWJ",
       "title": "everything i wanted",
