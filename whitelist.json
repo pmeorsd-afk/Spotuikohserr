@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9047,
-  "last_updated": "2026-12-06T08:03:27.453Z",
+  "version": 9048,
+  "last_updated": "2026-12-06T08:03:31.882Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Bwfl6vU99BnywDZAZIUPw",
+      "title": "Shir Ha'esh",
+      "artist": "Rebbe Alter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T08:03:31.882Z"
+    },
     {
       "id": "5gwyckpTzHhXR8ceKzQdD1",
       "title": "שיר השירים",
