@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9139,
-  "last_updated": "2026-12-06T09:48:32.969Z",
+  "version": 9140,
+  "last_updated": "2026-12-06T09:48:36.444Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NQpqLxNwsGwKCDPZbUpL2",
+      "title": "פתאום הכל נוסע",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:48:36.444Z"
+    },
     {
       "id": "7yKX4lSoIsr4jf80D5ksSf",
       "title": "אל תעזבי ידיים - קיסריה 2019",
