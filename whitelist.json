@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9251,
-  "last_updated": "2026-12-06T16:11:30.543Z",
+  "version": 9252,
+  "last_updated": "2026-12-06T16:11:34.516Z",
   "artists": [
+    {
+      "id": "138fTRYXeNcwoOFSsQ0qFI",
+      "canonical_name": "Moshy Kraus",
+      "aliases": [
+        "Moshy Kraus"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:11:34.516Z"
+    },
     {
       "id": "5ouZV7qUWnsKAYM78gXWnC",
       "canonical_name": "בנצי קלצקין",
