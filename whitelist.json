@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9226,
-  "last_updated": "2026-12-06T15:09:55.957Z",
+  "version": 9227,
+  "last_updated": "2026-12-06T15:09:59.948Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4KPUitJBcop23kBCwwZA0E",
+      "title": "שלום לך ארץ נהדרת",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:09:59.948Z"
+    },
     {
       "id": "3X7YWrfGLLopRknF9FBPHf",
       "title": "להקות שהתפרקו",
