@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9188,
-  "last_updated": "2026-12-06T12:53:41.445Z",
+  "version": 9189,
+  "last_updated": "2026-12-06T12:53:45.668Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mDTvYD2ieE4Q28XFziMfJ",
+      "title": "Cry",
+      "artist": "Cigarettes After Sex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:45.668Z"
+    },
     {
       "id": "2phl4xGeVfWAzEEAJiesVV",
       "title": "I'm Not Famous",
