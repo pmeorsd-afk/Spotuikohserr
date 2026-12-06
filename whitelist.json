@@ -1,8 +1,41 @@
 {
   "schema_version": 2,
-  "version": 9103,
-  "last_updated": "2026-12-06T09:44:10.311Z",
+  "version": 9107,
+  "last_updated": "2026-12-06T09:44:14.168Z",
   "artists": [
+    {
+      "id": "6XT9Xe8lzdYiQaEZ9ZburI",
+      "canonical_name": "פנחס ביכלר",
+      "aliases": [
+        "פנחס ביכלר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:14.168Z"
+    },
+    {
+      "id": "2mwBCqRzyVVXAInjxjuLrx",
+      "canonical_name": "לייזר הופמן",
+      "aliases": [
+        "לייזר הופמן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:14.168Z"
+    },
+    {
+      "id": "4HGdI6oKg5dOaut6UFHMuW",
+      "canonical_name": "שייע בעלזא",
+      "aliases": [
+        "שייע בעלזא"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:14.168Z"
+    },
     {
       "id": "18AuoofGRWFCTLIDBvx63H",
       "canonical_name": "שוכי גולדשטיין",
@@ -4434,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3AoiqKCMdbfqvaBuryYZiT",
+      "title": "מחרוזת חנוכה ליכט",
+      "artist": "הרשי סגל, מקהלת מלכות, Ahrele Samet, יואלי דוידוביץ, Mendy Weiss, שוכי גולדשטיין, פנחס ביכלר, לייזר הופמן, דודי אייזנשטיין, שייע בעלזא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:14.168Z"
+    },
     {
       "id": "7qgTwvPU54pKRkSvtABCPN",
       "title": "אליהו",
