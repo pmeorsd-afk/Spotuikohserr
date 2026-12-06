@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9090,
-  "last_updated": "2026-12-06T09:43:38.913Z",
+  "version": 9093,
+  "last_updated": "2026-12-06T09:43:43.238Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4YPbz5eH7R63ddTuainU7J",
+      "title": "ילדי שלי",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:43.238Z"
+    },
+    {
+      "id": "063KUC8KY6hyfJqA1z17aN",
+      "title": "Whispers in the Dark",
+      "artist": "Skillet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:43.238Z"
+    },
+    {
+      "id": "youtube:cbB5Z3PMKnE",
+      "title": "רמת אליהו",
+      "artist": "מאור אשכנזי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:43.238Z"
+    },
     {
       "id": "14nhoykB6501FOtXur1WCE",
       "title": "מה אני בלעדייך",
