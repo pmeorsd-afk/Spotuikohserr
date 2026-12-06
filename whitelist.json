@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9244,
-  "last_updated": "2026-12-06T15:54:48.040Z",
+  "version": 9245,
+  "last_updated": "2026-12-06T16:05:53.273Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zNf8MI40Us66R3zutaxvt",
+      "title": "Save a Prayer - Single Version",
+      "artist": "Duran Duran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T16:05:53.273Z"
+    },
     {
       "id": "05vL56xSoxthM0r7IfcQjo",
       "title": "If I Ever Lose My Faith In You",
