@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9242,
-  "last_updated": "2026-12-06T15:53:09.729Z",
+  "version": 9243,
+  "last_updated": "2026-12-06T15:54:43.667Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5nH4xl5QkDLLO9UigWcHjM",
+      "title": "עץ ירוק מפלסטיק",
+      "artist": "Naor Cohen, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:54:43.667Z"
+    },
     {
       "id": "0iawcqPPx3d3DBmloyp0rM",
       "title": "עץ ירוק מפלסטיק - לייב",
