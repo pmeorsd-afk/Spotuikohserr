@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9300,
-  "last_updated": "2026-12-06T18:21:17.390Z",
+  "version": 9301,
+  "last_updated": "2026-12-06T18:21:21.310Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "331E73GNN7KUmn0ZD1GfmI",
+      "title": "24 Hours",
+      "artist": "New Rules",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:21.310Z"
+    },
     {
       "id": "0LnS7aOdOdI1dNKZqdOLz4",
       "title": "Dua Lipa",
