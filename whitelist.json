@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9342,
-  "last_updated": "2026-12-06T20:12:46.393Z",
+  "version": 9343,
+  "last_updated": "2026-12-06T20:17:18.940Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Z4EgTCCoObfO1WfrvrQ9v",
+      "title": "The Logical Song",
+      "artist": "Supertramp",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T20:17:18.940Z"
+    },
     {
       "id": "7tJSQWB4z5fKJCR63yhq9v",
       "title": "סוזי תזוזי",
