@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9168,
-  "last_updated": "2026-12-06T12:52:27.778Z",
+  "version": 9169,
+  "last_updated": "2026-12-06T12:52:31.495Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rCxlp7KdpW1JR8uG6Uno0",
+      "title": "Danza Kuduro",
+      "artist": "Lucenzo, Don Omar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:31.495Z"
+    },
     {
       "id": "0L4at7R7mhxxtNOZbhyiup",
       "title": "אין מדינה לאהבה",
