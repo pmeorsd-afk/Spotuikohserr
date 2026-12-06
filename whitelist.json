@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9178,
-  "last_updated": "2026-12-06T12:53:20.876Z",
+  "version": 9180,
+  "last_updated": "2026-12-06T12:53:25.302Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0M3bFM31Q3jSMxXBbrwSdF",
+      "title": "Overture",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:25.302Z"
+    },
+    {
+      "id": "0dgrFwOa0RrFzWcM0azTzx",
+      "title": "The Good Part",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:53:25.302Z"
+    },
     {
       "id": "6Nbo5kMP4jpbdFfTmmSg8X",
       "title": "לתת לך",
