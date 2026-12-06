@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9307,
-  "last_updated": "2026-12-06T18:21:54.357Z",
+  "version": 9309,
+  "last_updated": "2026-12-06T18:21:58.650Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0MZjoMEMy6X9sNbymnX4rm",
+      "title": "האיש שראה הכל",
+      "artist": "Rockfour",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:58.650Z"
+    },
+    {
+      "id": "2YgoKJe61QXy6oINjJvrsx",
+      "title": "First Flight Home",
+      "artist": "Jake Miller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:58.650Z"
+    },
     {
       "id": "7f2HHmhlbdkW5f9Ge26qny",
       "title": "WAM",
