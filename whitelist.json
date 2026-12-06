@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9158,
-  "last_updated": "2026-12-06T12:51:48.435Z",
+  "version": 9159,
+  "last_updated": "2026-12-06T12:51:52.877Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ikToaK98VaDf6MJpPr3EU",
+      "title": "כל החלומות",
+      "artist": "Aric Lavie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:51:52.877Z"
+    },
     {
       "id": "6hPPrUyagI9W4VMPlEPFpN",
       "title": "לשיר איתך",
