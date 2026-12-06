@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9319,
-  "last_updated": "2026-12-06T19:28:14.217Z",
+  "version": 9320,
+  "last_updated": "2026-12-06T19:28:18.327Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5QM0SsyzmBM0pbFY52Xj1X",
+      "title": "I'm Not The Only One",
+      "artist": "Sam Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:18.327Z"
+    },
     {
       "id": "2B3PuT1143LVpCFpkdLRhd",
       "title": "בואי דינה",
