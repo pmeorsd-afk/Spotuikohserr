@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9075,
-  "last_updated": "2026-12-06T09:42:48.655Z",
+  "version": 9077,
+  "last_updated": "2026-12-06T09:42:52.900Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:AQls8KvH63c",
+      "title": "נחמן פילמר | סט חנוכה שמח ומקפיץ | Joyful chanukah Set",
+      "artist": "נחמן פילמר - הפלייליסט שלי - nachmen filmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:42:52.900Z"
+    },
+    {
+      "id": "5WuamAkYOss5cFnrRDfhev",
+      "title": "מקום",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:42:52.900Z"
+    },
     {
       "id": "7o2QaWxIMhdIxStX3BEC9C",
       "title": "גדל לי קצת זקן - קיסריה 2021",
