@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9327,
-  "last_updated": "2026-12-06T19:28:36.691Z",
+  "version": 9328,
+  "last_updated": "2026-12-06T19:28:40.743Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "55HDEsio1eqn77z1ODfwXx",
+      "title": "להתראות נעורים שלום אהבה",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:40.743Z"
+    },
     {
       "id": "3OEsUZFJ4c7z3gz6o7v9C2",
       "title": "Shades On",
