@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9275,
-  "last_updated": "2026-12-06T17:25:31.283Z",
+  "version": 9276,
+  "last_updated": "2026-12-06T17:37:28.672Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jKBVPl822vbseqrKI3yHo",
+      "title": "סיכון בטוח",
+      "artist": "La R.O.D",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:37:28.672Z"
+    },
     {
       "id": "5vbuYJAzJqMIIaGcEuu021",
       "title": "BLEED MY LOVE",
