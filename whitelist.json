@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9322,
-  "last_updated": "2026-12-06T19:28:23.229Z",
+  "version": 9323,
+  "last_updated": "2026-12-06T19:28:27.707Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29VLdEqFvd0l4JFscCnrp7",
+      "title": "Just My Type",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:27.707Z"
+    },
     {
       "id": "41PiyIwNrzoLn598y2glGY",
       "title": "Save You Tonight",
