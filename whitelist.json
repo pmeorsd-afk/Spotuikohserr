@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9228,
-  "last_updated": "2026-12-06T15:10:04.258Z",
+  "version": 9229,
+  "last_updated": "2026-12-06T15:10:08.771Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "28SNqL69XO2wfykhbn1JLe",
+      "title": "ים של דמעות",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:10:08.771Z"
+    },
     {
       "id": "6grFWYpLQul3nAHjzzPKT8",
       "title": "Old Man",
