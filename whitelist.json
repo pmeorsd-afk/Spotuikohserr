@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9238,
-  "last_updated": "2026-12-06T15:49:39.910Z",
+  "version": 9239,
+  "last_updated": "2026-12-06T15:49:44.523Z",
   "artists": [
+    {
+      "id": "02BcGKNPZSJt3NdBqNG09z",
+      "canonical_name": "Shulem",
+      "aliases": [
+        "Shulem"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:49:44.523Z"
+    },
     {
       "id": "0yeHbvaNRSjumJ3AEqosPZ",
       "canonical_name": "ישי אבן חיים",
