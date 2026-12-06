@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9095,
-  "last_updated": "2026-12-06T09:43:47.326Z",
+  "version": 9097,
+  "last_updated": "2026-12-06T09:43:51.828Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21oVtc0X43AVj7qfjxWo5f",
+      "title": "תתקשרי אליי",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:51.828Z"
+    },
+    {
+      "id": "1MwEmpAMkZsbmpqdaOxcgZ",
+      "title": "עד אפיסת כוחות",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:51.828Z"
+    },
     {
       "id": "4M76NtO06pCLvZAN2yTVdr",
       "title": "Thinking About It",
