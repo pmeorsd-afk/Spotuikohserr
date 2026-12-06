@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9087,
-  "last_updated": "2026-12-06T09:43:29.894Z",
+  "version": 9088,
+  "last_updated": "2026-12-06T09:43:35.105Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CeBoMMUsJMt4IWk0ZIjz6",
+      "title": "סערה",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:35.105Z"
+    },
     {
       "id": "youtube:dz3ReZuL_tc",
       "title": "סט חנוכה חסידי -  🕎  Chanukah set Hasidim -",
