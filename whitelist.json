@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9296,
-  "last_updated": "2026-12-06T17:53:11.475Z",
+  "version": 9297,
+  "last_updated": "2026-12-06T18:21:04.335Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IUChJCes5MhO5SJ4xgW6o",
+      "title": "קוק בצהריים",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:04.335Z"
+    },
     {
       "id": "7fmEQxbUWU6xVy35yRmcBK",
       "title": "פלטינום",
