@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9101,
-  "last_updated": "2026-12-06T09:43:59.719Z",
+  "version": 9102,
+  "last_updated": "2026-12-06T09:44:03.842Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qgTwvPU54pKRkSvtABCPN",
+      "title": "אליהו",
+      "artist": "Avihai Hollender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:03.842Z"
+    },
     {
       "id": "youtube:36XlY-_Kwyk",
       "title": "אל חובי סלח   החזן ציון יחזקאל נתניה 1995",
