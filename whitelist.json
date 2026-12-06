@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9337,
-  "last_updated": "2026-12-06T19:47:32.439Z",
+  "version": 9338,
+  "last_updated": "2026-12-06T19:48:19.830Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4uOKFydzAejjSFqYbv1XPt",
+      "title": "Red Red Wine",
+      "artist": "UB40",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:48:19.830Z"
+    },
     {
       "id": "3NYCaxkggl0Hh8vQptSUvV",
       "title": "Enola Gay - Remastered 2003",
