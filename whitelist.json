@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9123,
-  "last_updated": "2026-12-06T09:47:19.887Z",
+  "version": 9124,
+  "last_updated": "2026-12-06T09:47:23.957Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2igwFfvr1OAGX9SKDCPBwO",
+      "title": "Empire State Of Mind",
+      "artist": "JAŸ-Z, Alicia Keys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:47:23.957Z"
+    },
     {
       "id": "2qPUnoasNe4Ep43emVXEig",
       "title": "Billionaire (feat. Bruno Mars)",
