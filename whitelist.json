@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9241,
-  "last_updated": "2026-12-06T15:49:57.626Z",
+  "version": 9242,
+  "last_updated": "2026-12-06T15:53:09.729Z",
   "artists": [
     {
       "id": "02BcGKNPZSJt3NdBqNG09z",
@@ -4489,6 +4489,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0iawcqPPx3d3DBmloyp0rM",
+      "title": "עץ ירוק מפלסטיק - לייב",
+      "artist": "X Factor Israel to the Eurovision, Ilay Elmakys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:53:09.729Z"
+    },
     {
       "id": "33vnr2HwmGIdOQoO9Huwgn",
       "title": "מחרוזת חנוכה",
