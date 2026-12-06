@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9211,
-  "last_updated": "2026-12-06T14:16:50.928Z",
+  "version": 9212,
+  "last_updated": "2026-12-06T14:22:46.479Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:00sWjbdVh3U",
+      "title": "נקודה טובה",
+      "artist": "שולי רנד, אסף אמדורסקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:22:46.479Z"
+    },
     {
       "id": "4g3VhIH8fba0h5r5kMz4l0",
       "title": "Hu Matzilenu",
