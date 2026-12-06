@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9055,
-  "last_updated": "2026-12-06T09:39:03.472Z",
+  "version": 9056,
+  "last_updated": "2026-12-06T09:39:07.963Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1XNTndqBOWqu3JPBqqdDYU",
+      "title": "One Love / People Get Ready",
+      "artist": "Bob Marley & The Wailers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:39:07.963Z"
+    },
     {
       "id": "69etB4ypexHgA9K5vDxHOn",
       "title": "שני משוגעים",
