@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9324,
-  "last_updated": "2026-12-06T19:28:32.079Z",
+  "version": 9327,
+  "last_updated": "2026-12-06T19:28:36.691Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3OEsUZFJ4c7z3gz6o7v9C2",
+      "title": "Shades On",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:36.691Z"
+    },
+    {
+      "id": "50YYb5vjb7ZTkNpv0MVFf4",
+      "title": "Tequila",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:36.691Z"
+    },
+    {
+      "id": "23vTJUqTHFsj3ER2FXs2Wv",
+      "title": "Cheap Wine",
+      "artist": "The Vamps, Kris Kross Amsterdam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:28:36.691Z"
+    },
     {
       "id": "4djyMfKEua5x3V1554HAWN",
       "title": "השמים הגבול",
