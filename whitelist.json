@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9069,
-  "last_updated": "2026-12-06T09:40:27.140Z",
+  "version": 9070,
+  "last_updated": "2026-12-06T09:40:52.983Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -69046,6 +69046,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-03T08:39:29.906Z"
+    },
+    {
+      "id": "1f469d8e2a099508b095f3ca3e62304107cd6534e9c5f895",
+      "url": "https://i.scdn.co/image/ab67616d00001e021f318bce7b2913e9bb21f185",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-06T09:40:52.983Z"
     }
   ],
   "search_images": [
