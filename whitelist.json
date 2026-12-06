@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9297,
-  "last_updated": "2026-12-06T18:21:04.335Z",
+  "version": 9298,
+  "last_updated": "2026-12-06T18:21:08.523Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HZAmZEps1rnI8u3PgPLhT",
+      "title": "High Priced Shoes",
+      "artist": "Prof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T18:21:08.523Z"
+    },
     {
       "id": "1IUChJCes5MhO5SJ4xgW6o",
       "title": "קוק בצהריים",
