@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9161,
-  "last_updated": "2026-12-06T12:52:02.058Z",
+  "version": 9162,
+  "last_updated": "2026-12-06T12:52:05.400Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1WoYQsiTlJryyuwEMvb4Df",
+      "title": "לא אני הוא האיש",
+      "artist": "Svika Pick",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:05.400Z"
+    },
     {
       "id": "2M1FmvnqEawqjpULGLfj6E",
       "title": "אני בא הביתה מהלילה",
