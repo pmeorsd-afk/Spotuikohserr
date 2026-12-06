@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9170,
-  "last_updated": "2026-12-06T12:52:35.573Z",
+  "version": 9171,
+  "last_updated": "2026-12-06T12:52:45.004Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5932kbyNt445gDTT2chRUS",
+      "title": "One More Try - Remastered",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:45.004Z"
+    },
     {
       "id": "0yNttAVwMr39qyODHNIkrY",
       "title": "Never Gonna Give You Up - 2022 Remaster",
