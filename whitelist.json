@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9157,
-  "last_updated": "2026-12-06T12:51:42.920Z",
+  "version": 9158,
+  "last_updated": "2026-12-06T12:51:48.435Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6hPPrUyagI9W4VMPlEPFpN",
+      "title": "לשיר איתך",
+      "artist": "Boaz Sharabi, Shoshana Damari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:51:48.435Z"
+    },
     {
       "id": "54hF0eVglSJCdEUyEnBTBo",
       "title": "בחוף של טרפטוני",
