@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9231,
-  "last_updated": "2026-12-06T15:20:18.743Z",
+  "version": 9232,
+  "last_updated": "2026-12-06T15:33:21.820Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yQNqjXp9BAGAppPGkTbYf",
+      "title": "I've Been In Love Before",
+      "artist": "Cutting Crew",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T15:33:21.820Z"
+    },
     {
       "id": "54eZmuggBFJbV7k248bTTt",
       "title": "A Horse with No Name",
