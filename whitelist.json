@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9206,
-  "last_updated": "2026-12-06T14:07:23.005Z",
+  "version": 9207,
+  "last_updated": "2026-12-06T14:07:26.891Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:_0jqOjTNzsE",
+      "title": "סגולה",
+      "artist": "שולי רנד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T14:07:26.891Z"
+    },
     {
       "id": "1d6Hbt7Nh77HY36BwdvSlU",
       "title": "עוד לילה",
