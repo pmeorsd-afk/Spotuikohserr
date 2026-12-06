@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9062,
-  "last_updated": "2026-12-06T09:40:09.626Z",
+  "version": 9064,
+  "last_updated": "2026-12-06T09:40:13.810Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67ibXkmavZoN2S6m86p70f",
+      "title": "Look For The Silver Lining",
+      "artist": "Chet Baker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:13.810Z"
+    },
+    {
+      "id": "7MLxfUVnbvcwsm7B5Iod1I",
+      "title": "Risk It All",
+      "artist": "Jim Yosef, Rory Hope",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:40:13.810Z"
+    },
     {
       "id": "2zPANzQTt5Nbkg0eBPb7HI",
       "title": "There Will Never Be Another You - Vocal Version",
