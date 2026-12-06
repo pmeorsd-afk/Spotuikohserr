@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9273,
-  "last_updated": "2026-12-06T17:21:52.491Z",
+  "version": 9274,
+  "last_updated": "2026-12-06T17:25:26.689Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5TJRq0Uo3CVWOTFXE4TrYh",
+      "title": "דבש",
+      "artist": "Rami Fortis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T17:25:26.689Z"
+    },
     {
       "id": "6w9vAeYmW3Ib1Wa5gzVuWc",
       "title": "היי DJ",
