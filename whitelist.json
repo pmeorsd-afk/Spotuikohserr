@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9083,
-  "last_updated": "2026-12-06T09:43:14.621Z",
+  "version": 9084,
+  "last_updated": "2026-12-06T09:43:21.430Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:7SEvQOtC0dg",
+      "title": "א רואיגקייט ביי די חנוכה ליכט  - מוזיקה חסידית מרגיעה לאור הנרות | נחמן פילמר",
+      "artist": "נחמן פילמר - הפלייליסט שלי - nachmen filmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:43:21.430Z"
+    },
     {
       "id": "3R0qZVFEX806qoa2X0G6yL",
       "title": "דקה משיגעון",
