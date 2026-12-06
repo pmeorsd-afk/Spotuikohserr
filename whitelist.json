@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9171,
-  "last_updated": "2026-12-06T12:52:45.004Z",
+  "version": 9172,
+  "last_updated": "2026-12-06T12:52:50.854Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Rppr2lp9dAJroOR7GEsrM",
+      "title": "אוי ואבוי לי",
+      "artist": "ניר כנען",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T12:52:50.854Z"
+    },
     {
       "id": "5932kbyNt445gDTT2chRUS",
       "title": "One More Try - Remastered",
