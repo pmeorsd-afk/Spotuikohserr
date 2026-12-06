@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9102,
-  "last_updated": "2026-12-06T09:44:03.842Z",
+  "version": 9103,
+  "last_updated": "2026-12-06T09:44:10.311Z",
   "artists": [
+    {
+      "id": "18AuoofGRWFCTLIDBvx63H",
+      "canonical_name": "שוכי גולדשטיין",
+      "aliases": [
+        "שוכי גולדשטיין"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:44:10.311Z"
+    },
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
       "canonical_name": "להקת נהורא",
