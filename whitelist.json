@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9136,
-  "last_updated": "2026-12-06T09:48:19.735Z",
+  "version": 9137,
+  "last_updated": "2026-12-06T09:48:23.837Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Haliw4LrYCiARIBqLZRfd",
+      "title": "ברגע קטן עזבתיך",
+      "artist": "אליסף פיניש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:48:23.837Z"
+    },
     {
       "id": "61sQYdFNS6sEBYCyr1q5gn",
       "title": "I'll Make Love To You",
