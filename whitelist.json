@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9201,
-  "last_updated": "2026-12-06T14:06:29.279Z",
+  "version": 9202,
+  "last_updated": "2026-12-06T14:06:33.676Z",
   "artists": [
     {
       "id": "6XT9Xe8lzdYiQaEZ9ZburI",
@@ -4467,6 +4467,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VpqFdoAiNJZW8tqjWPl2E",
+      "title": "יש לך אותך",
+      "artist": "Miri Mesika, Mika Moshe",
+      "status": "blocked",
+      "prev_status": "none",
+      "notes": "blocked via telegram",
+      "updated_at": "2026-12-06T14:06:33.676Z"
+    },
     {
       "id": "1eJ81GJc3Albvh54fEDoSV",
       "title": "את חסרה לי + מה פספסתי + בואי נישן על זה - Live",
