@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9313,
-  "last_updated": "2026-12-06T19:27:48.876Z",
+  "version": 9314,
+  "last_updated": "2026-12-06T19:27:52.930Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7hdO5k5VynKTsE2s2bhIvw",
+      "title": "עשי לי את המוות",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T19:27:52.930Z"
+    },
     {
       "id": "6N5xh0tYYLTQRiCCaNbAUt",
       "title": "Infinity",
