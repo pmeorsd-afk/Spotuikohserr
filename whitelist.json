@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9072,
-  "last_updated": "2026-12-06T09:42:40.112Z",
+  "version": 9073,
+  "last_updated": "2026-12-06T09:42:44.525Z",
   "artists": [
     {
       "id": "7pQPeMmCsb98GMq6gkFlZu",
@@ -4423,6 +4423,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Wmx9RS9s95o",
+      "title": "סט חנוכה מקפיץ ואנרגטי 🕎  Chanukah High Energy Mix 2026 🔥 | Nachman Filmer",
+      "artist": "נחמן פילמר - הפלייליסט שלי - nachmen filmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-06T09:42:44.525Z"
+    },
     {
       "id": "7xfDu8LbvsZYzvBCKH2Eml",
       "title": "שטח ההפקר",
