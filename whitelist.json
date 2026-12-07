@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9566,
-  "last_updated": "2026-12-07T20:31:33.026Z",
+  "version": 9567,
+  "last_updated": "2026-12-07T20:47:52.122Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6CjtS2JZH9RkDz5UVInsa9",
+      "title": "Thrift Shop (feat. Wanz)",
+      "artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Wanz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:47:52.122Z"
+    },
     {
       "id": "5JVbvCHX10U2pLa5DEqGav",
       "title": "Safe and Sound",
