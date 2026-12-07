@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9571,
-  "last_updated": "2026-12-07T20:48:08.184Z",
+  "version": 9572,
+  "last_updated": "2026-12-07T20:59:45.151Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ZNZu58uCMZF44qwK4nEg3",
+      "title": "הנה הנה",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:59:45.151Z"
+    },
     {
       "id": "6SsIHyxHGkKaN9MET0k11l",
       "title": "הכל יהיה",
