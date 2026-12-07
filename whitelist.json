@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9462,
-  "last_updated": "2026-12-07T13:22:05.497Z",
+  "version": 9463,
+  "last_updated": "2026-12-07T13:57:37.403Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6xa53dop7na7ChaF0aSLy7",
+      "title": "את הכי יפה בארץ",
+      "artist": "ליעם חכמון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:57:37.403Z"
+    },
     {
       "id": "5GKAnnu2viUzsp45qoGFBC",
       "title": "הולך אחרי הלב",
