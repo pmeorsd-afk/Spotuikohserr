@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9486,
-  "last_updated": "2026-12-07T14:09:00.536Z",
+  "version": 9487,
+  "last_updated": "2026-12-07T14:09:12.461Z",
   "artists": [
+    {
+      "id": "6jFvQ0xECYaq7m8i2ffKnD",
+      "canonical_name": "Yosef Kugler",
+      "aliases": [
+        "Yosef Kugler"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:09:12.461Z"
+    },
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
       "canonical_name": "נפתלי קמפה",
