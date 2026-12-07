@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9526,
-  "last_updated": "2026-12-07T16:34:23.907Z",
+  "version": 9528,
+  "last_updated": "2026-12-07T16:34:28.122Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5PJEi2dbSm2iQalWiV7NjZ",
+      "title": "S.O.S d'un terrien en détresse",
+      "artist": "Dimash Qudaibergen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:34:28.122Z"
+    },
+    {
+      "id": "7ctX3EIYffo9t0rXRcN9Sn",
+      "title": "Love's Not Over Yet",
+      "artist": "Dimash Qudaibergen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:34:28.122Z"
+    },
     {
       "id": "6RtPijgfPKROxEzTHNRiDp",
       "title": "Rude",
