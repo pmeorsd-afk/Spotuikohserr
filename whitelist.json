@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9487,
-  "last_updated": "2026-12-07T14:09:12.461Z",
+  "version": 9489,
+  "last_updated": "2026-12-07T14:09:17.116Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ZUGGpGNjK_E",
+      "title": "מעט אור, דודי פולק, מקהלת הילדים זינגערליך. little light, dodi polak, zingerlich Choir",
+      "artist": "פירסט קלאס - First Class",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:09:17.116Z"
+    },
+    {
+      "id": "2DQY0XkHcCdPkzpWrT8jhH",
+      "title": "לאהוב ולסלוח",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:09:17.116Z"
+    },
     {
       "id": "1vKf8GEf3kuUqT9MfpCEqF",
       "title": "Vaani",
