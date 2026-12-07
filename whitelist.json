@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9457,
-  "last_updated": "2026-12-07T13:14:48.951Z",
+  "version": 9458,
+  "last_updated": "2026-12-07T13:14:53.652Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cVVYoF7ijaKPlf6hGrezo",
+      "title": "לא כאן",
+      "artist": "ליעם חכמון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:14:53.652Z"
+    },
     {
       "id": "6nbdhkS4irXji2mVrqsuAj",
       "title": "Kol Hanechalim",
