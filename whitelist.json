@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9469,
-  "last_updated": "2026-12-07T13:58:06.825Z",
+  "version": 9470,
+  "last_updated": "2026-12-07T13:58:31.468Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3axs8SrgWbHBiowVTfeYtE",
+      "title": "Yafe Lach Lihiyot Meusheret",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:58:31.468Z"
+    },
     {
       "id": "4FaeHTYlTXjgFRrsTHDRDJ",
       "title": "מעוז צור",
