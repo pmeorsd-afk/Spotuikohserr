@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9405,
-  "last_updated": "2026-12-07T08:50:48.667Z",
+  "version": 9406,
+  "last_updated": "2026-12-07T08:50:53.029Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0MTKKuLwHBxL6WLIYaK3By",
+      "title": "תחזרי",
+      "artist": "Eyal Golan, Arkadi Duchin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:53.029Z"
+    },
     {
       "id": "1BP06KmhjenucHk3yiea18",
       "title": "איתך",
