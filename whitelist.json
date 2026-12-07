@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9389,
-  "last_updated": "2026-12-07T08:49:29.826Z",
+  "version": 9390,
+  "last_updated": "2026-12-07T08:49:34.173Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1OcV53oesLQw3VTW9I3uD3",
+      "title": "Waterfalls (feat. Sam Harper & Bobby Harvey)",
+      "artist": "James Hype, Sam Harper, Bobby Harvey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:49:34.173Z"
+    },
     {
       "id": "60qbU5QgEnzBqUfXSUh0mc",
       "title": "Turn Around (Hey What's Wrong With You)",
