@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9411,
-  "last_updated": "2026-12-07T08:51:13.771Z",
+  "version": 9412,
+  "last_updated": "2026-12-07T08:51:27.868Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45U6Sk00bt1BWtOdbsphdZ",
+      "title": "תני ללכת",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:51:27.868Z"
+    },
     {
       "id": "0gKtSoGkf5WZC32mJdNiQb",
       "title": "ילדונת",
