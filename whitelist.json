@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9481,
-  "last_updated": "2026-12-07T13:59:20.178Z",
+  "version": 9483,
+  "last_updated": "2026-12-07T13:59:24.667Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4R6PkrQwRvA1eYIn56phh6",
+      "title": "מחרוזת: גם גם",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:59:24.667Z"
+    },
+    {
+      "id": "youtube:M2MTTSlPIkE",
+      "title": "Lechtele - לעכטעלע (Prod. By Yufeh Productions)",
+      "artist": "Yoel Shea",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:59:24.667Z"
+    },
     {
       "id": "0Vm8banfFEw6cUzTi096ml",
       "title": "מקס-נמס",
