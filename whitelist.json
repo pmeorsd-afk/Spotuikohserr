@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9474,
-  "last_updated": "2026-12-07T13:58:45.081Z",
+  "version": 9475,
+  "last_updated": "2026-12-07T13:58:49.280Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1tkMs9wDPknQ3ZHcKDw1ES",
+      "title": "Buy U a Drank (Shawty Snappin') (feat. Yung Joc)",
+      "artist": "T-Pain, Yung Joc",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:58:49.280Z"
+    },
     {
       "id": "59kt8H3LcmfS8foRK5dlHO",
       "title": "Bli Le'hitkaven",
