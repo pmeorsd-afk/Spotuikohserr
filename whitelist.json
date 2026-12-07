@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9402,
-  "last_updated": "2026-12-07T08:50:35.517Z",
+  "version": 9403,
+  "last_updated": "2026-12-07T08:50:40.232Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7F8kRBECpy6fB1iH3grOiV",
+      "title": "בתלם אוהבים",
+      "artist": "Regev Hod",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:40.232Z"
+    },
     {
       "id": "2e9p1raOBNU13LNN8l2m51",
       "title": "שיר לשלום",
