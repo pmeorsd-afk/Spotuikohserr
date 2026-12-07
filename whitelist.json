@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9529,
-  "last_updated": "2026-12-07T17:45:23.973Z",
+  "version": 9530,
+  "last_updated": "2026-12-07T17:45:28.581Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0uSgGBRdxXCqUstTTJdhDF",
+      "title": "טיפות",
+      "artist": "Elai Botner, Elai Botner and Yaldei Hachutz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:28.581Z"
+    },
     {
       "id": "5Hroj5K7vLpIG4FNCRIjbP",
       "title": "Best Day Of My Life",
