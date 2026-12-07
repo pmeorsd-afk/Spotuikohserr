@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9573,
-  "last_updated": "2026-12-07T20:59:55.828Z",
+  "version": 9574,
+  "last_updated": "2026-12-07T21:32:24.051Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65OR4ywy8Cgs3FDHK82Idl",
+      "title": "Higher Power",
+      "artist": "Coldplay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T21:32:24.051Z"
+    },
     {
       "id": "youtube:EEQdTNk3kmM",
       "title": "הצילה נפשי",
