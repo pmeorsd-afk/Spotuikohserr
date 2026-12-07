@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9431,
-  "last_updated": "2026-12-07T12:43:01.851Z",
+  "version": 9432,
+  "last_updated": "2026-12-07T12:43:06.395Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4KROtC2eVy4kQdDB0BaRCW",
+      "title": "טוב שבאת",
+      "artist": "Gidi Gov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:43:06.395Z"
+    },
     {
       "id": "34FHO2HnTKrcwKUoTLawNK",
       "title": "Gangsta Way",
