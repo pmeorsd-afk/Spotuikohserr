@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9416,
-  "last_updated": "2026-12-07T09:25:41.712Z",
+  "version": 9417,
+  "last_updated": "2026-12-07T11:03:34.210Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5SspwIXj8TRcelHf6iK4ip",
+      "title": "פארלה פארלה",
+      "artist": "Stephane Legar, מתן דינו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T11:03:34.210Z"
+    },
     {
       "id": "0KAiuUOrLTIkzkpfpn9jb9",
       "title": "Drive By",
