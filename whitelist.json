@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9391,
-  "last_updated": "2026-12-07T08:49:38.611Z",
+  "version": 9392,
+  "last_updated": "2026-12-07T08:49:46.554Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4v21IDELN86zH30UbqVRBn",
+      "title": "Gangsta's Paradise - Coopex Edit",
+      "artist": "Coolio, Bodybangers, Lotus, Coopex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:49:46.554Z"
+    },
     {
       "id": "3N3t4yMGy1PCF7ZbizvZbK",
       "title": "Mr. Vain - Radio Edit",
