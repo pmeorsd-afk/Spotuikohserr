@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9419,
-  "last_updated": "2026-12-07T12:42:13.125Z",
+  "version": 9421,
+  "last_updated": "2026-12-07T12:42:17.439Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qUIldjd3AwUXezDAZzumy",
+      "title": "טחינה על טלה",
+      "artist": "מוני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:42:17.439Z"
+    },
+    {
+      "id": "7a7OTjpKXdeK5TAPmCrVMN",
+      "title": "מיינדסט",
+      "artist": "סטילה, אניס נקש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:42:17.439Z"
+    },
     {
       "id": "1f6ZLti9XIYQlMzunWXnus",
       "title": "The Man Who Told Everything",
