@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9397,
-  "last_updated": "2026-12-07T08:50:12.014Z",
+  "version": 9398,
+  "last_updated": "2026-12-07T08:50:16.633Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "31QXRNTWB9niDemyafwKpT",
+      "title": "סימן שאתה צעיר",
+      "artist": "Shlishiyat gesher hayarkon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:16.633Z"
+    },
     {
       "id": "5EPnp7sORWY0ZnwnJVfKLZ",
       "title": "לתת",
