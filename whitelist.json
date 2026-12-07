@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9495,
-  "last_updated": "2026-12-07T14:19:57.385Z",
+  "version": 9496,
+  "last_updated": "2026-12-07T14:49:50.502Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:GxlXQjDBwiI",
+      "title": "חיים מרדכי עקשטיין \"והאר\" -  Haim Mordechai Ekshtein - veha'ar",
+      "artist": "חיים מרדכי עקשטיין | Chaim Mordechai Ekshtein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:49:50.502Z"
+    },
     {
       "id": "4Dgah0QFvXdNo0eBrVX2jY",
       "title": "מחרוזת: טליה",
