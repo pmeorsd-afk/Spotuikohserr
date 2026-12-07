@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9484,
-  "last_updated": "2026-12-07T14:08:51.314Z",
+  "version": 9485,
+  "last_updated": "2026-12-07T14:08:55.681Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4NTWZqvfQTlOMitlVn6tew",
+      "title": "The Show Goes On",
+      "artist": "Lupe Fiasco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:08:55.681Z"
+    },
     {
       "id": "youtube:THpb0YsCut0",
       "title": "שרולי פטמן \\\\ מחרוזת חנוכה",
