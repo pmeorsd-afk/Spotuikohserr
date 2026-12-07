@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9520,
-  "last_updated": "2026-12-07T16:10:56.121Z",
+  "version": 9522,
+  "last_updated": "2026-12-07T16:11:01.040Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JPntF36B28bSTUkjplyNd",
+      "title": "Walk It Out",
+      "artist": "Unk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:11:01.040Z"
+    },
+    {
+      "id": "13aEMVQuD0wMNatruL8Ifb",
+      "title": "באמת",
+      "artist": "יוסף נטיב, Yonatan Razel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:11:01.040Z"
+    },
     {
       "id": "youtube:Ks7FvvCR5BM",
       "title": "רביב כנר - רסיסים (רוני מלר רמיקס)",
