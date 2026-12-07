@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9428,
-  "last_updated": "2026-12-07T12:42:46.494Z",
+  "version": 9429,
+  "last_updated": "2026-12-07T12:42:50.481Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5khyZ6i90wirRWomPrZAjL",
+      "title": "שיר חייל - Remastered",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:42:50.481Z"
+    },
     {
       "id": "6HtJjxTAR3endQ2v7lZlvi",
       "title": "יוסף",
