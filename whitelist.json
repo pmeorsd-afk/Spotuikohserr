@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9458,
-  "last_updated": "2026-12-07T13:14:53.652Z",
+  "version": 9459,
+  "last_updated": "2026-12-07T13:21:55.241Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0e39BgGLhWEZLjW9uZi43M",
+      "title": "ילד טוב",
+      "artist": "ליעם חכמון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:21:55.241Z"
+    },
     {
       "id": "5cVVYoF7ijaKPlf6hGrezo",
       "title": "לא כאן",
