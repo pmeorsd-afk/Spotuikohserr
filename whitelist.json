@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9353,
-  "last_updated": "2026-12-07T08:47:06.888Z",
+  "version": 9355,
+  "last_updated": "2026-12-07T08:47:10.974Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6UNereE4jlAGZJytewHppr",
+      "title": "ארץ עצובה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:47:10.974Z"
+    },
+    {
+      "id": "23TWTyKCgWjUUxfLmI8jzC",
+      "title": "שעון החול",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:47:10.974Z"
+    },
     {
       "id": "1we4dRjRJnYc7lCoveGCqP",
       "title": "רכבת זהב",
