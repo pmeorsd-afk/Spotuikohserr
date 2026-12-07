@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9361,
-  "last_updated": "2026-12-07T08:47:23.698Z",
+  "version": 9362,
+  "last_updated": "2026-12-07T08:47:28.608Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rcBqE9ivxXzLebejJbdqb",
+      "title": "שיר לטל 2",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:47:28.608Z"
+    },
     {
       "id": "0jTxA7fTYgns8flQZrIYNi",
       "title": "עיירת פיתוח",
