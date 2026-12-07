@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9396,
-  "last_updated": "2026-12-07T08:50:07.148Z",
+  "version": 9397,
+  "last_updated": "2026-12-07T08:50:12.014Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5EPnp7sORWY0ZnwnJVfKLZ",
+      "title": "לתת",
+      "artist": "Boaz Sharabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:12.014Z"
+    },
     {
       "id": "1eZ9RgBIL02QsSIEfcf4wF",
       "title": "יחידה שלי",
