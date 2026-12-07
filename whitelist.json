@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9368,
-  "last_updated": "2026-12-07T08:48:10.170Z",
+  "version": 9370,
+  "last_updated": "2026-12-07T08:48:14.372Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7sCssGyQOryUbOsULpF8uf",
+      "title": "כל החיים איתך מכבי",
+      "artist": "Chen Mantsoor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:14.372Z"
+    },
+    {
+      "id": "1rQpG7V9nEuF7ep3vKY42E",
+      "title": "זהב וגחלים",
+      "artist": "Maor Ashkenazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:14.372Z"
+    },
     {
       "id": "2m2T6hOJbsabF3BYlAAiDL",
       "title": "רמת אליהו",
