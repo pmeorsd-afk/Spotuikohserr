@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9509,
-  "last_updated": "2026-12-07T15:48:30.344Z",
+  "version": 9511,
+  "last_updated": "2026-12-07T15:48:34.836Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08RiaoqHSd32L4Iw3bmvN0",
+      "title": "Situation - Re-Recorded Remix; 2008 Remastered Version",
+      "artist": "Yazoo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:48:34.836Z"
+    },
+    {
+      "id": "6i8NfUQgIiZebRzM9mMwqW",
+      "title": "The Other Side of Love - Remixed Extended Version; 2008 Remastered Version",
+      "artist": "Yazoo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:48:34.836Z"
+    },
     {
       "id": "0AA6zq5ArZ1sSH7VIMi4NK",
       "title": "This Is Why I'm Hot",
