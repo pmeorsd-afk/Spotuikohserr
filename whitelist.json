@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9567,
-  "last_updated": "2026-12-07T20:47:52.122Z",
+  "version": 9568,
+  "last_updated": "2026-12-07T20:47:59.182Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3RRmCLgJ7g0vhTMrpLCGNM",
+      "title": "אולי נדבר",
+      "artist": "Nadav Guedj",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:47:59.182Z"
+    },
     {
       "id": "6CjtS2JZH9RkDz5UVInsa9",
       "title": "Thrift Shop (feat. Wanz)",
