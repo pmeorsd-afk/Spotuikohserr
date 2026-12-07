@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9409,
-  "last_updated": "2026-12-07T08:51:02.630Z",
+  "version": 9410,
+  "last_updated": "2026-12-07T08:51:08.028Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KebQBGy1F4Fizx8S2KvWn",
+      "title": "פלוגה בקו (או לגמרי במקרה)",
+      "artist": "Meir Ariel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:51:08.028Z"
+    },
     {
       "id": "4sQJ3N4ntEkAxOPX5kP73i",
       "title": "דברים שרציתי לומר",
