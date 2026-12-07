@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9392,
-  "last_updated": "2026-12-07T08:49:46.554Z",
+  "version": 9393,
+  "last_updated": "2026-12-07T08:49:50.463Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7oruyQ20NVWvBaP5jFQIEC",
+      "title": "הרי את מקודשת לי",
+      "artist": "Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:49:50.463Z"
+    },
     {
       "id": "4v21IDELN86zH30UbqVRBn",
       "title": "Gangsta's Paradise - Coopex Edit",
