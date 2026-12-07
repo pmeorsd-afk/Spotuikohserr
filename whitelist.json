@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9522,
-  "last_updated": "2026-12-07T16:11:01.040Z",
+  "version": 9523,
+  "last_updated": "2026-12-07T16:11:05.841Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6PTZAhvVmUwh2HQGUKptUA",
+      "title": "אופי של שטן",
+      "artist": "ישראל אס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:11:05.841Z"
+    },
     {
       "id": "0JPntF36B28bSTUkjplyNd",
       "title": "Walk It Out",
