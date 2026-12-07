@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9565,
-  "last_updated": "2026-12-07T20:21:50.359Z",
+  "version": 9566,
+  "last_updated": "2026-12-07T20:31:33.026Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5JVbvCHX10U2pLa5DEqGav",
+      "title": "Safe and Sound",
+      "artist": "Capital Cities",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:31:33.026Z"
+    },
     {
       "id": "3CA8eNZ0qIeWovaCt226ui",
       "title": "לאן",
