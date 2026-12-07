@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9543,
-  "last_updated": "2026-12-07T17:46:04.451Z",
+  "version": 9545,
+  "last_updated": "2026-12-07T17:46:10.078Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "31tjImR06JCJswXViIvFuk",
+      "title": "Alive",
+      "artist": "One Direction",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:46:10.078Z"
+    },
+    {
+      "id": "4eVLr6qqev7r6QC4ebXPFc",
+      "title": "Outlines (feat. Jason Vena)",
+      "artist": "All Time Low, Jason Vena",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:46:10.078Z"
+    },
     {
       "id": "5WHACgW5H1aCA2FXILZt8D",
       "title": "Paint You Wings",
