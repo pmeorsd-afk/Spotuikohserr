@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9569,
-  "last_updated": "2026-12-07T20:48:04.022Z",
+  "version": 9571,
+  "last_updated": "2026-12-07T20:48:08.184Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6SsIHyxHGkKaN9MET0k11l",
+      "title": "הכל יהיה",
+      "artist": "הפיל הכחול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:48:08.184Z"
+    },
+    {
+      "id": "6nzFHhR7W9YtHntIvsHuj6",
+      "title": "המורה הכי גדול",
+      "artist": "Hoodyman, גפן גרינברג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:48:08.184Z"
+    },
     {
       "id": "5u1SdY0DsTT70W4ZMFgdar",
       "title": "השיר של עומר",
