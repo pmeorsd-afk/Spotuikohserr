@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9545,
-  "last_updated": "2026-12-07T17:46:10.078Z",
+  "version": 9546,
+  "last_updated": "2026-12-07T17:46:14.891Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GhJIMWAw0uMLgkdbt6uMz",
+      "title": "Fallin’ (Adrenaline)",
+      "artist": "Why Don't We",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:46:14.891Z"
+    },
     {
       "id": "31tjImR06JCJswXViIvFuk",
       "title": "Alive",
