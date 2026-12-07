@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9548,
-  "last_updated": "2026-12-07T18:12:44.621Z",
+  "version": 9549,
+  "last_updated": "2026-12-07T18:53:16.666Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Tbpp3OLLClPJF8t1DmrFD",
+      "title": "Nuthin' But A \"G\" Thang",
+      "artist": "Dr. Dre, Snoop Dogg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T18:53:16.666Z"
+    },
     {
       "id": "49pn67BTjYDLqzDkOFrm1E",
       "title": "עכשיו התור לאהבה",
