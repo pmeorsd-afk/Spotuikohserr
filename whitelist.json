@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9476,
-  "last_updated": "2026-12-07T13:58:59.984Z",
+  "version": 9477,
+  "last_updated": "2026-12-07T13:59:07.281Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:spJM978Ga8w",
+      "title": "נס",
+      "artist": "הלל מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:59:07.281Z"
+    },
     {
       "id": "6oYinjvJE6PP3RFgRruHBD",
       "title": "Dvash Basfataim",
