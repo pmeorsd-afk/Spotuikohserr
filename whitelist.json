@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9373,
-  "last_updated": "2026-12-07T08:48:27.191Z",
+  "version": 9375,
+  "last_updated": "2026-12-07T08:48:32.866Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1auxYwYrFRqZP7t3s7w4um",
+      "title": "Ni**as In Paris",
+      "artist": "JAŸ-Z, Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:32.866Z"
+    },
+    {
+      "id": "21SBIVnYOtItErzPQuxTxB",
+      "title": "תני לי את הלב",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:32.866Z"
+    },
     {
       "id": "youtube:BMdfX3LnHK0",
       "title": "Wandering Thoughts - Relaxing Piano Music for Sleeping, Studying & Relaxation",
