@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9540,
-  "last_updated": "2026-12-07T17:45:55.073Z",
+  "version": 9542,
+  "last_updated": "2026-12-07T17:45:59.524Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5G9gFoH731xDHl73LHlZ8o",
+      "title": "The Other Side",
+      "artist": "All Time Low",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:59.524Z"
+    },
+    {
+      "id": "3tOMfrPR21mgkR1KuuVIh7",
+      "title": "Get Down On Your Knees And Tell Me You Love Me",
+      "artist": "All Time Low",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:59.524Z"
+    },
     {
       "id": "3nf8hgFK0tMzvjGWkAnS9s",
       "title": "Dancing With A Wolf",
