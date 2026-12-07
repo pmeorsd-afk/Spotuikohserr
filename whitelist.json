@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9496,
-  "last_updated": "2026-12-07T14:49:50.502Z",
+  "version": 9497,
+  "last_updated": "2026-12-07T14:49:54.998Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Nq5lE0CeOAAAqN4qhkbZU",
+      "title": "Suga Suga",
+      "artist": "Baby Bash, Frankie J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:49:54.998Z"
+    },
     {
       "id": "youtube:GxlXQjDBwiI",
       "title": "חיים מרדכי עקשטיין \"והאר\" -  Haim Mordechai Ekshtein - veha'ar",
