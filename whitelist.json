@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9439,
-  "last_updated": "2026-12-07T12:58:05.322Z",
+  "version": 9442,
+  "last_updated": "2026-12-07T12:58:09.621Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XqM8hLCEYlbnFjoWwqtFv",
+      "title": "Angel Numbers / Ten Toes",
+      "artist": "Chris Brown",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:09.621Z"
+    },
+    {
+      "id": "6bOLRTULQUiXeVnxOIPZVA",
+      "title": "Gyal You a Party Animal",
+      "artist": "Charly Black",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:09.621Z"
+    },
+    {
+      "id": "5oY0bynAPKr5qL8EUgjoIY",
+      "title": "You're the Reason",
+      "artist": "Etham",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:09.621Z"
+    },
     {
       "id": "2q4rjDy9WhaN3o9MvDbO21",
       "title": "Kiss Me Thru The Phone",
