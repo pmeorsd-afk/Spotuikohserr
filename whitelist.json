@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9363,
-  "last_updated": "2026-12-07T08:47:34.226Z",
+  "version": 9364,
+  "last_updated": "2026-12-07T08:47:38.703Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41UiAme7KRRJxIrqwL9yWj",
+      "title": "אף אחד לא יושב פה + אז הלכתי - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:47:38.703Z"
+    },
     {
       "id": "7ewC37Xoyq2rN2xEkVAl2y",
       "title": "מחרוזת חנוכה טראנס",
