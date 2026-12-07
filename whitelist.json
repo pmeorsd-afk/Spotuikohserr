@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9450,
-  "last_updated": "2026-12-07T13:00:01.937Z",
+  "version": 9452,
+  "last_updated": "2026-12-07T13:00:09.208Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Tvzf3VEi16JMhAgOwdt2y",
+      "title": "Birds",
+      "artist": "Imagine Dragons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:00:09.208Z"
+    },
+    {
+      "id": "5J4FiKDJIdJ8AKx2gaWMt4",
+      "title": "Your Number",
+      "artist": "Ayo Jay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:00:09.208Z"
+    },
     {
       "id": "37kqSGfHA21tp0jSmqZ1IR",
       "title": "Glow",
