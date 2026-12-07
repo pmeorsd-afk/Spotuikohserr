@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9483,
-  "last_updated": "2026-12-07T13:59:24.667Z",
+  "version": 9484,
+  "last_updated": "2026-12-07T14:08:51.314Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:THpb0YsCut0",
+      "title": "שרולי פטמן \\\\ מחרוזת חנוכה",
+      "artist": "שרולי פטמן | sruli fetman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:08:51.314Z"
+    },
     {
       "id": "4R6PkrQwRvA1eYIn56phh6",
       "title": "מחרוזת: גם גם",
