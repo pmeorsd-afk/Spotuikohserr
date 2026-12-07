@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9501,
-  "last_updated": "2026-12-07T14:50:15.104Z",
+  "version": 9502,
+  "last_updated": "2026-12-07T15:00:03.221Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ift0ootAoXTQGHzZCXO0G",
+      "title": "גיבורי על",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:00:03.221Z"
+    },
     {
       "id": "4T5Y25pWs2pVZVcFIqFuf8",
       "title": "You Should Be Dancing",
