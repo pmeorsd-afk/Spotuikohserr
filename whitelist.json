@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9434,
-  "last_updated": "2026-12-07T12:57:43.030Z",
+  "version": 9435,
+  "last_updated": "2026-12-07T12:57:48.845Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1XRZIQsDpEPANGbz80n9YR",
+      "title": "הביתה",
+      "artist": "Cohen, Kathleen Eligado",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:57:48.845Z"
+    },
     {
       "id": "3L77xahAMzfr7LLXIU3uRn",
       "title": "טופ אמסי",
