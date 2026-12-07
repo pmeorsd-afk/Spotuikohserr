@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9575,
-  "last_updated": "2026-12-07T21:34:40.367Z",
+  "version": 9576,
+  "last_updated": "2026-12-07T21:44:22.624Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "24futxi7j75kgGXiumTEn2",
+      "title": "Don't Let Me Drown - From F1® The Movie",
+      "artist": "Burna Boy, F1 The Album",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T21:44:22.624Z"
+    },
     {
       "id": "1RXPfy6ZpTXCbeE5rmwhDu",
       "title": "שיר",
