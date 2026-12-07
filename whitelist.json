@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9559,
-  "last_updated": "2026-12-07T20:13:35.168Z",
+  "version": 9560,
+  "last_updated": "2026-12-07T20:13:38.853Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6hTcuIQa0sxrrByu9wTD7s",
+      "title": "Born to Run",
+      "artist": "Bruce Springsteen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:13:38.853Z"
+    },
     {
       "id": "3p8VuChjDae8lY7fx91Esy",
       "title": "גולם",
