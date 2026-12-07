@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9479,
-  "last_updated": "2026-12-07T13:59:15.614Z",
+  "version": 9481,
+  "last_updated": "2026-12-07T13:59:20.178Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Vm8banfFEw6cUzTi096ml",
+      "title": "מקס-נמס",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:59:20.178Z"
+    },
+    {
+      "id": "youtube:x_XQEO-vS14",
+      "title": "פלאם",
+      "artist": "Mendy twerski, Sruli pels",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:59:20.178Z"
+    },
     {
       "id": "132aGUI2X55B8F4wVmFk7k",
       "title": "אבינו מלכנו",
