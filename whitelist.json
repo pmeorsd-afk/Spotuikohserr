@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9366,
-  "last_updated": "2026-12-07T08:47:59.354Z",
+  "version": 9367,
+  "last_updated": "2026-12-07T08:48:05.524Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7MZRTWTq6Q3UEOhp3pVR2T",
+      "title": "Voyage",
+      "artist": "Yahel, Eyal Barkan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:05.524Z"
+    },
     {
       "id": "1ko2lVN0vKGUl9zrU0qSlT",
       "title": "Just the Two of Us (feat. Bill Withers)",
