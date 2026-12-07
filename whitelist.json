@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9404,
-  "last_updated": "2026-12-07T08:50:44.495Z",
+  "version": 9405,
+  "last_updated": "2026-12-07T08:50:48.667Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1BP06KmhjenucHk3yiea18",
+      "title": "איתך",
+      "artist": "Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:48.667Z"
+    },
     {
       "id": "6VuYs0J5s4XAMBXpRUFO8i",
       "title": "בעקבי הדרך",
