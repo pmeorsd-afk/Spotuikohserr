@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9406,
-  "last_updated": "2026-12-07T08:50:53.029Z",
+  "version": 9408,
+  "last_updated": "2026-12-07T08:50:57.762Z",
   "artists": [
+    {
+      "id": "2EbXhITHfZlpCoD998Dctr",
+      "canonical_name": "Shmueli Ungar",
+      "aliases": [
+        "Shmueli Ungar"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:57.762Z"
+    },
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
       "canonical_name": "The Yeshiva Boys Choir",
@@ -4522,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Mc5SowqmU0qM25x3blFY4",
+      "title": "Dirshu",
+      "artist": "Shmueli Ungar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:57.762Z"
+    },
     {
       "id": "0MTKKuLwHBxL6WLIYaK3By",
       "title": "תחזרי",
