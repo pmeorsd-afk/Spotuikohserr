@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9562,
-  "last_updated": "2026-12-07T20:13:55.716Z",
+  "version": 9564,
+  "last_updated": "2026-12-07T20:21:45.940Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Nm8h73ycDG2saCnZV8poF",
+      "title": "Dragula",
+      "artist": "Rob Zombie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:21:45.940Z"
+    },
+    {
+      "id": "2b6tqiNy8IBVb2XczeXB9B",
+      "title": "שמתי לי פודרה",
+      "artist": "Eviatar Banai, Efrat Ben Zur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:21:45.940Z"
+    },
     {
       "id": "3ywRHRZM1OHj57zehAYnz0",
       "title": "אבא אבא אבא",
