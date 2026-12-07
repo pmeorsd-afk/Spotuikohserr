@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9494,
-  "last_updated": "2026-12-07T14:19:53.202Z",
+  "version": 9495,
+  "last_updated": "2026-12-07T14:19:57.385Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Dgah0QFvXdNo0eBrVX2jY",
+      "title": "מחרוזת: טליה",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:19:57.385Z"
+    },
     {
       "id": "05Sgj1Hx03ZXc57gsV1kfX",
       "title": "It's Goin' Down (feat. Nitti)",
