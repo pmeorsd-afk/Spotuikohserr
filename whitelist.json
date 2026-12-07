@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9536,
-  "last_updated": "2026-12-07T17:45:46.558Z",
+  "version": 9539,
+  "last_updated": "2026-12-07T17:45:50.548Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5kJnMbsCBwvQKswaQIFa6X",
+      "title": "We All Get Lonely",
+      "artist": "The Wrecks, TOMI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:50.548Z"
+    },
+    {
+      "id": "7s7v5EoNLD6TwDu4Nw51Oy",
+      "title": "Are You Listening Yet?",
+      "artist": "Harry Styles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:50.548Z"
+    },
+    {
+      "id": "2ATwF7zlhJJY8lqWj2p7lS",
+      "title": "אני אשתגע",
+      "artist": "Chava Alberstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T17:45:50.548Z"
+    },
     {
       "id": "7rHruB5fZytxP8vjOb1RSo",
       "title": "אצלך בעולם",
