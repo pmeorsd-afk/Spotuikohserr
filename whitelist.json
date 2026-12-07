@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9453,
-  "last_updated": "2026-12-07T13:06:04.761Z",
+  "version": 9454,
+  "last_updated": "2026-12-07T13:10:24.404Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "757GyZ9Uf8rs3EHO4a8chx",
+      "title": "סלח לי אבי כי חטאתי",
+      "artist": "Ravid Plotnik, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:10:24.404Z"
+    },
     {
       "id": "1Ser4X0TKttOvo8bgdytTP",
       "title": "Come Get Her",
