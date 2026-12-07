@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9554,
-  "last_updated": "2026-12-07T20:13:10.361Z",
+  "version": 9555,
+  "last_updated": "2026-12-07T20:13:14.777Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5TKvNqrcXRmn2LcogplVlN",
+      "title": "מנגינות 2 MANGINOTE",
+      "artist": "ישראל סוסנה ותזמורתו, דור אסרף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:13:14.777Z"
+    },
     {
       "id": "057YRaQ57p70MVg4hMIIkB",
       "title": "Камин (feat. JONY)",
