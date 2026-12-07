@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9502,
-  "last_updated": "2026-12-07T15:00:03.221Z",
+  "version": 9503,
+  "last_updated": "2026-12-07T15:00:07.691Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:2ZU0svosdoE",
+      "title": "הנרות הללו | אברהם פריד",
+      "artist": "במה כהלכה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:00:07.691Z"
+    },
     {
       "id": "2ift0ootAoXTQGHzZCXO0G",
       "title": "גיבורי על",
