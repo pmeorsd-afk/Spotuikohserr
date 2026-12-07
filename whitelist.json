@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9449,
-  "last_updated": "2026-12-07T12:59:57.696Z",
+  "version": 9450,
+  "last_updated": "2026-12-07T13:00:01.937Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "37kqSGfHA21tp0jSmqZ1IR",
+      "title": "Glow",
+      "artist": "Livingston",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:00:01.937Z"
+    },
     {
       "id": "06f90Spqi6uyN2lLyNVSic",
       "title": "let it be",
