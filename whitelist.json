@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9492,
-  "last_updated": "2026-12-07T14:09:31.977Z",
+  "version": 9493,
+  "last_updated": "2026-12-07T14:12:59.724Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:WXWVWlEIhcI",
+      "title": "קומזיץ תודה להשם - צביקי לוקר במחרוזת מרגשת",
+      "artist": "צביקי לוקר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:12:59.724Z"
+    },
     {
       "id": "youtube:Of6kvRrqdrg",
       "title": "וזכנו לראות בנים - מוטי גולדמן , יואלי קליין , מקהלת מלכות , נחמן הלביץ ונחמן צוקר",
