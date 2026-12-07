@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9514,
-  "last_updated": "2026-12-07T15:48:44.007Z",
+  "version": 9515,
+  "last_updated": "2026-12-07T16:10:46.415Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6OEolOOk9Gh9bqkdpfIOl0",
+      "title": "Ridin' Solo",
+      "artist": "Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:10:46.415Z"
+    },
     {
       "id": "5ZxCk43qwHrzVUahCyRLEm",
       "title": "Down On Me",
