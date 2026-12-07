@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9460,
-  "last_updated": "2026-12-07T13:22:00.408Z",
+  "version": 9462,
+  "last_updated": "2026-12-07T13:22:05.497Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GKAnnu2viUzsp45qoGFBC",
+      "title": "הולך אחרי הלב",
+      "artist": "ליעם חכמון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:22:05.497Z"
+    },
+    {
+      "id": "4q6dqyGM25sKFU8nYAGRe4",
+      "title": "Show Me (feat. Chris Brown)",
+      "artist": "Kid Ink, Chris Brown",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:22:05.497Z"
+    },
     {
       "id": "7LRx8uxzJaZqzUrQMaTkET",
       "title": "פוצי מוצי",
