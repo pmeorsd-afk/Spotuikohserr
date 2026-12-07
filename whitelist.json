@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9437,
-  "last_updated": "2026-12-07T12:58:00.049Z",
+  "version": 9439,
+  "last_updated": "2026-12-07T12:58:05.322Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2q4rjDy9WhaN3o9MvDbO21",
+      "title": "Kiss Me Thru The Phone",
+      "artist": "Soulja Boy, Sammie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:05.322Z"
+    },
+    {
+      "id": "3Abz2n45KtMUYlGZOdLmIw",
+      "title": "ניגונה של השכונה",
+      "artist": "Izhar Cohan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:05.322Z"
+    },
     {
       "id": "26dpHItKAeJB3LvuJtGmji",
       "title": "איך הוא שר",
