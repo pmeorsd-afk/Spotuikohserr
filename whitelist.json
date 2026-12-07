@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9564,
-  "last_updated": "2026-12-07T20:21:45.940Z",
+  "version": 9565,
+  "last_updated": "2026-12-07T20:21:50.359Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CA8eNZ0qIeWovaCt226ui",
+      "title": "לאן",
+      "artist": "Vibe Ish",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:21:50.359Z"
+    },
     {
       "id": "6Nm8h73ycDG2saCnZV8poF",
       "title": "Dragula",
