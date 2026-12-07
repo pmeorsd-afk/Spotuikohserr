@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9417,
-  "last_updated": "2026-12-07T11:03:34.210Z",
+  "version": 9418,
+  "last_updated": "2026-12-07T11:03:38.499Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "57x4j8rqqnjFnbwH8F3Dqq",
+      "title": "זורק ת'עניבה - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T11:03:38.499Z"
+    },
     {
       "id": "5SspwIXj8TRcelHf6iK4ip",
       "title": "פארלה פארלה",
