@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9524,
-  "last_updated": "2026-12-07T16:34:18.966Z",
+  "version": 9526,
+  "last_updated": "2026-12-07T16:34:23.907Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6RtPijgfPKROxEzTHNRiDp",
+      "title": "Rude",
+      "artist": "MAGIC!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:34:23.907Z"
+    },
+    {
+      "id": "3noSEqH5g2rKUMmYTWJA8C",
+      "title": "רצה ה'",
+      "artist": "שלומי אסקל, מנדי ברנדויין, מקהלת מלכות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T16:34:23.907Z"
+    },
     {
       "id": "3Yb6Pk7QU9gGEfmosVxIYa",
       "title": "יהלומים לבנים",
