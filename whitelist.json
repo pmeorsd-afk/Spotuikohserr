@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9455,
-  "last_updated": "2026-12-07T13:10:29.525Z",
+  "version": 9456,
+  "last_updated": "2026-12-07T13:14:44.538Z",
   "artists": [
+    {
+      "id": "7s5sPhhGqTX43KhnMKjQot",
+      "canonical_name": "נפתלי קמפה",
+      "aliases": [
+        "נפתלי קמפה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:14:44.538Z"
+    },
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
       "canonical_name": "Shmueli Ungar",
