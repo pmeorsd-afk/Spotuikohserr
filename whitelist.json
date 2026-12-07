@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9399,
-  "last_updated": "2026-12-07T08:50:20.596Z",
+  "version": 9400,
+  "last_updated": "2026-12-07T08:50:26.284Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ZIcmaf2EjArhHAUSQSHUK",
+      "title": "אולי השנים",
+      "artist": "Avner Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:26.284Z"
+    },
     {
       "id": "5Zr1vjwZCtU1KOewFhaAZL",
       "title": "פורים 2026",
