@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9436,
-  "last_updated": "2026-12-07T12:57:54.516Z",
+  "version": 9437,
+  "last_updated": "2026-12-07T12:58:00.049Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "26dpHItKAeJB3LvuJtGmji",
+      "title": "איך הוא שר",
+      "artist": "Danny Robas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:58:00.049Z"
+    },
     {
       "id": "1XRZIQsDpEPANGbz80n9YR",
       "title": "הביתה",
