@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9371,
-  "last_updated": "2026-12-07T08:48:18.773Z",
+  "version": 9372,
+  "last_updated": "2026-12-07T08:48:22.947Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Mx33D4OpbGI",
+      "title": "מעוז צור ישועתי - שיר לחנוכה - Ma'oz Tzur hanukkah song",
+      "artist": "Meir Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:22.947Z"
+    },
     {
       "id": "61azKCb32LGfcZq9xidfL0",
       "title": "Shake Ya Boom Boom",
