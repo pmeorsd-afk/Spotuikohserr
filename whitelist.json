@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9504,
-  "last_updated": "2026-12-07T15:04:22.152Z",
+  "version": 9505,
+  "last_updated": "2026-12-07T15:18:54.903Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Lz4iCypeUTy62CP3Xwk6i",
+      "title": "Stayin' Alive - From \"Saturday Night Fever\" Soundtrack",
+      "artist": "Bee Gees",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:18:54.903Z"
+    },
     {
       "id": "1bM50INir8voAkVoKuvEUI",
       "title": "OMG (feat. will.i.am)",
