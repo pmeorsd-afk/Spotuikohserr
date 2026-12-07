@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9430,
-  "last_updated": "2026-12-07T12:42:57.874Z",
+  "version": 9431,
+  "last_updated": "2026-12-07T12:43:01.851Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34FHO2HnTKrcwKUoTLawNK",
+      "title": "Gangsta Way",
+      "artist": "French Montana, Fetty Wap, Chris Brown",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:43:01.851Z"
+    },
     {
       "id": "5xYC48nOppVemY6U5GRGTb",
       "title": "Memories (feat. Kid Cudi)",
