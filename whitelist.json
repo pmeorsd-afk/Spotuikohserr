@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9551,
-  "last_updated": "2026-12-07T18:53:26.248Z",
+  "version": 9552,
+  "last_updated": "2026-12-07T18:53:30.778Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vQbuQcyTflfCIOu3Uzzya",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T18:53:30.778Z"
+    },
     {
       "id": "6VB62g6xGgX2ZUoVM4tMHi",
       "title": "Любовь уставших лебедей",
