@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9490,
-  "last_updated": "2026-12-07T14:09:22.120Z",
+  "version": 9491,
+  "last_updated": "2026-12-07T14:09:26.949Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:rOS_2kkZa1g",
+      "title": "Ana Be'Koach",
+      "artist": "Ari Heiman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:09:26.949Z"
+    },
     {
       "id": "7zL60H1bw7LpYdt0FJ8d8r",
       "title": "מחרוזת: ספרי לי",
