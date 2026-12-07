@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9558,
-  "last_updated": "2026-12-07T20:13:30.810Z",
+  "version": 9559,
+  "last_updated": "2026-12-07T20:13:35.168Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3p8VuChjDae8lY7fx91Esy",
+      "title": "גולם",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:13:35.168Z"
+    },
     {
       "id": "2mGGqzRrPOYhgv4MSG6Fhq",
       "title": "‏קורבן",
