@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9568,
-  "last_updated": "2026-12-07T20:47:59.182Z",
+  "version": 9569,
+  "last_updated": "2026-12-07T20:48:04.022Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5u1SdY0DsTT70W4ZMFgdar",
+      "title": "השיר של עומר",
+      "artist": "Maor Ashkenazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T20:48:04.022Z"
+    },
     {
       "id": "3RRmCLgJ7g0vhTMrpLCGNM",
       "title": "אולי נדבר",
