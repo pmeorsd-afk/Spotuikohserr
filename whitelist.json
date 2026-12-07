@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9365,
-  "last_updated": "2026-12-07T08:47:53.708Z",
+  "version": 9366,
+  "last_updated": "2026-12-07T08:47:59.354Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ko2lVN0vKGUl9zrU0qSlT",
+      "title": "Just the Two of Us (feat. Bill Withers)",
+      "artist": "Grover Washington, Jr., Bill Withers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:47:59.354Z"
+    },
     {
       "id": "655meSU8eZAC3sFtp5Mf70",
       "title": "נסיכה + נועצת מבט + בניתי עלייך + בוקרשט - Live",
