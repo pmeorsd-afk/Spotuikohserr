@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9379,
-  "last_updated": "2026-12-07T08:48:52.086Z",
+  "version": 9380,
+  "last_updated": "2026-12-07T08:48:56.273Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:qLvngUnLNFM",
+      "title": "Richard Clayderman - Mano a Mano",
+      "artist": "piccinini02",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:56.273Z"
+    },
     {
       "id": "youtube:q6WnVITWl7I",
       "title": "Richard Clayderman - Over the Rainbow",
