@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9506,
-  "last_updated": "2026-12-07T15:18:58.964Z",
+  "version": 9507,
+  "last_updated": "2026-12-07T15:36:28.806Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0FSU4N4HM9LgxpoSWADmWf",
+      "title": "Swing",
+      "artist": "Savage, Soulja Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:36:28.806Z"
+    },
     {
       "id": "6ATrsVaZT7XjkCynxM8cTS",
       "title": "Turn My Swag On",
