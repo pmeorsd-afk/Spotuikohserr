@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9493,
-  "last_updated": "2026-12-07T14:12:59.724Z",
+  "version": 9494,
+  "last_updated": "2026-12-07T14:19:53.202Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "05Sgj1Hx03ZXc57gsV1kfX",
+      "title": "It's Goin' Down (feat. Nitti)",
+      "artist": "Yung Joc, NITTI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:19:53.202Z"
+    },
     {
       "id": "youtube:WXWVWlEIhcI",
       "title": "קומזיץ תודה להשם - צביקי לוקר במחרוזת מרגשת",
