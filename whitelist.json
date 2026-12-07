@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9507,
-  "last_updated": "2026-12-07T15:36:28.806Z",
+  "version": 9508,
+  "last_updated": "2026-12-07T15:43:00.687Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xkQdy0cy5ymoWT7nedvLz",
+      "title": "Whatcha Say",
+      "artist": "Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:43:00.687Z"
+    },
     {
       "id": "0FSU4N4HM9LgxpoSWADmWf",
       "title": "Swing",
