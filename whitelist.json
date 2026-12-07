@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9505,
-  "last_updated": "2026-12-07T15:18:54.903Z",
+  "version": 9506,
+  "last_updated": "2026-12-07T15:18:58.964Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ATrsVaZT7XjkCynxM8cTS",
+      "title": "Turn My Swag On",
+      "artist": "Soulja Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T15:18:58.964Z"
+    },
     {
       "id": "2Lz4iCypeUTy62CP3Xwk6i",
       "title": "Stayin' Alive - From \"Saturday Night Fever\" Soundtrack",
