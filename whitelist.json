@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9377,
-  "last_updated": "2026-12-07T08:48:40.946Z",
+  "version": 9378,
+  "last_updated": "2026-12-07T08:48:45.220Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Ez_dU_sVVwQ",
+      "title": "Richard Clayderman - Don't Cry For Me Argentina",
+      "artist": "2beniek",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:48:45.220Z"
+    },
     {
       "id": "youtube:v2Sihf8qIVg",
       "title": "Richard Clayderman E Penso a Te",
