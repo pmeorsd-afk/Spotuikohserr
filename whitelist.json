@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9500,
-  "last_updated": "2026-12-07T14:50:10.469Z",
+  "version": 9501,
+  "last_updated": "2026-12-07T14:50:15.104Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4T5Y25pWs2pVZVcFIqFuf8",
+      "title": "You Should Be Dancing",
+      "artist": "Bee Gees",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T14:50:15.104Z"
+    },
     {
       "id": "2hNf1rawV2XAZ6Jld2Fxwf",
       "title": "Always On Time",
