@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9447,
-  "last_updated": "2026-12-07T12:59:46.505Z",
+  "version": 9448,
+  "last_updated": "2026-12-07T12:59:52.852Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -72420,6 +72420,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-07T12:59:46.505Z"
+    },
+    {
+      "id": "0a5c736cdcf3c1fffa6ed4781342f422494592b1e0bd9fc0",
+      "url": "https://www.omnycontent.com/d/playlist/243ccf3a-ffca-4fdf-a788-a5c500074b35/c241ecaf-a56d-47c2-858b-a5c50041192a/78b182ec-212b-4fb0-8a70-a5c500411933/image.jpg?t=1457582222&size=Large",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-07T12:59:52.852Z"
     }
   ],
   "search_images": [
