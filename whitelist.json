@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9465,
-  "last_updated": "2026-12-07T13:57:47.706Z",
+  "version": 9466,
+  "last_updated": "2026-12-07T13:57:58.040Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:2UE_ww9lNl8",
+      "title": "אוסף שירי חנוכה | עמירן דביר וחברים - יו״ר הכנסת אמיר אוחנה & שלמה גרוניך & ישי לפידות & קלוד דדיה",
+      "artist": "עמירן דביר Amiran Dvir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:57:58.040Z"
+    },
     {
       "id": "youtube:6u7kEXUPya8",
       "title": "Neshama on Fire",
