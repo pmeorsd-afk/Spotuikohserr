@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9412,
-  "last_updated": "2026-12-07T08:51:27.868Z",
+  "version": 9413,
+  "last_updated": "2026-12-07T08:51:37.220Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7m5RXIoYZwbWG8MdGbZbtI",
+      "title": "טפטופים",
+      "artist": "עידו מלכה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:51:37.220Z"
+    },
     {
       "id": "45U6Sk00bt1BWtOdbsphdZ",
       "title": "תני ללכת",
