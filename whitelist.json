@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9400,
-  "last_updated": "2026-12-07T08:50:26.284Z",
+  "version": 9401,
+  "last_updated": "2026-12-07T08:50:31.431Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4xbuekk1apXg9GSYVUFiru",
+      "title": "הילד שביקשתי",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:31.431Z"
+    },
     {
       "id": "0ZIcmaf2EjArhHAUSQSHUK",
       "title": "אולי השנים",
