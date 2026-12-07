@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9380,
-  "last_updated": "2026-12-07T08:48:56.273Z",
+  "version": 9381,
+  "last_updated": "2026-12-07T08:49:00.605Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6FFPSrkKo7CZAK6mtGmDye",
+      "title": "רוצה להיות שם",
+      "artist": "לידור ויצמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:49:00.605Z"
+    },
     {
       "id": "youtube:qLvngUnLNFM",
       "title": "Richard Clayderman - Mano a Mano",
