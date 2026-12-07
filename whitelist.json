@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9394,
-  "last_updated": "2026-12-07T08:49:54.914Z",
+  "version": 9395,
+  "last_updated": "2026-12-07T08:50:02.197Z",
   "artists": [
     {
       "id": "7Em1WVZTqeuEddJ5D4YuAT",
@@ -4522,6 +4522,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LiFE52qc9u32JR0CqHZKz",
+      "title": "The Safety Dance - Short Version",
+      "artist": "Men Without Hats",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T08:50:02.197Z"
+    },
     {
       "id": "youtube:gFLOM67cfKc",
       "title": "Richard Clayderman los sonidos del silencio",
