@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9424,
-  "last_updated": "2026-12-07T12:42:33.119Z",
+  "version": 9425,
+  "last_updated": "2026-12-07T12:42:37.704Z",
   "artists": [
     {
       "id": "2EbXhITHfZlpCoD998Dctr",
@@ -4533,6 +4533,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "69kOkLUCkxIZYexIgSG8rq",
+      "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+      "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T12:42:37.704Z"
+    },
     {
       "id": "5chx57IOPfJ4nzhdiEJyI2",
       "title": "הרקדן האוטומטי",
