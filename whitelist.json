@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9464,
-  "last_updated": "2026-12-07T13:57:41.797Z",
+  "version": 9465,
+  "last_updated": "2026-12-07T13:57:47.706Z",
   "artists": [
     {
       "id": "7s5sPhhGqTX43KhnMKjQot",
@@ -4544,6 +4544,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:6u7kEXUPya8",
+      "title": "Neshama on Fire",
+      "artist": "Chaim Ghoori, DJ Farbreng, Thank You Hashem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-07T13:57:47.706Z"
+    },
     {
       "id": "0UqsE2BGJNWKaIv1RyaKkQ",
       "title": "יין לבן",
