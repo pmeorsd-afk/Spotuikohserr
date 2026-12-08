@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9626,
-  "last_updated": "2026-12-08T07:36:34.306Z",
+  "version": 9627,
+  "last_updated": "2026-12-08T07:36:41.158Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6BKiDJ7jLqojcJ0XcUwwt7",
+      "title": "פה פה פה",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:36:41.158Z"
+    },
     {
       "id": "5K6Ssv4Z3zRvxt0P6EKUAP",
       "title": "Heartbreak Anthem (with David Guetta & Little Mix)",
