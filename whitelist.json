@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9621,
-  "last_updated": "2026-12-08T07:36:21.620Z",
+  "version": 9622,
+  "last_updated": "2026-12-08T07:36:25.980Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pj2JmSNQ4PzSBlLDXEuD6",
+      "title": "אלייך - רמיקס",
+      "artist": "Pini Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:36:25.980Z"
+    },
     {
       "id": "2w556zmxLUEZJek70anEgD",
       "title": "ערב כחול עמוק",
