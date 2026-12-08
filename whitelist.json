@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9627,
-  "last_updated": "2026-12-08T07:36:41.158Z",
+  "version": 9628,
+  "last_updated": "2026-12-08T07:36:45.438Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2nae3Qi8GDQdcvkyZXyhrj",
+      "title": "דאווינים",
+      "artist": "Mercedes Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:36:45.438Z"
+    },
     {
       "id": "6BKiDJ7jLqojcJ0XcUwwt7",
       "title": "פה פה פה",
