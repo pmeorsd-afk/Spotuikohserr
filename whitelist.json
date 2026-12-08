@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9810,
-  "last_updated": "2026-12-08T16:53:35.360Z",
+  "version": 9812,
+  "last_updated": "2026-12-08T16:53:40.278Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:k2ep-Xfq5U0",
+      "title": "הזמיר מחרוזת מצווה גדולה...",
+      "artist": "Jewish Music Official",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:53:40.278Z"
+    },
+    {
+      "id": "youtube:OpICFHOaEMs",
+      "title": "לא העצבות רק השמחה   הזמיר",
+      "artist": "שירי רבי נחמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:53:40.278Z"
+    },
     {
       "id": "youtube:RvlOCvdiUCA",
       "title": "סבא ישראל - רבי ישראל דוב אודסר  הזמיר",
