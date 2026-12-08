@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9669,
-  "last_updated": "2026-12-08T09:52:01.591Z",
+  "version": 9670,
+  "last_updated": "2026-12-08T09:59:42.666Z",
   "artists": [
     {
       "id": "04c8RVx7shxbgT4j5HQ05k",
@@ -4621,6 +4621,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xeopPfjihyxMFH7CvuqjS",
+      "title": "פוראבר",
+      "artist": "סיימון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:59:42.666Z"
+    },
     {
       "id": "0rDFrSDWHANbEjiP44aUoR",
       "title": "Basi",
