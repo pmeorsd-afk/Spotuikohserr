@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9582,
-  "last_updated": "2026-12-08T07:29:28.787Z",
+  "version": 9583,
+  "last_updated": "2026-12-08T07:29:33.692Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09cFhCmE7LgCOjTcB8Rn6H",
+      "title": "Welcome to Ya Hood",
+      "artist": "Tamir Bar, שם טוב האבי, Berry Sakharof, Noga Erez, ROUSSO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:33.692Z"
+    },
     {
       "id": "7vGLUp0qaMTkk2XHHp6GfC",
       "title": "100",
