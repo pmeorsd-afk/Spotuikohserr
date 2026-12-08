@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9849,
-  "last_updated": "2026-12-08T21:28:30.248Z",
+  "version": 9850,
+  "last_updated": "2026-12-08T21:28:49.828Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tFmYDarsT72lVDe3llFmn",
+      "title": "ג'רוז",
+      "artist": "ענר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:28:49.828Z"
+    },
     {
       "id": "6zDQUpdy1Nz93uKy4p7941",
       "title": "מחפש אהבה",
