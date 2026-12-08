@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9692,
-  "last_updated": "2026-12-08T10:45:43.810Z",
+  "version": 9693,
+  "last_updated": "2026-12-08T10:45:48.309Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Ax1a0dDx2knx8GvMn2Ufx",
+      "title": "PROBLEMATIC",
+      "artist": "Xishqa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:45:48.309Z"
+    },
     {
       "id": "2TGA8N5ovzUuzs0wa1GWXB",
       "title": "ДЕВКА АНИМЕ",
