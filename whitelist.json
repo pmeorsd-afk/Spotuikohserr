@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9697,
-  "last_updated": "2026-12-08T10:53:41.574Z",
+  "version": 9698,
+  "last_updated": "2026-12-08T10:53:45.823Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Nm4rxZG1z7eJReLYB9HsQ",
+      "title": "לוקו",
+      "artist": "הראל מעודה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:53:45.823Z"
+    },
     {
       "id": "0r4zAFKUhllnNVLp4VpHiO",
       "title": "ליבי",
