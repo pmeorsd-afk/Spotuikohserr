@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9693,
-  "last_updated": "2026-12-08T10:45:48.309Z",
+  "version": 9696,
+  "last_updated": "2026-12-08T10:45:53.209Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IPQAYuKPkjUtZNKIMUHMs",
+      "title": "Al Hanisim",
+      "artist": "Yerachmiel Begun & The Miami Boys Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:45:53.209Z"
+    },
+    {
+      "id": "0yMoJXVP6hFLV71DRVxRTk",
+      "title": "Adagio For Strings - Radio Edit",
+      "artist": "Tiësto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:45:53.209Z"
+    },
+    {
+      "id": "6y6d3yVu1L9LGKvyHnwJJF",
+      "title": "ЦИРК УРОДОВ!",
+      "artist": "dj sWag, gl1kon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:45:53.209Z"
+    },
     {
       "id": "3Ax1a0dDx2knx8GvMn2Ufx",
       "title": "PROBLEMATIC",
