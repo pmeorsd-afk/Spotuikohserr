@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9847,
-  "last_updated": "2026-12-08T21:28:06.815Z",
+  "version": 9848,
+  "last_updated": "2026-12-08T21:28:12.387Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2221GumFQbhKyuHuLR49EM",
+      "title": "כל מקדש שביעי",
+      "artist": "Petachya Spolter, ינון אהרוני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:28:12.387Z"
+    },
     {
       "id": "0x7NkipRDfniIkGHgoL3pg",
       "title": "ניפגש בשמחות",
