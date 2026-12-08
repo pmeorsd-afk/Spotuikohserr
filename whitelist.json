@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9779,
-  "last_updated": "2026-12-08T16:02:29.918Z",
+  "version": 9780,
+  "last_updated": "2026-12-08T16:02:35.067Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5PIdXyrXe2Te6DwSWNWZ0J",
+      "title": "כל לילה",
+      "artist": "Avihai Hollender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:35.067Z"
+    },
     {
       "id": "3JqqVQsB4NLuS2h84FCFg8",
       "title": "חברות שלך 2",
