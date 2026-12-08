@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9663,
-  "last_updated": "2026-12-08T09:32:41.961Z",
+  "version": 9664,
+  "last_updated": "2026-12-08T09:32:46.097Z",
   "artists": [
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
@@ -4610,6 +4610,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GtMjWTbuHP2XU9FDtHtel",
+      "title": "Mechapes Et Haderech",
+      "artist": "Itzik Kala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:32:46.097Z"
+    },
     {
       "id": "6EQ9O0eW14K5JIbk74wsQj",
       "title": "vanta - slowed",
