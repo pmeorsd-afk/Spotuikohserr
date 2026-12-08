@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9724,
-  "last_updated": "2026-12-08T12:41:07.990Z",
+  "version": 9725,
+  "last_updated": "2026-12-08T12:41:12.705Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eroCliWpJrEu1V7VSObcO",
+      "title": "Circadian Rhythm",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:41:12.705Z"
+    },
     {
       "id": "2bXIMxnc7yAbjwgZafpXZj",
       "title": "בית הספר הישן",
