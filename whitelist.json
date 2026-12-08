@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9642,
-  "last_updated": "2026-12-08T08:37:36.231Z",
+  "version": 9643,
+  "last_updated": "2026-12-08T08:37:40.332Z",
   "artists": [
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
@@ -4599,6 +4599,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3zgqx4tJcSCPHT7uAg1XqE",
+      "title": "מחרוזת להשתטות - בהופעה חיה",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T08:37:40.332Z"
+    },
     {
       "id": "4dBL9FotZ1P78VTDsyBnzh",
       "title": "Vehi Sheomdo",
