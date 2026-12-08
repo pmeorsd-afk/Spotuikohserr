@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9707,
-  "last_updated": "2026-12-08T11:08:53.172Z",
+  "version": 9709,
+  "last_updated": "2026-12-08T11:08:57.600Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:6iKPkxfljBY",
+      "title": "Lost But Never Alone",
+      "artist": "סרטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T11:08:57.600Z"
+    },
+    {
+      "id": "0sUDOadwm2GdrkuggghvYP",
+      "title": "покури со мной гавно",
+      "artist": "LilSemmi, no9hook",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T11:08:57.600Z"
+    },
     {
       "id": "2D08If6pvPCKE8j7QO2Rrr",
       "title": "לשיר בחפלה",
