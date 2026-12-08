@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9684,
-  "last_updated": "2026-12-08T10:34:53.334Z",
+  "version": 9686,
+  "last_updated": "2026-12-08T10:34:58.620Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5rrEwe1ZfQMAUVAfetZOKS",
+      "title": "AUTOMOTIVO ANGELICAL V4 - PHONK",
+      "artist": "nvrmorrow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:34:58.620Z"
+    },
+    {
+      "id": "4EnyaZheHNfEOQ3mKqY7tF",
+      "title": "COSAS AVECES FUNK",
+      "artist": "Ghostprod",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:34:58.620Z"
+    },
     {
       "id": "6bUS5Nw7kKUMEgt8GGtZkA",
       "title": "לוקח ת'זמן",
