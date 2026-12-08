@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9726,
-  "last_updated": "2026-12-08T12:41:16.870Z",
+  "version": 9727,
+  "last_updated": "2026-12-08T13:21:28.603Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XEXrp37kZXpQTB2r5vWbS",
+      "title": "Canalla",
+      "artist": "Romeo Santos, El Chaval de la Bachata",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:28.603Z"
+    },
     {
       "id": "6n3HGiq4v35D6eFOSwqYuo",
       "title": "Teenage Fever",
