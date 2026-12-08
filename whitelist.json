@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9586,
-  "last_updated": "2026-12-08T07:29:48.386Z",
+  "version": 9587,
+  "last_updated": "2026-12-08T07:34:12.881Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4GLGezYB0HkaftZBD5yJie",
+      "title": "אלפי ילדים מוכים",
+      "artist": "יציאת חירום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:12.881Z"
+    },
     {
       "id": "2oym7tDpQyV20eAfojaxAn",
       "title": "מה תעשי איתי",
