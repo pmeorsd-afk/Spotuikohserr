@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9702,
-  "last_updated": "2026-12-08T10:54:00.193Z",
+  "version": 9703,
+  "last_updated": "2026-12-08T10:55:55.059Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17QRWgjxr03R76tfZOpBcj",
+      "title": "justice - Slow",
+      "artist": "nedum4y0u",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:55:55.059Z"
+    },
     {
       "id": "6420SAkzcQUvBzzrjzE0kw",
       "title": "кисы - котики",
