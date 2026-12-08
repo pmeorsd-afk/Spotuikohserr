@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 9671,
-  "last_updated": "2026-12-08T09:59:48.243Z",
+  "version": 9674,
+  "last_updated": "2026-12-08T09:59:53.554Z",
   "artists": [
+    {
+      "id": "4CgR8kCBKAVtNPkj6BkhOe",
+      "canonical_name": "Eli Gerstner",
+      "aliases": [
+        "Eli Gerstner"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:59:53.554Z"
+    },
+    {
+      "id": "1d3kxhSjo9LSg4Tmv8yZso",
+      "canonical_name": "The Chevra",
+      "aliases": [
+        "The Chevra"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:59:53.554Z"
+    },
     {
       "id": "04c8RVx7shxbgT4j5HQ05k",
       "canonical_name": "Shloime Daskal",
@@ -4621,6 +4643,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3nPbADh439TvhHWljtnScn",
+      "title": "MY LOVE",
+      "artist": "IAN FROST",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:59:53.554Z"
+    },
     {
       "id": "7kllbJdOMU4DsnPD7cDeC8",
       "title": "Odcha",
