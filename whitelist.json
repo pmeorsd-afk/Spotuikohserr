@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9686,
-  "last_updated": "2026-12-08T10:34:58.620Z",
+  "version": 9688,
+  "last_updated": "2026-12-08T10:35:02.829Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Oy97SUIppdmZZsEmdMQsJ",
+      "title": "ангел_в_кедах",
+      "artist": "Measora",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:35:02.829Z"
+    },
+    {
+      "id": "4azPc6HmkySg4g3HcrRz6X",
+      "title": "ПОДЗЕМЕЛЬЕ",
+      "artist": "Xishqa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:35:02.829Z"
+    },
     {
       "id": "5rrEwe1ZfQMAUVAfetZOKS",
       "title": "AUTOMOTIVO ANGELICAL V4 - PHONK",
