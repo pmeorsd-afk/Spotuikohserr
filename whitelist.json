@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9781,
-  "last_updated": "2026-12-08T16:02:39.706Z",
+  "version": 9782,
+  "last_updated": "2026-12-08T16:02:45.914Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:1W2uCON57Eg",
+      "title": "הזמיר - אז בוא ניסע אל הצדיק",
+      "artist": "Michael Zamir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:45.914Z"
+    },
     {
       "id": "78z5jfdQ9GaFT0aAlHLBss",
       "title": "הזמיר",
