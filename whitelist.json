@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9598,
-  "last_updated": "2026-12-08T07:34:55.435Z",
+  "version": 9600,
+  "last_updated": "2026-12-08T07:34:59.623Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "44Ng9veMGXyYfxa97TGEKP",
+      "title": "אמסטרדם",
+      "artist": "Noar Shulaim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:59.623Z"
+    },
+    {
+      "id": "2ZRAmFfgoHAJCsLiEx6G5L",
+      "title": "אב\"מ (איש בודד מאוד)",
+      "artist": "Micha Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:59.623Z"
+    },
     {
       "id": "6dAHiRMkmns8qZgfZZPEYH",
       "title": "הביאו את הסתיו",
