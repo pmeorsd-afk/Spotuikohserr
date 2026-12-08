@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9618,
-  "last_updated": "2026-12-08T07:35:58.282Z",
+  "version": 9619,
+  "last_updated": "2026-12-08T07:36:02.121Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "26vsnKW3gKaAUxaNa2Qjff",
+      "title": "ילדונת",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:36:02.121Z"
+    },
     {
       "id": "2lvhRPwRujshoebctlJJiy",
       "title": "דללה דללה",
