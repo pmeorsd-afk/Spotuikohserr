@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9729,
-  "last_updated": "2026-12-08T13:21:37.336Z",
+  "version": 9731,
+  "last_updated": "2026-12-08T13:21:41.385Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ffK3WPvc2iE",
+      "title": "חזרתי לבי נכנע החזן - דוד שירו / Hayart Albi Maak - um kaltuom  حيرت قلبى معاك - ام كلثوم",
+      "artist": "תפארת הפיוט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:41.385Z"
+    },
+    {
+      "id": "5IODmm1iWCBcGIEF5ig7H7",
+      "title": "Night Rider",
+      "artist": "Masked Wolf, Tyron Hapi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:41.385Z"
+    },
     {
       "id": "5xYS6MQKWWdMYg63hrwIiM",
       "title": "WELCOME (feat. Eminem)",
