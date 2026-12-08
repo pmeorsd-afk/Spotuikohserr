@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9583,
-  "last_updated": "2026-12-08T07:29:33.692Z",
+  "version": 9584,
+  "last_updated": "2026-12-08T07:29:38.632Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "659A2T9aPMZTEi1TQStC0i",
+      "title": "גיבור",
+      "artist": "Aya Zahavi Feiglin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:38.632Z"
+    },
     {
       "id": "09cFhCmE7LgCOjTcB8Rn6H",
       "title": "Welcome to Ya Hood",
