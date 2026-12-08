@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9667,
-  "last_updated": "2026-12-08T09:32:55.226Z",
+  "version": 9668,
+  "last_updated": "2026-12-08T09:51:56.691Z",
   "artists": [
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
@@ -4610,6 +4610,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rDFrSDWHANbEjiP44aUoR",
+      "title": "Basi",
+      "artist": "Shlomo Yehuda Rechnitz, Shloime Daskal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:51:56.691Z"
+    },
     {
       "id": "7opg0BR0DfNJUbLVmiQ1TP",
       "title": "DISCO HUNTER - bass boosted + slowed + slightly pitched up",
