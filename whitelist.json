@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 9629,
-  "last_updated": "2026-12-08T07:37:07.859Z",
+  "version": 9631,
+  "last_updated": "2026-12-08T07:37:12.817Z",
   "artists": [
+    {
+      "id": "1KamkvUjDx2bFFrYcaNjNq",
+      "canonical_name": "DJ Roi Cohen",
+      "aliases": [
+        "DJ Roi Cohen"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:37:12.817Z"
+    },
+    {
+      "id": "4Xb6buvkQy9mLuzyjD31qT",
+      "canonical_name": "Reuven Garber ראובן גרבר",
+      "aliases": [
+        "Reuven Garber ראובן גרבר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:37:12.817Z"
+    },
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
       "canonical_name": "Yosef Kugler",
