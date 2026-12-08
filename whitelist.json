@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9823,
-  "last_updated": "2026-12-08T21:26:21.653Z",
+  "version": 9825,
+  "last_updated": "2026-12-08T21:26:25.583Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1xQ6trAsedVPCdbtDAmk0c",
+      "title": "Savage Love (Laxed - Siren Beat)",
+      "artist": "Jawsh 685, Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:25.583Z"
+    },
+    {
+      "id": "4kLLWz7srcuLKA7Et40PQR",
+      "title": "I Gotta Feeling",
+      "artist": "Black Eyed Peas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:25.583Z"
+    },
     {
       "id": "7hCgqJa1A1kH0sQrsFA3kV",
       "title": "Persephone",
