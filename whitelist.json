@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9837,
-  "last_updated": "2026-12-08T21:27:17.886Z",
+  "version": 9838,
+  "last_updated": "2026-12-08T21:27:22.277Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gq4yyvPUTIMyQLkz9Xlgx",
+      "title": "אין סופים טובים",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:27:22.277Z"
+    },
     {
       "id": "3omPpCMSnG9fKMqVDOzJjk",
       "title": "Chanukah Days",
