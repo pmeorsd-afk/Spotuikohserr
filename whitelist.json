@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9698,
-  "last_updated": "2026-12-08T10:53:45.823Z",
+  "version": 9700,
+  "last_updated": "2026-12-08T10:53:51.064Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pxKVTE8nbbyPjvkdYACjT",
+      "title": "Я ЛУКСМАКСЕР",
+      "artist": "KAMZ0NER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:53:51.064Z"
+    },
+    {
+      "id": "5soDnY5PI1OWNa5FagWH0P",
+      "title": "Rosh Hashana",
+      "artist": "Suki & Ding",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:53:51.064Z"
+    },
     {
       "id": "0Nm4rxZG1z7eJReLYB9HsQ",
       "title": "לוקו",
