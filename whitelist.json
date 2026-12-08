@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9821,
-  "last_updated": "2026-12-08T21:26:17.157Z",
+  "version": 9823,
+  "last_updated": "2026-12-08T21:26:21.653Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7hCgqJa1A1kH0sQrsFA3kV",
+      "title": "Persephone",
+      "artist": "Wishbone Ash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:21.653Z"
+    },
+    {
+      "id": "2HK4s5OWDX9qsOx4TnO5A3",
+      "title": "אמת בדם",
+      "artist": "Meydad Tasa, Yeshayahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:21.653Z"
+    },
     {
       "id": "60TYdVs6TWIsAJ1MPRdv59",
       "title": "Then Came the Last Days of May",
