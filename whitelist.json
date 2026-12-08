@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9760,
-  "last_updated": "2026-12-08T13:57:19.099Z",
+  "version": 9761,
+  "last_updated": "2026-12-08T13:57:26.122Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ORvnjpTAXtyTKnaGAgFIv",
+      "title": "Chemicals",
+      "artist": "SG Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:26.122Z"
+    },
     {
       "id": "4VrWlk8IQxevMvERoX08iC",
       "title": "Chandelier",
