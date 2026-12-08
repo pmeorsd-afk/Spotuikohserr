@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9825,
-  "last_updated": "2026-12-08T21:26:25.583Z",
+  "version": 9827,
+  "last_updated": "2026-12-08T21:26:30.526Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7gCQoHVFUJ52nIa2UfxeAt",
+      "title": "מאושרים (עם לירן דנינו ונועה קירל)",
+      "artist": "Doli & Penn, Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:30.526Z"
+    },
+    {
+      "id": "4OsBqqMwFabHATATT527tH",
+      "title": "SOLEAO",
+      "artist": "Myke Towers, Quevedo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:30.526Z"
+    },
     {
       "id": "1xQ6trAsedVPCdbtDAmk0c",
       "title": "Savage Love (Laxed - Siren Beat)",
