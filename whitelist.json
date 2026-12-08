@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9838,
-  "last_updated": "2026-12-08T21:27:22.277Z",
+  "version": 9839,
+  "last_updated": "2026-12-08T21:27:26.703Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41eWeUFiZq3kJab0Sw25qA",
+      "title": "מזמור שיר ליום השבת",
+      "artist": "Petachya Spolter, Binyamin Blank, ינון אהרוני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:27:26.703Z"
+    },
     {
       "id": "2gq4yyvPUTIMyQLkz9Xlgx",
       "title": "אין סופים טובים",
