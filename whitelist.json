@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9636,
-  "last_updated": "2026-12-08T08:15:45.270Z",
+  "version": 9638,
+  "last_updated": "2026-12-08T08:15:50.028Z",
   "artists": [
+    {
+      "id": "6eMmRupmBfQ4I2BBSfvBRF",
+      "canonical_name": "Benny Friedman",
+      "aliases": [
+        "Benny Friedman"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T08:15:50.028Z"
+    },
     {
       "id": "1KamkvUjDx2bFFrYcaNjNq",
       "canonical_name": "DJ Roi Cohen",
@@ -4577,6 +4588,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YKjoVzXvDEoLLtV9Getug",
+      "title": "I'm Eshkachech",
+      "artist": "Shlomo Yehuda Rechnitz, Benny Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T08:15:50.028Z"
+    },
     {
       "id": "0B8QzDH7YWih85V5SEMnyJ",
       "title": "Money Longer",
