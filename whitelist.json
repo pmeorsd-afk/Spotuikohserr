@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9607,
-  "last_updated": "2026-12-08T07:35:34.925Z",
+  "version": 9609,
+  "last_updated": "2026-12-08T07:35:39.582Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7FS91ebQuJKkGWa4JiUMwT",
+      "title": "עזרה בדרך",
+      "artist": "Noam Rotem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:39.582Z"
+    },
+    {
+      "id": "3Q4j7WzvJ2QQr1GQFKphYJ",
+      "title": "Bip",
+      "artist": "Gingiot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:39.582Z"
+    },
     {
       "id": "45L2HcvU10m7HcR0gxdtoU",
       "title": "לא יכול לעצור את זה",
