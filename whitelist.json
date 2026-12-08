@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9705,
-  "last_updated": "2026-12-08T11:08:43.709Z",
+  "version": 9706,
+  "last_updated": "2026-12-08T11:08:48.188Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21curKXZA9e32L8FCQvYp8",
+      "title": "find 2 - Slow",
+      "artist": "nedum4y0u",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T11:08:48.188Z"
+    },
     {
       "id": "0i4qaUFbvvwQ4yFPrBeJ55",
       "title": "Rivers Flows In You",
