@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9814,
-  "last_updated": "2026-12-08T16:53:49.539Z",
+  "version": 9815,
+  "last_updated": "2026-12-08T16:55:42.672Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0YMFcrMtBowDdD5bPz0cgy",
+      "title": "Talkin' Bout a Revolution",
+      "artist": "Tracy Chapman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:55:42.672Z"
+    },
     {
       "id": "5m53mQW7XIQQuGWenSVmCm",
       "title": "Birnana",
