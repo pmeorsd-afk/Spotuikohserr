@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9768,
-  "last_updated": "2026-12-08T15:00:36.542Z",
+  "version": 9769,
+  "last_updated": "2026-12-08T15:00:40.915Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CwKfAiHWtEq0Lm1DGFmpK",
+      "title": "כמה את צודקת",
+      "artist": "Yermi Kaplan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T15:00:40.915Z"
+    },
     {
       "id": "6YfnO9ZaaIEBuMDiYySfyu",
       "title": "מסתובבים",
