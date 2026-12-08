@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9782,
-  "last_updated": "2026-12-08T16:02:45.914Z",
+  "version": 9783,
+  "last_updated": "2026-12-08T16:02:51.308Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:WlNIakAl2K4",
+      "title": "הזמיר רבינו מבקש",
+      "artist": "Eliezer Twito",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:51.308Z"
+    },
     {
       "id": "youtube:1W2uCON57Eg",
       "title": "הזמיר - אז בוא ניסע אל הצדיק",
