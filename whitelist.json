@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9710,
-  "last_updated": "2026-12-08T12:40:20.708Z",
+  "version": 9711,
+  "last_updated": "2026-12-08T12:40:25.036Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nlCSBSIrBTcSuBobjQIRi",
+      "title": "אין לזה סוף",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:25.036Z"
+    },
     {
       "id": "youtube:sgs5h3gBT3c",
       "title": "אליס (חי באולפן גלגלצ)",
