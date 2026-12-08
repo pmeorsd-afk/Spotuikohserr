@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9648,
-  "last_updated": "2026-12-08T09:00:23.527Z",
+  "version": 9649,
+  "last_updated": "2026-12-08T09:13:32.533Z",
   "artists": [
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
@@ -4599,6 +4599,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nq6sfr8z1R5KJ4XUk396e",
+      "title": "Stay Schemin",
+      "artist": "Rick Ross, French Montana, Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:13:32.533Z"
+    },
     {
       "id": "16pUgwSGycQo5EZBLgsI0L",
       "title": "מחרוזת הפרח בגני",
