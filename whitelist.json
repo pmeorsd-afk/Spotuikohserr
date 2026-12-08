@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9644,
-  "last_updated": "2026-12-08T08:52:44.456Z",
+  "version": 9645,
+  "last_updated": "2026-12-08T08:52:49.489Z",
   "artists": [
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
@@ -4599,6 +4599,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5kJcjoJvJxIuYTQLbk59NA",
+      "title": "שמע בני - Live",
+      "artist": "Yaniv Ben Masiah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T08:52:49.489Z"
+    },
     {
       "id": "2TofEeQobQ9YoK7EFds698",
       "title": "You Give Love A Bad Name",
