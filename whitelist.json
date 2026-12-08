@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9790,
-  "last_updated": "2026-12-08T16:03:11.336Z",
+  "version": 9791,
+  "last_updated": "2026-12-08T16:03:16.736Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ultt8ZL0Gn83Owx9X5ljK",
+      "title": "מעשן את האשמה",
+      "artist": "Soul Special",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:03:16.736Z"
+    },
     {
       "id": "youtube:2UJ1rKHEaaQ",
       "title": "איזו מסיבה הופה   הזמיר",
