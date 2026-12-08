@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9651,
-  "last_updated": "2026-12-08T09:13:37.289Z",
+  "version": 9652,
+  "last_updated": "2026-12-08T09:13:41.293Z",
   "artists": [
+    {
+      "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
+      "canonical_name": "Nachas",
+      "aliases": [
+        "Nachas"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:13:41.293Z"
+    },
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
       "canonical_name": "Yaakov Shwekey",
