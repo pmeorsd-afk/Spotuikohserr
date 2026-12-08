@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9715,
-  "last_updated": "2026-12-08T12:40:41.536Z",
+  "version": 9717,
+  "last_updated": "2026-12-08T12:40:44.900Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2TOIyy0CYudM0YMwT7gPE3",
+      "title": "My Empire",
+      "artist": "BANNERS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:44.900Z"
+    },
+    {
+      "id": "29WwxaFvY0ZNOUeafPxMrF",
+      "title": "Falling Like A Stone",
+      "artist": "Marc Atlas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:44.900Z"
+    },
     {
       "id": "6LrJrfNHXnMCPTmE0Wfx5L",
       "title": "על שפת הים",
