@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9670,
-  "last_updated": "2026-12-08T09:59:42.666Z",
+  "version": 9671,
+  "last_updated": "2026-12-08T09:59:48.243Z",
   "artists": [
     {
       "id": "04c8RVx7shxbgT4j5HQ05k",
@@ -4621,6 +4621,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7kllbJdOMU4DsnPD7cDeC8",
+      "title": "Odcha",
+      "artist": "The Chevra, Eli Gerstner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:59:48.243Z"
+    },
     {
       "id": "7xeopPfjihyxMFH7CvuqjS",
       "title": "פוראבר",
