@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9645,
-  "last_updated": "2026-12-08T08:52:49.489Z",
+  "version": 9646,
+  "last_updated": "2026-12-08T09:00:19.186Z",
   "artists": [
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
@@ -4599,6 +4599,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0tIWCmAqtYshdCXk2EG9vl",
+      "title": "שנינו - Live",
+      "artist": "Yaniv Ben Masiah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:00:19.186Z"
+    },
     {
       "id": "5kJcjoJvJxIuYTQLbk59NA",
       "title": "שמע בני - Live",
