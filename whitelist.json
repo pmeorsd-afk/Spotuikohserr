@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9677,
-  "last_updated": "2026-12-08T10:12:43.455Z",
+  "version": 9678,
+  "last_updated": "2026-12-08T10:12:47.848Z",
   "artists": [
+    {
+      "id": "6w3Rhm4r0o3HigoCsD6w1K",
+      "canonical_name": "Yeshivat Netiv Aryeh",
+      "aliases": [
+        "Yeshivat Netiv Aryeh"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:12:47.848Z"
+    },
     {
       "id": "4CgR8kCBKAVtNPkj6BkhOe",
       "canonical_name": "Eli Gerstner",
