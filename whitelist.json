@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9835,
-  "last_updated": "2026-12-08T21:27:09.476Z",
+  "version": 9836,
+  "last_updated": "2026-12-08T21:27:13.664Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3MKhTroJs5GF9H7LqN9fiw",
+      "title": "Devil in Disguise",
+      "artist": "Marino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:27:13.664Z"
+    },
     {
       "id": "4yV0ZbsvYaKPMoa6VIgnWZ",
       "title": "גשם",
