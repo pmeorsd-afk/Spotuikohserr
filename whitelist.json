@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9646,
-  "last_updated": "2026-12-08T09:00:19.186Z",
+  "version": 9648,
+  "last_updated": "2026-12-08T09:00:23.527Z",
   "artists": [
     {
       "id": "5eVh2c6WuigJCj1WrHfnd5",
@@ -4599,6 +4599,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "16pUgwSGycQo5EZBLgsI0L",
+      "title": "מחרוזת הפרח בגני",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:00:23.527Z"
+    },
+    {
+      "id": "42d9sfUZggsE1RTKcsF4Eb",
+      "title": "Summer of 69 (Classic Version)",
+      "artist": "Bryan Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:00:23.527Z"
+    },
     {
       "id": "0tIWCmAqtYshdCXk2EG9vl",
       "title": "שנינו - Live",
