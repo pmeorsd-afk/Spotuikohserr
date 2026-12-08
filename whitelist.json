@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9639,
-  "last_updated": "2026-12-08T08:37:23.609Z",
+  "version": 9640,
+  "last_updated": "2026-12-08T08:37:27.766Z",
   "artists": [
     {
       "id": "6eMmRupmBfQ4I2BBSfvBRF",
@@ -4588,6 +4588,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4dBL9FotZ1P78VTDsyBnzh",
+      "title": "Vehi Sheomdo",
+      "artist": "Yaakov Shwekey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T08:37:27.766Z"
+    },
     {
       "id": "43rdmwDWRrglxOOrw06Y82",
       "title": "החיים עוד לפנייך",
