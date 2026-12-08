@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9661,
-  "last_updated": "2026-12-08T09:22:52.454Z",
+  "version": 9662,
+  "last_updated": "2026-12-08T09:32:36.556Z",
   "artists": [
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
@@ -4610,6 +4610,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4TiHmvhjKuV2EAmlsjBfFL",
+      "title": "Chamol",
+      "artist": "Shloime Dachs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:32:36.556Z"
+    },
     {
       "id": "37G9oUJOZpJgXFB4Lq5IbC",
       "title": "Besorg's mir - Klubb Remix - instrumental slowed",
