@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9820,
-  "last_updated": "2026-12-08T21:26:12.788Z",
+  "version": 9821,
+  "last_updated": "2026-12-08T21:26:17.157Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60TYdVs6TWIsAJ1MPRdv59",
+      "title": "Then Came the Last Days of May",
+      "artist": "Blue Öyster Cult",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:17.157Z"
+    },
     {
       "id": "1uyVzjeMKcBesyPp0Dy8W0",
       "title": "בין כל האבודים",
