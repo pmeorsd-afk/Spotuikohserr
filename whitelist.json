@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9783,
-  "last_updated": "2026-12-08T16:02:51.308Z",
+  "version": 9786,
+  "last_updated": "2026-12-08T16:02:56.228Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1aJKAbMBzGkFqkxYJX9NL7",
+      "title": "קיץ שנות 2000",
+      "artist": "Soul Special, Fass",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:56.228Z"
+    },
+    {
+      "id": "3v6oMGduetl7GA67POX9Dm",
+      "title": "Too Deep for the Intro",
+      "artist": "J. Cole",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:56.228Z"
+    },
+    {
+      "id": "4sZ1JF6xmKgpj3RR7REx3i",
+      "title": "בחום של תל אביב - Live",
+      "artist": "Ivri Lider",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:02:56.228Z"
+    },
     {
       "id": "youtube:WlNIakAl2K4",
       "title": "הזמיר רבינו מבקש",
