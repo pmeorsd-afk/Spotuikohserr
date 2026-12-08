@@ -1,19 +1,8 @@
 {
   "schema_version": 2,
-  "version": 9658,
-  "last_updated": "2026-12-08T09:22:47.709Z",
+  "version": 9661,
+  "last_updated": "2026-12-08T09:22:52.454Z",
   "artists": [
-    {
-      "id": "3rio28OkXEYeYeLiJgEJeP",
-      "canonical_name": "Shluzov",
-      "aliases": [
-        "Shluzov"
-      ],
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-08T09:22:47.709Z"
-    },
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
       "canonical_name": "Nachas",
@@ -4621,6 +4610,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "37G9oUJOZpJgXFB4Lq5IbC",
+      "title": "Besorg's mir - Klubb Remix - instrumental slowed",
+      "artist": "Blaulicht 112, Maras",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:52.454Z"
+    },
+    {
+      "id": "1XiUeGhxeZUd75qjSXIJhj",
+      "title": "Amoral",
+      "artist": "Shluzov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:52.454Z"
+    },
     {
       "id": "1uOJohx9vVUupUpkwURKnn",
       "title": "מחרוזת לחישה בלילה",
