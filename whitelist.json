@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9585,
-  "last_updated": "2026-12-08T07:29:42.896Z",
+  "version": 9586,
+  "last_updated": "2026-12-08T07:29:48.386Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2oym7tDpQyV20eAfojaxAn",
+      "title": "מה תעשי איתי",
+      "artist": "Mooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:48.386Z"
+    },
     {
       "id": "0Iu5wWoWLP7UpjdVWmdo8J",
       "title": "Kel Mistater Remix",
