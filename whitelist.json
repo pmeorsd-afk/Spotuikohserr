@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9584,
-  "last_updated": "2026-12-08T07:29:38.632Z",
+  "version": 9585,
+  "last_updated": "2026-12-08T07:29:42.896Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Iu5wWoWLP7UpjdVWmdo8J",
+      "title": "Kel Mistater Remix",
+      "artist": "CSKi, Sruly Green",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:42.896Z"
+    },
     {
       "id": "659A2T9aPMZTEi1TQStC0i",
       "title": "גיבור",
