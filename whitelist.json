@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9587,
-  "last_updated": "2026-12-08T07:34:12.881Z",
+  "version": 9588,
+  "last_updated": "2026-12-08T07:34:17.515Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3tbdZ3dahlUAiJz9x9p8CJ",
+      "title": "My Secret from You",
+      "artist": "Danidin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:17.515Z"
+    },
     {
       "id": "4GLGezYB0HkaftZBD5yJie",
       "title": "אלפי ילדים מוכים",
