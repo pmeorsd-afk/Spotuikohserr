@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9756,
-  "last_updated": "2026-12-08T13:57:10.583Z",
+  "version": 9758,
+  "last_updated": "2026-12-08T13:57:14.893Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2b9qjj3AaT3wMgoRW2fXEk",
+      "title": "Curious George",
+      "artist": "Nate Rose",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:14.893Z"
+    },
+    {
+      "id": "61OJxhoY3Ix50rYVKo8zRK",
+      "title": "Can I Call You Tonight?",
+      "artist": "Dayglow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:14.893Z"
+    },
     {
       "id": "1vMGIZbIkpaLSagdF2ygcV",
       "title": "Music Sounds Better with You",
