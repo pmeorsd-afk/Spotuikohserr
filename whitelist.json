@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9836,
-  "last_updated": "2026-12-08T21:27:13.664Z",
+  "version": 9837,
+  "last_updated": "2026-12-08T21:27:17.886Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3omPpCMSnG9fKMqVDOzJjk",
+      "title": "Chanukah Days",
+      "artist": "Thank You Hashem, TYH Boys, Afiko.man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:27:17.886Z"
+    },
     {
       "id": "3MKhTroJs5GF9H7LqN9fiw",
       "title": "Devil in Disguise",
