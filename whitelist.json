@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9628,
-  "last_updated": "2026-12-08T07:36:45.438Z",
+  "version": 9629,
+  "last_updated": "2026-12-08T07:37:07.859Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IGXfuqwx0O663HD4QIL7H",
+      "title": "Ayeh! - DJ Roi Cohen Remix",
+      "artist": "Reuven Garber ראובן גרבר, DJ Roi Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:37:07.859Z"
+    },
     {
       "id": "2nae3Qi8GDQdcvkyZXyhrj",
       "title": "דאווינים",
