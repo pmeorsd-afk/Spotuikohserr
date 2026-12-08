@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9750,
-  "last_updated": "2026-12-08T13:56:51.656Z",
+  "version": 9752,
+  "last_updated": "2026-12-08T13:56:56.107Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2QrKYG0zEYT7diSqfuo6gG",
+      "title": "HANS KAZAN",
+      "artist": "Dopebwoy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:56:56.107Z"
+    },
+    {
+      "id": "2wAmparvQdtQemzY9I8PKv",
+      "title": "Y Que Fue?",
+      "artist": "Don Miguelo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:56:56.107Z"
+    },
     {
       "id": "0KIckiVPDf0TGPg5C9eKpI",
       "title": "ואפילו בהסתרה",
