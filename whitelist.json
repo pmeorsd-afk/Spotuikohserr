@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9758,
-  "last_updated": "2026-12-08T13:57:14.893Z",
+  "version": 9760,
+  "last_updated": "2026-12-08T13:57:19.099Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4VrWlk8IQxevMvERoX08iC",
+      "title": "Chandelier",
+      "artist": "Sia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:19.099Z"
+    },
+    {
+      "id": "6BMWIPafJxYQDpfGnYBDDZ",
+      "title": "Egos",
+      "artist": "Nate Rose",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:19.099Z"
+    },
     {
       "id": "2b9qjj3AaT3wMgoRW2fXEk",
       "title": "Curious George",
