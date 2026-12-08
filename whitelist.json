@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9812,
-  "last_updated": "2026-12-08T16:53:40.278Z",
+  "version": 9813,
+  "last_updated": "2026-12-08T16:53:44.855Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5suWPoSSftegsmO1PJWGaF",
+      "title": "קיץ",
+      "artist": "Avior Malasa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:53:44.855Z"
+    },
     {
       "id": "youtube:k2ep-Xfq5U0",
       "title": "הזמיר מחרוזת מצווה גדולה...",
