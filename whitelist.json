@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9577,
-  "last_updated": "2026-12-08T07:29:08.610Z",
+  "version": 9579,
+  "last_updated": "2026-12-08T07:29:13.463Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0AfBFQm0yeg5uLkjYrWy42",
+      "title": "פאנקי שיט",
+      "artist": "E-Z, Guy Mazig",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:13.463Z"
+    },
+    {
+      "id": "1sS99wFHRPu3HxkmU4vpiZ",
+      "title": "לא נורמלי",
+      "artist": "E-Z, עידו בן דב, Zooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:13.463Z"
+    },
     {
       "id": "2URvvsf8Fp6ynt0tTVSDPS",
       "title": "חוזר למסלול",
