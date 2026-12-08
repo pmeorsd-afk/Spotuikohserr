@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9664,
-  "last_updated": "2026-12-08T09:32:46.097Z",
+  "version": 9666,
+  "last_updated": "2026-12-08T09:32:50.974Z",
   "artists": [
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
@@ -4610,6 +4610,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:AOHzgBQboIY",
+      "title": "אני מסתובב (חי באולפן גלגלצ)",
+      "artist": "נדב חנציס, גלגלצ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:32:50.974Z"
+    },
+    {
+      "id": "7carTRjKs2lHv6MRcJCxyK",
+      "title": "Её руки - Slowed",
+      "artist": "Shluzov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:32:50.974Z"
+    },
     {
       "id": "5GtMjWTbuHP2XU9FDtHtel",
       "title": "Mechapes Et Haderech",
