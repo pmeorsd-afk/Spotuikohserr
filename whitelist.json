@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9774,
-  "last_updated": "2026-12-08T15:48:12.520Z",
+  "version": 9775,
+  "last_updated": "2026-12-08T15:48:17.126Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6wr8rweQJNayeaZ4fbEslG",
+      "title": "סיבוב בדרום העיר",
+      "artist": "כליפי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T15:48:17.126Z"
+    },
     {
       "id": "2NniAhAtkRACaMeYt48xlD",
       "title": "50 Ways to Say Goodbye",
