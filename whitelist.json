@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9615,
-  "last_updated": "2026-12-08T07:35:52.814Z",
+  "version": 9618,
+  "last_updated": "2026-12-08T07:35:58.282Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lvhRPwRujshoebctlJJiy",
+      "title": "דללה דללה",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:58.282Z"
+    },
+    {
+      "id": "5PuKlCjfEVIXl0ZBp5ZW9g",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:58.282Z"
+    },
+    {
+      "id": "0xeOOh6fqh0VUg7lhJGR0L",
+      "title": "מחרוזת כמו פרפר",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:58.282Z"
+    },
     {
       "id": "0GONea6G2XdnHWjNZd6zt3",
       "title": "Summer Of '69",
