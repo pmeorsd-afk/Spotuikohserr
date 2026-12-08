@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9589,
-  "last_updated": "2026-12-08T07:34:24.434Z",
+  "version": 9590,
+  "last_updated": "2026-12-08T07:34:28.883Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Q0uN3OAadTTkNQU89l04T",
+      "title": "על מה את חולמת",
+      "artist": "Knesiyat Hasechel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:28.883Z"
+    },
     {
       "id": "59io27AzTSDrL7hWzD8QXp",
       "title": "לווי אותי",
