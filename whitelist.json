@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9858,
-  "last_updated": "2026-12-08T21:29:21.945Z",
+  "version": 9859,
+  "last_updated": "2026-12-08T21:36:11.746Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2B67tdL2JndNwkP57T7VB6",
+      "title": "משקפיים",
+      "artist": "פאר טסי, טליסמאן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:36:11.746Z"
+    },
     {
       "id": "4pOlzkc9Jk9104EaY46o6q",
       "title": "ר' שעייה",
