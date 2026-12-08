@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9828,
-  "last_updated": "2026-12-08T21:26:34.712Z",
+  "version": 9830,
+  "last_updated": "2026-12-08T21:26:38.797Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2eOTMKckSnnIXTWIiKt0pr",
+      "title": "Gucci & Prada",
+      "artist": "KatriX, Doron Biton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:38.797Z"
+    },
+    {
+      "id": "3j478ZU0Kr6BeN9MMDp60H",
+      "title": "הכל",
+      "artist": "Avior Malasa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:38.797Z"
+    },
     {
       "id": "0TJYJrUDKQ1btt4g0Xwklw",
       "title": "LA GRACIOSA",
