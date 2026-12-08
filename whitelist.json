@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9752,
-  "last_updated": "2026-12-08T13:56:56.107Z",
+  "version": 9754,
+  "last_updated": "2026-12-08T13:57:01.117Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6E90gq0KO6FYZVOXx8kCcC",
+      "title": "Astronaut In The Ocean",
+      "artist": "Masked Wolf",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:01.117Z"
+    },
+    {
+      "id": "52Y9M3b1LZf4lDbWq5lyLr",
+      "title": "עוד",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:57:01.117Z"
+    },
     {
       "id": "2QrKYG0zEYT7diSqfuo6gG",
       "title": "HANS KAZAN",
