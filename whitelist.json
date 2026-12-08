@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9631,
-  "last_updated": "2026-12-08T07:37:12.817Z",
+  "version": 9632,
+  "last_updated": "2026-12-08T07:37:16.921Z",
   "artists": [
     {
       "id": "1KamkvUjDx2bFFrYcaNjNq",
@@ -4577,6 +4577,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66TRwr5uJwPt15mfFkzhbi",
+      "title": "Crank That (Soulja Boy)",
+      "artist": "Soulja Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:37:16.921Z"
+    },
     {
       "id": "1IGXfuqwx0O663HD4QIL7H",
       "title": "Ayeh! - DJ Roi Cohen Remix",
