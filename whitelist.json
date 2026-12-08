@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9798,
-  "last_updated": "2026-12-08T16:20:18.586Z",
+  "version": 9799,
+  "last_updated": "2026-12-08T16:20:23.234Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YA4s8xaNus43EhfO0VQAy",
+      "title": "פני צלקת",
+      "artist": "Soul Special",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:20:23.234Z"
+    },
     {
       "id": "youtube:3Eh0idy3s90",
       "title": "הזמיר - יש אמת לאמיתה (אז מה)",
