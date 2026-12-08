@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9635,
-  "last_updated": "2026-12-08T08:15:40.258Z",
+  "version": 9636,
+  "last_updated": "2026-12-08T08:15:45.270Z",
   "artists": [
     {
       "id": "1KamkvUjDx2bFFrYcaNjNq",
@@ -4577,15 +4577,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "5YEOzOojehCqxGQCcQiyR4",
-      "title": "Panda",
-      "artist": "Desiigner",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-08T08:15:40.258Z"
-    },
     {
       "id": "0B8QzDH7YWih85V5SEMnyJ",
       "title": "Money Longer",
