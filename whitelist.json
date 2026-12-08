@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9795,
-  "last_updated": "2026-12-08T16:08:55.638Z",
+  "version": 9796,
+  "last_updated": "2026-12-08T16:09:00.702Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:KldqQTjzvjM",
+      "title": "הזמיר - הופה",
+      "artist": "Michael Zamir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:09:00.702Z"
+    },
     {
       "id": "youtube:LS3a73oMspI",
       "title": "הזמיר הכל סגור הכל מוכן Hazamir",
