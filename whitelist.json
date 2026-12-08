@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9595,
-  "last_updated": "2026-12-08T07:34:41.399Z",
+  "version": 9597,
+  "last_updated": "2026-12-08T07:34:45.865Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7oFSE3SYfPLK8E4TRFhaeh",
+      "title": "נמנע ממך",
+      "artist": "Micha Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:45.865Z"
+    },
+    {
+      "id": "06ptE1oDe9zrsVZf3maXRl",
+      "title": "אימפריות נופלות לאט",
+      "artist": "Dan Toren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:45.865Z"
+    },
     {
       "id": "4PF3TeeRdQ3q4Blqo2fAEc",
       "title": "אני אשתנה",
