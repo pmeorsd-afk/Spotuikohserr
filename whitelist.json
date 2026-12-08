@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9654,
-  "last_updated": "2026-12-08T09:22:38.208Z",
+  "version": 9656,
+  "last_updated": "2026-12-08T09:22:42.810Z",
   "artists": [
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
@@ -4610,6 +4610,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6CA2oQ547j8rbnbe5vAy5N",
+      "title": "Yaaleh",
+      "artist": "Shalsheles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:42.810Z"
+    },
+    {
+      "id": "1sbEeUY8KsdvgiQi26JBFz",
+      "title": "POPSTAR (feat. Drake)",
+      "artist": "DJ Khaled, Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:42.810Z"
+    },
     {
       "id": "2IRZnDFmlqMuOrYOLnZZyc",
       "title": "Going Bad (feat. Drake)",
