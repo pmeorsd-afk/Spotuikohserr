@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9680,
-  "last_updated": "2026-12-08T10:12:56.144Z",
+  "version": 9681,
+  "last_updated": "2026-12-08T10:13:01.927Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "42mYchzaeeaeWYmJsXkcNI",
+      "title": "The Moonstone",
+      "artist": "Knóws",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:13:01.927Z"
+    },
     {
       "id": "5MEmFjdJIDenhquY3a7qxb",
       "title": "ZELENUYU",
