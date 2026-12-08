@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9807,
-  "last_updated": "2026-12-08T16:25:04.126Z",
+  "version": 9808,
+  "last_updated": "2026-12-08T16:53:30.671Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Ua5V6vldVRs",
+      "title": "קליפ – הזמיר שיר פשוט – (חסדי שמיים)",
+      "artist": "נ נח רק בשמחה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:53:30.671Z"
+    },
     {
       "id": "youtube:KemcxH1LCRA",
       "title": "כל החיים שלי זה נ נח   הזמיר",
