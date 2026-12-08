@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9593,
-  "last_updated": "2026-12-08T07:34:37.225Z",
+  "version": 9595,
+  "last_updated": "2026-12-08T07:34:41.399Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4PF3TeeRdQ3q4Blqo2fAEc",
+      "title": "אני אשתנה",
+      "artist": "Yermi Kaplan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:41.399Z"
+    },
+    {
+      "id": "4t14QnzmgBeyms3hQcDLxf",
+      "title": "Achshav",
+      "artist": "Eli Dachs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:41.399Z"
+    },
     {
       "id": "6UGqr2fzOGWcvkBcDANdEy",
       "title": "מה איתך",
