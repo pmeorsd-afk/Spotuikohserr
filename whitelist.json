@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9769,
-  "last_updated": "2026-12-08T15:00:40.915Z",
+  "version": 9770,
+  "last_updated": "2026-12-08T15:00:46.000Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4CLQRHj24bq6QVR0Fkmg1u",
+      "title": "זאת שמעל לכל המצופה",
+      "artist": "נופיה, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T15:00:46.000Z"
+    },
     {
       "id": "7CwKfAiHWtEq0Lm1DGFmpK",
       "title": "כמה את צודקת",
