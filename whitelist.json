@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9668,
-  "last_updated": "2026-12-08T09:51:56.691Z",
+  "version": 9669,
+  "last_updated": "2026-12-08T09:52:01.591Z",
   "artists": [
+    {
+      "id": "04c8RVx7shxbgT4j5HQ05k",
+      "canonical_name": "Shloime Daskal",
+      "aliases": [
+        "Shloime Daskal"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:52:01.591Z"
+    },
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
       "canonical_name": "Nachas",
