@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9845,
-  "last_updated": "2026-12-08T21:27:43.934Z",
+  "version": 9846,
+  "last_updated": "2026-12-08T21:27:50.338Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0yiBBFDITJVJvW35MieKTP",
+      "title": "לשון הרע לא מדבר אליי",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:27:50.338Z"
+    },
     {
       "id": "6qyS9qBy0mEk3qYaH8mPss",
       "title": "Murder In My Mind",
