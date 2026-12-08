@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9690,
-  "last_updated": "2026-12-08T10:35:18.281Z",
+  "version": 9691,
+  "last_updated": "2026-12-08T10:45:38.843Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Vd4Bes7SmkxzCB4INSg0V",
+      "title": "Calm",
+      "artist": "Peder B. Helland",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T10:45:38.843Z"
+    },
     {
       "id": "1kyRMtPVWa5cUuMCARGO7Q",
       "title": "Взрываюсь LOL",
