@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9771,
-  "last_updated": "2026-12-08T15:16:35.761Z",
+  "version": 9772,
+  "last_updated": "2026-12-08T15:22:13.813Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3y6Xnyh8Su3dMPONv4g9Ug",
+      "title": "חופשיה - Live",
+      "artist": "Itzhak Klepter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T15:22:13.813Z"
+    },
     {
       "id": "0Bes8wteRCte40DOMyFR14",
       "title": "נימנומי לילה מוזיקה לתינוקות לשינה",
