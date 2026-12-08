@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 9656,
-  "last_updated": "2026-12-08T09:22:42.810Z",
+  "version": 9658,
+  "last_updated": "2026-12-08T09:22:47.709Z",
   "artists": [
+    {
+      "id": "3rio28OkXEYeYeLiJgEJeP",
+      "canonical_name": "Shluzov",
+      "aliases": [
+        "Shluzov"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:47.709Z"
+    },
     {
       "id": "2Qz7X9wZyEpE0GLDQEZ2eW",
       "canonical_name": "Nachas",
@@ -4610,6 +4621,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1uOJohx9vVUupUpkwURKnn",
+      "title": "מחרוזת לחישה בלילה",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T09:22:47.709Z"
+    },
     {
       "id": "6CA2oQ547j8rbnbe5vAy5N",
       "title": "Yaaleh",
