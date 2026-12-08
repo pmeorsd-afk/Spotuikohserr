@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9731,
-  "last_updated": "2026-12-08T13:21:41.385Z",
+  "version": 9734,
+  "last_updated": "2026-12-08T13:21:46.110Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "51PzbTl2iCV0Vcu6BaHJdv",
+      "title": "Dernière Danse",
+      "artist": "הכוכב הבא, Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:46.110Z"
+    },
+    {
+      "id": "58QhkbaAkLFnn7JwAnAato",
+      "title": "Fall",
+      "artist": "Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:46.110Z"
+    },
+    {
+      "id": "4c6dd3I4VYQ5a0lNM4SrUK",
+      "title": "מעגל החיים",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T13:21:46.110Z"
+    },
     {
       "id": "youtube:ffK3WPvc2iE",
       "title": "חזרתי לבי נכנע החזן - דוד שירו / Hayart Albi Maak - um kaltuom  حيرت قلبى معاك - ام كلثوم",
