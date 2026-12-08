@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9581,
-  "last_updated": "2026-12-08T07:29:23.394Z",
+  "version": 9582,
+  "last_updated": "2026-12-08T07:29:28.787Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vGLUp0qaMTkk2XHHp6GfC",
+      "title": "100",
+      "artist": "Jimbo J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:29:28.787Z"
+    },
     {
       "id": "2HYS3rLZrOD57DsxAgeTym",
       "title": "יותר מידי",
