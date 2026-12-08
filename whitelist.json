@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 9852,
-  "last_updated": "2026-12-08T21:29:03.729Z",
+  "version": 9855,
+  "last_updated": "2026-12-08T21:29:08.168Z",
   "artists": [
+    {
+      "id": "03bi1jzxipRf8kLlhskI8v",
+      "canonical_name": "אהרלע סאמעט",
+      "aliases": [
+        "אהרלע סאמעט"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:29:08.168Z"
+    },
+    {
+      "id": "2NaTC81HGZhxZfRE2a2aJb",
+      "canonical_name": "ר' בנציון שענקער",
+      "aliases": [
+        "ר' בנציון שענקער"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:29:08.168Z"
+    },
     {
       "id": "308QpS53hDcYGZseJlXtma",
       "canonical_name": "Akiva",
@@ -4665,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2iuZJX9X9P0GKaE93xcPjk",
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:29:08.168Z"
+    },
     {
       "id": "7vnFZMACgMz4M4vvDOJE34",
       "title": "הטוב",
