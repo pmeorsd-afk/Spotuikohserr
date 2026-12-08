@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9802,
-  "last_updated": "2026-12-08T16:20:32.251Z",
+  "version": 9804,
+  "last_updated": "2026-12-08T16:20:36.515Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "54b8qPFqYqIndfdxiLApea",
+      "title": "Alone",
+      "artist": "Heart",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:20:36.515Z"
+    },
+    {
+      "id": "3xo8HCBP2sJwYhCD5SSj9z",
+      "title": "Hold That Sucker Down - Builds Like A Skyscraper Extended Mix",
+      "artist": "OT Quartet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:20:36.515Z"
+    },
     {
       "id": "youtube:7kJE4G4IaWE",
       "title": "הזמיר - הם רק רוצים לרקוד",
