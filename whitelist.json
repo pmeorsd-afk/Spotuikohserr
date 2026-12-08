@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9613,
-  "last_updated": "2026-12-08T07:35:48.607Z",
+  "version": 9615,
+  "last_updated": "2026-12-08T07:35:52.814Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0GONea6G2XdnHWjNZd6zt3",
+      "title": "Summer Of '69",
+      "artist": "Bryan Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:52.814Z"
+    },
+    {
+      "id": "4pi0p65YzI6gFzwSSddurk",
+      "title": "נושבת באוויר",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:52.814Z"
+    },
     {
       "id": "1zIk8RJEKGvoH4FioFnGyJ",
       "title": "On the Low",
