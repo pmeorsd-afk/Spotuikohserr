@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9855,
-  "last_updated": "2026-12-08T21:29:08.168Z",
+  "version": 9856,
+  "last_updated": "2026-12-08T21:29:13.314Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0dOg1ySSI7NkpAe89Zo0b9",
+      "title": "Born in the U.S.A.",
+      "artist": "Bruce Springsteen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:29:13.314Z"
+    },
     {
       "id": "2iuZJX9X9P0GKaE93xcPjk",
       "title": "Sugar",
