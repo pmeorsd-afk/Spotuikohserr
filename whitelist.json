@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9850,
-  "last_updated": "2026-12-08T21:28:49.828Z",
+  "version": 9851,
+  "last_updated": "2026-12-08T21:28:59.748Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1z73M7BwRm5QwCLrhiFFdg",
+      "title": "שובי שובי לפרדס",
+      "artist": "Arik Sinai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:28:59.748Z"
+    },
     {
       "id": "6tFmYDarsT72lVDe3llFmn",
       "title": "ג'רוז",
