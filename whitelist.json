@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9619,
-  "last_updated": "2026-12-08T07:36:02.121Z",
+  "version": 9620,
+  "last_updated": "2026-12-08T07:36:06.632Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VfGwUcN4YpyxdTU7qR8kl",
+      "title": "כי אשמרה שבת ולכה דודי",
+      "artist": "Yossi Azulay, Enrico Macias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:36:06.632Z"
+    },
     {
       "id": "26vsnKW3gKaAUxaNa2Qjff",
       "title": "ילדונת",
