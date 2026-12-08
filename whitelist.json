@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9591,
-  "last_updated": "2026-12-08T07:34:32.835Z",
+  "version": 9593,
+  "last_updated": "2026-12-08T07:34:37.225Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6UGqr2fzOGWcvkBcDANdEy",
+      "title": "מה איתך",
+      "artist": "יציאת חירום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:37.225Z"
+    },
+    {
+      "id": "7aKW6vJygAv0F9pStug5GQ",
+      "title": "כיוון הדמעות",
+      "artist": "יציאת חירום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:34:37.225Z"
+    },
     {
       "id": "27eyiD1I9fz5zCEe0tUHbW",
       "title": "טיול",
