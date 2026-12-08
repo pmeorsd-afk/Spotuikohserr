@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9609,
-  "last_updated": "2026-12-08T07:35:39.582Z",
+  "version": 9611,
+  "last_updated": "2026-12-08T07:35:44.242Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1BfiaVg5E6gP7bRzZUYMLo",
+      "title": "כל כך יפה",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:44.242Z"
+    },
+    {
+      "id": "6sa8VSYCyLYuO0Hs79EFmF",
+      "title": "מחרוזת כורדית: בוקי דללה",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:44.242Z"
+    },
     {
       "id": "7FS91ebQuJKkGWa4JiUMwT",
       "title": "עזרה בדרך",
