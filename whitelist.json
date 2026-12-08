@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9604,
-  "last_updated": "2026-12-08T07:35:25.121Z",
+  "version": 9605,
+  "last_updated": "2026-12-08T07:35:29.386Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08PbajqRHdE0uDtC8N5v0T",
+      "title": "אינתי עומרי",
+      "artist": "Micha Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:29.386Z"
+    },
     {
       "id": "0sK3CkG8exTVNKUmWf7xfu",
       "title": "L.A",
