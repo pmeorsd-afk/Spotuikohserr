@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9793,
-  "last_updated": "2026-12-08T16:05:23.402Z",
+  "version": 9794,
+  "last_updated": "2026-12-08T16:08:50.894Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "16MmyCvSNUT97joz5jJrQl",
+      "title": "הפינה של מוחמד",
+      "artist": "Soul Special, Slimfim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:08:50.894Z"
+    },
     {
       "id": "519Zm4uGdew7wxC2FOjybc",
       "title": "סיון",
