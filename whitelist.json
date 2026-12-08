@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9706,
-  "last_updated": "2026-12-08T11:08:48.188Z",
+  "version": 9707,
+  "last_updated": "2026-12-08T11:08:53.172Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2D08If6pvPCKE8j7QO2Rrr",
+      "title": "לשיר בחפלה",
+      "artist": "Idan Bakshi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T11:08:53.172Z"
+    },
     {
       "id": "21curKXZA9e32L8FCQvYp8",
       "title": "find 2 - Slow",
