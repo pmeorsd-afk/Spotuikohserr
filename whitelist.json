@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9719,
-  "last_updated": "2026-12-08T12:40:54.977Z",
+  "version": 9721,
+  "last_updated": "2026-12-08T12:40:59.095Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3KawEfKvEDRssy6qzOL8n8",
+      "title": "השמחה",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:59.095Z"
+    },
+    {
+      "id": "7GlwXQz7xQs0EpW0SUP5fR",
+      "title": "Hollow Love",
+      "artist": "Jordan Rawling",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:59.095Z"
+    },
     {
       "id": "553OYl8nv3ta9BBs0x4OW3",
       "title": "מאבד אותך שוב",
