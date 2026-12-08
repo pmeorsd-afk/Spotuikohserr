@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9717,
-  "last_updated": "2026-12-08T12:40:44.900Z",
+  "version": 9718,
+  "last_updated": "2026-12-08T12:40:50.747Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0l11rdB8HFaUmqIwwRRlpM",
+      "title": "Say So",
+      "artist": "St. Lundi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T12:40:50.747Z"
+    },
     {
       "id": "2TOIyy0CYudM0YMwT7gPE3",
       "title": "My Empire",
