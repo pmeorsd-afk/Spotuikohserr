@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9605,
-  "last_updated": "2026-12-08T07:35:29.386Z",
+  "version": 9607,
+  "last_updated": "2026-12-08T07:35:34.925Z",
   "artists": [
     {
       "id": "6jFvQ0xECYaq7m8i2ffKnD",
@@ -4555,6 +4555,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45L2HcvU10m7HcR0gxdtoU",
+      "title": "לא יכול לעצור את זה",
+      "artist": "Yuval Banay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:34.925Z"
+    },
+    {
+      "id": "06BKC1iznNlgljubRqIDxq",
+      "title": "הכל פתוח עם לאה לופטין",
+      "artist": "Ofer Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T07:35:34.925Z"
+    },
     {
       "id": "08PbajqRHdE0uDtC8N5v0T",
       "title": "אינתי עומרי",
