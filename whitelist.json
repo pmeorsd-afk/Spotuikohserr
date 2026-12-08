@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9805,
-  "last_updated": "2026-12-08T16:20:43.090Z",
+  "version": 9806,
+  "last_updated": "2026-12-08T16:24:58.183Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:_W2aGfm-RzA",
+      "title": "געגועים בלב -  הזמיר",
+      "artist": "נאור שאקו הכהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T16:24:58.183Z"
+    },
     {
       "id": "youtube:YnTxCt8iuxo",
       "title": "הזמיר מונטריאול סנטר ברסלב",
