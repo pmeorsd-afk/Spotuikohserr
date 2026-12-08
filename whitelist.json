@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9827,
-  "last_updated": "2026-12-08T21:26:30.526Z",
+  "version": 9828,
+  "last_updated": "2026-12-08T21:26:34.712Z",
   "artists": [
     {
       "id": "308QpS53hDcYGZseJlXtma",
@@ -4665,6 +4665,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0TJYJrUDKQ1btt4g0Xwklw",
+      "title": "LA GRACIOSA",
+      "artist": "Quevedo, Elvis Crespo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T21:26:34.712Z"
+    },
     {
       "id": "7gCQoHVFUJ52nIa2UfxeAt",
       "title": "מאושרים (עם לירן דנינו ונועה קירל)",
