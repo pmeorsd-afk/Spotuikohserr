@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9767,
-  "last_updated": "2026-12-08T15:00:31.836Z",
+  "version": 9768,
+  "last_updated": "2026-12-08T15:00:36.542Z",
   "artists": [
     {
       "id": "6w3Rhm4r0o3HigoCsD6w1K",
@@ -4654,6 +4654,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6YfnO9ZaaIEBuMDiYySfyu",
+      "title": "מסתובבים",
+      "artist": "Tohar, Jasmin Moallem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-08T15:00:36.542Z"
+    },
     {
       "id": "7hj6vbqA8ZioUpTLpw1Y45",
       "title": "כוכבים - DJ Sharon Yosefov Official Remix",
