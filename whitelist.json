@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10040,
-  "last_updated": "2026-12-09T15:16:51.029Z",
+  "version": 10042,
+  "last_updated": "2026-12-09T15:16:56.464Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ZHvGQZNz6HLbxhAtu7pin",
+      "title": "Ma Meilleure Ennemie ft. Coldplay",
+      "artist": "Stromae, Pomme, Coldplay, Elyanna, Arcane, League of Legends",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:56.464Z"
+    },
+    {
+      "id": "youtube:yj5Z6i6ifuQ",
+      "title": "מי ירפא",
+      "artist": "Mergui, Agam Buhbut",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:56.464Z"
+    },
     {
       "id": "5svAgaCht6KdKQ3gNJxksh",
       "title": "שיר לנטע - לייב אצל עידו פורת",
