@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10009,
-  "last_updated": "2026-12-09T13:21:24.522Z",
+  "version": 10010,
+  "last_updated": "2026-12-09T13:21:28.692Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3GpdNg7Krt9vjc6tgDoKe1",
+      "title": "Breakfast At Tiffany's",
+      "artist": "Deep Blue Something",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:28.692Z"
+    },
     {
       "id": "57Nq2YUnSQgwnjziPxkKt9",
       "title": "COMPASS",
