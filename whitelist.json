@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9903,
-  "last_updated": "2026-12-09T07:58:43.145Z",
+  "version": 9905,
+  "last_updated": "2026-12-09T07:58:47.790Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tWPG0AU9LVjONRofHcLD0",
+      "title": "Far from Any Road",
+      "artist": "The Handsome Family",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:58:47.790Z"
+    },
+    {
+      "id": "0pUVeEgZuNyFzIMKp67RbS",
+      "title": "Eyes Without A Face",
+      "artist": "Billy Idol",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:58:47.790Z"
+    },
     {
       "id": "673pzHxXmObhTmm34p8kdB",
       "title": "ארבעה שבועות",
