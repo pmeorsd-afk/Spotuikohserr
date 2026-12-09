@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9948,
-  "last_updated": "2026-12-09T09:15:52.425Z",
+  "version": 9949,
+  "last_updated": "2026-12-09T10:03:22.994Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0k2GOhqsrxDTAbFFSdNJjT",
+      "title": "Temperature",
+      "artist": "Sean Paul",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:03:22.994Z"
+    },
     {
       "id": "1arJHhz6TxMV50SNvSmGnV",
       "title": "Ecuador - Original Radio Edit",
