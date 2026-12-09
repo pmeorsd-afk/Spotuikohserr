@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9982,
-  "last_updated": "2026-12-09T13:19:28.040Z",
+  "version": 9985,
+  "last_updated": "2026-12-09T13:19:34.553Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Xy1eJuPJHiLkGfCTaLkSx",
+      "title": "VISION",
+      "artist": "Matt Hansen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:34.553Z"
+    },
+    {
+      "id": "0PaecojJQP0GoxUpu76Pbn",
+      "title": "הבוגד הוא הגיבור",
+      "artist": "Neta Weiner, רועי דורון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:34.553Z"
+    },
+    {
+      "id": "0kPIcJ1Mp6m9AR9Y7UnMLR",
+      "title": "Why Why Why",
+      "artist": "Shawn Mendes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:34.553Z"
+    },
     {
       "id": "2rR1E3G4PM0rTAmKgpspea",
       "title": "זוג יפה",
