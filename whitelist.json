@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10017,
-  "last_updated": "2026-12-09T13:21:42.181Z",
+  "version": 10019,
+  "last_updated": "2026-12-09T13:21:46.633Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33KMnlkDgK3MW1etMjQPzr",
+      "title": "אל מסתתר || שירת הבקשות",
+      "artist": "חיבת הפיוט | hibbat hapiyut, עוזיאל סבתו | uziel sabato, הרב שלמה נחמיאס shlomo nachmias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:46.633Z"
+    },
+    {
+      "id": "6LWedVom7fX8o5rWP7X5du",
+      "title": "That's Alright",
+      "artist": "LOWEN, Alon, Denzel Chain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:46.633Z"
+    },
     {
       "id": "7uqReIZtSTHuk478RDUwd4",
       "title": "DNA",
