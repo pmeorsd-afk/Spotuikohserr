@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9899,
-  "last_updated": "2026-12-09T07:58:11.517Z",
+  "version": 9900,
+  "last_updated": "2026-12-09T07:58:27.293Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2o3eZ4Y0PbtaYgpzIDQWL2",
+      "title": "Lie To Me",
+      "artist": "Chris Isaak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:58:27.293Z"
+    },
     {
       "id": "7jPYbNUUYBKXhrAvSFwVf2",
       "title": "Born N Raised",
