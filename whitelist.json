@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9961,
-  "last_updated": "2026-12-09T10:11:55.488Z",
+  "version": 9962,
+  "last_updated": "2026-12-09T10:12:02.655Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:h1xSXKm4kIg",
+      "title": "קומנדו",
+      "artist": "Static, Itay Galo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:12:02.655Z"
+    },
     {
       "id": "49oeHOtBkPhB3YZ0ys4yuE",
       "title": "בוקר טוב",
