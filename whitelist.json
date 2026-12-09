@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10064,
-  "last_updated": "2026-12-09T15:43:07.866Z",
+  "version": 10065,
+  "last_updated": "2026-12-09T15:47:24.144Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33mtfbij1FmfTZCVI7u879",
+      "title": "חביבי יעיני",
+      "artist": "Samir Shukri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:47:24.144Z"
+    },
     {
       "id": "youtube:muxCrTTepE0",
       "title": "הזמיר - מהפכה של שמחה",
