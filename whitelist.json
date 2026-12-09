@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9877,
-  "last_updated": "2026-12-09T07:54:14.095Z",
+  "version": 9878,
+  "last_updated": "2026-12-09T07:54:18.441Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Z8TPHiKeCUyClxV6WTTIf",
+      "title": "0X1=LOVESONG (I Know I Love You) feat. Seori",
+      "artist": "TOMORROW X TOGETHER, Seori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:54:18.441Z"
+    },
     {
       "id": "743yOACnWcrrijTnWdT5YN",
       "title": "MAESTRO",
