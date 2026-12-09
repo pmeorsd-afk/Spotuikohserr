@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9868,
-  "last_updated": "2026-12-09T07:53:49.756Z",
+  "version": 9870,
+  "last_updated": "2026-12-09T07:53:54.604Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5dUjBnP5zrWpWA5RGrr73g",
+      "title": "Cover Me",
+      "artist": "Stray Kids",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:53:54.604Z"
+    },
+    {
+      "id": "1ZuQU3QRHK6NERlaStE0kJ",
+      "title": "can't love (Feat. HAN (Stray Kids))",
+      "artist": "can't be blue, HAN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:53:54.604Z"
+    },
     {
       "id": "5XWlyfo0kZ8LF7VSyfS4Ew",
       "title": "Drama",
