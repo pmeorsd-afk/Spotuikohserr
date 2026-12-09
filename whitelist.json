@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9867,
-  "last_updated": "2026-12-09T07:52:28.669Z",
+  "version": 9868,
+  "last_updated": "2026-12-09T07:53:49.756Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XWlyfo0kZ8LF7VSyfS4Ew",
+      "title": "Drama",
+      "artist": "aespa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:53:49.756Z"
+    },
     {
       "id": "1Ch9AZb1lNdHiTR2suNZwG",
       "title": "באדגיאל",
