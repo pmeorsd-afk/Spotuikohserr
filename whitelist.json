@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9980,
-  "last_updated": "2026-12-09T13:19:22.822Z",
+  "version": 9982,
+  "last_updated": "2026-12-09T13:19:28.040Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rR1E3G4PM0rTAmKgpspea",
+      "title": "זוג יפה",
+      "artist": "יקיר לנקרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:28.040Z"
+    },
+    {
+      "id": "0ocDPDbxSWU883Ql8jEghD",
+      "title": "Renegade",
+      "artist": "Isaac Butler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:28.040Z"
+    },
     {
       "id": "2liObztL76VptYZZd5GUjg",
       "title": "Lose It All",
