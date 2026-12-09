@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9947,
-  "last_updated": "2026-12-09T09:15:48.179Z",
+  "version": 9948,
+  "last_updated": "2026-12-09T09:15:52.425Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1arJHhz6TxMV50SNvSmGnV",
+      "title": "Ecuador - Original Radio Edit",
+      "artist": "Sash!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T09:15:52.425Z"
+    },
     {
       "id": "youtube:PTFZ0X-kEBw",
       "title": "ראו בנים",
