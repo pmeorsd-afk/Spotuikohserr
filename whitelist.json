@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9921,
-  "last_updated": "2026-12-09T07:59:59.481Z",
+  "version": 9922,
+  "last_updated": "2026-12-09T08:00:03.673Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2fssbYf6Gb2n2JCTy97iIX",
+      "title": "הבה נגילה",
+      "artist": "Avraham Tal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:00:03.673Z"
+    },
     {
       "id": "02SghjOQygtATBmpCITG00",
       "title": "געגוע",
