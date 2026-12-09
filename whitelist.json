@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9936,
-  "last_updated": "2026-12-09T08:59:28.711Z",
+  "version": 9939,
+  "last_updated": "2026-12-09T08:59:33.575Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BovdzfaX4jb5KFQwoPfAw",
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:59:33.575Z"
+    },
+    {
+      "id": "4j9cMSgZ86nkAcoJCki5yF",
+      "title": "Heart with a Hole - Acoustic",
+      "artist": "Dustin Massey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:59:33.575Z"
+    },
+    {
+      "id": "youtube:_UgNrNRx2zs",
+      "title": "ברוך לוין ויעקב שוואקי - והוא קלי.",
+      "artist": "Halfon-m&e",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:59:33.575Z"
+    },
     {
       "id": "youtube:4hJV48khR-A",
       "title": "חשוף - יעקב שוואקי",
