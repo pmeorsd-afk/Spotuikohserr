@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10052,
-  "last_updated": "2026-12-09T15:17:41.105Z",
+  "version": 10054,
+  "last_updated": "2026-12-09T15:17:56.787Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6CKoWCWAqEVWVjpeoJXyNH",
+      "title": "Shape Of My Heart",
+      "artist": "Sting",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:56.787Z"
+    },
+    {
+      "id": "3kXAkhTfws7wsLkzuDZscq",
+      "title": "Geshem",
+      "artist": "Meir Banai, Omri Smadar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:56.787Z"
+    },
     {
       "id": "6w2jx3gzQAtoKP22czcANv",
       "title": "Fils de joie",
