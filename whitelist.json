@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9901,
-  "last_updated": "2026-12-09T07:58:31.323Z",
+  "version": 9902,
+  "last_updated": "2026-12-09T07:58:38.512Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qbob15D35qeEJEMONpDrS",
+      "title": "בלאגן",
+      "artist": "רון חיון, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:58:38.512Z"
+    },
     {
       "id": "2fjChUGyPTUxr6MbBq0oew",
       "title": "תחת אלונקה",
