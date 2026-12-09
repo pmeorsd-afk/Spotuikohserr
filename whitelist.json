@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10045,
-  "last_updated": "2026-12-09T15:17:01.521Z",
+  "version": 10047,
+  "last_updated": "2026-12-09T15:17:07.643Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5mA31PQHLnzFkDR8Nnyj5O",
+      "title": "boys beware",
+      "artist": "Mad Tsai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:07.643Z"
+    },
+    {
+      "id": "15l3FUAv0vvSDC3xTwEWEH",
+      "title": "מתחננים אמונה",
+      "artist": "דורין אור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:07.643Z"
+    },
     {
       "id": "6b37xrsNCWYIUphFBazqD6",
       "title": "Me Gustas Tu",
