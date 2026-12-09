@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9865,
-  "last_updated": "2026-12-09T07:52:19.460Z",
+  "version": 9866,
+  "last_updated": "2026-12-09T07:52:24.749Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3qOKezgsHDx0Kf5UDM9nWv",
+      "title": "Haunted House",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:52:24.749Z"
+    },
     {
       "id": "7jjY0GAhZAlHypCIY4viSp",
       "title": "אנא, אנא, אנא",
