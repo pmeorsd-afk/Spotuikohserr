@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9888,
-  "last_updated": "2026-12-09T07:57:14.224Z",
+  "version": 9890,
+  "last_updated": "2026-12-09T07:57:19.121Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ZAG1aQPnulKpQc5bbXIdm",
+      "title": "Tengo Paz",
+      "artist": "Cuna, Tropical Songs Inc, Lofi Music Station",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:57:19.121Z"
+    },
+    {
+      "id": "6Fn2CckPwlDb8UiCLkFP10",
+      "title": "Fairytales From A Far",
+      "artist": "Kids' Choice",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:57:19.121Z"
+    },
     {
       "id": "29uKzagduhFDTWPCjqaGOg",
       "title": "Gimme All Your Lovin'",
