@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9959,
-  "last_updated": "2026-12-09T10:04:02.837Z",
+  "version": 9960,
+  "last_updated": "2026-12-09T10:11:50.671Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:04I0myBNPMQ",
+      "title": "הזמיר אתה אבא שלי לעד Hazamir",
+      "artist": "חריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:11:50.671Z"
+    },
     {
       "id": "youtube:p4wQdwFX1I8",
       "title": "הוא יפתח - יעקב שוואקי",
