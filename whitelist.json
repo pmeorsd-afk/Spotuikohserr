@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9872,
-  "last_updated": "2026-12-09T07:54:00.039Z",
+  "version": 9873,
+  "last_updated": "2026-12-09T07:54:04.779Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0QMz125TrfcQgIw52A3b7a",
+      "title": "Goodbye",
+      "artist": "Seungmin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:54:04.779Z"
+    },
     {
       "id": "38pEX03GFZ0PfFDaOrpKOM",
       "title": "Bad Desire (With or Without You)",
