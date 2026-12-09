@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9999,
-  "last_updated": "2026-12-09T13:20:06.840Z",
+  "version": 10001,
+  "last_updated": "2026-12-09T13:20:11.193Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "28kR8MKLVSY1I9Tvet8Dpf",
+      "title": "Someone With A Heart Of Gold",
+      "artist": "RIKU RAJAMAA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:20:11.193Z"
+    },
+    {
+      "id": "4eapoOa570ZcyEQEoW5wbw",
+      "title": "אשמה",
+      "artist": "בין ההריסות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:20:11.193Z"
+    },
     {
       "id": "3XKIUb7HzIF1Vu9usunMzc",
       "title": "Maria Maria (feat. The Product G&B)",
