@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9924,
-  "last_updated": "2026-12-09T08:03:19.368Z",
+  "version": 9925,
+  "last_updated": "2026-12-09T08:03:23.566Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:GKGyI88ZkS8",
+      "title": "קליפ מרגש עד דמעות שוואקי שמע ישראל Shema Israel yaakov shwekey",
+      "artist": "Bar Mitzvah in Israel (Yud Gimmel)",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:03:23.566Z"
+    },
     {
       "id": "4PmMVdIFpJTB9WQbmILf4p",
       "title": "How We Do",
