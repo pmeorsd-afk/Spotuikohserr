@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10029,
-  "last_updated": "2026-12-09T13:22:37.891Z",
+  "version": 10030,
+  "last_updated": "2026-12-09T13:22:53.317Z",
   "artists": [
+    {
+      "id": "0pnwFuhgmaSzjRAfUgheI6",
+      "canonical_name": "Yehouda Zeitoun",
+      "aliases": [
+        "Yehouda Zeitoun"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:53.317Z"
+    },
     {
       "id": "2rpKFHb12pB5A2O1GcnMWB",
       "canonical_name": "Itsik Chriqui",
