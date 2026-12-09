@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9979,
-  "last_updated": "2026-12-09T10:58:23.651Z",
+  "version": 9980,
+  "last_updated": "2026-12-09T13:19:22.822Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2liObztL76VptYZZd5GUjg",
+      "title": "Lose It All",
+      "artist": "Jack Cox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:22.822Z"
+    },
     {
       "id": "2hOIGkpjX4TkYdNUfcgQ3o",
       "title": "טיפת גן עדן",
