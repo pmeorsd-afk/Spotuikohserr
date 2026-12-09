@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9897,
-  "last_updated": "2026-12-09T07:57:54.793Z",
+  "version": 9898,
+  "last_updated": "2026-12-09T07:58:04.928Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rG0A8acI3ttuTieBYIElo",
+      "title": "Blue Hotel",
+      "artist": "Chris Isaak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:58:04.928Z"
+    },
     {
       "id": "2y42xAsl6dfMeVXQgOYsUw",
       "title": "Wicked Game",
