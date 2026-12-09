@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10006,
-  "last_updated": "2026-12-09T13:21:15.802Z",
+  "version": 10007,
+  "last_updated": "2026-12-09T13:21:20.205Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FijoNKGof7pCn7oddecOQ",
+      "title": "Test & Recognise - Flume Re-work",
+      "artist": "Seekae, Flume",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:20.205Z"
+    },
     {
       "id": "3vE6VYTG7LytVOvVTc3PBb",
       "title": "Searching",
