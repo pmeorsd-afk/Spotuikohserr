@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10030,
-  "last_updated": "2026-12-09T13:22:53.317Z",
+  "version": 10031,
+  "last_updated": "2026-12-09T13:22:58.186Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2AMysGXOe0zzZJMtH3Nizb",
+      "title": "Formidable",
+      "artist": "Stromae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:58.186Z"
+    },
     {
       "id": "66SkvtfFn4dZe37yVpeK7W",
       "title": "Yodou Lékha Ra'yonaï",
