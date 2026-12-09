@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10050,
-  "last_updated": "2026-12-09T15:17:28.883Z",
+  "version": 10051,
+  "last_updated": "2026-12-09T15:17:35.447Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:48J21pPc3Wo",
+      "title": "הזמיר בוא אל הצדיק",
+      "artist": "yael oren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:35.447Z"
+    },
     {
       "id": "0KM2y796j63t5RHhvRUxld",
       "title": "Relax, Take It Easy",
