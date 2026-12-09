@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10031,
-  "last_updated": "2026-12-09T13:22:58.186Z",
+  "version": 10032,
+  "last_updated": "2026-12-09T13:23:03.048Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:0FS-XWitiQI",
+      "title": "יש בלאגן גדול",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:23:03.048Z"
+    },
     {
       "id": "2AMysGXOe0zzZJMtH3Nizb",
       "title": "Formidable",
