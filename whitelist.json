@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9975,
-  "last_updated": "2026-12-09T10:50:56.214Z",
+  "version": 9977,
+  "last_updated": "2026-12-09T10:51:00.486Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0tIW4nSrrAi3Kg6RaMRyTu",
+      "title": "מזמור לתודה",
+      "artist": "בן גדסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:51:00.486Z"
+    },
+    {
+      "id": "5VSqvL5NLxBr7uMNfjwLt8",
+      "title": "feelslikeimfallinginlove",
+      "artist": "Coldplay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:51:00.486Z"
+    },
     {
       "id": "54moH8e0Kj4XrdpFtKAkyD",
       "title": "בואי נתחתן מחר",
