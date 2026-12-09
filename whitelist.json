@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9917,
-  "last_updated": "2026-12-09T07:59:50.728Z",
+  "version": 9919,
+  "last_updated": "2026-12-09T07:59:55.071Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4CeeEOM32jQcH3eN9Q2dGj",
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:59:55.071Z"
+    },
+    {
+      "id": "39lMIe4qlccsam5GRY4NRn",
+      "title": "Big Pimpin'",
+      "artist": "JAŸ-Z, UGK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:59:55.071Z"
+    },
     {
       "id": "5wqGTGY9Lz7kkHABH6hYko",
       "title": "הלבד הממכר",
