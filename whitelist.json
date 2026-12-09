@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10039,
-  "last_updated": "2026-12-09T15:16:45.141Z",
+  "version": 10040,
+  "last_updated": "2026-12-09T15:16:51.029Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5svAgaCht6KdKQ3gNJxksh",
+      "title": "שיר לנטע - לייב אצל עידו פורת",
+      "artist": "ילד., גלגלצ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:51.029Z"
+    },
     {
       "id": "6M4nkEPZMj58acftDRTuKL",
       "title": "Tous les mêmes",
