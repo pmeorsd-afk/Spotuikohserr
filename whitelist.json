@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10038,
-  "last_updated": "2026-12-09T15:16:40.074Z",
+  "version": 10039,
+  "last_updated": "2026-12-09T15:16:45.141Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6M4nkEPZMj58acftDRTuKL",
+      "title": "Tous les mêmes",
+      "artist": "Stromae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:45.141Z"
+    },
     {
       "id": "4olpHwNTKgAncIajBtNJxT",
       "title": "נגה",
