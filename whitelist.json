@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10027,
-  "last_updated": "2026-12-09T13:22:12.657Z",
+  "version": 10028,
+  "last_updated": "2026-12-09T13:22:32.318Z",
   "artists": [
+    {
+      "id": "2rpKFHb12pB5A2O1GcnMWB",
+      "canonical_name": "Itsik Chriqui",
+      "aliases": [
+        "Itsik Chriqui"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:32.318Z"
+    },
     {
       "id": "7m09aLn1QHUz5D7hqNnkW2",
       "canonical_name": "יאיר אלייצור",
