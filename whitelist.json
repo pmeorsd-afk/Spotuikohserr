@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9964,
-  "last_updated": "2026-12-09T10:14:41.752Z",
+  "version": 9966,
+  "last_updated": "2026-12-09T10:14:46.649Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20KAANbdcguvQulVORgbph",
+      "title": "אני אוהב אותך",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:14:46.649Z"
+    },
+    {
+      "id": "4caiYv89C9GZdDD1RzshWd",
+      "title": "It's Raining Men - Single Version",
+      "artist": "The Weather Girls",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:14:46.649Z"
+    },
     {
       "id": "1VKVkhPdlymlXmFlOXZdSZ",
       "title": "ימי החנוכה",
