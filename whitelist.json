@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10026,
-  "last_updated": "2026-12-09T13:22:08.061Z",
+  "version": 10027,
+  "last_updated": "2026-12-09T13:22:12.657Z",
   "artists": [
     {
       "id": "7m09aLn1QHUz5D7hqNnkW2",
@@ -4720,6 +4720,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:rxOkH5PbzzE",
+      "title": "רבי שמעון ורבי נחמן   הזמיר",
+      "artist": "שירי נ נח",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:12.657Z"
+    },
     {
       "id": "2tGxFMmxZk1h5xg5sc5vWK",
       "title": "שם באגדיר",
