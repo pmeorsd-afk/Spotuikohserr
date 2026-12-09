@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10034,
-  "last_updated": "2026-12-09T15:16:30.440Z",
+  "version": 10036,
+  "last_updated": "2026-12-09T15:16:35.125Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LUyAzrfEflJCxBqu0R7q7",
+      "title": "צלצולי פעמונים - Live",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:35.125Z"
+    },
+    {
+      "id": "2beS6dD5rovBxSA1zYoSHR",
+      "title": "No Me Conoce - Remix",
+      "artist": "JHAYCO, J Balvin, Bad Bunny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:35.125Z"
+    },
     {
       "id": "youtube:0FS-XWitiQI",
       "title": "יש בלאגן גדול",
