@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9977,
-  "last_updated": "2026-12-09T10:51:00.486Z",
+  "version": 9978,
+  "last_updated": "2026-12-09T10:58:17.166Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3GCpEbJzknVdpvx9WI03x3",
+      "title": "Mysterious Girl - Radio Edit",
+      "artist": "Peter Andre",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:58:17.166Z"
+    },
     {
       "id": "0tIW4nSrrAi3Kg6RaMRyTu",
       "title": "מזמור לתודה",
