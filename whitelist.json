@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9953,
-  "last_updated": "2026-12-09T10:03:45.394Z",
+  "version": 9954,
+  "last_updated": "2026-12-09T10:03:50.020Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Tas1zUPhtMo",
+      "title": "בן בג בג - יעקב שוואקי",
+      "artist": "idan cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:03:50.020Z"
+    },
     {
       "id": "0O45fw2L5vsWpdsOdXwNAR",
       "title": "SexyBack (feat. Timbaland)",
