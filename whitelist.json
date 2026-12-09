@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9905,
-  "last_updated": "2026-12-09T07:58:47.790Z",
+  "version": 9906,
+  "last_updated": "2026-12-09T07:59:14.538Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:nqs2B2LVuhM",
+      "title": "ליבי במזרח - יעקב שוואקי",
+      "artist": "אהרן כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:59:14.538Z"
+    },
     {
       "id": "5tWPG0AU9LVjONRofHcLD0",
       "title": "Far from Any Road",
