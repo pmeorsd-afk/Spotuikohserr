@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10020,
-  "last_updated": "2026-12-09T13:21:50.599Z",
+  "version": 10022,
+  "last_updated": "2026-12-09T13:21:54.891Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VUDT8VqTCeSvZ01EKyl9D",
+      "title": "אנעים זמירות",
+      "artist": "אלחנן אלחדד, קובי ברומר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:54.891Z"
+    },
+    {
+      "id": "0p3ueAtiM9rXaEPmDUmBbI",
+      "title": "מטושטש",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:54.891Z"
+    },
     {
       "id": "63xdwScd1Ai1GigAwQxE8y",
       "title": "Let's Stay Together",
