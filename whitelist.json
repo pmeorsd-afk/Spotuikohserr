@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10028,
-  "last_updated": "2026-12-09T13:22:32.318Z",
+  "version": 10029,
+  "last_updated": "2026-12-09T13:22:37.891Z",
   "artists": [
     {
       "id": "2rpKFHb12pB5A2O1GcnMWB",
@@ -4731,6 +4731,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66SkvtfFn4dZe37yVpeK7W",
+      "title": "Yodou Lékha Ra'yonaï",
+      "artist": "Yehouda Zeitoun",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:37.891Z"
+    },
     {
       "id": "youtube:rxOkH5PbzzE",
       "title": "רבי שמעון ורבי נחמן   הזמיר",
