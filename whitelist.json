@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9925,
-  "last_updated": "2026-12-09T08:03:23.566Z",
+  "version": 9926,
+  "last_updated": "2026-12-09T08:10:19.593Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3nSwhP6NvKxky40Urmhmdp",
+      "title": "You + Me",
+      "artist": "Andrew Streams, URBANO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:10:19.593Z"
+    },
     {
       "id": "youtube:GKGyI88ZkS8",
       "title": "קליפ מרגש עד דמעות שוואקי שמע ישראל Shema Israel yaakov shwekey",
