@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10065,
-  "last_updated": "2026-12-09T15:47:24.144Z",
+  "version": 10066,
+  "last_updated": "2026-12-09T15:50:07.554Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:F_tcjBP6C8k",
+      "title": "Jerusalem: Chanukah Medley | חנוכה מירושלים: מחרוזת שירי חנוכה בהשתתפות ענקי הזמר החסידי והמזרחי",
+      "artist": "shiezoli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:50:07.554Z"
+    },
     {
       "id": "33mtfbij1FmfTZCVI7u879",
       "title": "חביבי יעיני",
