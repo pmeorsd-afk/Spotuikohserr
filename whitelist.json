@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9946,
-  "last_updated": "2026-12-09T09:15:43.370Z",
+  "version": 9947,
+  "last_updated": "2026-12-09T09:15:48.179Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:PTFZ0X-kEBw",
+      "title": "ראו בנים",
+      "artist": "Avichayil Dayag",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T09:15:48.179Z"
+    },
     {
       "id": "48al2tvtbKG74FztfxeLS3",
       "title": "Hook in My Heart",
