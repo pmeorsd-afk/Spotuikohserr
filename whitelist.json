@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9883,
-  "last_updated": "2026-12-09T07:56:24.330Z",
+  "version": 9885,
+  "last_updated": "2026-12-09T07:56:29.914Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08onVqQ8YicJ98Ycm1qoLf",
+      "title": "Urgent",
+      "artist": "Foreigner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:56:29.914Z"
+    },
+    {
+      "id": "0gcHbn3RSvCv2VqE8ijviD",
+      "title": "Nature's Embrace",
+      "artist": "Baby Serenade",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:56:29.914Z"
+    },
     {
       "id": "18QODl3MJUCuHXVraRov3K",
       "title": "היום קמתי שמח",
