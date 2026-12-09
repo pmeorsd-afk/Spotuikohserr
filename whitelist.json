@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9992,
-  "last_updated": "2026-12-09T13:19:52.213Z",
+  "version": 9995,
+  "last_updated": "2026-12-09T13:19:57.052Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03S5dBXGXyS8S9fyLNRS2P",
+      "title": "Loved Somebody Else",
+      "artist": "St. Lundi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:57.052Z"
+    },
+    {
+      "id": "5oMEctLBPeeRe1VvYiN8xP",
+      "title": "Love Somebody Again",
+      "artist": "Forest Blakk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:57.052Z"
+    },
+    {
+      "id": "7zE3toIibxce2VDyhFFs97",
+      "title": "פוקר",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:57.052Z"
+    },
     {
       "id": "5t2pktr5Focx6qAT1RNMPQ",
       "title": "נרגשת",
