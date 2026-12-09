@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9909,
-  "last_updated": "2026-12-09T07:59:28.228Z",
+  "version": 9911,
+  "last_updated": "2026-12-09T07:59:33.075Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1tH8YWCxL1rPXJwftgUhNp",
+      "title": "ככה וככה",
+      "artist": "Shalom Hanoch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:59:33.075Z"
+    },
+    {
+      "id": "7eMS4A3LRpyF9bN7IT8ZXK",
+      "title": "Once you could see the Light - 2020 Remaster",
+      "artist": "Makoto Matsushita",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:59:33.075Z"
+    },
     {
       "id": "21jqwTxDJvFTNM4QRfOors",
       "title": "הרחובות ממריאים לאט",
