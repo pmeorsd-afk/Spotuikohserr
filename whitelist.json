@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10063,
-  "last_updated": "2026-12-09T15:43:02.704Z",
+  "version": 10064,
+  "last_updated": "2026-12-09T15:43:07.866Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:muxCrTTepE0",
+      "title": "הזמיר - מהפכה של שמחה",
+      "artist": "Michael Zamir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:43:07.866Z"
+    },
     {
       "id": "youtube:byZpMu5hY-s",
       "title": "מזמור שיר - מחרוזת הדלקת נרות חנוכה • מקהלת נשמה | ‏Mizmor shir - Neshama choir",
