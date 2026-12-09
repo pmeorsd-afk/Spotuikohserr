@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10001,
-  "last_updated": "2026-12-09T13:20:11.193Z",
+  "version": 10002,
+  "last_updated": "2026-12-09T13:20:15.745Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HV2nosvk643Jag0SlA4PV",
+      "title": "Down to the River",
+      "artist": "gavn!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:20:15.745Z"
+    },
     {
       "id": "28kR8MKLVSY1I9Tvet8Dpf",
       "title": "Someone With A Heart Of Gold",
