@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9970,
-  "last_updated": "2026-12-09T10:35:17.094Z",
+  "version": 9972,
+  "last_updated": "2026-12-09T10:35:22.296Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1CWI5yV0qw2eJOCyfatoAh",
+      "title": "תודה על הכל - Live",
+      "artist": "Yaakov Shwekey, Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:22.296Z"
+    },
+    {
+      "id": "2JCTiiJQFWQNC0Zp8rsJRB",
+      "title": "(I've Had) The Time Of My Life - theme from the motion picture \"Dirty Dancing\"",
+      "artist": "Bill Medley, Jennifer Warnes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:22.296Z"
+    },
     {
       "id": "youtube:Ucw9pLu2nvA",
       "title": "יעקב שוואקי - שהחיינו",
