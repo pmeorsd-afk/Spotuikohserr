@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10025,
-  "last_updated": "2026-12-09T13:22:03.520Z",
+  "version": 10026,
+  "last_updated": "2026-12-09T13:22:08.061Z",
   "artists": [
     {
       "id": "7m09aLn1QHUz5D7hqNnkW2",
@@ -4720,6 +4720,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2tGxFMmxZk1h5xg5sc5vWK",
+      "title": "שם באגדיר",
+      "artist": "Itsik Chriqui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:22:08.061Z"
+    },
     {
       "id": "4drbVsnHGIARtJKctOD3wp",
       "title": "DEFINE",
