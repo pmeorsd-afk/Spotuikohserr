@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10019,
-  "last_updated": "2026-12-09T13:21:46.633Z",
+  "version": 10020,
+  "last_updated": "2026-12-09T13:21:50.599Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63xdwScd1Ai1GigAwQxE8y",
+      "title": "Let's Stay Together",
+      "artist": "Al Green",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:50.599Z"
+    },
     {
       "id": "33KMnlkDgK3MW1etMjQPzr",
       "title": "אל מסתתר || שירת הבקשות",
