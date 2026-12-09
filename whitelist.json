@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10055,
-  "last_updated": "2026-12-09T15:18:01.552Z",
+  "version": 10059,
+  "last_updated": "2026-12-09T15:18:06.748Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00SmB7n85SKROGjybsyq5i",
+      "title": "Bongo Bong",
+      "artist": "Manu Chao",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:18:06.748Z"
+    },
+    {
+      "id": "1J3ijBkmvND0RZyEGo3ecM",
+      "title": "Sodot",
+      "artist": "Ben El",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:18:06.748Z"
+    },
+    {
+      "id": "27RYrbL6S02LNVhDWVl38b",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "artist": "John Lennon, Yoko Ono",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:18:06.748Z"
+    },
+    {
+      "id": "02dRkCEc8Q5ch4TTcnLxOn",
+      "title": "Nothing Breaks Like a Heart (feat. Miley Cyrus)",
+      "artist": "Mark Ronson, Miley Cyrus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:18:06.748Z"
+    },
     {
       "id": "63OQupATfueTdZMWTxW03A",
       "title": "Karma Police",
