@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10042,
-  "last_updated": "2026-12-09T15:16:56.464Z",
+  "version": 10045,
+  "last_updated": "2026-12-09T15:17:01.521Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6b37xrsNCWYIUphFBazqD6",
+      "title": "Me Gustas Tu",
+      "artist": "Manu Chao",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:01.521Z"
+    },
+    {
+      "id": "3pid9SdBo28hjELHNT6B8N",
+      "title": "Ma Meilleure Ennemie - from the series Arcane League of Legends",
+      "artist": "Arcane, Stromae, Pomme",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:01.521Z"
+    },
+    {
+      "id": "7csmd2gkBv7vU0Khtt9xRL",
+      "title": "LOST MY FAITH",
+      "artist": "Johnny Huynh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:17:01.521Z"
+    },
     {
       "id": "1ZHvGQZNz6HLbxhAtu7pin",
       "title": "Ma Meilleure Ennemie ft. Coldplay",
