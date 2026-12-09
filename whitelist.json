@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 9967,
-  "last_updated": "2026-12-09T10:35:12.499Z",
+  "version": 9970,
+  "last_updated": "2026-12-09T10:35:17.094Z",
   "artists": [
+    {
+      "id": "1DLZpOo9FtRQbRmTBJcnQh",
+      "canonical_name": "Baruch Chait",
+      "aliases": [
+        "Baruch Chait"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:17.094Z"
+    },
+    {
+      "id": "5dVT1FedpN0ku808LA1pDt",
+      "canonical_name": "Yeshiva Ma'arava Choir",
+      "aliases": [
+        "Yeshiva Ma'arava Choir"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:17.094Z"
+    },
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
       "canonical_name": "אהרלע סאמעט",
@@ -4687,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Ucw9pLu2nvA",
+      "title": "יעקב שוואקי - שהחיינו",
+      "artist": "Snir Elgabsi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:17.094Z"
+    },
     {
       "id": "11AsNoe6IiUtIgf94yiBog",
       "title": "Am Mikadishei",
