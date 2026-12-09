@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10014,
-  "last_updated": "2026-12-09T13:21:37.860Z",
+  "version": 10017,
+  "last_updated": "2026-12-09T13:21:42.181Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uqReIZtSTHuk478RDUwd4",
+      "title": "DNA",
+      "artist": "Jack Cox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:42.181Z"
+    },
+    {
+      "id": "26nLOlvxkQ8F9QzBAlQRv5",
+      "title": "Gotta Give Me (TWOMUCH Remix)",
+      "artist": "Saco, Sebastiën, TWOMUCH",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:42.181Z"
+    },
+    {
+      "id": "3wogsSWyEEu5eVgLqUqySF",
+      "title": "La Mentira",
+      "artist": "Luis Miguel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:42.181Z"
+    },
     {
       "id": "3dbpLKZFd8Oc19cqiSuWoW",
       "title": "Rain Forest",
