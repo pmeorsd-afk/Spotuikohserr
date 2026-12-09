@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9950,
-  "last_updated": "2026-12-09T10:03:27.592Z",
+  "version": 9951,
+  "last_updated": "2026-12-09T10:03:31.843Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:z0I0kAR5PBE",
+      "title": "עם ישראל - יעקב שוואקי",
+      "artist": "idan cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:03:31.843Z"
+    },
     {
       "id": "2ykd6JQL6TgTWSyjvMH99j",
       "title": "Stargazer",
