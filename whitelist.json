@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9957,
-  "last_updated": "2026-12-09T10:03:58.271Z",
+  "version": 9959,
+  "last_updated": "2026-12-09T10:04:02.837Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:p4wQdwFX1I8",
+      "title": "הוא יפתח - יעקב שוואקי",
+      "artist": "idan cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:04:02.837Z"
+    },
+    {
+      "id": "4YUlGNZfYA6EUE5KDsGqpC",
+      "title": "You Can't Hurry Love",
+      "artist": "Phil Collins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:04:02.837Z"
+    },
     {
       "id": "31AuRgDrHMmps2XfKM5LMc",
       "title": "בית חם",
