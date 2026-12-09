@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9991,
-  "last_updated": "2026-12-09T13:19:47.289Z",
+  "version": 9992,
+  "last_updated": "2026-12-09T13:19:52.213Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5t2pktr5Focx6qAT1RNMPQ",
+      "title": "נרגשת",
+      "artist": "Neta Weiner, רועי דורון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:52.213Z"
+    },
     {
       "id": "0CeWWCv84jWJ6wkZXp2ORf",
       "title": "Rain",
