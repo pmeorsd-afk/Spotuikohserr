@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9972,
-  "last_updated": "2026-12-09T10:35:22.296Z",
+  "version": 9973,
+  "last_updated": "2026-12-09T10:35:26.784Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Ty8t1QmCNs530k3wtwLoh",
+      "title": "Heaven Sent",
+      "artist": "St. Lundi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:35:26.784Z"
+    },
     {
       "id": "1CWI5yV0qw2eJOCyfatoAh",
       "title": "תודה על הכל - Live",
