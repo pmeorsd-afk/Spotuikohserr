@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9860,
-  "last_updated": "2026-12-08T22:08:38.067Z",
+  "version": 9861,
+  "last_updated": "2026-12-09T07:52:06.015Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3hK2pk1tdk1pFpraQE2eWW",
+      "title": "The Love Around You",
+      "artist": "Declan Cedarfield",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:52:06.015Z"
+    },
     {
       "id": "59aaKvVA63sTcC4kilLXLd",
       "title": "פוליטיקה וסקס",
