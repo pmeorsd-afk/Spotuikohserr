@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9891,
-  "last_updated": "2026-12-09T07:57:23.956Z",
+  "version": 9893,
+  "last_updated": "2026-12-09T07:57:28.431Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BHKz3nEVbjY1fMFDiJJiP",
+      "title": "Sternenstaub",
+      "artist": "Das Traumstern-Orchester",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:57:28.431Z"
+    },
+    {
+      "id": "6kG1TjeBYLWlQ4oylTDuWj",
+      "title": "Little Night Light",
+      "artist": "kfir kaikov, Aviel Hakmon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:57:28.431Z"
+    },
     {
       "id": "1xEdRgrkyNkPPGqNdxfDgh",
       "title": "Owner Of A Lonely Heart",
