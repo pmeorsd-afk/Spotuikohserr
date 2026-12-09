@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10059,
-  "last_updated": "2026-12-09T15:18:06.748Z",
+  "version": 10061,
+  "last_updated": "2026-12-09T15:18:12.231Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4743,18 +4743,18 @@
   ],
   "tracks": [
     {
-      "id": "00SmB7n85SKROGjybsyq5i",
-      "title": "Bongo Bong",
-      "artist": "Manu Chao",
+      "id": "7xWvRVssTTECvWCDNgCzSH",
+      "title": "Soleil Bleu",
+      "artist": "Bleu Soleil, LUIZA",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
-      "updated_at": "2026-12-09T15:18:06.748Z"
+      "updated_at": "2026-12-09T15:18:12.231Z"
     },
     {
-      "id": "1J3ijBkmvND0RZyEGo3ecM",
-      "title": "Sodot",
-      "artist": "Ben El",
+      "id": "00SmB7n85SKROGjybsyq5i",
+      "title": "Bongo Bong",
+      "artist": "Manu Chao",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
