@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9933,
-  "last_updated": "2026-12-09T08:34:27.231Z",
+  "version": 9934,
+  "last_updated": "2026-12-09T08:34:32.065Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:C7ruAmWfb4A",
+      "title": "ירושלים - שוואקי | Cry No More - Official music video by Shwekey",
+      "artist": "Project Productions",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T08:34:32.065Z"
+    },
     {
       "id": "3KTmEDQDC2NaSNxD9Z9pnk",
       "title": "L'Etranger",
