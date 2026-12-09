@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9890,
-  "last_updated": "2026-12-09T07:57:19.121Z",
+  "version": 9891,
+  "last_updated": "2026-12-09T07:57:23.956Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1xEdRgrkyNkPPGqNdxfDgh",
+      "title": "Owner Of A Lonely Heart",
+      "artist": "Yes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T07:57:23.956Z"
+    },
     {
       "id": "2ZAG1aQPnulKpQc5bbXIdm",
       "title": "Tengo Paz",
