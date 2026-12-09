@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9989,
-  "last_updated": "2026-12-09T13:19:42.951Z",
+  "version": 9991,
+  "last_updated": "2026-12-09T13:19:47.289Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CeWWCv84jWJ6wkZXp2ORf",
+      "title": "Rain",
+      "artist": "Chris de Sarandy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:47.289Z"
+    },
+    {
+      "id": "6HvK09GpLEQ27ObbDeYRl6",
+      "title": "שבת אחת בבת אחת",
+      "artist": "Neta Weiner, רועי דורון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:47.289Z"
+    },
     {
       "id": "youtube:4X0XpX2RXks",
       "title": "סטטיק & עדן חסון - אוי ואבוי",
