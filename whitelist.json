@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9995,
-  "last_updated": "2026-12-09T13:19:57.052Z",
+  "version": 9996,
+  "last_updated": "2026-12-09T13:20:01.930Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7abjb6Y45ytWCD4VkTnyYX",
+      "title": "Love You More",
+      "artist": "Declan J Donovan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:20:01.930Z"
+    },
     {
       "id": "03S5dBXGXyS8S9fyLNRS2P",
       "title": "Loved Somebody Else",
