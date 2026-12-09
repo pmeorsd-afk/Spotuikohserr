@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10003,
-  "last_updated": "2026-12-09T13:21:10.794Z",
+  "version": 10006,
+  "last_updated": "2026-12-09T13:21:15.802Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3vE6VYTG7LytVOvVTc3PBb",
+      "title": "Searching",
+      "artist": "Change, Luther Vandross",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:15.802Z"
+    },
+    {
+      "id": "6OCCNtYX4xH5CHe3ey2jsB",
+      "title": "there's no easy way to put this...",
+      "artist": "Tyler Shaw",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:15.802Z"
+    },
+    {
+      "id": "0t7uzuH8XM3xpm0GC9EfPq",
+      "title": "15 קומות",
+      "artist": "בין ההריסות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:15.802Z"
+    },
     {
       "id": "25tsnA5lDP4UctAQOoa8Ks",
       "title": "I'll Be Missing You",
