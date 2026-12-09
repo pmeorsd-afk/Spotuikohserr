@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10061,
-  "last_updated": "2026-12-09T15:18:12.231Z",
+  "version": 10062,
+  "last_updated": "2026-12-09T15:30:22.774Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4YZf0EIFeLAx4ND0CAP7ID",
+      "title": "BANG",
+      "artist": "Unroyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:30:22.774Z"
+    },
     {
       "id": "7xWvRVssTTECvWCDNgCzSH",
       "title": "Soleil Bleu",
