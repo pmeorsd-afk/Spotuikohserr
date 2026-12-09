@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10007,
-  "last_updated": "2026-12-09T13:21:20.205Z",
+  "version": 10009,
+  "last_updated": "2026-12-09T13:21:24.522Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "57Nq2YUnSQgwnjziPxkKt9",
+      "title": "COMPASS",
+      "artist": "Matt Hansen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:24.522Z"
+    },
+    {
+      "id": "5TOlaFLtDlr5a2zzkX96Ks",
+      "title": "I Died Twice",
+      "artist": "OMAO, NADARO, Mokita",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:24.522Z"
+    },
     {
       "id": "3FijoNKGof7pCn7oddecOQ",
       "title": "Test & Recognise - Flume Re-work",
