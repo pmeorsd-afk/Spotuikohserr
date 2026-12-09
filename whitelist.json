@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9985,
-  "last_updated": "2026-12-09T13:19:34.553Z",
+  "version": 9986,
+  "last_updated": "2026-12-09T13:19:38.602Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3A2Bd4zoPDU8OmK7Xnddxe",
+      "title": "Let It Be",
+      "artist": "Marc Atlas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:19:38.602Z"
+    },
     {
       "id": "2Xy1eJuPJHiLkGfCTaLkSx",
       "title": "VISION",
