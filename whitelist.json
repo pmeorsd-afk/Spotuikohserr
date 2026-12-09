@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9960,
-  "last_updated": "2026-12-09T10:11:50.671Z",
+  "version": 9961,
+  "last_updated": "2026-12-09T10:11:55.488Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "49oeHOtBkPhB3YZ0ys4yuE",
+      "title": "בוקר טוב",
+      "artist": "יום יפה, Eliana Tidhar, Lee B.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:11:55.488Z"
+    },
     {
       "id": "youtube:04I0myBNPMQ",
       "title": "הזמיר אתה אבא שלי לעד Hazamir",
