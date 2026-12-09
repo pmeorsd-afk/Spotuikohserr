@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9974,
-  "last_updated": "2026-12-09T10:50:51.156Z",
+  "version": 9975,
+  "last_updated": "2026-12-09T10:50:56.214Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "54moH8e0Kj4XrdpFtKAkyD",
+      "title": "בואי נתחתן מחר",
+      "artist": "Avihai Hollender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:50:56.214Z"
+    },
     {
       "id": "092mKEeAJyiE7ioROsKJof",
       "title": "Cover You",
