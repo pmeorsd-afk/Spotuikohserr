@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10036,
-  "last_updated": "2026-12-09T15:16:35.125Z",
+  "version": 10038,
+  "last_updated": "2026-12-09T15:16:40.074Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4olpHwNTKgAncIajBtNJxT",
+      "title": "נגה",
+      "artist": "Marina Maximilian, גלגלצ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:40.074Z"
+    },
+    {
+      "id": "29YBqAuw0vh3StBPRZGIHT",
+      "title": "deserve",
+      "artist": "Jake Clark",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T15:16:40.074Z"
+    },
     {
       "id": "6LUyAzrfEflJCxBqu0R7q7",
       "title": "צלצולי פעמונים - Live",
