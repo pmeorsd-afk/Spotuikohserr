@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10010,
-  "last_updated": "2026-12-09T13:21:28.692Z",
+  "version": 10012,
+  "last_updated": "2026-12-09T13:21:33.087Z",
   "artists": [
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
@@ -4709,6 +4709,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6jcMCq79vct5CIdUwxxq6s",
+      "title": "יחיד נורא || פיוט לחג הפסח",
+      "artist": "חיבת הפיוט | hibbat hapiyut, עוזיאל סבתו | uziel sabato, הרב שלמה נחמיאס shlomo nachmias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:33.087Z"
+    },
+    {
+      "id": "0SU3cUJRXi7RbWoVPC5kD6",
+      "title": "unforgettable",
+      "artist": "Matt Hansen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:33.087Z"
+    },
     {
       "id": "3GpdNg7Krt9vjc6tgDoKe1",
       "title": "Breakfast At Tiffany's",
