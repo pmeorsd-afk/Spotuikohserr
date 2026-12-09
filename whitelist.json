@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 9955,
-  "last_updated": "2026-12-09T10:03:53.784Z",
+  "version": 9957,
+  "last_updated": "2026-12-09T10:03:58.271Z",
   "artists": [
     {
       "id": "03bi1jzxipRf8kLlhskI8v",
@@ -4687,6 +4687,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "31AuRgDrHMmps2XfKM5LMc",
+      "title": "בית חם",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:03:58.271Z"
+    },
+    {
+      "id": "7HFA7mKvPRb0mKvqR3C9r3",
+      "title": "בשורות טובות",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T10:03:58.271Z"
+    },
     {
       "id": "4FGU764daLTiy6RRySo4b1",
       "title": "בחוף של טרפטוני",
