@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10022,
-  "last_updated": "2026-12-09T13:21:54.891Z",
+  "version": 10024,
+  "last_updated": "2026-12-09T13:21:59.090Z",
   "artists": [
+    {
+      "id": "7m09aLn1QHUz5D7hqNnkW2",
+      "canonical_name": "יאיר אלייצור",
+      "aliases": [
+        "יאיר אלייצור"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:59.090Z"
+    },
     {
       "id": "1DLZpOo9FtRQbRmTBJcnQh",
       "canonical_name": "Baruch Chait",
@@ -4709,6 +4720,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45vq2DKXqXavbBPeI4zqOW",
+      "title": "כל עוד הנר דולק",
+      "artist": "יאיר אלייצור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-09T13:21:59.090Z"
+    },
     {
       "id": "0VUDT8VqTCeSvZ01EKyl9D",
       "title": "אנעים זמירות",
