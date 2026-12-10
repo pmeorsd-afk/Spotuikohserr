@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10194,
-  "last_updated": "2026-12-10T08:07:45.677Z",
+  "version": 10195,
+  "last_updated": "2026-12-10T08:07:54.590Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jmDQCdxiue9Sdytfiw3wd",
+      "title": "Wolves",
+      "artist": "Selena Gomez, Marshmello",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:54.590Z"
+    },
     {
       "id": "03nQEhfxrQYiRJc4Ojk8L7",
       "title": "אליהו הנביא",
