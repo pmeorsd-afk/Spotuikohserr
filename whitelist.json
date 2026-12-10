@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10076,
-  "last_updated": "2026-12-10T07:49:38.632Z",
+  "version": 10078,
+  "last_updated": "2026-12-10T07:49:46.140Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7aafUVO37HUsEU3jnHZrhw",
+      "title": "אין לי מקום אחר",
+      "artist": "חיים סובר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:46.140Z"
+    },
+    {
+      "id": "1Qnrkfp0WwgZMigrlFSseA",
+      "title": "עוקד והנעקד",
+      "artist": "הראל טל, תלמידי ישיבת תורת החיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:46.140Z"
+    },
     {
       "id": "3Dz7kPNKUJA8IXzjvxod2u",
       "title": "הנשמה לך",
