@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10210,
-  "last_updated": "2026-12-10T09:59:32.929Z",
+  "version": 10212,
+  "last_updated": "2026-12-10T09:59:38.111Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JUeiZDu9XrqRXnshfUFIL",
+      "title": "Stream of Tranquility",
+      "artist": "Drop X",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:38.111Z"
+    },
+    {
+      "id": "37RoWJruZWCWev2wSvnJhD",
+      "title": "רבי מאיר בעל הנס",
+      "artist": "Chekh Mwijo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:38.111Z"
+    },
     {
       "id": "youtube:_Dss3S8JRmA",
       "title": "יא בבא",
