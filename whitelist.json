@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10293,
-  "last_updated": "2026-12-10T13:55:18.148Z",
+  "version": 10295,
+  "last_updated": "2026-12-10T13:55:22.973Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4MIUsWHETbAqzbnTaBaOEb",
+      "title": "Hold Me In The Dark",
+      "artist": "Myles Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:22.973Z"
+    },
+    {
+      "id": "7krzZK5qajSr1Efl6jDz2U",
+      "title": "Eternal Motion",
+      "artist": "Calmist",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:22.973Z"
+    },
     {
       "id": "0Qe2rXSl1RRT9kuJWNDGqJ",
       "title": "melting into shade",
