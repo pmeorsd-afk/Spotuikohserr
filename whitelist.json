@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10338,
-  "last_updated": "2026-12-10T15:33:30.252Z",
+  "version": 10341,
+  "last_updated": "2026-12-10T15:33:35.646Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1o2B11JGTHszFYPeJ7iEY6",
+      "title": "Bonamico",
+      "artist": "Lucky Lorry",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:35.646Z"
+    },
+    {
+      "id": "3uCth4TIWyeQDnj3YbAVQB",
+      "title": "Патрон",
+      "artist": "Miyagi & Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:35.646Z"
+    },
+    {
+      "id": "5wn3Yn6qABKHC4UX61w4P6",
+      "title": "Endless Horizon",
+      "artist": "AtmoLife",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:35.646Z"
+    },
     {
       "id": "2YjbbWbri4FKFHzF5k58pO",
       "title": "לך ארנן",
