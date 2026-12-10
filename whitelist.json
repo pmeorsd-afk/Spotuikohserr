@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10373,
-  "last_updated": "2026-12-10T17:18:34.987Z",
+  "version": 10375,
+  "last_updated": "2026-12-10T17:18:39.522Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4al5oLQpG5QkKvY7O1LH5Q",
+      "title": "סינדרלה (עם נועה קירל)",
+      "artist": "The Ultras, Eli Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:39.522Z"
+    },
+    {
+      "id": "291y18t6cDGzM00iaUcNhi",
+      "title": "Неужели это все любовь",
+      "artist": "MACAN, NAVAI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:39.522Z"
+    },
     {
       "id": "7Dzlyq8uDWzV2gQYd91wqo",
       "title": "Сердце забрала",
