@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10223,
-  "last_updated": "2026-12-10T10:34:35.696Z",
+  "version": 10224,
+  "last_updated": "2026-12-10T10:37:36.893Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yNK27ZTpHew0c55VvIJgm",
+      "title": "Dark Fantasy",
+      "artist": "Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T10:37:36.893Z"
+    },
     {
       "id": "2dwCYXCHDlEOriOxOel16Y",
       "title": "אפילו ששריפות",
