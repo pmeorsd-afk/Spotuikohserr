@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10411,
-  "last_updated": "2026-12-10T18:20:57.120Z",
+  "version": 10412,
+  "last_updated": "2026-12-10T19:47:15.796Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qQ6u1BXb0lys5vuVZkj2h",
+      "title": "Там ревели горы",
+      "artist": "Miyagi & Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:15.796Z"
+    },
     {
       "id": "0wXEohIdexKOuHDCXhydkM",
       "title": "Right Here",
