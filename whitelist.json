@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10135,
-  "last_updated": "2026-12-10T08:02:59.784Z",
+  "version": 10137,
+  "last_updated": "2026-12-10T08:03:04.362Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Rj9z9JrEk3c8o0kuCBxwn",
+      "title": "Ты и я",
+      "artist": "Xcho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:03:04.362Z"
+    },
+    {
+      "id": "09gysnJpfQ3ublBmJDfcEC",
+      "title": "SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy)",
+      "artist": "Amaarae, Kali Uchis, MOLIY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:03:04.362Z"
+    },
     {
       "id": "2qyhy9ndo8tTGMzXeHTisR",
       "title": "So High",
