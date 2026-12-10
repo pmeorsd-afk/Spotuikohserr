@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10292,
-  "last_updated": "2026-12-10T13:20:42.943Z",
+  "version": 10293,
+  "last_updated": "2026-12-10T13:55:18.148Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Qe2rXSl1RRT9kuJWNDGqJ",
+      "title": "melting into shade",
+      "artist": "allbelow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:18.148Z"
+    },
     {
       "id": "3CyM2SZsivBrwxynIvN2K3",
       "title": "Stay Love",
