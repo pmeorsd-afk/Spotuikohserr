@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10090,
-  "last_updated": "2026-12-10T07:53:33.791Z",
+  "version": 10091,
+  "last_updated": "2026-12-10T07:53:38.677Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4rRBLHlM8KsZow2JnLKwdM",
+      "title": "מקום בחייך",
+      "artist": "הכוכב הבא, ים רפאלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:53:38.677Z"
+    },
     {
       "id": "4ut5G4rgB1ClpMTMfjoIuy",
       "title": "High On Life (feat. Bonn)",
