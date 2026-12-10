@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10253,
-  "last_updated": "2026-12-10T12:49:31.891Z",
+  "version": 10254,
+  "last_updated": "2026-12-10T12:49:36.100Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "49ROoo6OTD33xLWZPeh3Kl",
+      "title": "Velvet",
+      "artist": "The Dawning",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:49:36.100Z"
+    },
     {
       "id": "06mrX3LFC65jmule6OhXrC",
       "title": "Hidden Treasure",
