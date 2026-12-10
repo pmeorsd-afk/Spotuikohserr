@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10427,
-  "last_updated": "2026-12-10T19:49:06.620Z",
+  "version": 10428,
+  "last_updated": "2026-12-10T19:55:56.911Z",
   "artists": [
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
@@ -4962,6 +4962,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:yisQw0ZKnzE",
+      "title": "ספר תהילים",
+      "artist": "משה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:55:56.911Z"
+    },
     {
       "id": "4PAJQwyz3IaF2eMuahYOxq",
       "title": "Al Hanissim",
