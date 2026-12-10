@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10150,
-  "last_updated": "2026-12-10T08:05:03.428Z",
+  "version": 10152,
+  "last_updated": "2026-12-10T08:05:08.066Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jUOuMBnav0iyM6DINhETm",
+      "title": "You've Created a Monster",
+      "artist": "Bohnes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:08.066Z"
+    },
+    {
+      "id": "2ZlCGeK30BLRNSPC832pNZ",
+      "title": "Forever (feat. Post Malone & Clever)",
+      "artist": "Justin Bieber, Post Malone, Clever",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:08.066Z"
+    },
     {
       "id": "5QZKcQDp0tCcvMdyqEciBV",
       "title": "Tommy Lee (feat. Post Malone)",
