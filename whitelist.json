@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10154,
-  "last_updated": "2026-12-10T08:05:12.474Z",
+  "version": 10156,
+  "last_updated": "2026-12-10T08:05:16.951Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Hgh47WXVKtXN5zGOu0hjI",
+      "title": "OTW",
+      "artist": "Khalid, 6LACK, Ty Dolla $ign",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:16.951Z"
+    },
+    {
+      "id": "3H7AIXdci1YAQ5d0n49Sdo",
+      "title": "מאושרת",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:16.951Z"
+    },
     {
       "id": "696DnlkuDOXcMAnKlTgXXK",
       "title": "ROXANNE",
