@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10204,
-  "last_updated": "2026-12-10T09:06:05.875Z",
+  "version": 10205,
+  "last_updated": "2026-12-10T09:08:14.267Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Z9Ioyo3QCKc6KoWDDw910",
+      "title": "אם את הולכת",
+      "artist": "Avraham Tal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:08:14.267Z"
+    },
     {
       "id": "6eF3QsNOcM3vHOtFvbzga4",
       "title": "מי שלא חולם, כועס",
