@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10206,
-  "last_updated": "2026-12-10T09:25:18.394Z",
+  "version": 10207,
+  "last_updated": "2026-12-10T09:25:23.338Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nnM0BFFRBLXJunfr1RL7I",
+      "title": "אשיר לכבוד החברים",
+      "artist": "מיכאל פרץ, Lior Elmaleh, Uriel Shay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:25:23.338Z"
+    },
     {
       "id": "1fmMKuNB5JC6utFi5ocy9h",
       "title": "Pale Orbit Meditation 174 Hz",
