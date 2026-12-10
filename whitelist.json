@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10244,
-  "last_updated": "2026-12-10T11:56:35.712Z",
+  "version": 10246,
+  "last_updated": "2026-12-10T11:56:41.567Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39dZnx1K5Oc638M1SsD2Ge",
+      "title": "396 Hz Floating",
+      "artist": "Akriva",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:56:41.567Z"
+    },
+    {
+      "id": "2ro0aXJez8enbxxAWrqbxG",
+      "title": "צמאה נפשי",
+      "artist": "המדרגות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:56:41.567Z"
+    },
     {
       "id": "3oww93KUdUoE7d0sEwi25v",
       "title": "Fix Myself",
