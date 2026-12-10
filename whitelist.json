@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10372,
-  "last_updated": "2026-12-10T16:37:34.924Z",
+  "version": 10373,
+  "last_updated": "2026-12-10T17:18:34.987Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Dzlyq8uDWzV2gQYd91wqo",
+      "title": "Сердце забрала",
+      "artist": "SHAMI, Мактина",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:34.987Z"
+    },
     {
       "id": "43HUhmIRFGristOzQzJDwC",
       "title": "אני עף אלייך",
