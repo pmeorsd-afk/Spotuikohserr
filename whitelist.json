@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10321,
-  "last_updated": "2026-12-10T14:04:34.474Z",
+  "version": 10322,
+  "last_updated": "2026-12-10T15:32:40.904Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3an8EscURTrgVY5xH0HJD8",
+      "title": "Encouraged",
+      "artist": "Njordr",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:32:40.904Z"
+    },
     {
       "id": "2L8XSNTyzsc0i9BBwv85mc",
       "title": "Out of Frame",
