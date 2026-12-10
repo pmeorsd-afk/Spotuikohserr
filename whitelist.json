@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10313,
-  "last_updated": "2026-12-10T13:56:34.714Z",
+  "version": 10314,
+  "last_updated": "2026-12-10T13:56:39.585Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gt79xV57P44zaBznvGy8q",
+      "title": "Water's Edge",
+      "artist": "Under The Zodiac",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:56:39.585Z"
+    },
     {
       "id": "1sSFhBGN0k9Ky8DdMpcurm",
       "title": "רחוב ללא מוצא",
