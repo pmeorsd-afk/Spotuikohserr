@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10287,
-  "last_updated": "2026-12-10T13:17:54.551Z",
+  "version": 10289,
+  "last_updated": "2026-12-10T13:17:59.053Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gKFMkGlRHvTJfvkd9C89Q",
+      "title": "The Day That I Die",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:59.053Z"
+    },
+    {
+      "id": "10IH5PpKAGlCxq3kaWtma2",
+      "title": "Look No Further",
+      "artist": "Teyio River",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:59.053Z"
+    },
     {
       "id": "66LQfUSvANwTdXPIOmULyc",
       "title": "Reset",
