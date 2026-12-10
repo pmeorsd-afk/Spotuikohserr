@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10274,
-  "last_updated": "2026-12-10T12:50:32.028Z",
+  "version": 10275,
+  "last_updated": "2026-12-10T13:00:38.086Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "741NgACiS9sYaSIewagNeF",
+      "title": "initial echo",
+      "artist": "Starlace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:00:38.086Z"
+    },
     {
       "id": "6eCK5QxOSSa56NNzJ5qzed",
       "title": "סגול בהיר - לייב מתוך אגן הים התיכון",
