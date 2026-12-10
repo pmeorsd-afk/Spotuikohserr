@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10382,
-  "last_updated": "2026-12-10T17:44:38.966Z",
+  "version": 10383,
+  "last_updated": "2026-12-10T17:44:58.488Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4H4kw9z9sd5lGMWkMFuNoY",
+      "title": "Levivot Chanuka",
+      "artist": "Dalia Amihud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:44:58.488Z"
+    },
     {
       "id": "5cAKRkiN0CywCpEOQ1tjtG",
       "title": "אודך",
