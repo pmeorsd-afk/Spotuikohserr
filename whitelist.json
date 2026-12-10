@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10143,
-  "last_updated": "2026-12-10T08:04:41.543Z",
+  "version": 10145,
+  "last_updated": "2026-12-10T08:04:45.891Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Hfxv0Cu2yLPVeTHgoDAK5",
+      "title": "KNIVES",
+      "artist": "Neoni, Savage Ga$p",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:45.891Z"
+    },
+    {
+      "id": "6ZbMIXTsT4zvED8mttmCo7",
+      "title": "Paranoia",
+      "artist": "Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:45.891Z"
+    },
     {
       "id": "4TQcARE7Fd58akNhr3N7AE",
       "title": "Twisted",
