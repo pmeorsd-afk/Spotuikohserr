@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10389,
-  "last_updated": "2026-12-10T17:45:13.558Z",
+  "version": 10390,
+  "last_updated": "2026-12-10T17:45:18.240Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7cg3nC5CW1wnOpPBc5f30a",
+      "title": "Hold Me Now - 2024 Remaster",
+      "artist": "Thompson Twins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:18.240Z"
+    },
     {
       "id": "5561HkcMU0A4i3D6Tlsxhe",
       "title": "Обійми",
