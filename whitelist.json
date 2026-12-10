@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10179,
-  "last_updated": "2026-12-10T08:06:28.350Z",
+  "version": 10180,
+  "last_updated": "2026-12-10T08:06:33.078Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7u0b9k4308AYPB8Bb9C8E7",
+      "title": "חלומות של אחרים",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:06:33.078Z"
+    },
     {
       "id": "46eu3SBuFCXWsPT39Yg3tJ",
       "title": "Don't Stop 'Til You Get Enough",
