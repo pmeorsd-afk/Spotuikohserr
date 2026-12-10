@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10359,
-  "last_updated": "2026-12-10T15:37:39.342Z",
+  "version": 10361,
+  "last_updated": "2026-12-10T15:37:44.023Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dIjXNhjYOzh6arObW1Piy",
+      "title": "This I Promise You - R&B",
+      "artist": "WestLakeSound",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:44.023Z"
+    },
+    {
+      "id": "0k4niuF7OAUuKldweSPsok",
+      "title": "Unfaithful",
+      "artist": "Abtin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:44.023Z"
+    },
     {
       "id": "5uCax9HTNlzGybIStD3vDh",
       "title": "Say You Won't Let Go",
