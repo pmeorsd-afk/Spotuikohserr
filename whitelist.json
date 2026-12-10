@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10396,
-  "last_updated": "2026-12-10T17:45:31.751Z",
+  "version": 10397,
+  "last_updated": "2026-12-10T17:59:05.077Z",
   "artists": [
     {
       "id": "7bjBF8vr8X6flZX3W5YsfB",
@@ -4907,6 +4907,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "51wZVgmq7xL4wdSPwF4M2d",
+      "title": "צריך אותך - Live Session",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:59:05.077Z"
+    },
     {
       "id": "3igQ1lzeOO5hMR8Ri7tgn3",
       "title": "R' Shaya Ben Reb Moishe",
