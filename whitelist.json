@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10250,
-  "last_updated": "2026-12-10T12:49:26.893Z",
+  "version": 10253,
+  "last_updated": "2026-12-10T12:49:31.891Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06mrX3LFC65jmule6OhXrC",
+      "title": "Hidden Treasure",
+      "artist": "Starstrum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:49:31.891Z"
+    },
+    {
+      "id": "5nmq4anDakdMvojDYPkg6S",
+      "title": "לאהובי",
+      "artist": "Avi Aburomi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:49:31.891Z"
+    },
+    {
+      "id": "51vxIDnFJOzotXLQTrwV29",
+      "title": "Present Memory",
+      "artist": "Køsk Skriner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:49:31.891Z"
+    },
     {
       "id": "4oWQeGyPFyr4EpTrv5v0gJ",
       "title": "Everything Counts",
