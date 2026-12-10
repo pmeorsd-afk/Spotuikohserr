@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10353,
-  "last_updated": "2026-12-10T15:34:13.849Z",
+  "version": 10354,
+  "last_updated": "2026-12-10T15:34:18.782Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QzFjPXMsYA0g0ebtbLX9q",
+      "title": "Лали",
+      "artist": "JONY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:18.782Z"
+    },
     {
       "id": "1AxPPxYlBklc7gUvCi7flw",
       "title": "Расстояние",
