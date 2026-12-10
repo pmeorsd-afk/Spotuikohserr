@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10106,
-  "last_updated": "2026-12-10T07:58:43.818Z",
+  "version": 10107,
+  "last_updated": "2026-12-10T07:58:56.547Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4CeBKWWLXMrQMFsP0Q0K3V",
+      "title": "Kosandra",
+      "artist": "Miyagi & Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:56.547Z"
+    },
     {
       "id": "0BVYnmslYRi4VlL8YIol4v",
       "title": "יעלם שבני",
