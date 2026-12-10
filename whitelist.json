@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10134,
-  "last_updated": "2026-12-10T08:02:55.241Z",
+  "version": 10135,
+  "last_updated": "2026-12-10T08:02:59.784Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qyhy9ndo8tTGMzXeHTisR",
+      "title": "So High",
+      "artist": "Doja Cat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:02:59.784Z"
+    },
     {
       "id": "3M0lSi5WW79CXQamgSBIjx",
       "title": "Swim",
