@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10218,
-  "last_updated": "2026-12-10T10:34:19.045Z",
+  "version": 10220,
+  "last_updated": "2026-12-10T10:34:23.389Z",
   "artists": [
+    {
+      "id": "4w7IC3Ys4v9XPYeswG0mYj",
+      "canonical_name": "שמוליק סופר",
+      "aliases": [
+        "שמוליק סופר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T10:34:23.389Z"
+    },
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
       "canonical_name": "Sruly Lipschitz",
@@ -4819,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "07BnKDNPENJZaIOffmwppr",
+      "title": "ניגון שמחה",
+      "artist": "שמוליק סופר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T10:34:23.389Z"
+    },
     {
       "id": "3g4QbuFkiWhgLLj1kpF3gV",
       "title": "לא ממהר",
