@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10416,
-  "last_updated": "2026-12-10T19:47:30.176Z",
+  "version": 10417,
+  "last_updated": "2026-12-10T19:47:38.095Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5W41wWigrjRUaUxynKcPXh",
+      "title": "Shreits Aleh - שרייטס אלע",
+      "artist": "Leiby Moskowitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:38.095Z"
+    },
     {
       "id": "60iSKGrGazRzICtMjADNSM",
       "title": "Hold Me While You Wait",
