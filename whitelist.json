@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10398,
-  "last_updated": "2026-12-10T17:59:10.408Z",
+  "version": 10399,
+  "last_updated": "2026-12-10T17:59:58.195Z",
   "artists": [
+    {
+      "id": "59YNWndXYlvBCaxRtXj1P1",
+      "canonical_name": "אמיר בן גל",
+      "aliases": [
+        "אמיר בן גל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:59:58.195Z"
+    },
     {
       "id": "7bjBF8vr8X6flZX3W5YsfB",
       "canonical_name": "Shir V'Shevach Boys Choir",
