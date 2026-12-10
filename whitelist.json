@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10228,
-  "last_updated": "2026-12-10T11:04:57.587Z",
+  "version": 10229,
+  "last_updated": "2026-12-10T11:05:01.887Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5QhOPpbkUQFp0fTao7FXkV",
+      "title": "אם הוא ילך",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:05:01.887Z"
+    },
     {
       "id": "6nAUQ0R6ESUzWR7nnazj87",
       "title": "הרוח תשנה את כיוונה",
