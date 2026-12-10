@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 10081,
-  "last_updated": "2026-12-10T07:50:03.907Z",
+  "version": 10083,
+  "last_updated": "2026-12-10T07:50:30.717Z",
   "artists": [
+    {
+      "id": "5sOGDFbyOxe7gYQvrd0ZPd",
+      "canonical_name": "אביעד גיל",
+      "aliases": [
+        "אביעד גיל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:50:30.717Z"
+    },
+    {
+      "id": "0p2XpnoGKyYRGZspuF2Kpm",
+      "canonical_name": "נריה אנג'ל",
+      "aliases": [
+        "נריה אנג'ל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:50:30.717Z"
+    },
     {
       "id": "0IxI9ekMz913T8uhRGxccU",
       "canonical_name": "תלמידי ישיבת תורת החיים",
