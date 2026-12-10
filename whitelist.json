@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10281,
-  "last_updated": "2026-12-10T13:17:26.329Z",
+  "version": 10282,
+  "last_updated": "2026-12-10T13:17:30.531Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pfQoBHepc5zOplOhLDgSh",
+      "title": "Lunar Waves",
+      "artist": "Asher Stone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:30.531Z"
+    },
     {
       "id": "4rNmBqZUi2sfqNyIMNf1L3",
       "title": "להיות אבא",
