@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10257,
-  "last_updated": "2026-12-10T12:49:45.292Z",
+  "version": 10258,
+  "last_updated": "2026-12-10T12:49:56.936Z",
   "artists": [
+    {
+      "id": "6EEHiJJxtDFjrWLFbiZCJI",
+      "canonical_name": "Elior Itzkovitz",
+      "aliases": [
+        "Elior Itzkovitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:49:56.936Z"
+    },
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
       "canonical_name": "שמוליק סופר",
