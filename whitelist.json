@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10246,
-  "last_updated": "2026-12-10T11:56:41.567Z",
+  "version": 10249,
+  "last_updated": "2026-12-10T11:56:47.357Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dbpOf889h0nALARgF3ScH",
+      "title": "432 Hz The Great Aurora",
+      "artist": "Stillness Paradox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:56:47.357Z"
+    },
+    {
+      "id": "5WvlWL7IHxTqig4ox5Es8g",
+      "title": "Bad at Getting Over It",
+      "artist": "Lahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:56:47.357Z"
+    },
+    {
+      "id": "6bAXFDCona26oANT8bKd5x",
+      "title": "בעוד שבוע",
+      "artist": "HaDorbanim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:56:47.357Z"
+    },
     {
       "id": "39dZnx1K5Oc638M1SsD2Ge",
       "title": "396 Hz Floating",
