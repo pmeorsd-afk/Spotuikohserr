@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10412,
-  "last_updated": "2026-12-10T19:47:15.796Z",
+  "version": 10414,
+  "last_updated": "2026-12-10T19:47:20.987Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5vsXtB67Zc2Hd5cTUXOLWq",
+      "title": "Utopia",
+      "artist": "Miyagi & Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:20.987Z"
+    },
+    {
+      "id": "2RrtFYmDWrd67fLChK1kRn",
+      "title": "Zombie",
+      "artist": "The Rock Orchestra, Erin Fox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:20.987Z"
+    },
     {
       "id": "7qQ6u1BXb0lys5vuVZkj2h",
       "title": "Там ревели горы",
