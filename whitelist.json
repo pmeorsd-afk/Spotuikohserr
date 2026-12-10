@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10215,
-  "last_updated": "2026-12-10T09:59:48.413Z",
+  "version": 10217,
+  "last_updated": "2026-12-10T09:59:53.526Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5eU5Q84ovxT7qukFtS3pRC",
+      "title": "Paper Lanterns",
+      "artist": "Yzalune",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:53.526Z"
+    },
+    {
+      "id": "0QFHJRJmeiWKKjKr2vsA2U",
+      "title": "passage",
+      "artist": "Zenith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:53.526Z"
+    },
     {
       "id": "34w0K2vhkPDjsKllM50or6",
       "title": "With Your Sneakers On",
