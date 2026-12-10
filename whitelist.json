@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10123,
-  "last_updated": "2026-12-10T08:01:43.277Z",
+  "version": 10124,
+  "last_updated": "2026-12-10T08:01:47.700Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JIC3hbC28JZKZ8AlAqX8h",
+      "title": "Cold Heart - PNAU Remix",
+      "artist": "Elton John, Dua Lipa, PNAU",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:47.700Z"
+    },
     {
       "id": "2DPBgT4BHfawknU40BZ1gg",
       "title": "Sway",
