@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10325,
-  "last_updated": "2026-12-10T15:32:56.212Z",
+  "version": 10327,
+  "last_updated": "2026-12-10T15:33:01.041Z",
   "artists": [
+    {
+      "id": "3K95civHWx8sv8qUUgJMgr",
+      "canonical_name": "Shloimi Schinfeld Band",
+      "aliases": [
+        "Shloimi Schinfeld Band"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:01.041Z"
+    },
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
       "canonical_name": "Elior Itzkovitz",
@@ -4841,6 +4852,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XDYBmfMB67IXYY9i0oxbE",
+      "title": "Tzur",
+      "artist": "Shloimi Schinfeld Band, Meilech Braunstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:01.041Z"
+    },
     {
       "id": "116kaFwtgAzE0EBkE5jbWC",
       "title": "Serudia",
