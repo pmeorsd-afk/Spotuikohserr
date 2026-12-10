@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10379,
-  "last_updated": "2026-12-10T17:18:54.731Z",
+  "version": 10380,
+  "last_updated": "2026-12-10T17:18:59.851Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43HUhmIRFGristOzQzJDwC",
+      "title": "אני עף אלייך",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:59.851Z"
+    },
     {
       "id": "1sYr0eEdMR6lDGTPumbpz5",
       "title": "אנא בכח - Live",
