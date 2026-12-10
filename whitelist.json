@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10286,
-  "last_updated": "2026-12-10T13:17:40.189Z",
+  "version": 10287,
+  "last_updated": "2026-12-10T13:17:54.551Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66LQfUSvANwTdXPIOmULyc",
+      "title": "Reset",
+      "artist": "oerra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:54.551Z"
+    },
     {
       "id": "6xLpN4JSXIRrUUVQ0ER777",
       "title": "Almost",
