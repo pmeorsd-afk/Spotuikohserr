@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10120,
-  "last_updated": "2026-12-10T08:01:19.480Z",
+  "version": 10121,
+  "last_updated": "2026-12-10T08:01:27.927Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4e6wAMn6I2PIGAwCh85nJR",
+      "title": "אותו היום - רמיקס",
+      "artist": "משה פלד, דיג'יי ניסו סלוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:27.927Z"
+    },
     {
       "id": "3Uo2G6Qlp0doL4wv6Enz1K",
       "title": "מעוז צור - חנוכה",
