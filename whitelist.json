@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10128,
-  "last_updated": "2026-12-10T08:02:13.425Z",
+  "version": 10129,
+  "last_updated": "2026-12-10T08:02:27.486Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2bUK1EW5FPfpNDLO42XKqV",
+      "title": "Love Is Here To Stay",
+      "artist": "Curtis Stigers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:02:27.486Z"
+    },
     {
       "id": "6b3Ewe7Sdi1Q4ULmwF7Yf5",
       "title": "bye",
