@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10158,
-  "last_updated": "2026-12-10T08:05:22.400Z",
+  "version": 10159,
+  "last_updated": "2026-12-10T08:05:26.957Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IUtvfNvOyVYZUa6AJFrnP",
+      "title": "Spicy (feat. Post Malone)",
+      "artist": "Ty Dolla $ign, Post Malone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:26.957Z"
+    },
     {
       "id": "2LskIZrCeLxRvCiGP8gxlh",
       "title": "Arms Around You (feat. Maluma & Swae Lee)",
