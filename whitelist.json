@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10200,
-  "last_updated": "2026-12-10T09:05:56.341Z",
+  "version": 10202,
+  "last_updated": "2026-12-10T09:06:00.688Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58SBsclxw7yDI9gFkqk6Fu",
+      "title": "עוד",
+      "artist": "Ilai Ashdot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:06:00.688Z"
+    },
+    {
+      "id": "38LQ2L91eGFwTRRXfSmCeZ",
+      "title": "אני יכול",
+      "artist": "Subliminal, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:06:00.688Z"
+    },
     {
       "id": "1fKI7zARycQt7q8F0Ww6v0",
       "title": "פצצה בליבי",
