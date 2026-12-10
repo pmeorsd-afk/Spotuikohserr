@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10376,
-  "last_updated": "2026-12-10T17:18:44.640Z",
+  "version": 10378,
+  "last_updated": "2026-12-10T17:18:49.534Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1sYr0eEdMR6lDGTPumbpz5",
+      "title": "אנא בכח - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:49.534Z"
+    },
+    {
+      "id": "1vhV7dJZlH5lp2ihb53fYG",
+      "title": "אהיה בכל מקום",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:49.534Z"
+    },
     {
       "id": "6c4C5LFePKgvmXHBqANNzO",
       "title": "החממה - שיר פתיחה",
