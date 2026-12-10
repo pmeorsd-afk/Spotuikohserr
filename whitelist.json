@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10322,
-  "last_updated": "2026-12-10T15:32:40.904Z",
+  "version": 10323,
+  "last_updated": "2026-12-10T15:32:45.354Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3djXXU201b1ho02cRsnpfc",
+      "title": "חלומות התרסקו",
+      "artist": "Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:32:45.354Z"
+    },
     {
       "id": "3an8EscURTrgVY5xH0HJD8",
       "title": "Encouraged",
