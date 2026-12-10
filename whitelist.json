@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10175,
-  "last_updated": "2026-12-10T08:06:06.747Z",
+  "version": 10176,
+  "last_updated": "2026-12-10T08:06:11.371Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1c4AobItTij4jqNd3Hxzld",
+      "title": "מחרוזת חנוכה 2027",
+      "artist": "LEVI DJS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:06:11.371Z"
+    },
     {
       "id": "youtube:TeUf87PqYnM",
       "title": "בעט ניסים",
