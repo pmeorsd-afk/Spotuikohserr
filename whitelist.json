@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10089,
-  "last_updated": "2026-12-10T07:51:19.501Z",
+  "version": 10090,
+  "last_updated": "2026-12-10T07:53:33.791Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ut5G4rgB1ClpMTMfjoIuy",
+      "title": "High On Life (feat. Bonn)",
+      "artist": "Martin Garrix, Bonn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:53:33.791Z"
+    },
     {
       "id": "7fbtj1rYGtoVlnDf3oyS6p",
       "title": "מילי ד'שטותא",
