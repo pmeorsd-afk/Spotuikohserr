@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10272,
-  "last_updated": "2026-12-10T12:50:27.588Z",
+  "version": 10274,
+  "last_updated": "2026-12-10T12:50:32.028Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eCK5QxOSSa56NNzJ5qzed",
+      "title": "סגול בהיר - לייב מתוך אגן הים התיכון",
+      "artist": "ליאם גולן, כאן גימל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:32.028Z"
+    },
+    {
+      "id": "2Y1O35DGNK9bn3x129ofFn",
+      "title": "Orbital Drift",
+      "artist": "eldra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:32.028Z"
+    },
     {
       "id": "4A853RsGDBIk95ZwinfguK",
       "title": "Driftwood",
