@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10146,
-  "last_updated": "2026-12-10T08:04:54.440Z",
+  "version": 10148,
+  "last_updated": "2026-12-10T08:04:58.755Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6H0AwSQ20mo62jGlPGB8S6",
+      "title": "It's A Vibe",
+      "artist": "2 Chainz, Ty Dolla $ign, Trey Songz, Jhené Aiko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:58.755Z"
+    },
+    {
+      "id": "5IMVm9qbaasnFHoyqcCKjw",
+      "title": "Dead To Me",
+      "artist": "Besomorph, Neoni, M.I.M.E",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:58.755Z"
+    },
     {
       "id": "3swc6WTsr7rl9DqQKQA55C",
       "title": "Psycho (feat. Ty Dolla $ign)",
