@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10418,
-  "last_updated": "2026-12-10T19:47:43.040Z",
+  "version": 10419,
+  "last_updated": "2026-12-10T19:47:47.557Z",
   "artists": [
     {
       "id": "5KctTx23Nh0uyljfeO09SE",
@@ -4940,6 +4940,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NUkfQjmoeTwJgpyImlLSe",
+      "title": "קאטליה",
+      "artist": "Omer Adam, Skazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:47.557Z"
+    },
     {
       "id": "5W41wWigrjRUaUxynKcPXh",
       "title": "Shreits Aleh - שרייטס אלע",
