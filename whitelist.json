@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10415,
-  "last_updated": "2026-12-10T19:47:25.019Z",
+  "version": 10416,
+  "last_updated": "2026-12-10T19:47:30.176Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60iSKGrGazRzICtMjADNSM",
+      "title": "Hold Me While You Wait",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:30.176Z"
+    },
     {
       "id": "7GRfaeFnYQfcsfiWPHfW45",
       "title": "Dancing On My Own",
