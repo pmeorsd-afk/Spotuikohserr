@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10145,
-  "last_updated": "2026-12-10T08:04:45.891Z",
+  "version": 10146,
+  "last_updated": "2026-12-10T08:04:54.440Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3swc6WTsr7rl9DqQKQA55C",
+      "title": "Psycho (feat. Ty Dolla $ign)",
+      "artist": "Post Malone, Ty Dolla $ign",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:54.440Z"
+    },
     {
       "id": "6Hfxv0Cu2yLPVeTHgoDAK5",
       "title": "KNIVES",
