@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10085,
-  "last_updated": "2026-12-10T07:51:10.297Z",
+  "version": 10087,
+  "last_updated": "2026-12-10T07:51:15.280Z",
   "artists": [
     {
       "id": "5sOGDFbyOxe7gYQvrd0ZPd",
@@ -4775,6 +4775,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XbFrn2HIJPpDDvCQo1QP2",
+      "title": "We Pray (Elyanna Version)",
+      "artist": "הכוכב הבא, אלכס חורי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:51:15.280Z"
+    },
+    {
+      "id": "0Ru0h7OB9oOFhy0Eq0Fr4Q",
+      "title": "משחק של דמעות",
+      "artist": "Tractor's Revenge",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:51:15.280Z"
+    },
     {
       "id": "0TPWRwZqAvE3aqVuQx8CQm",
       "title": "WE PRAY - Jasleen Royal Version",
