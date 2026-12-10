@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 10192,
-  "last_updated": "2026-12-10T08:07:30.403Z",
+  "version": 10194,
+  "last_updated": "2026-12-10T08:07:45.677Z",
   "artists": [
+    {
+      "id": "43yXO5Ka7cUY9njMEUaFIe",
+      "canonical_name": "Sruly Lipschitz",
+      "aliases": [
+        "Sruly Lipschitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:45.677Z"
+    },
+    {
+      "id": "3NdPfKocS7kb3Cepunonqp",
+      "canonical_name": "Dudi Feldman",
+      "aliases": [
+        "Dudi Feldman"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:45.677Z"
+    },
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
       "canonical_name": "יאיר כהן",
