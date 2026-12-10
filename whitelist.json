@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10124,
-  "last_updated": "2026-12-10T08:01:47.700Z",
+  "version": 10125,
+  "last_updated": "2026-12-10T08:01:52.017Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tGzks31nVoEzNdRbSOTrc",
+      "title": "Breathe",
+      "artist": "Jacob Gurevitsch, Mark Linn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:52.017Z"
+    },
     {
       "id": "6JIC3hbC28JZKZ8AlAqX8h",
       "title": "Cold Heart - PNAU Remix",
