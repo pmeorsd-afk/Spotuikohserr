@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10190,
-  "last_updated": "2026-12-10T08:07:13.104Z",
+  "version": 10191,
+  "last_updated": "2026-12-10T08:07:24.375Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "32OlwWuMpZ6b0aN2RZOeMS",
+      "title": "Uptown Funk (feat. Bruno Mars)",
+      "artist": "Mark Ronson, Bruno Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:24.375Z"
+    },
     {
       "id": "6LyAcwxkDtMqLVl4EuNqSg",
       "title": "Reb Shaya Ben Reb Moshe",
