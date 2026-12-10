@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10330,
-  "last_updated": "2026-12-10T15:33:14.080Z",
+  "version": 10333,
+  "last_updated": "2026-12-10T15:33:20.125Z",
   "artists": [
+    {
+      "id": "5drPJRYIGyOXzbX3gfzfIx",
+      "canonical_name": "אלחנן אלחדד",
+      "aliases": [
+        "אלחנן אלחדד"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:20.125Z"
+    },
     {
       "id": "3K95civHWx8sv8qUUgJMgr",
       "canonical_name": "Shloimi Schinfeld Band",
@@ -4852,6 +4863,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0WMlNzYdZ1m2exVLeiRhd6",
+      "title": "Ombrone",
+      "artist": "Lucky Lorry",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:20.125Z"
+    },
+    {
+      "id": "2CcN8BpFzQrneLSM2CuuMc",
+      "title": "כח הביטחון",
+      "artist": "אלחנן אלחדד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:20.125Z"
+    },
     {
       "id": "6Qq4YP8ov3MnZmoMnPwPoJ",
       "title": "Desolate",
