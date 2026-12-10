@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10371,
-  "last_updated": "2026-12-10T16:31:32.822Z",
+  "version": 10372,
+  "last_updated": "2026-12-10T16:37:34.924Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43HUhmIRFGristOzQzJDwC",
+      "title": "אני עף אלייך",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T16:37:34.924Z"
+    },
     {
       "id": "5RPYcnToWBhrZ8d5KqjAry",
       "title": "American Idiot",
