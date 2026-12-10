@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10392,
-  "last_updated": "2026-12-10T17:45:22.932Z",
+  "version": 10393,
+  "last_updated": "2026-12-10T17:45:27.163Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1OsQ7wM7lJHXKpgwNCXkri",
+      "title": "Love Is All That Matters - Edit",
+      "artist": "The Human League",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:27.163Z"
+    },
     {
       "id": "5pW9E8rFUpnnF1inirNiDP",
       "title": "Зачем ты врёшь?",
