@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10107,
-  "last_updated": "2026-12-10T07:58:56.547Z",
+  "version": 10108,
+  "last_updated": "2026-12-10T07:59:42.027Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0UaXl7vgz5ijEXOEq1L7FS",
+      "title": "Loving you is a losing game - Chill Slowed",
+      "artist": "sanny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:59:42.027Z"
+    },
     {
       "id": "4CeBKWWLXMrQMFsP0Q0K3V",
       "title": "Kosandra",
