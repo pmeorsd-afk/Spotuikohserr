@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10381,
-  "last_updated": "2026-12-10T17:44:34.409Z",
+  "version": 10382,
+  "last_updated": "2026-12-10T17:44:38.966Z",
   "artists": [
+    {
+      "id": "1RCwcLCSZrTTH832LLwFTK",
+      "canonical_name": "Dani Avidani",
+      "aliases": [
+        "Dani Avidani"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:44:38.966Z"
+    },
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
       "canonical_name": "Yoiny Fischer",
