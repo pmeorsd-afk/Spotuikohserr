@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10354,
-  "last_updated": "2026-12-10T15:34:18.782Z",
+  "version": 10355,
+  "last_updated": "2026-12-10T15:37:28.806Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CvJTgWvzopGhwa3t8HVLb",
+      "title": "From Afar",
+      "artist": "Raymond Salgado",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:28.806Z"
+    },
     {
       "id": "3QzFjPXMsYA0g0ebtbLX9q",
       "title": "Лали",
