@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10328,
-  "last_updated": "2026-12-10T15:33:07.806Z",
+  "version": 10330,
+  "last_updated": "2026-12-10T15:33:14.080Z",
   "artists": [
     {
       "id": "3K95civHWx8sv8qUUgJMgr",
@@ -4852,6 +4852,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Qq4YP8ov3MnZmoMnPwPoJ",
+      "title": "Desolate",
+      "artist": "Starlace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:14.080Z"
+    },
+    {
+      "id": "50WtEQ4CjAX8c0JiaGhEVo",
+      "title": "Luminous",
+      "artist": "The Flower Code",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:14.080Z"
+    },
     {
       "id": "5AZ9wjedaKj4uZMgKmjYDH",
       "title": "Ohev Shalom (אוֹהֵב שָׁלוֹם)",
