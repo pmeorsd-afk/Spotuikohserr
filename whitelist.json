@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10299,
-  "last_updated": "2026-12-10T13:55:32.208Z",
+  "version": 10300,
+  "last_updated": "2026-12-10T13:55:36.627Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IUtgwxLYzDVd41EgbKUjX",
+      "title": "All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey",
+      "artist": "Justin Bieber, Mariah Carey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:36.627Z"
+    },
     {
       "id": "3Pkvt5J5l2WoLgUoq1f07I",
       "title": "Estoria",
