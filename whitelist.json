@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10407,
-  "last_updated": "2026-12-10T18:19:57.038Z",
+  "version": 10409,
+  "last_updated": "2026-12-10T18:20:02.168Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5m5rShfBQk4UpG7vpsEKzf",
+      "title": "Minor",
+      "artist": "Miyagi & Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:20:02.168Z"
+    },
+    {
+      "id": "6tEnFZGW00F79PxWh4fdTH",
+      "title": "Incomplete",
+      "artist": "ENMY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:20:02.168Z"
+    },
     {
       "id": "3idTDXUKRq0Vjo6mb235MW",
       "title": "Про любовь",
