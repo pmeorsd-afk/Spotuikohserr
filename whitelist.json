@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10336,
-  "last_updated": "2026-12-10T15:33:24.839Z",
+  "version": 10338,
+  "last_updated": "2026-12-10T15:33:30.252Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YjbbWbri4FKFHzF5k58pO",
+      "title": "לך ארנן",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:30.252Z"
+    },
+    {
+      "id": "7rlWBq2QtGlujHsXlDok3I",
+      "title": "Ascending",
+      "artist": "Nocturnal Wave",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:30.252Z"
+    },
     {
       "id": "0vIH1QxHboNAVDUmfLTfyk",
       "title": "Solid Through",
