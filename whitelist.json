@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10130,
-  "last_updated": "2026-12-10T08:02:42.104Z",
+  "version": 10132,
+  "last_updated": "2026-12-10T08:02:46.885Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0kbBU3ey5IkKwPvDHXJOry",
+      "title": "The Lost Soul Down X Lost Soul",
+      "artist": "NBSPLV",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:02:46.885Z"
+    },
+    {
+      "id": "7wFcriKdhyps8RRf5D5xCA",
+      "title": "ארוממך ה'- מחרוזת חנוכה",
+      "artist": "מוטי כרמל, הקרעטשמע",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:02:46.885Z"
+    },
     {
       "id": "7xivhHxFbKIN74xCO0s085",
       "title": "Sting: Fragile (Arr. for String Quartet and Vocals)",
