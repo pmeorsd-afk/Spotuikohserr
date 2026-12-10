@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10099,
-  "last_updated": "2026-12-10T07:58:07.142Z",
+  "version": 10101,
+  "last_updated": "2026-12-10T07:58:12.018Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mM9pAcHb228EyEgDtdJZb",
+      "title": "Есенин",
+      "artist": "NAVAI, MONA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:12.018Z"
+    },
+    {
+      "id": "4hyVrAsoKKjxAvQjPRt0ai",
+      "title": "Love Your Voice",
+      "artist": "JONY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:12.018Z"
+    },
     {
       "id": "0Dz4YS3aRkABWGbgtxDxmm",
       "title": "אחינו מתחתן - רמיקס",
