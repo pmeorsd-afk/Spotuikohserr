@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10137,
-  "last_updated": "2026-12-10T08:03:04.362Z",
+  "version": 10138,
+  "last_updated": "2026-12-10T08:03:09.342Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65Yz3RivUjuzPd8ztgvXkd",
+      "title": "Будь моей",
+      "artist": "Jaman T",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:03:09.342Z"
+    },
     {
       "id": "6Rj9z9JrEk3c8o0kuCBxwn",
       "title": "Ты и я",
