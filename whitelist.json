@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10365,
-  "last_updated": "2026-12-10T15:37:54.645Z",
+  "version": 10366,
+  "last_updated": "2026-12-10T15:50:22.577Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6GQJWKjNXD5cAb17L2DYyy",
+      "title": "Sheloi Usani Goy - שלא עשני גוי",
+      "artist": "Shmili Landau, Simcha Abramczik, Shimi Weiss",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:50:22.577Z"
+    },
     {
       "id": "2GaJ7gtTsFzB9qbT959MjA",
       "title": "מנגינה קטנה",
