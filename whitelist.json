@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10375,
-  "last_updated": "2026-12-10T17:18:39.522Z",
+  "version": 10376,
+  "last_updated": "2026-12-10T17:18:44.640Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6c4C5LFePKgvmXHBqANNzO",
+      "title": "החממה - שיר פתיחה",
+      "artist": "JH",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:18:44.640Z"
+    },
     {
       "id": "4al5oLQpG5QkKvY7O1LH5Q",
       "title": "סינדרלה (עם נועה קירל)",
