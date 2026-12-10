@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10343,
-  "last_updated": "2026-12-10T15:33:46.812Z",
+  "version": 10345,
+  "last_updated": "2026-12-10T15:33:51.458Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3eXFSnrqa8mYDlMj1G3C0k",
+      "title": "No Competition",
+      "artist": "Byg Boy Jay, King Marino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:51.458Z"
+    },
+    {
+      "id": "3n9J2MTuXtYkgvpxXE5KXE",
+      "title": "Зачарованная",
+      "artist": "Xcho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:51.458Z"
+    },
     {
       "id": "4hK8qsBN8cVV1IxLlPsFvR",
       "title": "Apollo",
