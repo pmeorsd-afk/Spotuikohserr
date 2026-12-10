@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10152,
-  "last_updated": "2026-12-10T08:05:08.066Z",
+  "version": 10154,
+  "last_updated": "2026-12-10T08:05:12.474Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "696DnlkuDOXcMAnKlTgXXK",
+      "title": "ROXANNE",
+      "artist": "Arizona Zervas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:12.474Z"
+    },
+    {
+      "id": "2QSimeBrPuaCxpGPSCh60C",
+      "title": "Something Blue",
+      "artist": "VOILÀ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:12.474Z"
+    },
     {
       "id": "5jUOuMBnav0iyM6DINhETm",
       "title": "You've Created a Monster",
