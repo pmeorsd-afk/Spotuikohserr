@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10307,
-  "last_updated": "2026-12-10T13:55:55.434Z",
+  "version": 10309,
+  "last_updated": "2026-12-10T13:55:59.507Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4NeHV7ZR9hvOcnKnHXnoZq",
+      "title": "Just Begin Again",
+      "artist": "Calmist",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:59.507Z"
+    },
+    {
+      "id": "1gZ3h47yOYlZv1AoCn6MJX",
+      "title": "תכף חורף",
+      "artist": "ליאור פינטו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:59.507Z"
+    },
     {
       "id": "6GrNKojZKE3DQdVCcb7raz",
       "title": "First Light",
