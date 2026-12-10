@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10188,
-  "last_updated": "2026-12-10T08:07:03.879Z",
+  "version": 10189,
+  "last_updated": "2026-12-10T08:07:08.897Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2nzG6FwA5iKtsqQQMQuSC8",
+      "title": "עכשיו",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:08.897Z"
+    },
     {
       "id": "5xXPRTOBIatq3A3ovuRPfD",
       "title": "Reb Shayaleh",
