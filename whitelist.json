@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10162,
-  "last_updated": "2026-12-10T08:05:36.228Z",
+  "version": 10164,
+  "last_updated": "2026-12-10T08:05:40.302Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41qoLqCcn0X07B6XW9b28v",
+      "title": "Cravin'",
+      "artist": "Stileto, Kendyle Paige",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:40.302Z"
+    },
+    {
+      "id": "1vhNd2F1bNKV7DN4Moa8z2",
+      "title": "Blood // Water - King Kavalier Remix",
+      "artist": "grandson, King Kavalier",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:40.302Z"
+    },
     {
       "id": "1BuZAIO8WZpavWVbbq3Lci",
       "title": "Powerglide (feat. Juicy J) - From SR3MM",
