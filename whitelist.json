@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10230,
-  "last_updated": "2026-12-10T11:31:53.569Z",
+  "version": 10231,
+  "last_updated": "2026-12-10T11:50:41.659Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6RMKgcuQJH2nZVmoVnOodo",
+      "title": "Silken Dusk - Flow",
+      "artist": "Malcon Sleep",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:50:41.659Z"
+    },
     {
       "id": "5m0yZ33oOy0yYBtdTXuxQe",
       "title": "Low Down",
