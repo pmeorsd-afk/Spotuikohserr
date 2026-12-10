@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10291,
-  "last_updated": "2026-12-10T13:20:38.289Z",
+  "version": 10292,
+  "last_updated": "2026-12-10T13:20:42.943Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CyM2SZsivBrwxynIvN2K3",
+      "title": "Stay Love",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:20:42.943Z"
+    },
     {
       "id": "15QuPwfw6WILrzzUr6bPG8",
       "title": "לתקן אותי",
