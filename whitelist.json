@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10187,
-  "last_updated": "2026-12-10T08:06:58.995Z",
+  "version": 10188,
+  "last_updated": "2026-12-10T08:07:03.879Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xXPRTOBIatq3A3ovuRPfD",
+      "title": "Reb Shayaleh",
+      "artist": "Eli Levin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:03.879Z"
+    },
     {
       "id": "0uJAESYdcp6daIjEq4sl9Y",
       "title": "בין הנהר לים",
