@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10333,
-  "last_updated": "2026-12-10T15:33:20.125Z",
+  "version": 10336,
+  "last_updated": "2026-12-10T15:33:24.839Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0vIH1QxHboNAVDUmfLTfyk",
+      "title": "Solid Through",
+      "artist": "Perseus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:24.839Z"
+    },
+    {
+      "id": "1rWt8zu8VkxpklMe3v9J4T",
+      "title": "Highpoint",
+      "artist": "The Dawning",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:24.839Z"
+    },
+    {
+      "id": "7qyvWorGb7317uS3eRfCVg",
+      "title": "Steady Flow",
+      "artist": "Calmist",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:24.839Z"
+    },
     {
       "id": "0WMlNzYdZ1m2exVLeiRhd6",
       "title": "Ombrone",
