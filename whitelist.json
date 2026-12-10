@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10165,
-  "last_updated": "2026-12-10T08:05:44.753Z",
+  "version": 10167,
+  "last_updated": "2026-12-10T08:05:48.841Z",
   "artists": [
+    {
+      "id": "721Thvnq29Or9LXUyfF75c",
+      "canonical_name": "UNSECRET",
+      "aliases": [
+        "UNSECRET"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:48.841Z"
+    },
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
       "canonical_name": "יאיר כהן",
@@ -4797,6 +4808,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4In5a0oUDZeorCOVRbmPLC",
+      "title": "Monster",
+      "artist": "Unroyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:48.841Z"
+    },
     {
       "id": "4odNbNs7YAaO4VhC5iZOdz",
       "title": "Wolves",
