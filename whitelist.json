@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10327,
-  "last_updated": "2026-12-10T15:33:01.041Z",
+  "version": 10328,
+  "last_updated": "2026-12-10T15:33:07.806Z",
   "artists": [
     {
       "id": "3K95civHWx8sv8qUUgJMgr",
@@ -4852,6 +4852,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5AZ9wjedaKj4uZMgKmjYDH",
+      "title": "Ohev Shalom (אוֹהֵב שָׁלוֹם)",
+      "artist": "Aryeh Kunstler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:07.806Z"
+    },
     {
       "id": "5XDYBmfMB67IXYY9i0oxbE",
       "title": "Tzur",
