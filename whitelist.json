@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10420,
-  "last_updated": "2026-12-10T19:47:52.548Z",
+  "version": 10421,
+  "last_updated": "2026-12-10T19:47:57.212Z",
   "artists": [
     {
       "id": "5KctTx23Nh0uyljfeO09SE",
@@ -4940,6 +4940,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6pY2swVjIKScQA0KGRcbSx",
+      "title": "Ich Redt Tzi Dir - כ׳רעד צו דיר",
+      "artist": "Nussy Teitelbaum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:57.212Z"
+    },
     {
       "id": "1VOSSXuWRcBj2rpfxNdX9v",
       "title": "Broken Window Serenade",
