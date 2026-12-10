@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10284,
-  "last_updated": "2026-12-10T13:17:35.153Z",
+  "version": 10286,
+  "last_updated": "2026-12-10T13:17:40.189Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6xLpN4JSXIRrUUVQ0ER777",
+      "title": "Almost",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:40.189Z"
+    },
+    {
+      "id": "5LkwJzuDEhnBVWKW6HHak0",
+      "title": "Chuncano Echoes",
+      "artist": "Chuncano Echoes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:40.189Z"
+    },
     {
       "id": "4XtISHKDlX0WQ30ahwQiM1",
       "title": "ASMR Calling you a Good Boy - Pt. 1",
