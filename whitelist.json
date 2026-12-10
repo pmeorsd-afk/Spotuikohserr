@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10275,
-  "last_updated": "2026-12-10T13:00:38.086Z",
+  "version": 10278,
+  "last_updated": "2026-12-10T13:00:42.773Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4qwon6fjE46SvSkjBR7zdN",
+      "title": "Near to Home",
+      "artist": "Perseus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:00:42.773Z"
+    },
+    {
+      "id": "2ix4SDjesnxZZVi5maF1Y0",
+      "title": "Slow Motion",
+      "artist": "Josef Briem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:00:42.773Z"
+    },
+    {
+      "id": "2OYda4XgQRSNIvWY6XKoXr",
+      "title": "Anytime",
+      "artist": "Teyio River",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:00:42.773Z"
+    },
     {
       "id": "741NgACiS9sYaSIewagNeF",
       "title": "initial echo",
