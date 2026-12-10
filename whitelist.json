@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10414,
-  "last_updated": "2026-12-10T19:47:20.987Z",
+  "version": 10415,
+  "last_updated": "2026-12-10T19:47:25.019Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GRfaeFnYQfcsfiWPHfW45",
+      "title": "Dancing On My Own",
+      "artist": "Horizon Theory",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:47:25.019Z"
+    },
     {
       "id": "5vsXtB67Zc2Hd5cTUXOLWq",
       "title": "Utopia",
