@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10319,
-  "last_updated": "2026-12-10T14:04:30.093Z",
+  "version": 10321,
+  "last_updated": "2026-12-10T14:04:34.474Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2L8XSNTyzsc0i9BBwv85mc",
+      "title": "Out of Frame",
+      "artist": "Gabriel Stone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T14:04:34.474Z"
+    },
+    {
+      "id": "28KDvEZetUbNEULIQREIgt",
+      "title": "Cirrus",
+      "artist": "Skeru",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T14:04:34.474Z"
+    },
     {
       "id": "5tlfgBgskt2B8PIpinTRHd",
       "title": "אהבתי באמת",
