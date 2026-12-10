@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10127,
-  "last_updated": "2026-12-10T08:02:08.832Z",
+  "version": 10128,
+  "last_updated": "2026-12-10T08:02:13.425Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6b3Ewe7Sdi1Q4ULmwF7Yf5",
+      "title": "bye",
+      "artist": "Altare",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:02:13.425Z"
+    },
     {
       "id": "3DLLeSEe374GKWWrhJ0Zoj",
       "title": "סביבון סוב סוב סוב",
