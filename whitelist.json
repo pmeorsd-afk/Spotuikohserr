@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10383,
-  "last_updated": "2026-12-10T17:44:58.488Z",
+  "version": 10384,
+  "last_updated": "2026-12-10T17:45:02.422Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5i7yuxqt7mqWQnsxAG52B5",
+      "title": "Друг мой",
+      "artist": "TENCA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:02.422Z"
+    },
     {
       "id": "4H4kw9z9sd5lGMWkMFuNoY",
       "title": "Levivot Chanuka",
