@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10234,
-  "last_updated": "2026-12-10T11:50:51.270Z",
+  "version": 10236,
+  "last_updated": "2026-12-10T11:50:55.849Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0arPxj5WufzbjEy1uPn7GP",
+      "title": "Casualties",
+      "artist": "Ethan Dufault",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:50:55.849Z"
+    },
+    {
+      "id": "06RtqIJZEOlyIXJjr77n24",
+      "title": "Softly, Always - Flow",
+      "artist": "Honami Kobayashi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:50:55.849Z"
+    },
     {
       "id": "7lRsXfGnY0PBSxVMIxuHME",
       "title": "Dreams",
