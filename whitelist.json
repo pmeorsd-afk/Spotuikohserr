@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10410,
-  "last_updated": "2026-12-10T18:20:07.380Z",
+  "version": 10411,
+  "last_updated": "2026-12-10T18:20:57.120Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0wXEohIdexKOuHDCXhydkM",
+      "title": "Right Here",
+      "artist": "Ashes Remain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:20:57.120Z"
+    },
     {
       "id": "3q0vERoD9zWUJ29J7JClm6",
       "title": "Ashreichem",
