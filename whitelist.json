@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10300,
-  "last_updated": "2026-12-10T13:55:36.627Z",
+  "version": 10302,
+  "last_updated": "2026-12-10T13:55:41.135Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "14blxrgE0VWAgv5aF2wWmx",
+      "title": "Good Life",
+      "artist": "Kanye West, T-Pain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:41.135Z"
+    },
+    {
+      "id": "1kEY2FnLcXnrmIsUnFVOmV",
+      "title": "Pandora",
+      "artist": "Photoautotroph",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:41.135Z"
+    },
     {
       "id": "1IUtgwxLYzDVd41EgbKUjX",
       "title": "All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey",
