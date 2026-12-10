@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10217,
-  "last_updated": "2026-12-10T09:59:53.526Z",
+  "version": 10218,
+  "last_updated": "2026-12-10T10:34:19.045Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3g4QbuFkiWhgLLj1kpF3gV",
+      "title": "לא ממהר",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T10:34:19.045Z"
+    },
     {
       "id": "5eU5Q84ovxT7qukFtS3pRC",
       "title": "Paper Lanterns",
