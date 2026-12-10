@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10140,
-  "last_updated": "2026-12-10T08:03:17.826Z",
+  "version": 10141,
+  "last_updated": "2026-12-10T08:04:32.107Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3EDHEjuLgmJGp9mgPcPOhP",
+      "title": "מחרוזת חומות חימר ואהבנו",
+      "artist": "היוצרים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:04:32.107Z"
+    },
     {
       "id": "2KiCZn6ADOqXsJDMM9AB6Y",
       "title": "פאפי",
