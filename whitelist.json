@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10259,
-  "last_updated": "2026-12-10T12:50:03.517Z",
+  "version": 10261,
+  "last_updated": "2026-12-10T12:50:07.999Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "42rdhHFIkfhtEs9XFA84HV",
+      "title": "Static Dreams",
+      "artist": "Sonic Waves",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:07.999Z"
+    },
+    {
+      "id": "0bbGsf2lxWfg3So3saUPtZ",
+      "title": "Mindscape",
+      "artist": "Elysar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:07.999Z"
+    },
     {
       "id": "5nioi5Jwzu1ErjdrOLl8r9",
       "title": "Starbloom",
