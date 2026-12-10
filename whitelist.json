@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10345,
-  "last_updated": "2026-12-10T15:33:51.458Z",
+  "version": 10347,
+  "last_updated": "2026-12-10T15:33:58.903Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6V9yXeaWuqC6DzNNKuumjB",
+      "title": "SPEED DiiAL",
+      "artist": "Tilden Parc",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:58.903Z"
+    },
+    {
+      "id": "0lxztN14uSHCTJzpqOIKG4",
+      "title": "רק אלוהים יודע",
+      "artist": "Regev Hod",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:33:58.903Z"
+    },
     {
       "id": "3eXFSnrqa8mYDlMj1G3C0k",
       "title": "No Competition",
