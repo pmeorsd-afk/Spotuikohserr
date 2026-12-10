@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10265,
-  "last_updated": "2026-12-10T12:50:18.295Z",
+  "version": 10269,
+  "last_updated": "2026-12-10T12:50:22.644Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LGt67eUUn18W3LF9ffc11",
+      "title": "שפכי כמים ליבך",
+      "artist": "בן צור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:22.644Z"
+    },
+    {
+      "id": "4B6Nriqk08YIv2qQl5f9Cn",
+      "title": "Silk Tone",
+      "artist": "Eden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:22.644Z"
+    },
+    {
+      "id": "2U9oMk1CsE22E9Ep1HwuwK",
+      "title": "Telescope",
+      "artist": "The Aiko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:22.644Z"
+    },
+    {
+      "id": "3EScDMhUqZQDfLhjk9bCY8",
+      "title": "Elocution",
+      "artist": "Fyxion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:22.644Z"
+    },
     {
       "id": "1ahSsvP2Eaqj0vOeCzD2xB",
       "title": "Manegen",
