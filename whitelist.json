@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10384,
-  "last_updated": "2026-12-10T17:45:02.422Z",
+  "version": 10387,
+  "last_updated": "2026-12-10T17:45:07.053Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39W2sNuvsTrsDMPP2hhDTM",
+      "title": "Mi Y'Malel & Chanukah Chag Yafeh",
+      "artist": "Paul Zim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:07.053Z"
+    },
+    {
+      "id": "6Abmb1Nh7Bc5U6o4iEgSDH",
+      "title": "Птичка",
+      "artist": "HammAli & Navai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:07.053Z"
+    },
+    {
+      "id": "4ODKVkiQUDkSRwi10AgUPy",
+      "title": "אומרים שבשמיים",
+      "artist": "Matan Zadok",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:07.053Z"
+    },
     {
       "id": "5i7yuxqt7mqWQnsxAG52B5",
       "title": "Друг мой",
