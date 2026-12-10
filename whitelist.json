@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10240,
-  "last_updated": "2026-12-10T11:51:03.900Z",
+  "version": 10241,
+  "last_updated": "2026-12-10T11:51:08.664Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "29RMvpZfCDHp6HftghQFIc",
+      "title": "Maximaler Fokus beim Lernen",
+      "artist": "Henry Hildebrandt",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:51:08.664Z"
+    },
     {
       "id": "7G3lxTsMfSx4yarMkfgnTC",
       "title": "The World Is Yours",
