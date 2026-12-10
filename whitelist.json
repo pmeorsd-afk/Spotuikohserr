@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10139,
-  "last_updated": "2026-12-10T08:03:13.460Z",
+  "version": 10140,
+  "last_updated": "2026-12-10T08:03:17.826Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KiCZn6ADOqXsJDMM9AB6Y",
+      "title": "פאפי",
+      "artist": "מושיקו מור, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:03:17.826Z"
+    },
     {
       "id": "7zEUX3Ekdl2Kd122Ayhbrs",
       "title": "Meteor",
