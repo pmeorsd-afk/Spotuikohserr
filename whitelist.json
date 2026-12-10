@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10366,
-  "last_updated": "2026-12-10T15:50:22.577Z",
+  "version": 10367,
+  "last_updated": "2026-12-10T16:31:17.589Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2SDvVWTnIydrgEmX6UgCd4",
+      "title": "להינשא הלילה (רצועת בונוס)",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T16:31:17.589Z"
+    },
     {
       "id": "6GQJWKjNXD5cAb17L2DYyy",
       "title": "Sheloi Usani Goy - שלא עשני גוי",
