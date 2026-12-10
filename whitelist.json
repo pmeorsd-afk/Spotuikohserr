@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10118,
-  "last_updated": "2026-12-10T08:01:14.190Z",
+  "version": 10120,
+  "last_updated": "2026-12-10T08:01:19.480Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Uo2G6Qlp0doL4wv6Enz1K",
+      "title": "מעוז צור - חנוכה",
+      "artist": "Dalia Amihud, Kids Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:19.480Z"
+    },
+    {
+      "id": "1a6unAlcPZwC2PfzhWeA89",
+      "title": "פוזישן",
+      "artist": "אופק אדנק, ליל בני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:19.480Z"
+    },
     {
       "id": "7q8jzypmJPGTsph168wWjt",
       "title": "Кино",
