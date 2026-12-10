@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10367,
-  "last_updated": "2026-12-10T16:31:17.589Z",
+  "version": 10368,
+  "last_updated": "2026-12-10T16:31:23.654Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09IStsImFySgyp0pIQdqAc",
+      "title": "The Middle",
+      "artist": "Zedd, Maren Morris, Grey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T16:31:23.654Z"
+    },
     {
       "id": "2SDvVWTnIydrgEmX6UgCd4",
       "title": "להינשא הלילה (רצועת בונוס)",
