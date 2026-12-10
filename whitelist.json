@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10198,
-  "last_updated": "2026-12-10T09:05:52.313Z",
+  "version": 10200,
+  "last_updated": "2026-12-10T09:05:56.341Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fKI7zARycQt7q8F0Ww6v0",
+      "title": "פצצה בליבי",
+      "artist": "Haze'evot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:05:56.341Z"
+    },
+    {
+      "id": "1G0IX1EJyvLKd8cKDbcW1g",
+      "title": "מטאטא",
+      "artist": "מטאטא השמד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:05:56.341Z"
+    },
     {
       "id": "2TiagpIxmbrUXTkVAKstka",
       "title": "ביג",
