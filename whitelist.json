@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10122,
-  "last_updated": "2026-12-10T08:01:32.238Z",
+  "version": 10123,
+  "last_updated": "2026-12-10T08:01:43.277Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DPBgT4BHfawknU40BZ1gg",
+      "title": "Sway",
+      "artist": "Peter Cincotti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:43.277Z"
+    },
     {
       "id": "5qgf03WNjVRNZOCMvfvbCs",
       "title": "I'm Yours - 2023 Remaster",
