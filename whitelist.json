@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10269,
-  "last_updated": "2026-12-10T12:50:22.644Z",
+  "version": 10272,
+  "last_updated": "2026-12-10T12:50:27.588Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4A853RsGDBIk95ZwinfguK",
+      "title": "Driftwood",
+      "artist": "John Ember",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:27.588Z"
+    },
+    {
+      "id": "0BLp10Km91VozOmph3bKgc",
+      "title": "Mercury",
+      "artist": "Milk E Way",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:27.588Z"
+    },
+    {
+      "id": "4Cxne7qIadWVsVZ5iZtQx4",
+      "title": "Seasons",
+      "artist": "Topozia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:27.588Z"
+    },
     {
       "id": "1LGt67eUUn18W3LF9ffc11",
       "title": "שפכי כמים ליבך",
