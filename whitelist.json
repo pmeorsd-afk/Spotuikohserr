@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10097,
-  "last_updated": "2026-12-10T07:57:58.294Z",
+  "version": 10098,
+  "last_updated": "2026-12-10T07:58:03.129Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4k6f1sLvwlPiDaEPgBnFe5",
+      "title": "כולי שלך - Remix",
+      "artist": "Mendi Jerufi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:03.129Z"
+    },
     {
       "id": "6RnkFd8Fqqgk1Uni8RgqCQ",
       "title": "Like I Do",
