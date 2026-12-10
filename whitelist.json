@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10159,
-  "last_updated": "2026-12-10T08:05:26.957Z",
+  "version": 10160,
+  "last_updated": "2026-12-10T08:05:31.588Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "32lItqlMi4LBhb4k0BaSaC",
+      "title": "Candy Paint",
+      "artist": "Post Malone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:31.588Z"
+    },
     {
       "id": "5IUtvfNvOyVYZUa6AJFrnP",
       "title": "Spicy (feat. Post Malone)",
