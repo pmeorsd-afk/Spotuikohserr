@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10295,
-  "last_updated": "2026-12-10T13:55:22.973Z",
+  "version": 10296,
+  "last_updated": "2026-12-10T13:55:27.682Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1AZc3tKhaThZBWSxCE736S",
+      "title": "Harbor Light",
+      "artist": "dreams of saola",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:27.682Z"
+    },
     {
       "id": "4MIUsWHETbAqzbnTaBaOEb",
       "title": "Hold Me In The Dark",
