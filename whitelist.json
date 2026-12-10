@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10078,
-  "last_updated": "2026-12-10T07:49:46.140Z",
+  "version": 10079,
+  "last_updated": "2026-12-10T07:49:52.195Z",
   "artists": [
+    {
+      "id": "0IxI9ekMz913T8uhRGxccU",
+      "canonical_name": "תלמידי ישיבת תורת החיים",
+      "aliases": [
+        "תלמידי ישיבת תורת החיים"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:52.195Z"
+    },
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
       "canonical_name": "Yehouda Zeitoun",
