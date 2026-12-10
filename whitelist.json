@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10401,
-  "last_updated": "2026-12-10T18:00:03.893Z",
+  "version": 10402,
+  "last_updated": "2026-12-10T18:00:10.233Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3yaJRt6eZUx1H8B9jf5M67",
+      "title": "Toward the Fire",
+      "artist": "Blake Stevenson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:00:10.233Z"
+    },
     {
       "id": "7xDG0n0W0AV7oryFZes8rF",
       "title": "я люблю тебя давно",
