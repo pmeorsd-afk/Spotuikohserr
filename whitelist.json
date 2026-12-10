@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10361,
-  "last_updated": "2026-12-10T15:37:44.023Z",
+  "version": 10362,
+  "last_updated": "2026-12-10T15:37:49.263Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HtQaXdOwDJpota6yvZwKN",
+      "title": "Crimson Ecstasy",
+      "artist": "Kleytton Herivelto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:49.263Z"
+    },
     {
       "id": "7dIjXNhjYOzh6arObW1Piy",
       "title": "This I Promise You - R&B",
