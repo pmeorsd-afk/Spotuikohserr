@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10091,
-  "last_updated": "2026-12-10T07:53:38.677Z",
+  "version": 10093,
+  "last_updated": "2026-12-10T07:53:42.869Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Feaw9WAEREY0DUOSXJLOM",
+      "title": "Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy)",
+      "artist": "Martin Garrix, Macklemore, Fall Out Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:53:42.869Z"
+    },
+    {
+      "id": "6QEIBz9eClHT9PUaFbXxq3",
+      "title": "אבא נהייתי דוס",
+      "artist": "Adi Ran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:53:42.869Z"
+    },
     {
       "id": "4rRBLHlM8KsZow2JnLKwdM",
       "title": "מקום בחייך",
