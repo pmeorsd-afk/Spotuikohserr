@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10103,
-  "last_updated": "2026-12-10T07:58:16.495Z",
+  "version": 10104,
+  "last_updated": "2026-12-10T07:58:21.047Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JzWnUxt9zmNeKjGP05hQr",
+      "title": "Royalty - Sped Up/Nightcore",
+      "artist": "Egzod, Maestro Chives, Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:21.047Z"
+    },
     {
       "id": "5oCneCUH3EwpQ5SnrisRE3",
       "title": "Корабли",
