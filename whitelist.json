@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10387,
-  "last_updated": "2026-12-10T17:45:07.053Z",
+  "version": 10389,
+  "last_updated": "2026-12-10T17:45:13.558Z",
   "artists": [
     {
       "id": "1RCwcLCSZrTTH832LLwFTK",
@@ -4885,6 +4885,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5561HkcMU0A4i3D6Tlsxhe",
+      "title": "Обійми",
+      "artist": "Okean Elzy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:13.558Z"
+    },
+    {
+      "id": "5KXKhCfPNS4342ly8tTf6w",
+      "title": "Shattered Dreams - Remastered 2008",
+      "artist": "Johnny Hates Jazz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:45:13.558Z"
+    },
     {
       "id": "39W2sNuvsTrsDMPP2hhDTM",
       "title": "Mi Y'Malel & Chanukah Chag Yafeh",
