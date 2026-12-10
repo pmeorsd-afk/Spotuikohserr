@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10362,
-  "last_updated": "2026-12-10T15:37:49.263Z",
+  "version": 10365,
+  "last_updated": "2026-12-10T15:37:54.645Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2GaJ7gtTsFzB9qbT959MjA",
+      "title": "מנגינה קטנה",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:54.645Z"
+    },
+    {
+      "id": "7rnaz5tkS8kVXsS1MVc5EO",
+      "title": "בן ובת",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:54.645Z"
+    },
+    {
+      "id": "2BRQ1hKJte0sOA6FQDn9Us",
+      "title": "Dry Tears",
+      "artist": "Sevendays",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:37:54.645Z"
+    },
     {
       "id": "4HtQaXdOwDJpota6yvZwKN",
       "title": "Crimson Ecstasy",
