@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10073,
-  "last_updated": "2026-12-10T07:49:33.959Z",
+  "version": 10076,
+  "last_updated": "2026-12-10T07:49:38.632Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Dz7kPNKUJA8IXzjvxod2u",
+      "title": "הנשמה לך",
+      "artist": "חיים סובר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:38.632Z"
+    },
+    {
+      "id": "4KGq63QyNHWz44M5S6PWGo",
+      "title": "это ли счастье?",
+      "artist": "Rauf & Faik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:38.632Z"
+    },
+    {
+      "id": "0QjPeyavGko9H7d49sdiCB",
+      "title": "רחוב הימאים",
+      "artist": "Erez Lev Ari, The Suits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:38.632Z"
+    },
     {
       "id": "5fWG4JDot8nHCte7gUdMUS",
       "title": "Pepas - David Guetta Remix - Radio Edit",
