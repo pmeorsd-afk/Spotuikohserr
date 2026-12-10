@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10349,
-  "last_updated": "2026-12-10T15:34:04.892Z",
+  "version": 10352,
+  "last_updated": "2026-12-10T15:34:09.767Z",
   "artists": [
+    {
+      "id": "4jnjKxfnPAbs4aM8lcuxbL",
+      "canonical_name": "Yoiny Fischer",
+      "aliases": [
+        "Yoiny Fischer"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:09.767Z"
+    },
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
       "canonical_name": "אלחנן אלחדד",
@@ -4863,6 +4874,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vNTg1g5b1wxq5Obio2Wa7",
+      "title": "נתת לי הכל",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:09.767Z"
+    },
+    {
+      "id": "5yQMWO49DyqrnsGOI3zCPs",
+      "title": "ראטעוועט",
+      "artist": "Yoiny Fischer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:09.767Z"
+    },
     {
       "id": "0zatabQ1DipXenX95p9E6a",
       "title": "Напоследок",
