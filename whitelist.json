@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10318,
-  "last_updated": "2026-12-10T14:04:20.588Z",
+  "version": 10319,
+  "last_updated": "2026-12-10T14:04:30.093Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tlfgBgskt2B8PIpinTRHd",
+      "title": "אהבתי באמת",
+      "artist": "Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T14:04:30.093Z"
+    },
     {
       "id": "2DPybnlPtXRZYgjY3SE6Rk",
       "title": "Stars Beyond",
