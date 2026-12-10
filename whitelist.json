@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10347,
-  "last_updated": "2026-12-10T15:33:58.903Z",
+  "version": 10349,
+  "last_updated": "2026-12-10T15:34:04.892Z",
   "artists": [
     {
       "id": "5drPJRYIGyOXzbX3gfzfIx",
@@ -4863,6 +4863,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0zatabQ1DipXenX95p9E6a",
+      "title": "Напоследок",
+      "artist": "Вектор А",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:04.892Z"
+    },
+    {
+      "id": "0XVbOGyNe9bqwrkEMigFn9",
+      "title": "Хотел сказать",
+      "artist": "Mull3",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:34:04.892Z"
+    },
     {
       "id": "6V9yXeaWuqC6DzNNKuumjB",
       "title": "SPEED DiiAL",
