@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10304,
-  "last_updated": "2026-12-10T13:55:45.452Z",
+  "version": 10306,
+  "last_updated": "2026-12-10T13:55:50.784Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ifLkceJW9y0uBmlJDcJqF",
+      "title": "Rest of Me",
+      "artist": "Isaac Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:50.784Z"
+    },
+    {
+      "id": "34KUIBsIUiPV7oCIzSdDAU",
+      "title": "Diamonds From Sierra Leone - Remix",
+      "artist": "Kanye West, JAŸ-Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:50.784Z"
+    },
     {
       "id": "1d8hd94apL9jvv1wOBE0RE",
       "title": "Loved You More",
