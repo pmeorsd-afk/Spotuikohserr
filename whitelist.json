@@ -1,19 +1,8 @@
 {
   "schema_version": 2,
-  "version": 10167,
-  "last_updated": "2026-12-10T08:05:48.841Z",
+  "version": 10170,
+  "last_updated": "2026-12-10T08:05:53.149Z",
   "artists": [
-    {
-      "id": "721Thvnq29Or9LXUyfF75c",
-      "canonical_name": "UNSECRET",
-      "aliases": [
-        "UNSECRET"
-      ],
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-10T08:05:48.841Z"
-    },
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
       "canonical_name": "יאיר כהן",
@@ -4808,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5aoPr7WqSXDqaYnmIluPdW",
+      "title": "Vendetta",
+      "artist": "UNSECRET, Krigarè",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:53.149Z"
+    },
+    {
+      "id": "5io1ngnNKAqFziQjdtzKGi",
+      "title": "Middle Finger",
+      "artist": "Bohnes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:53.149Z"
+    },
     {
       "id": "4In5a0oUDZeorCOVRbmPLC",
       "title": "Monster",
