@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10079,
-  "last_updated": "2026-12-10T07:49:52.195Z",
+  "version": 10080,
+  "last_updated": "2026-12-10T07:49:57.043Z",
   "artists": [
     {
       "id": "0IxI9ekMz913T8uhRGxccU",
@@ -4753,6 +4753,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wLvOITQt7cbK4KzQ3dufu",
+      "title": "WE PRAY - TWICE Version",
+      "artist": "Coldplay, TWICE, Burna Boy, Elyanna, TINI, Little Simz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:57.043Z"
+    },
     {
       "id": "7aafUVO37HUsEU3jnHZrhw",
       "title": "אין לי מקום אחר",
