@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10282,
-  "last_updated": "2026-12-10T13:17:30.531Z",
+  "version": 10284,
+  "last_updated": "2026-12-10T13:17:35.153Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XtISHKDlX0WQ30ahwQiM1",
+      "title": "ASMR Calling you a Good Boy - Pt. 1",
+      "artist": "ASMRBeanie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:35.153Z"
+    },
+    {
+      "id": "0DGp9OO9aUgYtBrmpSTewL",
+      "title": "Etherea",
+      "artist": "Lumen Atlas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:35.153Z"
+    },
     {
       "id": "0pfQoBHepc5zOplOhLDgSh",
       "title": "Lunar Waves",
