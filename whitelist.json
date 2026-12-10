@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10164,
-  "last_updated": "2026-12-10T08:05:40.302Z",
+  "version": 10165,
+  "last_updated": "2026-12-10T08:05:44.753Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4odNbNs7YAaO4VhC5iZOdz",
+      "title": "Wolves",
+      "artist": "Sam Tinnesz, Silverberg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:44.753Z"
+    },
     {
       "id": "41qoLqCcn0X07B6XW9b28v",
       "title": "Cravin'",
