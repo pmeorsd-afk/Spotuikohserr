@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10156,
-  "last_updated": "2026-12-10T08:05:16.951Z",
+  "version": 10158,
+  "last_updated": "2026-12-10T08:05:22.400Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2LskIZrCeLxRvCiGP8gxlh",
+      "title": "Arms Around You (feat. Maluma & Swae Lee)",
+      "artist": "XXXTENTACION, Lil Pump, Swae Lee, Maluma",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:22.400Z"
+    },
+    {
+      "id": "6fTt0CH2t0mdeB2N9XFG5r",
+      "title": "Panini",
+      "artist": "Lil Nas X",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:22.400Z"
+    },
     {
       "id": "6Hgh47WXVKtXN5zGOu0hjI",
       "title": "OTW",
