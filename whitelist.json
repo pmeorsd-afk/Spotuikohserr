@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10069,
-  "last_updated": "2026-12-10T07:49:23.576Z",
+  "version": 10072,
+  "last_updated": "2026-12-10T07:49:28.811Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1sZsTb461mhIAQ8o0gzxsI",
+      "title": "Медуза",
+      "artist": "MATRANG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:28.811Z"
+    },
+    {
+      "id": "1dJmxWZccU402JDoW4ud4S",
+      "title": "אם היית רואה",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:28.811Z"
+    },
+    {
+      "id": "6eIzQCYExfnNeM7KOlE3lE",
+      "title": "Bara Bada Bastu",
+      "artist": "KAJ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:28.811Z"
+    },
     {
       "id": "4fqwEothoIOcKr3pARJCgu",
       "title": "Gettin' Over (feat. Chris Willis & Fergie)",
