@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10068,
-  "last_updated": "2026-12-10T07:49:18.340Z",
+  "version": 10069,
+  "last_updated": "2026-12-10T07:49:23.576Z",
   "artists": [
     {
       "id": "0pnwFuhgmaSzjRAfUgheI6",
@@ -4742,6 +4742,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fqwEothoIOcKr3pARJCgu",
+      "title": "Gettin' Over (feat. Chris Willis & Fergie)",
+      "artist": "David Guetta, Chris Willis, Fergie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:49:23.576Z"
+    },
     {
       "id": "3uqinR4FCjLv28bkrTdNX5",
       "title": "A Milli",
