@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10423,
-  "last_updated": "2026-12-10T19:48:46.503Z",
+  "version": 10424,
+  "last_updated": "2026-12-10T19:48:55.172Z",
   "artists": [
     {
       "id": "3jpDMdAxzUJyR43BWeNh1Z",
@@ -4951,6 +4951,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:1TAuiaxqJTY",
+      "title": "קומראן",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:48:55.172Z"
+    },
     {
       "id": "6pY2swVjIKScQA0KGRcbSx",
       "title": "Ich Redt Tzi Dir - כ׳רעד צו דיר",
