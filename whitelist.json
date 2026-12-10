@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10084,
-  "last_updated": "2026-12-10T07:51:05.683Z",
+  "version": 10085,
+  "last_updated": "2026-12-10T07:51:10.297Z",
   "artists": [
     {
       "id": "5sOGDFbyOxe7gYQvrd0ZPd",
@@ -4775,6 +4775,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0TPWRwZqAvE3aqVuQx8CQm",
+      "title": "WE PRAY - Jasleen Royal Version",
+      "artist": "Coldplay, Burna Boy, Elyanna, TINI, Jasleen Royal, Little Simz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:51:10.297Z"
+    },
     {
       "id": "6LHXb1sGs72iTmpSr0603b",
       "title": "Something",
