@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10421,
-  "last_updated": "2026-12-10T19:47:57.212Z",
+  "version": 10422,
+  "last_updated": "2026-12-10T19:48:01.964Z",
   "artists": [
+    {
+      "id": "3jpDMdAxzUJyR43BWeNh1Z",
+      "canonical_name": "Nussy Teitelbaum",
+      "aliases": [
+        "Nussy Teitelbaum"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:48:01.964Z"
+    },
     {
       "id": "5KctTx23Nh0uyljfeO09SE",
       "canonical_name": "Leiby Moskowitz",
