@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10261,
-  "last_updated": "2026-12-10T12:50:07.999Z",
+  "version": 10262,
+  "last_updated": "2026-12-10T12:50:12.991Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "74d5BwGv2aVkTTEWcThDH7",
+      "title": "More",
+      "artist": "Veda Orion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:12.991Z"
+    },
     {
       "id": "42rdhHFIkfhtEs9XFA84HV",
       "title": "Static Dreams",
