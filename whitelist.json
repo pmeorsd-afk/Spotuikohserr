@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10185,
-  "last_updated": "2026-12-10T08:06:54.792Z",
+  "version": 10187,
+  "last_updated": "2026-12-10T08:06:58.995Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0uJAESYdcp6daIjEq4sl9Y",
+      "title": "בין הנהר לים",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:06:58.995Z"
+    },
+    {
+      "id": "78O33U6jbQtNiNfbkZudpd",
+      "title": "She Will",
+      "artist": "Lil Wayne, Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:06:58.995Z"
+    },
     {
       "id": "2XHzzp1j4IfTNp1FTn7YFg",
       "title": "Love Me",
