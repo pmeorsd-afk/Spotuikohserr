@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10212,
-  "last_updated": "2026-12-10T09:59:38.111Z",
+  "version": 10213,
+  "last_updated": "2026-12-10T09:59:43.048Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1i9oK3RXxhulxf3POAnZMY",
+      "title": "Of Seint",
+      "artist": "Othravar, RAVNIR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:43.048Z"
+    },
     {
       "id": "2JUeiZDu9XrqRXnshfUFIL",
       "title": "Stream of Tranquility",
