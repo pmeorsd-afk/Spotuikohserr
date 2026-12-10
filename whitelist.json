@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10403,
-  "last_updated": "2026-12-10T18:19:48.040Z",
+  "version": 10405,
+  "last_updated": "2026-12-10T18:19:52.645Z",
   "artists": [
     {
       "id": "6McRkKuMM59SJIMkm23NQx",
@@ -4929,6 +4929,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1GS1TAA8zc5oGiYE1z9Q53",
+      "title": "Малиновый рассвет",
+      "artist": "Endspiel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:19:52.645Z"
+    },
+    {
+      "id": "44DQMh2kQLgml6KScEOPux",
+      "title": "Don't Let Go",
+      "artist": "No Sleep for Lucy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T18:19:52.645Z"
+    },
     {
       "id": "4bLxzjTwWWSqb1nTMZzhMv",
       "title": "Аллея",
