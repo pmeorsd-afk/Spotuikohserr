@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10314,
-  "last_updated": "2026-12-10T13:56:39.585Z",
+  "version": 10315,
+  "last_updated": "2026-12-10T14:03:49.011Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "19UMlLZLe5Lltm2jE7GXRJ",
+      "title": "Blue Flame",
+      "artist": "Arresø",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T14:03:49.011Z"
+    },
     {
       "id": "5gt79xV57P44zaBznvGy8q",
       "title": "Water's Edge",
