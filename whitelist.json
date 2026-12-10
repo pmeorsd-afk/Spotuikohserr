@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10237,
-  "last_updated": "2026-12-10T11:51:00.044Z",
+  "version": 10240,
+  "last_updated": "2026-12-10T11:51:03.900Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7G3lxTsMfSx4yarMkfgnTC",
+      "title": "The World Is Yours",
+      "artist": "Nas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:51:03.900Z"
+    },
+    {
+      "id": "46UecrThkYAYsWJ3xqANiz",
+      "title": "Say Hello",
+      "artist": "elijah woods",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:51:03.900Z"
+    },
+    {
+      "id": "3IDTELAUi7PKLsALR0LLf6",
+      "title": "הלילה בחלום",
+      "artist": "Yoni Rechter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T11:51:03.900Z"
+    },
     {
       "id": "1sWQxzPFWCtOBvqww2YFex",
       "title": "מה שלא הספקתי לומר",
