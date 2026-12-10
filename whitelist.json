@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10080,
-  "last_updated": "2026-12-10T07:49:57.043Z",
+  "version": 10081,
+  "last_updated": "2026-12-10T07:50:03.907Z",
   "artists": [
     {
       "id": "0IxI9ekMz913T8uhRGxccU",
@@ -4753,6 +4753,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4iehUMCtEds4CqrmgUZxCd",
+      "title": "ומניח בקדושה",
+      "artist": "נריה אנג'ל, אביעד גיל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:50:03.907Z"
+    },
     {
       "id": "3wLvOITQt7cbK4KzQ3dufu",
       "title": "WE PRAY - TWICE Version",
