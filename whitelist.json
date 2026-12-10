@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10108,
-  "last_updated": "2026-12-10T07:59:42.027Z",
+  "version": 10109,
+  "last_updated": "2026-12-10T07:59:46.619Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0PK9kFwEloZhv7PSs47KlI",
+      "title": "Battlecry (Heart of Courage)",
+      "artist": "Jim Yosef, Scarlett",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:59:46.619Z"
+    },
     {
       "id": "0UaXl7vgz5ijEXOEq1L7FS",
       "title": "Loving you is a losing game - Chill Slowed",
