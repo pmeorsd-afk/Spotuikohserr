@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10213,
-  "last_updated": "2026-12-10T09:59:43.048Z",
+  "version": 10215,
+  "last_updated": "2026-12-10T09:59:48.413Z",
   "artists": [
     {
       "id": "43yXO5Ka7cUY9njMEUaFIe",
@@ -4819,6 +4819,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34w0K2vhkPDjsKllM50or6",
+      "title": "With Your Sneakers On",
+      "artist": "Cabela and Schmitt",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:48.413Z"
+    },
+    {
+      "id": "4ZbB5toWZmZo4ig2BTv71O",
+      "title": "Far Lanterns",
+      "artist": "Jason Dos Santos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T09:59:48.413Z"
+    },
     {
       "id": "1i9oK3RXxhulxf3POAnZMY",
       "title": "Of Seint",
