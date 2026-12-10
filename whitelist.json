@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10114,
-  "last_updated": "2026-12-10T08:01:05.479Z",
+  "version": 10117,
+  "last_updated": "2026-12-10T08:01:09.736Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2fqSB7lpADkevGqOGJlXDt",
+      "title": "Привет",
+      "artist": "MATRANG, Basta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:09.736Z"
+    },
+    {
+      "id": "2OXxrwhsdYLHAJdHXW3ohZ",
+      "title": "נר לי",
+      "artist": "Ruchama Raz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:09.736Z"
+    },
+    {
+      "id": "1dGyNbTPFFgoosNBaYouE9",
+      "title": "הנרות הללו - חנוכה",
+      "artist": "Dalia Amihud, Kids Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:01:09.736Z"
+    },
     {
       "id": "6cl76PUPFsSSYSuXgSVvn7",
       "title": "Alive",
