@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10278,
-  "last_updated": "2026-12-10T13:00:42.773Z",
+  "version": 10279,
+  "last_updated": "2026-12-10T13:17:21.969Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Shc6DqsId98GR2SG9idck",
+      "title": "Slowing Time",
+      "artist": "Skip Stones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:17:21.969Z"
+    },
     {
       "id": "4qwon6fjE46SvSkjBR7zdN",
       "title": "Near to Home",
