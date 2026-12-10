@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10380,
-  "last_updated": "2026-12-10T17:18:59.851Z",
+  "version": 10381,
+  "last_updated": "2026-12-10T17:44:34.409Z",
   "artists": [
     {
       "id": "4jnjKxfnPAbs4aM8lcuxbL",
@@ -4874,6 +4874,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cAKRkiN0CywCpEOQ1tjtG",
+      "title": "אודך",
+      "artist": "נמואל, Dani Avidani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:44:34.409Z"
+    },
     {
       "id": "43HUhmIRFGristOzQzJDwC",
       "title": "אני עף אלייך",
