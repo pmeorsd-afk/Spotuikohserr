@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10302,
-  "last_updated": "2026-12-10T13:55:41.135Z",
+  "version": 10304,
+  "last_updated": "2026-12-10T13:55:45.452Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1d8hd94apL9jvv1wOBE0RE",
+      "title": "Loved You More",
+      "artist": "Bradley Marshall",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:45.452Z"
+    },
+    {
+      "id": "1X12ANDIxN99KdgzLPjEJs",
+      "title": "Transparent",
+      "artist": "Lún",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:45.452Z"
+    },
     {
       "id": "14blxrgE0VWAgv5aF2wWmx",
       "title": "Good Life",
