@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10094,
-  "last_updated": "2026-12-10T07:57:49.358Z",
+  "version": 10095,
+  "last_updated": "2026-12-10T07:57:53.942Z",
   "artists": [
     {
       "id": "0epEdEfUf43GipI10ZryKH",
@@ -4786,6 +4786,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7jDQ5zC6F98iQIISEMGX6v",
+      "title": "אתה קדוש",
+      "artist": "Adi Ran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:57:53.942Z"
+    },
     {
       "id": "06Zys846CaR04FMw78ek9A",
       "title": "שהכאב ימצא לו חברים",
