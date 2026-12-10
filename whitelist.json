@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10191,
-  "last_updated": "2026-12-10T08:07:24.375Z",
+  "version": 10192,
+  "last_updated": "2026-12-10T08:07:30.403Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03nQEhfxrQYiRJc4Ojk8L7",
+      "title": "אליהו הנביא",
+      "artist": "Dudi Feldman, Sruly Lipschitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:07:30.403Z"
+    },
     {
       "id": "32OlwWuMpZ6b0aN2RZOeMS",
       "title": "Uptown Funk (feat. Bruno Mars)",
