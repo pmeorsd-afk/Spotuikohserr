@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10324,
-  "last_updated": "2026-12-10T15:32:49.668Z",
+  "version": 10325,
+  "last_updated": "2026-12-10T15:32:56.212Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "116kaFwtgAzE0EBkE5jbWC",
+      "title": "Serudia",
+      "artist": "Gargantis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T15:32:56.212Z"
+    },
     {
       "id": "6NZ51KJrLfTAFhCZTedWg7",
       "title": "Tidal Patience",
