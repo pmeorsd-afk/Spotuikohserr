@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10170,
-  "last_updated": "2026-12-10T08:05:53.149Z",
+  "version": 10172,
+  "last_updated": "2026-12-10T08:05:57.998Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Wvp62w3MeRJb0DLcL3mU7",
+      "title": "manic",
+      "artist": "Layto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:57.998Z"
+    },
+    {
+      "id": "3mjmqIaNhcqOE6HdSgB8lO",
+      "title": "למענך",
+      "artist": "Shlomo Cohen, חיים אלטמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:05:57.998Z"
+    },
     {
       "id": "5aoPr7WqSXDqaYnmIluPdW",
       "title": "Vendetta",
