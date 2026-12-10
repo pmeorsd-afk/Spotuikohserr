@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10424,
-  "last_updated": "2026-12-10T19:48:55.172Z",
+  "version": 10425,
+  "last_updated": "2026-12-10T19:49:01.920Z",
   "artists": [
     {
       "id": "3jpDMdAxzUJyR43BWeNh1Z",
@@ -4951,6 +4951,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5vbQTokjYj9Ngf7tLgkgWF",
+      "title": "א.ב.א",
+      "artist": "Ron Sky Nesher, Liat Eliyahu, גל שליו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:49:01.920Z"
+    },
     {
       "id": "youtube:1TAuiaxqJTY",
       "title": "קומראן",
