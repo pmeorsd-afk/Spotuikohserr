@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10225,
-  "last_updated": "2026-12-10T10:47:23.598Z",
+  "version": 10226,
+  "last_updated": "2026-12-10T10:47:28.110Z",
   "artists": [
     {
       "id": "4w7IC3Ys4v9XPYeswG0mYj",
@@ -4830,6 +4830,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5RPIK6f6BXIKBVOdduv3fV",
+      "title": "כל הציפורים",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T10:47:28.110Z"
+    },
     {
       "id": "14I61w6cyYUHiV2n28IYdP",
       "title": "Otis",
