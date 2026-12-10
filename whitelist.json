@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10397,
-  "last_updated": "2026-12-10T17:59:05.077Z",
+  "version": 10398,
+  "last_updated": "2026-12-10T17:59:10.408Z",
   "artists": [
     {
       "id": "7bjBF8vr8X6flZX3W5YsfB",
@@ -4907,6 +4907,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3y0rK7oNm9a2jSLWtPmmQh",
+      "title": "דרך ארץ וימים",
+      "artist": "Botzer, אמיר בן גל, Harel Hadad, Ovadia Hamama",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T17:59:10.408Z"
+    },
     {
       "id": "51wZVgmq7xL4wdSPwF4M2d",
       "title": "צריך אותך - Live Session",
