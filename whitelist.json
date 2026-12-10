@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10262,
-  "last_updated": "2026-12-10T12:50:12.991Z",
+  "version": 10265,
+  "last_updated": "2026-12-10T12:50:18.295Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ahSsvP2Eaqj0vOeCzD2xB",
+      "title": "Manegen",
+      "artist": "Casper Ilian",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:18.295Z"
+    },
+    {
+      "id": "6c7BJJZUv4eFRU6Io3bke2",
+      "title": "Pattern Recognition",
+      "artist": "Signal Calm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:18.295Z"
+    },
+    {
+      "id": "15KmvdXXZzuTQWvLGdehy8",
+      "title": "Angles",
+      "artist": "Tranquil Oasis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T12:50:18.295Z"
+    },
     {
       "id": "74d5BwGv2aVkTTEWcThDH7",
       "title": "More",
