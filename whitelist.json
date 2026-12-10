@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10183,
-  "last_updated": "2026-12-10T08:06:46.124Z",
+  "version": 10184,
+  "last_updated": "2026-12-10T08:06:50.499Z",
   "artists": [
     {
       "id": "4eCy8DL5yZiRHmSPnWN9Rw",
@@ -4797,6 +4797,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40W7ZFT2mLVwUACe23hYYr",
+      "title": "בגלגול אחר",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T08:06:50.499Z"
+    },
     {
       "id": "2W0GR5Od3DwaSzZcusLXq5",
       "title": "קולות",
