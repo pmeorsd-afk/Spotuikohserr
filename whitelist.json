@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10296,
-  "last_updated": "2026-12-10T13:55:27.682Z",
+  "version": 10299,
+  "last_updated": "2026-12-10T13:55:32.208Z",
   "artists": [
     {
       "id": "6EEHiJJxtDFjrWLFbiZCJI",
@@ -4841,6 +4841,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Pkvt5J5l2WoLgUoq1f07I",
+      "title": "Estoria",
+      "artist": "Starlace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:32.208Z"
+    },
+    {
+      "id": "6t2pJ9TGXsSUSYYdbwp7CW",
+      "title": "Orgasm",
+      "artist": "Noisuf-X",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:32.208Z"
+    },
+    {
+      "id": "6lWo19d95E0Ha9bgZIZ2zA",
+      "title": "If You Love Her (feat. Christina Perri)",
+      "artist": "Forest Blakk, Christina Perri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T13:55:32.208Z"
+    },
     {
       "id": "1AZc3tKhaThZBWSxCE736S",
       "title": "Harbor Light",
