@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10105,
-  "last_updated": "2026-12-10T07:58:25.559Z",
+  "version": 10106,
+  "last_updated": "2026-12-10T07:58:43.818Z",
   "artists": [
+    {
+      "id": "4eCy8DL5yZiRHmSPnWN9Rw",
+      "canonical_name": "יאיר כהן",
+      "aliases": [
+        "יאיר כהן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T07:58:43.818Z"
+    },
     {
       "id": "0epEdEfUf43GipI10ZryKH",
       "canonical_name": "Adi Ran",
