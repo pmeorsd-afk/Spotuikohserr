@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10425,
-  "last_updated": "2026-12-10T19:49:01.920Z",
+  "version": 10427,
+  "last_updated": "2026-12-10T19:49:06.620Z",
   "artists": [
+    {
+      "id": "3YxPRSg96ERqCl3OtqSjbI",
+      "canonical_name": "The Orthobox",
+      "aliases": [
+        "The Orthobox"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:49:06.620Z"
+    },
     {
       "id": "3jpDMdAxzUJyR43BWeNh1Z",
       "canonical_name": "Nussy Teitelbaum",
@@ -4951,6 +4962,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4PAJQwyz3IaF2eMuahYOxq",
+      "title": "Al Hanissim",
+      "artist": "Maccabeats, The Orthobox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-10T19:49:06.620Z"
+    },
     {
       "id": "5vbQTokjYj9Ngf7tLgkgWF",
       "title": "א.ב.א",
