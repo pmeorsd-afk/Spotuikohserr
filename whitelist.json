@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10478,
-  "last_updated": "2026-12-11T10:55:29.796Z",
+  "version": 10479,
+  "last_updated": "2026-12-11T10:55:35.104Z",
   "artists": [
     {
       "id": "1BxO75TB0COeSauaFIvIvg",
@@ -5017,6 +5017,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2U7AFLcO4VrNA24rYPm3Vz",
+      "title": "Lkuvid Hatana - לכבוד התנא",
+      "artist": "Ahrele Samet, Avraham Balti, Moshe Mendelson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:55:35.104Z"
+    },
     {
       "id": "1niMF2HPcB81OCm1dMLMda",
       "title": "Bar Yoichai",
