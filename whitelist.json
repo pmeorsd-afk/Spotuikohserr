@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 10479,
-  "last_updated": "2026-12-11T10:55:35.104Z",
+  "version": 10481,
+  "last_updated": "2026-12-11T10:55:39.737Z",
   "artists": [
+    {
+      "id": "0KWWhNyMFMlHAPooZbAfSf",
+      "canonical_name": "Moshe Mendelson",
+      "aliases": [
+        "Moshe Mendelson"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:55:39.737Z"
+    },
+    {
+      "id": "4QHV5BNWIYYNKST4IopbQ7",
+      "canonical_name": "Avraham Balti",
+      "aliases": [
+        "Avraham Balti"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:55:39.737Z"
+    },
     {
       "id": "1BxO75TB0COeSauaFIvIvg",
       "canonical_name": "Shloime Cohen",
