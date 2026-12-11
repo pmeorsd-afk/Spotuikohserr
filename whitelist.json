@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10488,
-  "last_updated": "2026-12-11T10:56:43.848Z",
+  "version": 10490,
+  "last_updated": "2026-12-11T10:56:48.614Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4C4mupeYNbLoXsarJSaLb2",
+      "title": "אני רוצה את החיים שלי בחזרה",
+      "artist": "יושי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:48.614Z"
+    },
+    {
+      "id": "1ZJvF78E3mPQeoGlkMjLd4",
+      "title": "מחרוזת כמו פרפר, נשיקה, תפוס, חלום מתוק - מתוך מופע ליאור נרקיס קיסריה 2025",
+      "artist": "ליאור נרקיס, Shlomi Saranga, Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:48.614Z"
+    },
     {
       "id": "4qa8A6Fyddv3hupxwlZFn9",
       "title": "מתוקה",
