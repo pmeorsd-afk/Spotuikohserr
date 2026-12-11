@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10503,
-  "last_updated": "2026-12-11T11:25:14.029Z",
+  "version": 10505,
+  "last_updated": "2026-12-11T11:25:18.728Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5051,18 +5051,18 @@
   ],
   "tracks": [
     {
-      "id": "2WA8PQfkR9thucSjuPFQ9K",
-      "title": "Some Days",
-      "artist": "Brent Morgan",
+      "id": "3xLpx2p3TdfREJu5o0NZtt",
+      "title": "זה אני",
+      "artist": "Eyal Golan",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
-      "updated_at": "2026-12-11T11:25:14.029Z"
+      "updated_at": "2026-12-11T11:25:18.728Z"
     },
     {
-      "id": "0tZATWm1RLWUmgafFgZjLs",
-      "title": "מה בלילות LIVE",
-      "artist": "Bar Tzabary",
+      "id": "2WA8PQfkR9thucSjuPFQ9K",
+      "title": "Some Days",
+      "artist": "Brent Morgan",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
