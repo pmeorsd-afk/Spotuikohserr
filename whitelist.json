@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10491,
-  "last_updated": "2026-12-11T10:56:53.565Z",
+  "version": 10492,
+  "last_updated": "2026-12-11T10:56:59.974Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oEF759aGu8Wllcs9zakWJ",
+      "title": "שלא יעלמו הדברים היפים",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:59.974Z"
+    },
     {
       "id": "74EvjMXZQLeXfO19ZKCn5f",
       "title": "בא מכאב",
