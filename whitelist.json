@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10437,
-  "last_updated": "2026-12-11T10:52:27.905Z",
+  "version": 10439,
+  "last_updated": "2026-12-11T10:52:32.564Z",
   "artists": [
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
@@ -4962,6 +4962,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5LVluiEfW73qqBdCoZpVGC",
+      "title": "אחות קטנה",
+      "artist": "Udi Damari, אליה והב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:32.564Z"
+    },
+    {
+      "id": "4py8ddBPFRTYqL3vbh2FXq",
+      "title": "טרנטולה",
+      "artist": "Static, Agam Buhbut",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:32.564Z"
+    },
     {
       "id": "3OQfVs1SLaq4Xh5JXajuQO",
       "title": "ריח טוב",
