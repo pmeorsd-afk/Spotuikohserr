@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10444,
-  "last_updated": "2026-12-11T10:52:50.304Z",
+  "version": 10446,
+  "last_updated": "2026-12-11T10:52:54.725Z",
   "artists": [
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
@@ -4962,6 +4962,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2cBARFxPmmaudbDjK2kUjU",
+      "title": "מלאך",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:54.725Z"
+    },
+    {
+      "id": "7ktqj3xn96zs3WKllyVLlb",
+      "title": "בגשם נרטב גרסת מועדונים",
+      "artist": "Ofer Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:54.725Z"
+    },
     {
       "id": "7D3o6O9kz3vS5iN7KyXeo5",
       "title": "מיליונרים",
