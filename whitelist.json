@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10521,
-  "last_updated": "2026-12-11T12:47:43.000Z",
+  "version": 10522,
+  "last_updated": "2026-12-11T12:47:47.271Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0lZf51NvDEuNjpbKCnHEPP",
+      "title": "Pronto",
+      "artist": "Ajebo Hustlers, OMAH LAY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:47:47.271Z"
+    },
     {
       "id": "33dN3Nd9aRz4nzha4oIGnX",
       "title": "Godly",
