@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10475,
-  "last_updated": "2026-12-11T10:55:02.632Z",
+  "version": 10476,
+  "last_updated": "2026-12-11T10:55:13.479Z",
   "artists": [
+    {
+      "id": "4Qx3swC8pMHX5Zpih9q0fe",
+      "canonical_name": "אפרים מנדלסון",
+      "aliases": [
+        "אפרים מנדלסון"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:55:13.479Z"
+    },
     {
       "id": "1CrSNBDckO546hf8QKPd1g",
       "canonical_name": "Erran Baron Cohen",
