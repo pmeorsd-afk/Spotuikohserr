@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10484,
-  "last_updated": "2026-12-11T10:56:11.036Z",
+  "version": 10485,
+  "last_updated": "2026-12-11T10:56:28.371Z",
   "artists": [
+    {
+      "id": "6jSN2QlPJVCWrNQGZgydjJ",
+      "canonical_name": "Y-Studs A Cappella",
+      "aliases": [
+        "Y-Studs A Cappella"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:28.371Z"
+    },
     {
       "id": "0KWWhNyMFMlHAPooZbAfSf",
       "canonical_name": "Moshe Mendelson",
