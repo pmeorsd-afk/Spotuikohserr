@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10520,
-  "last_updated": "2026-12-11T12:47:29.539Z",
+  "version": 10521,
+  "last_updated": "2026-12-11T12:47:43.000Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33dN3Nd9aRz4nzha4oIGnX",
+      "title": "Godly",
+      "artist": "OMAH LAY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:47:43.000Z"
+    },
     {
       "id": "0VNzEY1G4GLqcNx5qaaTl6",
       "title": "Vincent",
