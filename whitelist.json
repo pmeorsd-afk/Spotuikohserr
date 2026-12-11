@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10463,
-  "last_updated": "2026-12-11T10:54:11.864Z",
+  "version": 10465,
+  "last_updated": "2026-12-11T10:54:16.514Z",
   "artists": [
     {
       "id": "5hfF1x1r9hI8hXl0Ipi9Ui",
@@ -4973,6 +4973,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jJprLFiIpFr8rKFrXLAd8",
+      "title": "עת שערי רצון",
+      "artist": "Yuval Dayan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:16.514Z"
+    },
+    {
+      "id": "0XK9fFPTxMjxeDUbWYoyf4",
+      "title": "והראנו בבנינו - ישיבת הכותל מארחת את עמיחי פלסר",
+      "artist": "מקהלות עם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:16.514Z"
+    },
     {
       "id": "7BV0w30HMZwDAGOL0W0z3t",
       "title": "שובי נפשי",
