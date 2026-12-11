@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10499,
-  "last_updated": "2026-12-11T11:25:04.739Z",
+  "version": 10501,
+  "last_updated": "2026-12-11T11:25:09.752Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5mIYMnfKOv2N4fn82ZGD2j",
+      "title": "את לי הכל (גאליס)",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:09.752Z"
+    },
+    {
+      "id": "3TO4rCwrEgzkH20pG7DK4G",
+      "title": "After You (feat. Calle Lehmann)",
+      "artist": "Gryffin, Jason Ross, Calle Lehmann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:09.752Z"
+    },
     {
       "id": "4soZ4ZuvQVFBvofbteN7VY",
       "title": "בוקר טוב מותק",
