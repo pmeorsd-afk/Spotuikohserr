@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10510,
-  "last_updated": "2026-12-11T12:31:09.730Z",
+  "version": 10512,
+  "last_updated": "2026-12-11T12:31:15.397Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fpxTlOT27l8cy9vI2nGB6",
+      "title": "רבות הדרכים",
+      "artist": "Carakukly, Adi Ulmansky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:15.397Z"
+    },
+    {
+      "id": "5ZYEiIGw4sllQhefWwCoY4",
+      "title": "Пульс",
+      "artist": "ALEMOND, Айни, Xcho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:15.397Z"
+    },
     {
       "id": "2lu73WcXOGaE1hto7V6L0N",
       "title": "Эскизы",
