@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10512,
-  "last_updated": "2026-12-11T12:31:15.397Z",
+  "version": 10514,
+  "last_updated": "2026-12-11T12:31:19.801Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0lpMWm6STriLYZvDjF3zwO",
+      "title": "Помню твоё тело",
+      "artist": "Ellai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:19.801Z"
+    },
+    {
+      "id": "6jB8EYBvTMP61NmTk1r33y",
+      "title": "And I Love You So",
+      "artist": "Don McLean",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:19.801Z"
+    },
     {
       "id": "3fpxTlOT27l8cy9vI2nGB6",
       "title": "רבות הדרכים",
