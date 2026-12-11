@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10522,
-  "last_updated": "2026-12-11T12:47:47.271Z",
+  "version": 10523,
+  "last_updated": "2026-12-11T12:47:51.577Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XKRISyHzhfIHDgWGcjBdb",
+      "title": "זוכר כמעט הכל",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:47:51.577Z"
+    },
     {
       "id": "0lZf51NvDEuNjpbKCnHEPP",
       "title": "Pronto",
