@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10498,
-  "last_updated": "2026-12-11T11:05:59.948Z",
+  "version": 10499,
+  "last_updated": "2026-12-11T11:25:04.739Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4soZ4ZuvQVFBvofbteN7VY",
+      "title": "בוקר טוב מותק",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:04.739Z"
+    },
     {
       "id": "76c4KOymiPUkWEeIIc0DQr",
       "title": "Stranger Things (feat. OneRepublic) - Alan Walker Remix",
