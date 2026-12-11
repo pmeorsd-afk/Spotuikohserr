@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10536,
-  "last_updated": "2026-12-11T13:35:05.197Z",
+  "version": 10537,
+  "last_updated": "2026-12-11T13:40:04.422Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0yJrczoRubdxRXOkC4uSpZ",
+      "title": "ליקוטי סליחות 2",
+      "artist": "Daniel Saadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:40:04.422Z"
+    },
     {
       "id": "60FLEhyamHMiYjHA4KmBB9",
       "title": "מחרוזת שירי שבת",
