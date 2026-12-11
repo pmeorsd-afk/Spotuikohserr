@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10531,
-  "last_updated": "2026-12-11T13:34:51.005Z",
+  "version": 10532,
+  "last_updated": "2026-12-11T13:34:55.891Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LkocSkXFgyO0XVteiNkuD",
+      "title": "לבדוק לך ת'מנוע",
+      "artist": "HaDorbanim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:34:55.891Z"
+    },
     {
       "id": "0IjXeh0hIzHyGzpJhJvrJK",
       "title": "כתבתי עלייך שיר",
