@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10519,
-  "last_updated": "2026-12-11T12:31:35.308Z",
+  "version": 10520,
+  "last_updated": "2026-12-11T12:47:29.539Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VNzEY1G4GLqcNx5qaaTl6",
+      "title": "Vincent",
+      "artist": "Don McLean",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:47:29.539Z"
+    },
     {
       "id": "6JxxFqSclP1GeST6NK7QJj",
       "title": "הסיפור של ג'וני",
