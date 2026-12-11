@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10516,
-  "last_updated": "2026-12-11T12:31:24.107Z",
+  "version": 10518,
+  "last_updated": "2026-12-11T12:31:29.075Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fDsrQ23eTAVFElUMaf38X",
+      "title": "American Pie",
+      "artist": "Don McLean",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:29.075Z"
+    },
+    {
+      "id": "4U1CD6Laspn0qUW0M4ks9w",
+      "title": "Говори мне",
+      "artist": "MiyaGi, Andy Panda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T12:31:29.075Z"
+    },
     {
       "id": "2MjW9p5YxQ44xBY4TbV2rd",
       "title": "Забытый бала",
