@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10476,
-  "last_updated": "2026-12-11T10:55:13.479Z",
+  "version": 10477,
+  "last_updated": "2026-12-11T10:55:18.208Z",
   "artists": [
     {
       "id": "4Qx3swC8pMHX5Zpih9q0fe",
@@ -5006,6 +5006,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1niMF2HPcB81OCm1dMLMda",
+      "title": "Bar Yoichai",
+      "artist": "Shloime Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:55:18.208Z"
+    },
     {
       "id": "3oKalpHS6Nn7UxmTwuJsY2",
       "title": "כדאי הוא ר' שמעון",
