@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10462,
-  "last_updated": "2026-12-11T10:54:07.033Z",
+  "version": 10463,
+  "last_updated": "2026-12-11T10:54:11.864Z",
   "artists": [
+    {
+      "id": "5hfF1x1r9hI8hXl0Ipi9Ui",
+      "canonical_name": "אהרון רזאל",
+      "aliases": [
+        "אהרון רזאל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:11.864Z"
+    },
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
       "canonical_name": "The Orthobox",
