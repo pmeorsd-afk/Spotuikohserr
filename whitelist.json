@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10486,
-  "last_updated": "2026-12-11T10:56:33.792Z",
+  "version": 10487,
+  "last_updated": "2026-12-11T10:56:38.818Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TCr0iEohddlP9upR5chbZ",
+      "title": "אני לא בן של מלך",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:38.818Z"
+    },
     {
       "id": "5R8a4m93JXbA0KVpKqW4IK",
       "title": "אהבת חיי",
