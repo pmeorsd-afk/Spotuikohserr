@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10448,
-  "last_updated": "2026-12-11T10:53:10.456Z",
+  "version": 10449,
+  "last_updated": "2026-12-11T10:53:15.124Z",
   "artists": [
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
@@ -4962,6 +4962,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1EXQbIyHfbDfDy0vasVMRJ",
+      "title": "שוב לאהוב",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:53:15.124Z"
+    },
     {
       "id": "2tW9Q3A6IA1xq7Vf2Fne2o",
       "title": "להיות מאושר",
