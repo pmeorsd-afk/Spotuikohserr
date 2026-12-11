@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10493,
-  "last_updated": "2026-12-11T10:57:15.490Z",
+  "version": 10494,
+  "last_updated": "2026-12-11T10:57:28.098Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IMmTjhrGOlzG4URNnRUqo",
+      "title": "ילד שלי",
+      "artist": "Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:57:28.098Z"
+    },
     {
       "id": "0bEAgP5cdc4CeKZJ59Evrb",
       "title": "מצעד החיקויים 2",
