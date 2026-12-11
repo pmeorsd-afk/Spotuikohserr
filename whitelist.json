@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10495,
-  "last_updated": "2026-12-11T10:57:33.021Z",
+  "version": 10496,
+  "last_updated": "2026-12-11T11:00:40.679Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7sXQitgvYPuLzhAU5rcc0Y",
+      "title": "אנחנו פה",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:00:40.679Z"
+    },
     {
       "id": "3EWVRpOcVLY74B7claEX65",
       "title": "See You",
