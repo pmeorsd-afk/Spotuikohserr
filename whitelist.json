@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10501,
-  "last_updated": "2026-12-11T11:25:09.752Z",
+  "version": 10503,
+  "last_updated": "2026-12-11T11:25:14.029Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2WA8PQfkR9thucSjuPFQ9K",
+      "title": "Some Days",
+      "artist": "Brent Morgan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:14.029Z"
+    },
+    {
+      "id": "0tZATWm1RLWUmgafFgZjLs",
+      "title": "מה בלילות LIVE",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:14.029Z"
+    },
     {
       "id": "5mIYMnfKOv2N4fn82ZGD2j",
       "title": "את לי הכל (גאליס)",
