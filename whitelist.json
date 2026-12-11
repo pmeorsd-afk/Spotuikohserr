@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10505,
-  "last_updated": "2026-12-11T11:25:18.728Z",
+  "version": 10506,
+  "last_updated": "2026-12-11T11:25:23.876Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6IaeEPNhjgvtuPvzbAcJr3",
+      "title": "בניתי עלייך",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T11:25:23.876Z"
+    },
     {
       "id": "3xLpx2p3TdfREJu5o0NZtt",
       "title": "זה אני",
