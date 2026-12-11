@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10529,
-  "last_updated": "2026-12-11T13:34:46.841Z",
+  "version": 10531,
+  "last_updated": "2026-12-11T13:34:51.005Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0IjXeh0hIzHyGzpJhJvrJK",
+      "title": "כתבתי עלייך שיר",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:34:51.005Z"
+    },
+    {
+      "id": "1XuxoHDc7mFeyhaDcgjYST",
+      "title": "מחילה",
+      "artist": "Jasmin Moallem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:34:51.005Z"
+    },
     {
       "id": "7883ZAPbMikcZds0HHITRv",
       "title": "רוצה שנתממש",
