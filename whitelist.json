@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10482,
-  "last_updated": "2026-12-11T10:55:57.975Z",
+  "version": 10483,
+  "last_updated": "2026-12-11T10:56:04.630Z",
   "artists": [
     {
       "id": "0KWWhNyMFMlHAPooZbAfSf",
@@ -5039,6 +5039,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "44l6E77hABRyR16CjVWb7y",
+      "title": "עם אחד",
+      "artist": "אמני ישראל, Yoav Itzhak, Yaakov Shwekey, Benjamin Bouzaglo, Sagiv Cohen, Kevin Rubin, יגל אושרי, בן צור, אלי קשת, עמרי ששון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:56:04.630Z"
+    },
     {
       "id": "58wMcmwVqMZxU7lzSSdbid",
       "title": "8 Nights of Hanukkah",
