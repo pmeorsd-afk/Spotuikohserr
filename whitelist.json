@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10467,
-  "last_updated": "2026-12-11T10:54:25.134Z",
+  "version": 10469,
+  "last_updated": "2026-12-11T10:54:29.920Z",
   "artists": [
     {
       "id": "5hfF1x1r9hI8hXl0Ipi9Ui",
@@ -4973,6 +4973,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5HVr7gbRk4zKcMYfvoa0R6",
+      "title": "בר יוחאי",
+      "artist": "Yosef Moshe Kahana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:29.920Z"
+    },
+    {
+      "id": "6BpsuLrwrY83xfjI4Af6d3",
+      "title": "Hanukkah, Oh Hanukkah",
+      "artist": "Shir Soul",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:29.920Z"
+    },
     {
       "id": "0Y6GUNOSTJgKygWdEyUwVW",
       "title": "Sevivon Sov, Sov, Sov",
