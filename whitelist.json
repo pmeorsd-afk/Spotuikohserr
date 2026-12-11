@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10527,
-  "last_updated": "2026-12-11T13:34:15.585Z",
+  "version": 10528,
+  "last_updated": "2026-12-11T13:34:23.063Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6NcSi0HjkHbnH038uVg8OV",
+      "title": "Soundgasm",
+      "artist": "Rema",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:34:23.063Z"
+    },
     {
       "id": "1AUxqWBcN4wkZmDBChuH8r",
       "title": "וואלי",
