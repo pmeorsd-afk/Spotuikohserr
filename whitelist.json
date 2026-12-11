@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10472,
-  "last_updated": "2026-12-11T10:54:34.549Z",
+  "version": 10473,
+  "last_updated": "2026-12-11T10:54:52.943Z",
   "artists": [
+    {
+      "id": "1CrSNBDckO546hf8QKPd1g",
+      "canonical_name": "Erran Baron Cohen",
+      "aliases": [
+        "Erran Baron Cohen"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:52.943Z"
+    },
     {
       "id": "4JYPaQumooJWg8pBoorjdF",
       "canonical_name": "Yosef Moshe Kahana",
