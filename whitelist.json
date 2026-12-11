@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10435,
-  "last_updated": "2026-12-11T10:52:23.347Z",
+  "version": 10437,
+  "last_updated": "2026-12-11T10:52:27.905Z",
   "artists": [
     {
       "id": "3YxPRSg96ERqCl3OtqSjbI",
@@ -4962,6 +4962,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3OQfVs1SLaq4Xh5JXajuQO",
+      "title": "ריח טוב",
+      "artist": "Big Sezo, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:27.905Z"
+    },
+    {
+      "id": "16WZT4jKyrQzTkFraQDnPs",
+      "title": "Galactic Wilderness",
+      "artist": "The Muses Rapt, Power Source, Innerzone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:52:27.905Z"
+    },
     {
       "id": "2DpE5XfG6deLIGsHqXcpE0",
       "title": "אם הייתי",
