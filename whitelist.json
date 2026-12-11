@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10525,
-  "last_updated": "2026-12-11T13:33:44.528Z",
+  "version": 10526,
+  "last_updated": "2026-12-11T13:34:11.106Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1bg9gGJbrPxpaftqNgWpOz",
+      "title": "Only You",
+      "artist": "STANY, Rema, Offset",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:34:11.106Z"
+    },
     {
       "id": "3gK1JOShIWwUlP4uCtdFyq",
       "title": "Soweto - Sped Up",
