@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10524,
-  "last_updated": "2026-12-11T12:47:56.976Z",
+  "version": 10525,
+  "last_updated": "2026-12-11T13:33:44.528Z",
   "artists": [
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
@@ -5050,6 +5050,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gK1JOShIWwUlP4uCtdFyq",
+      "title": "Soweto - Sped Up",
+      "artist": "Victony, Rema, Tempoe, Don Toliver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:33:44.528Z"
+    },
     {
       "id": "6bF1eSuVlMV6JKFFcVXaRJ",
       "title": "Blessings",
