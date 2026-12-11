@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10473,
-  "last_updated": "2026-12-11T10:54:52.943Z",
+  "version": 10474,
+  "last_updated": "2026-12-11T10:54:57.852Z",
   "artists": [
     {
       "id": "1CrSNBDckO546hf8QKPd1g",
@@ -4995,6 +4995,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DOwzUWWm4l3mJ1a0NH7BL",
+      "title": "יהלום",
+      "artist": "ליאור נרקיס, KYD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:57.852Z"
+    },
     {
       "id": "1L7tTX62fR55xiSdUJRJHo",
       "title": "Dreidel (feat. Jules Brookes)",
