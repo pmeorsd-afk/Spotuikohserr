@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10469,
-  "last_updated": "2026-12-11T10:54:29.920Z",
+  "version": 10472,
+  "last_updated": "2026-12-11T10:54:34.549Z",
   "artists": [
+    {
+      "id": "4JYPaQumooJWg8pBoorjdF",
+      "canonical_name": "Yosef Moshe Kahana",
+      "aliases": [
+        "Yosef Moshe Kahana"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:34.549Z"
+    },
     {
       "id": "5hfF1x1r9hI8hXl0Ipi9Ui",
       "canonical_name": "אהרון רזאל",
@@ -4973,6 +4984,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1L7tTX62fR55xiSdUJRJHo",
+      "title": "Dreidel (feat. Jules Brookes)",
+      "artist": "Erran Baron Cohen, Jules Brookes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:34.549Z"
+    },
+    {
+      "id": "7ejUNLWMF9lXjKRQ76Yxdt",
+      "title": "Haneirot Halalu",
+      "artist": "Six13",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T10:54:34.549Z"
+    },
     {
       "id": "5HVr7gbRk4zKcMYfvoa0R6",
       "title": "בר יוחאי",
