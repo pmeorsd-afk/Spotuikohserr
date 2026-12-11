@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10532,
-  "last_updated": "2026-12-11T13:34:55.891Z",
+  "version": 10535,
+  "last_updated": "2026-12-11T13:35:00.949Z",
   "artists": [
+    {
+      "id": "2sxULISTEme18l5kBX2FKT",
+      "canonical_name": "Menachem Shwekey",
+      "aliases": [
+        "Menachem Shwekey"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:35:00.949Z"
+    },
     {
       "id": "6jSN2QlPJVCWrNQGZgydjJ",
       "canonical_name": "Y-Studs A Cappella",
@@ -5050,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ftPw9nK7zFjn233yWTqkX",
+      "title": "Yom Zeh L'Yisroel - יום זה לישראל",
+      "artist": "Yaakov Shwekey, Moshe Habusha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:35:00.949Z"
+    },
+    {
+      "id": "1Mkd6t3v3MfcCr3kLekgJa",
+      "title": "Nishmas - נשמת",
+      "artist": "Yaakov Shwekey, Menachem Shwekey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-11T13:35:00.949Z"
+    },
     {
       "id": "0LkocSkXFgyO0XVteiNkuD",
       "title": "לבדוק לך ת'מנוע",
