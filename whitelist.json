@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10539,
-  "last_updated": "2026-12-12T16:28:42.649Z",
+  "version": 10540,
+  "last_updated": "2026-12-12T16:28:47.241Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IQ4qT8K20kjLADO8qAImk",
+      "title": "End Of The World",
+      "artist": "Arcando, ThatBehavior, Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:28:47.241Z"
+    },
     {
       "id": "5jdH2OgzrHmd3g44MNxJsy",
       "title": "Crossed The Line",
