@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10560,
-  "last_updated": "2026-12-12T16:29:40.288Z",
+  "version": 10562,
+  "last_updated": "2026-12-12T16:29:45.000Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45NIClOawwq4eGOEygbZHY",
+      "title": "תני לי יד",
+      "artist": "Boaz Sharabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:45.000Z"
+    },
+    {
+      "id": "youtube:Mq4Ob423S9s",
+      "title": "The Infinity Project - Hyperspaced",
+      "artist": "tranceaural",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:45.000Z"
+    },
     {
       "id": "5jbrJye8uVHvFclPYnzx0j",
       "title": "Israeli party (DJ DZ Mix)",
