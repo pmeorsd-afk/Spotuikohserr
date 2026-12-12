@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10597,
-  "last_updated": "2026-12-12T20:08:13.381Z",
+  "version": 10599,
+  "last_updated": "2026-12-12T20:08:17.963Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4AP6fkuVm7w5IbbzyDootN",
+      "title": "Agua de Estrellas",
+      "artist": "Bachan Kaur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:17.963Z"
+    },
+    {
+      "id": "0kRMltaFIzcXkSbWZVBgMM",
+      "title": "miro",
+      "artist": "berlioz, Ted Jasper",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:17.963Z"
+    },
     {
       "id": "0OffFHut0u19rKuM4QnM7C",
       "title": "יצר טוב - DJ Kraz Remix",
