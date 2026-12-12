@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10540,
-  "last_updated": "2026-12-12T16:28:47.241Z",
+  "version": 10542,
+  "last_updated": "2026-12-12T16:28:51.244Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6kUdy5xFTAfTBuA1xSZfCw",
+      "title": "בינימינ'ס חופה",
+      "artist": "בנימין לייפער, מקהלת מלכות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:28:51.244Z"
+    },
+    {
+      "id": "7AhwUCN8HEO9Y4aQftYiLZ",
+      "title": "Wreckage",
+      "artist": "Rival, Neoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:28:51.244Z"
+    },
     {
       "id": "5IQ4qT8K20kjLADO8qAImk",
       "title": "End Of The World",
