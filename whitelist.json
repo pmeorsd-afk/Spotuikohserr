@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10566,
-  "last_updated": "2026-12-12T16:30:22.108Z",
+  "version": 10567,
+  "last_updated": "2026-12-12T16:30:27.022Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:COh3TdRq8Yc",
+      "title": "THE INFINITY PROJECT - Overwind",
+      "artist": "psypunk66",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:30:27.022Z"
+    },
     {
       "id": "youtube:UGrxeNxLMgc",
       "title": "Man With no Name - Lunar Cycle",
