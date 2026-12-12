@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10572,
-  "last_updated": "2026-12-12T17:14:23.865Z",
+  "version": 10574,
+  "last_updated": "2026-12-12T17:14:28.027Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7d54Htq1LlfopUstP67Z8n",
+      "title": "Who We Are",
+      "artist": "Ezra Sopher",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T17:14:28.027Z"
+    },
+    {
+      "id": "5W4VLgOhaqHUDNuqLtuFYw",
+      "title": "כוס של יין",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T17:14:28.027Z"
+    },
     {
       "id": "6CiPM2BIulxU94kokirBsN",
       "title": "שירים למוצש - במוצאי יום מנוחה 1",
