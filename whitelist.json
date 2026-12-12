@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10564,
-  "last_updated": "2026-12-12T16:30:18.109Z",
+  "version": 10566,
+  "last_updated": "2026-12-12T16:30:22.108Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:UGrxeNxLMgc",
+      "title": "Man With no Name - Lunar Cycle",
+      "artist": "subcoudss",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:30:22.108Z"
+    },
+    {
+      "id": "youtube:uRj3BMvZbRw",
+      "title": "IMPERIAL PROJECT - Psychedelic Overdose",
+      "artist": "TRANCEMASTER59",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:30:22.108Z"
+    },
     {
       "id": "youtube:e5w7ZuRgk-g",
       "title": "Miranda - Phenomena",
