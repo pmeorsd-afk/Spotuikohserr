@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10615,
-  "last_updated": "2026-12-12T20:09:17.607Z",
+  "version": 10616,
+  "last_updated": "2026-12-12T22:19:13.920Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ivuWgxFQb2xzxVNSlB1hF",
+      "title": "DJ Turn It Up",
+      "artist": "Yellow Claw",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:19:13.920Z"
+    },
     {
       "id": "26PYt4J2t7pS0COOaV2FGn",
       "title": "בית נאמן",
