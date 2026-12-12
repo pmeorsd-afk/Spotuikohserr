@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10618,
-  "last_updated": "2026-12-12T22:19:27.939Z",
+  "version": 10619,
+  "last_updated": "2026-12-12T22:19:35.588Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0BxE4FqsDD1Ot4YuBXwAPp",
+      "title": "505",
+      "artist": "Arctic Monkeys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:19:35.588Z"
+    },
     {
       "id": "youtube:4jhrux9DOz0",
       "title": "ברוך הבא לבלאגן (Eran Barnea Remix)",
