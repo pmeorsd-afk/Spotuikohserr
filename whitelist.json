@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10575,
-  "last_updated": "2026-12-12T17:14:32.808Z",
+  "version": 10576,
+  "last_updated": "2026-12-12T17:28:01.833Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0C82lh2meFUjXV0AJxlxNZ",
+      "title": "LV STEPPERS",
+      "artist": "YNG Martyr",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T17:28:01.833Z"
+    },
     {
       "id": "3HblrySxQ2o7bpcOxpCj8g",
       "title": "Be the Light",
