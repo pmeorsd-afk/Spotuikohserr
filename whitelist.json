@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10611,
-  "last_updated": "2026-12-12T20:09:04.484Z",
+  "version": 10612,
+  "last_updated": "2026-12-12T20:09:08.440Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LNYE6ksgwmObxtoJroOkk",
+      "title": "Angel Heart",
+      "artist": "David Lurey, Mirjam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:09:08.440Z"
+    },
     {
       "id": "6vWmqgTWAmC07dh8nQ8qNv",
       "title": "El Abismo",
