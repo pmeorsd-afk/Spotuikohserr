@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10608,
-  "last_updated": "2026-12-12T20:08:55.437Z",
+  "version": 10609,
+  "last_updated": "2026-12-12T20:08:59.865Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6j1OTeaV3JBLFGGpRnA67Q",
+      "title": "שדות של תירוצים",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:59.865Z"
+    },
     {
       "id": "56Dk6R73wqXC91qWtu1zxx",
       "title": "Om Namah Shivaya",
