@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10576,
-  "last_updated": "2026-12-12T17:28:01.833Z",
+  "version": 10577,
+  "last_updated": "2026-12-12T17:28:06.778Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5bp2ijoNHjLlZJqyqPWglv",
+      "title": "8 O 8",
+      "artist": "J€AN-MARC",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T17:28:06.778Z"
+    },
     {
       "id": "0C82lh2meFUjXV0AJxlxNZ",
       "title": "LV STEPPERS",
