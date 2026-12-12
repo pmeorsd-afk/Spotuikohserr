@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10630,
-  "last_updated": "2026-12-12T22:20:23.180Z",
+  "version": 10631,
+  "last_updated": "2026-12-12T22:34:13.568Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2UXGLIMQ3vJ5Sw8p2ZbKPB",
+      "title": "נווה הדרים - מנורה לייב",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:34:13.568Z"
+    },
     {
       "id": "69CbpXWrMYXiUPxbQLuIk0",
       "title": "כמה טוב לנו",
