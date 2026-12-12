@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10562,
-  "last_updated": "2026-12-12T16:29:45.000Z",
+  "version": 10563,
+  "last_updated": "2026-12-12T16:29:49.319Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ZE7MiVKHGUc",
+      "title": "Infinity Project - Stimuli",
+      "artist": "nuneko3",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:49.319Z"
+    },
     {
       "id": "45NIClOawwq4eGOEygbZHY",
       "title": "תני לי יד",
