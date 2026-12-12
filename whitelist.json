@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10613,
-  "last_updated": "2026-12-12T20:09:13.022Z",
+  "version": 10615,
+  "last_updated": "2026-12-12T20:09:17.607Z",
   "artists": [
+    {
+      "id": "0I9avLLBInFGDcEtmAiQF4",
+      "canonical_name": "שמואל הררי",
+      "aliases": [
+        "שמואל הררי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:09:17.607Z"
+    },
     {
       "id": "2sxULISTEme18l5kBX2FKT",
       "canonical_name": "Menachem Shwekey",
@@ -5061,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "26PYt4J2t7pS0COOaV2FGn",
+      "title": "בית נאמן",
+      "artist": "שמואל הררי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:09:17.607Z"
+    },
     {
       "id": "3yDRHiNf3d9Czdg8LmcOOX",
       "title": "Mother I Feel You",
