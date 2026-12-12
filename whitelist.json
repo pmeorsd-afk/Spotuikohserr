@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10626,
-  "last_updated": "2026-12-12T22:20:05.373Z",
+  "version": 10627,
+  "last_updated": "2026-12-12T22:20:10.397Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5VFxQ23B7XIINOqQ2FLJmK",
+      "title": "Gesher Tzar - DJ Kraz Remix",
+      "artist": "Beri Weber, DJ Kraz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:20:10.397Z"
+    },
     {
       "id": "6vjpQIdABqntoe3zPazPec",
       "title": "Shabang",
