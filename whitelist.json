@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10617,
-  "last_updated": "2026-12-12T22:19:18.738Z",
+  "version": 10618,
+  "last_updated": "2026-12-12T22:19:27.939Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:4jhrux9DOz0",
+      "title": "ברוך הבא לבלאגן (Eran Barnea Remix)",
+      "artist": "Eran Barnea, הראל סקעת, נורוז",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:19:27.939Z"
+    },
     {
       "id": "2cgZfcnb639TaZhd1AU8iz",
       "title": "Bun Up the Dance",
