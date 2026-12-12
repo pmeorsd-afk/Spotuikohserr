@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10629,
-  "last_updated": "2026-12-12T22:20:18.641Z",
+  "version": 10630,
+  "last_updated": "2026-12-12T22:20:23.180Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "69CbpXWrMYXiUPxbQLuIk0",
+      "title": "כמה טוב לנו",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:20:23.180Z"
+    },
     {
       "id": "6SHVmJNN9FId9Twwi5OOCS",
       "title": "קברת בחול",
