@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10548,
-  "last_updated": "2026-12-12T16:29:10.202Z",
+  "version": 10550,
+  "last_updated": "2026-12-12T16:29:14.211Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76luYn2fTCTPKJ4ptu43hy",
+      "title": "מדליקה לי הכל - The Roni Meller Version",
+      "artist": "Eden Hason, Roni Meller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:14.211Z"
+    },
+    {
+      "id": "0ZS823lg7FdmMcjw5n3BBX",
+      "title": "כפיות - The Roni Meller Version",
+      "artist": "Eden Hason, Roni Meller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:14.211Z"
+    },
     {
       "id": "1ZQJWO71ZCh7ePaRbUYP9z",
       "title": "עד שתעזוב",
