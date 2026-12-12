@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10538,
-  "last_updated": "2026-12-12T16:28:37.969Z",
+  "version": 10539,
+  "last_updated": "2026-12-12T16:28:42.649Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jdH2OgzrHmd3g44MNxJsy",
+      "title": "Crossed The Line",
+      "artist": "Vosai, Facading, Linn Sandin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:28:42.649Z"
+    },
     {
       "id": "032Nuy5kdhnLqq37NZxp4m",
       "title": "שושנת יעקב",
