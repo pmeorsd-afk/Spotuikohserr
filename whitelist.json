@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10544,
-  "last_updated": "2026-12-12T16:28:55.735Z",
+  "version": 10546,
+  "last_updated": "2026-12-12T16:29:00.470Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4lGh8bscRVLvO8WQWVVrgA",
+      "title": "מחרוזת נוסטלגיה - מנורה לייב 2026",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:00.470Z"
+    },
+    {
+      "id": "2LtdzbU3mkFhJUgjTHsJ9x",
+      "title": "Ananim",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T16:29:00.470Z"
+    },
     {
       "id": "2e7TKC7shbeTnpYA1Pm4Lr",
       "title": "Alive",
