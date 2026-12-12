@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10620,
-  "last_updated": "2026-12-12T22:19:40.145Z",
+  "version": 10621,
+  "last_updated": "2026-12-12T22:19:44.388Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "219slQu3ALbTSAe9P22hvE",
+      "title": "Happiest Year",
+      "artist": "Jaymes Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:19:44.388Z"
+    },
     {
       "id": "2x8evxqUlF0eRabbW2JBJd",
       "title": "Fluorescent Adolescent",
