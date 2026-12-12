@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10606,
-  "last_updated": "2026-12-12T20:08:51.388Z",
+  "version": 10608,
+  "last_updated": "2026-12-12T20:08:55.437Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56Dk6R73wqXC91qWtu1zxx",
+      "title": "Om Namah Shivaya",
+      "artist": "Krishna Das",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:55.437Z"
+    },
+    {
+      "id": "1A9EMlyny3XUOGAn2mwqgQ",
+      "title": "Hey Amba",
+      "artist": "Tina Malia, Shimshai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:55.437Z"
+    },
     {
       "id": "04DitJjmx6wXLTz2S7yKgJ",
       "title": "The Ocean Is The Beginning - Live Chanting",
