@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10623,
-  "last_updated": "2026-12-12T22:19:49.174Z",
+  "version": 10624,
+  "last_updated": "2026-12-12T22:19:55.470Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vjpQIdABqntoe3zPazPec",
+      "title": "Shabang",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:19:55.470Z"
+    },
     {
       "id": "2AT8iROs4FQueDv2c8q2KE",
       "title": "R U Mine?",
