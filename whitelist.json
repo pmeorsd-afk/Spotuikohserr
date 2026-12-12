@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10589,
-  "last_updated": "2026-12-12T18:32:35.961Z",
+  "version": 10590,
+  "last_updated": "2026-12-12T18:32:39.908Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Fqm5rqB0WMx0hPOwgRjFr",
+      "title": "Dreams (Will Come Alive)",
+      "artist": "2 Brothers On The 4th Floor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T18:32:39.908Z"
+    },
     {
       "id": "2Nq2IkUtXoO1DJ0A4bNBcj",
       "title": "Cha Cha Cha",
