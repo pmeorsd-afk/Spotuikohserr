@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10580,
-  "last_updated": "2026-12-12T17:33:04.706Z",
+  "version": 10581,
+  "last_updated": "2026-12-12T17:39:12.439Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KINh7A3c624zHRaE9aDPC",
+      "title": "I DO IT",
+      "artist": "Erik Charles, Upstates",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T17:39:12.439Z"
+    },
     {
       "id": "3NiB6esiXT8UqZwWC3Vo2Z",
       "title": "Soprano",
