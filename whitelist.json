@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10595,
-  "last_updated": "2026-12-12T18:49:23.050Z",
+  "version": 10596,
+  "last_updated": "2026-12-12T20:08:07.268Z",
   "artists": [
     {
       "id": "2sxULISTEme18l5kBX2FKT",
@@ -5061,6 +5061,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6C4P6Swr3LjVCW4bH6iRzg",
+      "title": "Cuñaq",
+      "artist": "Curawaka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T20:08:07.268Z"
+    },
     {
       "id": "2m00UKm7wLk8SxHQTyBRFj",
       "title": "Red Right Hand",
