@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10624,
-  "last_updated": "2026-12-12T22:19:55.470Z",
+  "version": 10625,
+  "last_updated": "2026-12-12T22:20:01.062Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OQrgklT1x9uOr2ee5hlHB",
+      "title": "משקפיים",
+      "artist": "Noa Kirel, Itay Galo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:20:01.062Z"
+    },
     {
       "id": "6vjpQIdABqntoe3zPazPec",
       "title": "Shabang",
