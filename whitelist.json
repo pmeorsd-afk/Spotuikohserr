@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10627,
-  "last_updated": "2026-12-12T22:20:10.397Z",
+  "version": 10628,
+  "last_updated": "2026-12-12T22:20:14.537Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02WuyBR56QN3B6ZC0BeC3f",
+      "title": "מיליון דולר",
+      "artist": "Noa Kirel, שחר סאול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-12T22:20:14.537Z"
+    },
     {
       "id": "5VFxQ23B7XIINOqQ2FLJmK",
       "title": "Gesher Tzar - DJ Kraz Remix",
