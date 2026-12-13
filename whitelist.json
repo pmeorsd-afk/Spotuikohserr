@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10685,
-  "last_updated": "2026-12-13T11:58:57.395Z",
+  "version": 10687,
+  "last_updated": "2026-12-13T11:59:00.941Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1yWdukYG2idMh642j3gQ82",
+      "title": "Breathe, Darling",
+      "artist": "Lore",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:00.941Z"
+    },
+    {
+      "id": "2yJ9GVCLMmzBBfQAnfzlwr",
+      "title": "THat Part",
+      "artist": "ScHoolboy Q, Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:00.941Z"
+    },
     {
       "id": "7tNBP4HeVK75egyv94MJZe",
       "title": "אהבה בסוף הקיץ",
