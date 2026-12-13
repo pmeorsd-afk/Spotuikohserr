@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10720,
-  "last_updated": "2026-12-13T12:00:21.539Z",
+  "version": 10721,
+  "last_updated": "2026-12-13T12:00:26.597Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0BWwe9l3HgcAiGna4QTlx3",
+      "title": "Video Killed The Radio Star",
+      "artist": "The Buggles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:26.597Z"
+    },
     {
       "id": "5OA2SSJ6nkIFCdZSd38huX",
       "title": "Skin - Rock Mix",
