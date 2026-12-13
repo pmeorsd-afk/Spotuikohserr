@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10845,
-  "last_updated": "2026-12-13T20:37:08.922Z",
+  "version": 10847,
+  "last_updated": "2026-12-13T20:37:13.190Z",
   "artists": [
     {
       "id": "5oRWP22b2mW1UiTPr8E3gY",
@@ -5138,6 +5138,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34jTDGQG3vrdAIKTUDDvoy",
+      "title": "די פשיסחא ניגון",
+      "artist": "יואלי קליין, שייע גרוס, נתי גרוס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T20:37:13.190Z"
+    },
+    {
+      "id": "4PL97ikHdIkSNNn52JDgRB",
+      "title": "Celui - Radio edit",
+      "artist": "Colonel Reyel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T20:37:13.190Z"
+    },
     {
       "id": "4w47YE9rjhmZUdtZjSCb82",
       "title": "J'me tire",
