@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10735,
-  "last_updated": "2026-12-13T12:52:26.468Z",
+  "version": 10736,
+  "last_updated": "2026-12-13T12:57:39.235Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6o8AAMuYkeNx8LT3HzZkpZ",
+      "title": "הסוד",
+      "artist": "Yossi Shitrit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:57:39.235Z"
+    },
     {
       "id": "6iGo9oYFIuJC4u1FYFxsd1",
       "title": "Ten Li",
