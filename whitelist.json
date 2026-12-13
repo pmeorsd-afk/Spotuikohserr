@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10790,
-  "last_updated": "2026-12-13T16:06:19.626Z",
+  "version": 10791,
+  "last_updated": "2026-12-13T16:06:24.063Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3qLZ866ZfaK0B0R5FIqXLG",
+      "title": "She Sells Sanctuary",
+      "artist": "The Cult",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:24.063Z"
+    },
     {
       "id": "youtube:G3lIUfCWfX0",
       "title": "هو صحيح الهوى غلاب \"ام كلثوم\" مطورة (كما لم تسمعها من قبل)",
