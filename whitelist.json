@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10817,
-  "last_updated": "2026-12-13T17:57:57.114Z",
+  "version": 10818,
+  "last_updated": "2026-12-13T17:58:01.408Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gaUkg5JNk8c4mr2jnpX8H",
+      "title": "Give Me the Night",
+      "artist": "George Benson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:58:01.408Z"
+    },
     {
       "id": "5Ctzx0mMiUPAu9JqbAOY9n",
       "title": "Be Like a Woman",
