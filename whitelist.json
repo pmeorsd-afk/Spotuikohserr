@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10698,
-  "last_updated": "2026-12-13T11:59:31.817Z",
+  "version": 10699,
+  "last_updated": "2026-12-13T11:59:36.508Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4s2upbeITZWdWtbjt9nHv4",
+      "title": "אצלי הכל בסדר",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:36.508Z"
+    },
     {
       "id": "5u3rsmRYRSKJpFHXPT4p07",
       "title": "Every Little Thing I Do",
