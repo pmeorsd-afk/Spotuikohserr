@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10821,
-  "last_updated": "2026-12-13T19:23:03.939Z",
+  "version": 10822,
+  "last_updated": "2026-12-13T19:23:08.235Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09pL5WrWvukJWrjJlutY2H",
+      "title": "יום טוב אינדערוואכן",
+      "artist": "יואלי דוידוביץ, מקהלת קאפלה, לייזר ברנדמרק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:08.235Z"
+    },
     {
       "id": "0oXFoZ3hFHViTuP0SuLT51",
       "title": "A Heart Like Hers",
