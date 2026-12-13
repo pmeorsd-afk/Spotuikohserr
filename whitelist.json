@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10765,
-  "last_updated": "2026-12-13T15:30:20.534Z",
+  "version": 10766,
+  "last_updated": "2026-12-13T15:30:26.331Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "047fCsbO4NdmwCBn8pcUXl",
+      "title": "Marvins Room",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:26.331Z"
+    },
     {
       "id": "6z1WMgEAVzKnGjhRpFAgFc",
       "title": "FUZE (REMASTERED)",
