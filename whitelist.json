@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10714,
-  "last_updated": "2026-12-13T12:00:07.617Z",
+  "version": 10716,
+  "last_updated": "2026-12-13T12:00:12.736Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6bNB5gxFX6Q87DbQWb8OWZ",
+      "title": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground)",
+      "artist": "Shakira, Freshlyground",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:12.736Z"
+    },
+    {
+      "id": "1db0gbTSKdRQum8VlbNkiO",
+      "title": "Say Say Say - Remastered 2015",
+      "artist": "Paul McCartney, Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:12.736Z"
+    },
     {
       "id": "5iuWvXhjeMxASV7dipUrAQ",
       "title": "רבי נחמן אור העולם",
