@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10823,
-  "last_updated": "2026-12-13T19:23:12.550Z",
+  "version": 10825,
+  "last_updated": "2026-12-13T19:23:16.969Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fcz0bjCaoAo4APleIRTut",
+      "title": "While My Heart Is Still Beating",
+      "artist": "Roxy Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:16.969Z"
+    },
+    {
+      "id": "70XelriAxW9pNdvGaB7IAE",
+      "title": "Mi Lashem Eilei - מי לה' אלי",
+      "artist": "Gesher, Yoeli Klein, שייע גרוס, roimemu choir, Shea Berko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:16.969Z"
+    },
     {
       "id": "0sydaYFR56NyHv3xwIvY6z",
       "title": "Midnight Mirage",
