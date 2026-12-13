@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10659,
-  "last_updated": "2026-12-13T08:05:18.726Z",
+  "version": 10660,
+  "last_updated": "2026-12-13T08:05:23.029Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0bnnQ11TeIoyfX9rOhFD9G",
+      "title": "רעדה האדמה",
+      "artist": "Hadag Nahash, Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:23.029Z"
+    },
     {
       "id": "3QyQe3npGwN4MArb6Y9KWa",
       "title": "For a Fact (feat. King Von)",
