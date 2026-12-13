@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10728,
-  "last_updated": "2026-12-13T12:23:35.050Z",
+  "version": 10730,
+  "last_updated": "2026-12-13T12:23:39.361Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5d4ZCmvSLvjMOSdIKkCyQ5",
+      "title": "The Lebanon",
+      "artist": "The Human League",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:23:39.361Z"
+    },
+    {
+      "id": "3Mw3lZoplwJrVE5Qz7XRUx",
+      "title": "Waterfront - Remastered 2002",
+      "artist": "Simple Minds",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:23:39.361Z"
+    },
     {
       "id": "2JiDi0qAXsPwhPqA2qaKGt",
       "title": "Bohemian Rhapsody",
