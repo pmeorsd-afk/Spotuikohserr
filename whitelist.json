@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10740,
-  "last_updated": "2026-12-13T13:47:38.587Z",
+  "version": 10741,
+  "last_updated": "2026-12-13T13:47:42.837Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fFxkU9C7prSviiYtvlV8V",
+      "title": "Johnny Come Home",
+      "artist": "Fine Young Cannibals",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:42.837Z"
+    },
     {
       "id": "7iWIdiJlKvJ4PjFYVrWLUU",
       "title": "Avalon",
