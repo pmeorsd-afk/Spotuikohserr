@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10680,
-  "last_updated": "2026-12-13T11:58:40.746Z",
+  "version": 10681,
+  "last_updated": "2026-12-13T11:58:45.116Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3EaJDYHA0KnX88JvDhL9oa",
+      "title": "Dark Red",
+      "artist": "Steve Lacy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:45.116Z"
+    },
     {
       "id": "4IYQZL5wc1hNCszy2SiQyQ",
       "title": "מלחמה",
