@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10699,
-  "last_updated": "2026-12-13T11:59:36.508Z",
+  "version": 10702,
+  "last_updated": "2026-12-13T11:59:40.804Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2QHuwFdW1pYmNPuAJUgPoO",
+      "title": "Don't Dream It's Over",
+      "artist": "Paul Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:40.804Z"
+    },
+    {
+      "id": "3yzM3pkIF5rlllUAAhFPx7",
+      "title": "Wherever I Lay My Hat (That's My Home)",
+      "artist": "Paul Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:40.804Z"
+    },
+    {
+      "id": "0j2T0R9dR9qdJYsB7ciXhf",
+      "title": "Stronger",
+      "artist": "Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:40.804Z"
+    },
     {
       "id": "4s2upbeITZWdWtbjt9nHv4",
       "title": "אצלי הכל בסדר",
