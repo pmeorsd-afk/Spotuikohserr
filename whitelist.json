@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10737,
-  "last_updated": "2026-12-13T13:47:28.720Z",
+  "version": 10738,
+  "last_updated": "2026-12-13T13:47:33.616Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7LPPRmLr8mFdm4YDSFAvUX",
+      "title": "עיר מקלט",
+      "artist": "פרודוקס, Tuna, אוהד כהן, עומר לוגסי, ראפיד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:33.616Z"
+    },
     {
       "id": "59Xzh8eBhuDflV2mWCYEjF",
       "title": "כבר לא אותה אחת",
