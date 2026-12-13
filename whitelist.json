@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10807,
-  "last_updated": "2026-12-13T17:23:44.237Z",
+  "version": 10809,
+  "last_updated": "2026-12-13T17:23:48.543Z",
   "artists": [
     {
       "id": "05iRQUcipjT4IA9swuMIU5",
@@ -5116,6 +5116,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6jy9yJfgCsMHdu2Oz4BGKX",
+      "title": "Papi’s Home",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:48.543Z"
+    },
+    {
+      "id": "4jArqvOegQdUMFa3i3Bsj7",
+      "title": "הלב שלה",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:48.543Z"
+    },
     {
       "id": "1kzDhc22gyr2l5pv4tPX00",
       "title": "רץ לאן",
