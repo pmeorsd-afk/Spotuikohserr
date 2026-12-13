@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10718,
-  "last_updated": "2026-12-13T12:00:17.005Z",
+  "version": 10720,
+  "last_updated": "2026-12-13T12:00:21.539Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OA2SSJ6nkIFCdZSd38huX",
+      "title": "Skin - Rock Mix",
+      "artist": "Sixx:A.M.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:21.539Z"
+    },
+    {
+      "id": "6RQoLhaJxoKZoYUt1uacfT",
+      "title": "Fade To Grey - 12\" Version",
+      "artist": "Visage",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:21.539Z"
+    },
     {
       "id": "5Pwh5y6v8rgxxdANFU4iud",
       "title": "לכל אחד יש",
