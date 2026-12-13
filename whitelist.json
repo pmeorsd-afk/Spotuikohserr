@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10679,
-  "last_updated": "2026-12-13T11:58:36.629Z",
+  "version": 10680,
+  "last_updated": "2026-12-13T11:58:40.746Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4IYQZL5wc1hNCszy2SiQyQ",
+      "title": "מלחמה",
+      "artist": "חן פורתי, נתיב, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:40.746Z"
+    },
     {
       "id": "4ZnGXbSxE2XukkzNZ9St9m",
       "title": "זה טוב",
