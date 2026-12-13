@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10769,
-  "last_updated": "2026-12-13T15:30:35.002Z",
+  "version": 10770,
+  "last_updated": "2026-12-13T15:30:41.150Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6w8pFOKn42O418qwcQElZ3",
+      "title": "Waves",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:41.150Z"
+    },
     {
       "id": "7KA4W4McWYRpgf0fWsJZWB",
       "title": "See You Again (feat. Kali Uchis)",
