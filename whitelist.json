@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10732,
-  "last_updated": "2026-12-13T12:51:48.309Z",
+  "version": 10733,
+  "last_updated": "2026-12-13T12:51:52.198Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7i8FcYQYGVq021t23y4FMp",
+      "title": "תראי שננצח",
+      "artist": "ליאם גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:51:52.198Z"
+    },
     {
       "id": "4lriVh9wK0ajy6G8ryQiMD",
       "title": "אמונה טובה",
