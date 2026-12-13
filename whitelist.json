@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10683,
-  "last_updated": "2026-12-13T11:58:49.299Z",
+  "version": 10684,
+  "last_updated": "2026-12-13T11:58:53.312Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VpRFjjJS6IWOn6SJTFTbu",
+      "title": "סיפורי פוגי",
+      "artist": "Kaveret",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:53.312Z"
+    },
     {
       "id": "1xTUDmYirBGpNgQLJ3WMej",
       "title": "אגדת השמש והירח",
