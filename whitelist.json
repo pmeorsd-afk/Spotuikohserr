@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10653,
-  "last_updated": "2026-12-13T08:04:55.235Z",
+  "version": 10654,
+  "last_updated": "2026-12-13T08:04:59.763Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1h22h211rde6dDCeW2hXpN",
+      "title": "Up Where We Belong - From \"An Officer And A Gentleman\"",
+      "artist": "Joe Cocker, Jennifer Warnes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:59.763Z"
+    },
     {
       "id": "18iqY5jzJFsdrg9V7k46HE",
       "title": "תל אביב - Live",
