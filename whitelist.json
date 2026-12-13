@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10831,
-  "last_updated": "2026-12-13T19:58:13.434Z",
+  "version": 10832,
+  "last_updated": "2026-12-13T19:58:18.126Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60dNgoHXKOJTekordS9hRc",
+      "title": "עוד לא למדנו כלום",
+      "artist": "Dudi Bar David",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:58:18.126Z"
+    },
     {
       "id": "40wJnclcho8u1evtoBEOB9",
       "title": "Ohev Aval Meziuti",
