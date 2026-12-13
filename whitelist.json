@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10665,
-  "last_updated": "2026-12-13T08:05:43.182Z",
+  "version": 10667,
+  "last_updated": "2026-12-13T08:05:47.446Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17CPezzLWzvGfpZW6X8XT0",
+      "title": "Say You, Say Me",
+      "artist": "Lionel Richie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:47.446Z"
+    },
+    {
+      "id": "3VBhGoh5K6sbGYq6HMYx7H",
+      "title": "אני אוהב אותך",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:47.446Z"
+    },
     {
       "id": "2ddn5cwRYMGeqFe1UIDGNZ",
       "title": "Struggle",
