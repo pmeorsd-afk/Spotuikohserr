@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10654,
-  "last_updated": "2026-12-13T08:04:59.763Z",
+  "version": 10656,
+  "last_updated": "2026-12-13T08:05:03.755Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DjWsDGgL1xNbhnr7f6t5F",
+      "title": "Baby Can I Hold You",
+      "artist": "Tracy Chapman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:03.755Z"
+    },
+    {
+      "id": "7zQOAdJ3gSCtrS2lKUs7UX",
+      "title": "רוחות הצפון - Remastered",
+      "artist": "Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:03.755Z"
+    },
     {
       "id": "1h22h211rde6dDCeW2hXpN",
       "title": "Up Where We Belong - From \"An Officer And A Gentleman\"",
