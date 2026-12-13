@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10753,
-  "last_updated": "2026-12-13T15:29:44.379Z",
+  "version": 10755,
+  "last_updated": "2026-12-13T15:29:48.867Z",
   "artists": [
+    {
+      "id": "3L29gxOkmWRqFEFACIAfj2",
+      "canonical_name": "Yoey Muchnik",
+      "aliases": [
+        "Yoey Muchnik"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:48.867Z"
+    },
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
       "canonical_name": "הפרויקט של מאיר חג'בי",
@@ -5094,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XabMmGQnccp3MXcZM8Omt",
+      "title": "Ride It Out",
+      "artist": "Alli Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:48.867Z"
+    },
     {
       "id": "0DKmiGyRl4xLP8GLtpdYBC",
       "title": "Light Light Light",
