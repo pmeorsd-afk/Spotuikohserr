@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10820,
-  "last_updated": "2026-12-13T17:58:05.777Z",
+  "version": 10821,
+  "last_updated": "2026-12-13T19:23:03.939Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oXFoZ3hFHViTuP0SuLT51",
+      "title": "A Heart Like Hers",
+      "artist": "Mac DeMarco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:03.939Z"
+    },
     {
       "id": "0By2njFCq0vx6fDV0ghgB3",
       "title": "כוסית של עצב",
