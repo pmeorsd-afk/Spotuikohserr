@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10805,
-  "last_updated": "2026-12-13T17:23:40.239Z",
+  "version": 10807,
+  "last_updated": "2026-12-13T17:23:44.237Z",
   "artists": [
     {
       "id": "05iRQUcipjT4IA9swuMIU5",
@@ -5116,6 +5116,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kzDhc22gyr2l5pv4tPX00",
+      "title": "רץ לאן",
+      "artist": "בול במקום, C-van, Roi Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:44.237Z"
+    },
+    {
+      "id": "4CLh2FZhGbH7EouNDJQvjx",
+      "title": "Rally House",
+      "artist": "prod. DTM",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:44.237Z"
+    },
     {
       "id": "1rHqj6lXbUpcuj7bA9vz8d",
       "title": "Better Days",
