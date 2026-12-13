@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10766,
-  "last_updated": "2026-12-13T15:30:26.331Z",
+  "version": 10768,
+  "last_updated": "2026-12-13T15:30:30.487Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:2dSc1wquk9s",
+      "title": "חנן - לתת לך את ליבי",
+      "artist": "ovadcohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:30.487Z"
+    },
+    {
+      "id": "7KQUeyvAStODVlOhCXvQ2s",
+      "title": "Stuck",
+      "artist": "Waundo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:30.487Z"
+    },
     {
       "id": "047fCsbO4NdmwCBn8pcUXl",
       "title": "Marvins Room",
