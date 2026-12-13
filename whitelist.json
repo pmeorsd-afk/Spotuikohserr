@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10724,
-  "last_updated": "2026-12-13T12:12:48.265Z",
+  "version": 10725,
+  "last_updated": "2026-12-13T12:12:51.883Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6UPMjNg6rMBXUL2TzGInAJ",
+      "title": "Square Rooms",
+      "artist": "Al Corley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:12:51.883Z"
+    },
     {
       "id": "4bOQFha0w5HVuJqPJUp3KC",
       "title": "שווים",
