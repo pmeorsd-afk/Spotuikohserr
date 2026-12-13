@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10756,
-  "last_updated": "2026-12-13T15:29:52.449Z",
+  "version": 10758,
+  "last_updated": "2026-12-13T15:29:57.119Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7iyucOtfWPtfMxfXIZvXpU",
+      "title": "Power",
+      "artist": "GANGSTER ON WHEELS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:57.119Z"
+    },
+    {
+      "id": "5qYj4MV5ILmPjkhfz1OqF2",
+      "title": "DTYD",
+      "artist": "xerxia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:57.119Z"
+    },
     {
       "id": "6I6WKQJVTnfYam5yuK1xpF",
       "title": "בוא תגיד שלום",
