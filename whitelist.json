@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10849,
-  "last_updated": "2026-12-13T20:37:17.969Z",
+  "version": 10850,
+  "last_updated": "2026-12-13T20:42:57.660Z",
   "artists": [
     {
       "id": "5oRWP22b2mW1UiTPr8E3gY",
@@ -5138,6 +5138,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7smKXaMdto8H41itL1pf9W",
+      "title": "הפרח בגני",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T20:42:57.660Z"
+    },
     {
       "id": "2x6H6ZAHgiLFnEiwQgtSK2",
       "title": "Arafricain",
