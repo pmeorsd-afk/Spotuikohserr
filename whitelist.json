@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10674,
-  "last_updated": "2026-12-13T08:52:20.472Z",
+  "version": 10675,
+  "last_updated": "2026-12-13T08:56:59.048Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JXXm3RqxU8EKzX4P8M0n3",
+      "title": "More And More - Single Version",
+      "artist": "Captain Hollywood Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:56:59.048Z"
+    },
     {
       "id": "0EYSAcArOvu8Pfqo347B2Y",
       "title": "In The Middle Of The Night",
