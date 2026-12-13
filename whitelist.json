@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10709,
-  "last_updated": "2026-12-13T11:59:54.122Z",
+  "version": 10711,
+  "last_updated": "2026-12-13T11:59:58.085Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bqUsyfcVM8YWW3mMtdNUZ",
+      "title": "אש",
+      "artist": "Rami Kleinstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:58.085Z"
+    },
+    {
+      "id": "0Z2J91b2iTGLVTZC4fKgxf",
+      "title": "Hit 'Em Up - Single Version",
+      "artist": "2Pac, Outlawz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:58.085Z"
+    },
     {
       "id": "2NBQmPrOEEjA8VbeWOQGxO",
       "title": "Drop It Like It's Hot",
