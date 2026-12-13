@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10745,
-  "last_updated": "2026-12-13T15:29:15.994Z",
+  "version": 10747,
+  "last_updated": "2026-12-13T15:29:20.392Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1qISYWDKYZiMsSWxcOgZp4",
+      "title": "אולי תבואי",
+      "artist": "Boaz Krauzer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:20.392Z"
+    },
+    {
+      "id": "3jYxsuM4fkdldB41T0S20l",
+      "title": "Yivonim",
+      "artist": "Yeshayahu, Yosef Kugler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:20.392Z"
+    },
     {
       "id": "5qIDPrlXUt2QsOwAJme8jR",
       "title": "ימי הפרח והאהבה - Remastered",
