@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10788,
-  "last_updated": "2026-12-13T16:06:10.788Z",
+  "version": 10789,
+  "last_updated": "2026-12-13T16:06:15.386Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1C1f2TxoReYNd7Sv3mUEpf",
+      "title": "שים ת'פליי",
+      "artist": "שאנטי, שאנטי וטזרה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:15.386Z"
+    },
     {
       "id": "6fpj0sZhwoeiWoCuFHp6sj",
       "title": "בא מלמטה",
