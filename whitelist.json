@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10726,
-  "last_updated": "2026-12-13T12:16:56.823Z",
+  "version": 10727,
+  "last_updated": "2026-12-13T12:17:00.900Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Su3Vnr0FWwsT8roVOvbA1",
+      "title": "New Gold Dream (81/82/83/84) - Remastered 2002",
+      "artist": "Simple Minds",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:17:00.900Z"
+    },
     {
       "id": "0flANWtpakJ85RgN4tOprV",
       "title": "Relax (Come Fighting)",
