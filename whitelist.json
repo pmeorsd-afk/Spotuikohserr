@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10789,
-  "last_updated": "2026-12-13T16:06:15.386Z",
+  "version": 10790,
+  "last_updated": "2026-12-13T16:06:19.626Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:G3lIUfCWfX0",
+      "title": "هو صحيح الهوى غلاب \"ام كلثوم\" مطورة (كما لم تسمعها من قبل)",
+      "artist": "المايسترو سامي - قناة أباطرة الغناء العربي",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:19.626Z"
+    },
     {
       "id": "1C1f2TxoReYNd7Sv3mUEpf",
       "title": "שים ת'פליי",
