@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10644,
-  "last_updated": "2026-12-13T08:04:10.747Z",
+  "version": 10645,
+  "last_updated": "2026-12-13T08:04:15.793Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1z88ApqiqejZ6ATKyuGY3c",
+      "title": "Still into You",
+      "artist": "Paramore",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:15.793Z"
+    },
     {
       "id": "6QgjcU0zLnzq5OrUoSZ3OK",
       "title": "Feel It Still",
