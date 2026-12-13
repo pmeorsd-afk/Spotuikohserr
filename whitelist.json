@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10675,
-  "last_updated": "2026-12-13T08:56:59.048Z",
+  "version": 10676,
+  "last_updated": "2026-12-13T11:58:22.165Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XHiuK1jOPtEzmgmbe9pV6",
+      "title": "Life in the Streets (feat. Marky Mark) - G-String Mix",
+      "artist": "Prince Ital Joe, Marky Mark, S & M",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:22.165Z"
+    },
     {
       "id": "0JXXm3RqxU8EKzX4P8M0n3",
       "title": "More And More - Single Version",
