@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10837,
-  "last_updated": "2026-12-13T20:16:00.714Z",
+  "version": 10838,
+  "last_updated": "2026-12-13T20:16:20.486Z",
   "artists": [
+    {
+      "id": "5oRWP22b2mW1UiTPr8E3gY",
+      "canonical_name": "להקת אורות",
+      "aliases": [
+        "להקת אורות"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T20:16:20.486Z"
+    },
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
       "canonical_name": "רפאל אוזן",
