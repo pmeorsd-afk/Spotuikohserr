@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10721,
-  "last_updated": "2026-12-13T12:00:26.597Z",
+  "version": 10722,
+  "last_updated": "2026-12-13T12:12:44.087Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Yg45DuQgNc1dRw11pixQi",
+      "title": "New Divide",
+      "artist": "Linkin Park",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:12:44.087Z"
+    },
     {
       "id": "0BWwe9l3HgcAiGna4QTlx3",
       "title": "Video Killed The Radio Star",
