@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10635,
-  "last_updated": "2026-12-13T08:03:06.014Z",
+  "version": 10636,
+  "last_updated": "2026-12-13T08:03:10.625Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0SK6dAkWy9GSWds4JC67Jh",
+      "title": "סטנדאפ: לא פשוט להיות נשוי",
+      "artist": "מיקי גבע",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:03:10.625Z"
+    },
     {
       "id": "4TDE4COHGfovMDacj9zWLq",
       "title": "אחרי המבול - רמיקס",
