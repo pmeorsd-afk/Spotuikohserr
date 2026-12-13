@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10768,
-  "last_updated": "2026-12-13T15:30:30.487Z",
+  "version": 10769,
+  "last_updated": "2026-12-13T15:30:35.002Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KA4W4McWYRpgf0fWsJZWB",
+      "title": "See You Again (feat. Kali Uchis)",
+      "artist": "Tyler, The Creator, Kali Uchis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:35.002Z"
+    },
     {
       "id": "youtube:2dSc1wquk9s",
       "title": "חנן - לתת לך את ליבי",
