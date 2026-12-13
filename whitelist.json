@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10833,
-  "last_updated": "2026-12-13T19:58:22.289Z",
+  "version": 10834,
+  "last_updated": "2026-12-13T19:58:26.360Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NVCbAHdN8XRe6G5X1KICl",
+      "title": "עושה מסיבות (איך היא אוהבת)",
+      "artist": "Dudi Bar David",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:58:26.360Z"
+    },
     {
       "id": "7HLdm7KlgkIE9jKyqTJON1",
       "title": "ואפילו בהסתרה",
