@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10730,
-  "last_updated": "2026-12-13T12:23:39.361Z",
+  "version": 10731,
+  "last_updated": "2026-12-13T12:23:43.875Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4PlEBjN3ntjMWDF5gvGDSF",
+      "title": "Planet Earth - 2010 Remaster",
+      "artist": "Duran Duran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:23:43.875Z"
+    },
     {
       "id": "5d4ZCmvSLvjMOSdIKkCyQ5",
       "title": "The Lebanon",
