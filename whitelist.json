@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10748,
-  "last_updated": "2026-12-13T15:29:24.676Z",
+  "version": 10749,
+  "last_updated": "2026-12-13T15:29:29.174Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pcbsWPKU5sjfGU6KWh78F",
+      "title": "זה יום קיץ - החוויות",
+      "artist": "The Uzi Navon Legacy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:29.174Z"
+    },
     {
       "id": "3TqpqOV7rmlBJ0FyP17Kk0",
       "title": "פרפרי הקצב",
