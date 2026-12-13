@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10818,
-  "last_updated": "2026-12-13T17:58:01.408Z",
+  "version": 10820,
+  "last_updated": "2026-12-13T17:58:05.777Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0By2njFCq0vx6fDV0ghgB3",
+      "title": "כוסית של עצב",
+      "artist": "גיל ואזנה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:58:05.777Z"
+    },
+    {
+      "id": "3AGUDZxgw3WixyMBBYBVuL",
+      "title": "מדברים עליי",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:58:05.777Z"
+    },
     {
       "id": "5gaUkg5JNk8c4mr2jnpX8H",
       "title": "Give Me the Night",
