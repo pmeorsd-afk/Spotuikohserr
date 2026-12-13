@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10827,
-  "last_updated": "2026-12-13T19:23:25.838Z",
+  "version": 10828,
+  "last_updated": "2026-12-13T19:23:35.492Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60rhBTUmtubm0OnLv9Mlim",
+      "title": "Wishing Well",
+      "artist": "Sananda Maitreya",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:35.492Z"
+    },
     {
       "id": "5oPpXAvj7sAKuzRk1y5dDh",
       "title": "Shape of You",
