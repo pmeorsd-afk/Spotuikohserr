@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10676,
-  "last_updated": "2026-12-13T11:58:22.165Z",
+  "version": 10677,
+  "last_updated": "2026-12-13T11:58:27.902Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2PzbxsUrjEtNIdD6X4XPqZ",
+      "title": "Love Is Everywhere",
+      "artist": "Caught In The Act",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:27.902Z"
+    },
     {
       "id": "6XHiuK1jOPtEzmgmbe9pV6",
       "title": "Life in the Streets (feat. Marky Mark) - G-String Mix",
