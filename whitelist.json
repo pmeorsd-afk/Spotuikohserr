@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10738,
-  "last_updated": "2026-12-13T13:47:33.616Z",
+  "version": 10740,
+  "last_updated": "2026-12-13T13:47:38.587Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7iWIdiJlKvJ4PjFYVrWLUU",
+      "title": "Avalon",
+      "artist": "Roxy Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:38.587Z"
+    },
+    {
+      "id": "3yttlpfdlqYL3liOliv4be",
+      "title": "סברי מרנן",
+      "artist": "דרור פז, Ravid Plotnik, Tuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:38.587Z"
+    },
     {
       "id": "7LPPRmLr8mFdm4YDSFAvUX",
       "title": "עיר מקלט",
