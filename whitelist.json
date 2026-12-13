@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10770,
-  "last_updated": "2026-12-13T15:30:41.150Z",
+  "version": 10772,
+  "last_updated": "2026-12-13T15:30:45.418Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TlIt0ReIxPsVZcOEivT5U",
+      "title": "It's Not Unusual",
+      "artist": "Tom Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:45.418Z"
+    },
+    {
+      "id": "2v8B8d17Xxu9uLU5sNiHSL",
+      "title": "Delilah",
+      "artist": "Tom Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:45.418Z"
+    },
     {
       "id": "6w8pFOKn42O418qwcQElZ3",
       "title": "Waves",
