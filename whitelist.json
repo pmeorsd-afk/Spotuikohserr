@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10773,
-  "last_updated": "2026-12-13T15:30:49.968Z",
+  "version": 10776,
+  "last_updated": "2026-12-13T15:30:54.159Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39LakcqZYJKyEiVlvhlwfV",
+      "title": "Lament",
+      "artist": "Ultravox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:54.159Z"
+    },
+    {
+      "id": "4789vxAh2p3QrPtdWgeHK0",
+      "title": "Love Comes Quickly - 2018 Remaster",
+      "artist": "Pet Shop Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:54.159Z"
+    },
+    {
+      "id": "16nPU2RQ1D8EYKvkjEHnDJ",
+      "title": "Like To Get To Know You Well - 2010 Remaster",
+      "artist": "Howard Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:54.159Z"
+    },
     {
       "id": "3GCdLUSnKSMJhs4Tj6CV3s",
       "title": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
