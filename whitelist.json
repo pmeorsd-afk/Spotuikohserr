@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10641,
-  "last_updated": "2026-12-13T08:03:37.990Z",
+  "version": 10642,
+  "last_updated": "2026-12-13T08:04:01.969Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1BKnTTe1uMleZdK5LndnLz",
+      "title": "אין אני",
+      "artist": "Shotei Hanevuah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:01.969Z"
+    },
     {
       "id": "4yugZvBYaoREkJKtbG08Qr",
       "title": "Take It Easy - 2013 Remaster",
