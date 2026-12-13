@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10779,
-  "last_updated": "2026-12-13T15:39:37.051Z",
+  "version": 10781,
+  "last_updated": "2026-12-13T15:39:41.419Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1OI96Sjy0t75ITVfsn8X5E",
+      "title": "פלורנטין - Remastered",
+      "artist": "Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:39:41.419Z"
+    },
+    {
+      "id": "06Ov4MSDoJ7HcJzKELGOQC",
+      "title": "בלתי נראה",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:39:41.419Z"
+    },
     {
       "id": "50a8bKqlwDEqeiEknrzkTO",
       "title": "ball w/o you",
