@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10684,
-  "last_updated": "2026-12-13T11:58:53.312Z",
+  "version": 10685,
+  "last_updated": "2026-12-13T11:58:57.395Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tNBP4HeVK75egyv94MJZe",
+      "title": "אהבה בסוף הקיץ",
+      "artist": "Svika Pick",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:57.395Z"
+    },
     {
       "id": "3VpRFjjJS6IWOn6SJTFTbu",
       "title": "סיפורי פוגי",
