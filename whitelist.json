@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10744,
-  "last_updated": "2026-12-13T15:29:11.814Z",
+  "version": 10745,
+  "last_updated": "2026-12-13T15:29:15.994Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qIDPrlXUt2QsOwAJme8jR",
+      "title": "ימי הפרח והאהבה - Remastered",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:15.994Z"
+    },
     {
       "id": "0MUb6b0xFqH7lqbmziNJOF",
       "title": "פתאום",
