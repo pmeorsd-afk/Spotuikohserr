@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10673,
-  "last_updated": "2026-12-13T08:29:20.989Z",
+  "version": 10674,
+  "last_updated": "2026-12-13T08:52:20.472Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0EYSAcArOvu8Pfqo347B2Y",
+      "title": "In The Middle Of The Night",
+      "artist": "Magic Affair",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:52:20.472Z"
+    },
     {
       "id": "4Vo5x4eVoGbkPWNjP6YMXn",
       "title": "אדם אחר",
