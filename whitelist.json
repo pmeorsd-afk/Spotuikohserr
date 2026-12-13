@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10784,
-  "last_updated": "2026-12-13T16:06:02.274Z",
+  "version": 10786,
+  "last_updated": "2026-12-13T16:06:06.571Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Vq5AgDr9qfp1J0xi8sMK1",
+      "title": "את יפה / חושב עליה - Live",
+      "artist": "Itay Levi, Idan Yaniv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:06.571Z"
+    },
+    {
+      "id": "3Av7E2YqEgqlvUS6S4uPzB",
+      "title": "גורל",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:06.571Z"
+    },
     {
       "id": "5smZQGYiDRMM4B3xWYnmfA",
       "title": "Money",
