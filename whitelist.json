@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10755,
-  "last_updated": "2026-12-13T15:29:48.867Z",
+  "version": 10756,
+  "last_updated": "2026-12-13T15:29:52.449Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6I6WKQJVTnfYam5yuK1xpF",
+      "title": "בוא תגיד שלום",
+      "artist": "Yishay Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:52.449Z"
+    },
     {
       "id": "6XabMmGQnccp3MXcZM8Omt",
       "title": "Ride It Out",
