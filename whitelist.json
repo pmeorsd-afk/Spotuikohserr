@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10798,
-  "last_updated": "2026-12-13T17:23:27.301Z",
+  "version": 10801,
+  "last_updated": "2026-12-13T17:23:32.140Z",
   "artists": [
+    {
+      "id": "05iRQUcipjT4IA9swuMIU5",
+      "canonical_name": "Mordechai Shapiro",
+      "aliases": [
+        "Mordechai Shapiro"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:32.140Z"
+    },
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
       "canonical_name": "Yoey Muchnik",
@@ -5105,6 +5116,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39Yp9wwQiSRIDOvrVg7mbk",
+      "title": "THE SCOTTS",
+      "artist": "THE SCOTTS, Travis Scott, Kid Cudi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:32.140Z"
+    },
+    {
+      "id": "00lDDBqq2FuYwIxSdAWM12",
+      "title": "Paris.",
+      "artist": "St-Amour, cezanne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:32.140Z"
+    },
     {
       "id": "5tycMT0PEdnmo02UPtaY9Y",
       "title": "Ein Kelokeinu",
