@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10695,
-  "last_updated": "2026-12-13T11:59:27.154Z",
+  "version": 10698,
+  "last_updated": "2026-12-13T11:59:31.817Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5u3rsmRYRSKJpFHXPT4p07",
+      "title": "Every Little Thing I Do",
+      "artist": "Soul For Real",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:31.817Z"
+    },
+    {
+      "id": "3r0Rhl5Zdo9YjACZNsaBvN",
+      "title": "Nite and Day",
+      "artist": "Al B. Sure!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:31.817Z"
+    },
+    {
+      "id": "4woTEX1wYOTGDqNXuavlRC",
+      "title": "Superman",
+      "artist": "Eminem, Dina Rae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:31.817Z"
+    },
     {
       "id": "2a7KYIA9S953OTyIlahCoU",
       "title": "תחזור (Tachzor)",
