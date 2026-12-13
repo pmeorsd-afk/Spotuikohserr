@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10761,
-  "last_updated": "2026-12-13T15:30:11.761Z",
+  "version": 10763,
+  "last_updated": "2026-12-13T15:30:16.195Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DAmM3fMAhVyvmEFA3ENdr",
+      "title": "I WANT IT ALL",
+      "artist": "Upstates, Erik Charles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:16.195Z"
+    },
+    {
+      "id": "5YhFPARkgiqEl0T35jy5zd",
+      "title": "נע ונד",
+      "artist": "Cohen@Mushon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:16.195Z"
+    },
     {
       "id": "4pCKkO8q8JuDAmBUlH6QY6",
       "title": "KUDZU (KEEP CHOPPIN')",
