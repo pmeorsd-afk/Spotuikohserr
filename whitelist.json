@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10822,
-  "last_updated": "2026-12-13T19:23:08.235Z",
+  "version": 10823,
+  "last_updated": "2026-12-13T19:23:12.550Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0sydaYFR56NyHv3xwIvY6z",
+      "title": "Midnight Mirage",
+      "artist": "Peter Axon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:12.550Z"
+    },
     {
       "id": "09pL5WrWvukJWrjJlutY2H",
       "title": "יום טוב אינדערוואכן",
