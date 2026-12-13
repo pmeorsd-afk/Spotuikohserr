@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10650,
-  "last_updated": "2026-12-13T08:04:41.130Z",
+  "version": 10651,
+  "last_updated": "2026-12-13T08:04:45.432Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6cHLRWyqgpij4obppVrIOb",
+      "title": "השיר על התוכי יוסי",
+      "artist": "Arik Einstein, Miki Gavrielov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:45.432Z"
+    },
     {
       "id": "1B5Tp2Ml9nLlmTSJx8xVfI",
       "title": "Always On My Mind",
