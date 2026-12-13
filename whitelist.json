@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10751,
-  "last_updated": "2026-12-13T15:29:40.072Z",
+  "version": 10753,
+  "last_updated": "2026-12-13T15:29:44.379Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DKmiGyRl4xLP8GLtpdYBC",
+      "title": "Light Light Light",
+      "artist": "Yoey Muchnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:44.379Z"
+    },
+    {
+      "id": "6eyWTvNuLnJqfhuQNEuRaJ",
+      "title": "נופל וקם",
+      "artist": "Shabak Samech",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:44.379Z"
+    },
     {
       "id": "4EvwKSOQ3PUVLjrW9TVLFy",
       "title": "אוויר",
