@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10725,
-  "last_updated": "2026-12-13T12:12:51.883Z",
+  "version": 10726,
+  "last_updated": "2026-12-13T12:16:56.823Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0flANWtpakJ85RgN4tOprV",
+      "title": "Relax (Come Fighting)",
+      "artist": "Frankie Goes To Hollywood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:16:56.823Z"
+    },
     {
       "id": "6UPMjNg6rMBXUL2TzGInAJ",
       "title": "Square Rooms",
