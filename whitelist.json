@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10713,
-  "last_updated": "2026-12-13T12:00:02.800Z",
+  "version": 10714,
+  "last_updated": "2026-12-13T12:00:07.617Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5iuWvXhjeMxASV7dipUrAQ",
+      "title": "רבי נחמן אור העולם",
+      "artist": "יהודה מור, עמירן דביר, מקהלת שירו לו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:07.617Z"
+    },
     {
       "id": "46ePz37ejKrWqTt9SjkoZj",
       "title": "יפה שלי, יפה שלו",
