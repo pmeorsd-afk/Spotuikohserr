@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10667,
-  "last_updated": "2026-12-13T08:05:47.446Z",
+  "version": 10668,
+  "last_updated": "2026-12-13T08:05:52.691Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48DfhsknqBxhS7CGVNrA5b",
+      "title": "חיא וקוא",
+      "artist": "מאיר חג'בי, הפרויקט של מאיר חג'בי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:52.691Z"
+    },
     {
       "id": "17CPezzLWzvGfpZW6X8XT0",
       "title": "Say You, Say Me",
