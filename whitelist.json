@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10797,
-  "last_updated": "2026-12-13T17:00:07.529Z",
+  "version": 10798,
+  "last_updated": "2026-12-13T17:23:27.301Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tycMT0PEdnmo02UPtaY9Y",
+      "title": "Ein Kelokeinu",
+      "artist": "Mordechai Shapiro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:23:27.301Z"
+    },
     {
       "id": "3VMArMhE9WcFyEmcn2PXkh",
       "title": "TN's",
