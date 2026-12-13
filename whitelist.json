@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10795,
-  "last_updated": "2026-12-13T17:00:02.725Z",
+  "version": 10797,
+  "last_updated": "2026-12-13T17:00:07.529Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VMArMhE9WcFyEmcn2PXkh",
+      "title": "TN's",
+      "artist": "Lance Savali",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:00:07.529Z"
+    },
+    {
+      "id": "58mdL8bfxZiY6TmkCuWBPR",
+      "title": "Send Me The Addy",
+      "artist": "Woodcamp, D38",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T17:00:07.529Z"
+    },
     {
       "id": "19iFBK8ehrmY1vhEymBlyf",
       "title": "Broken Land",
