@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10828,
-  "last_updated": "2026-12-13T19:23:35.492Z",
+  "version": 10829,
+  "last_updated": "2026-12-13T19:23:41.829Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6H4HPUmrfVsiqC2YRFiVJA",
+      "title": "Senza Una Donna - English Version",
+      "artist": "Zucchero, Paul Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:41.829Z"
+    },
     {
       "id": "60rhBTUmtubm0OnLv9Mlim",
       "title": "Wishing Well",
