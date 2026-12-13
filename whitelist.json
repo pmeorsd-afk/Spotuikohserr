@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10702,
-  "last_updated": "2026-12-13T11:59:40.804Z",
+  "version": 10704,
+  "last_updated": "2026-12-13T11:59:45.092Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7M2tXmeS15NAzEn7ABFeBg",
+      "title": "Homicide (feat. Eminem)",
+      "artist": "Logic, Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:45.092Z"
+    },
+    {
+      "id": "3D8HJcto476aeIDxaOLWJl",
+      "title": "L-O-V-E (Love)",
+      "artist": "Paul Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:45.092Z"
+    },
     {
       "id": "2QHuwFdW1pYmNPuAJUgPoO",
       "title": "Don't Dream It's Over",
