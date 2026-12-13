@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10656,
-  "last_updated": "2026-12-13T08:05:03.755Z",
+  "version": 10657,
+  "last_updated": "2026-12-13T08:05:11.008Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6KlIXui0UleuVifRhWaEGJ",
+      "title": "אל תלכי מכאן",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:11.008Z"
+    },
     {
       "id": "2DjWsDGgL1xNbhnr7f6t5F",
       "title": "Baby Can I Hold You",
