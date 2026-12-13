@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10648,
-  "last_updated": "2026-12-13T08:04:29.548Z",
+  "version": 10649,
+  "last_updated": "2026-12-13T08:04:33.637Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0PT1VnLsw0Qv4IUYbBss5x",
+      "title": "נפגשנו",
+      "artist": "Itzhak Klepter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:33.637Z"
+    },
     {
       "id": "4oZ2yq8U1e6d8uKNEDCWOZ",
       "title": "Sometimes It's Forever",
