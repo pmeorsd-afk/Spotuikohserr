@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10716,
-  "last_updated": "2026-12-13T12:00:12.736Z",
+  "version": 10718,
+  "last_updated": "2026-12-13T12:00:17.005Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Pwh5y6v8rgxxdANFU4iud",
+      "title": "לכל אחד יש",
+      "artist": "ליאור נרקיס, Shlomi Shabat, ושלומי שבת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:17.005Z"
+    },
+    {
+      "id": "6Hds2C1vZS4EiQeDOujwQR",
+      "title": "Change My Life",
+      "artist": "Ashes Remain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:17.005Z"
+    },
     {
       "id": "6bNB5gxFX6Q87DbQWb8OWZ",
       "title": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground)",
