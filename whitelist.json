@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10639,
-  "last_updated": "2026-12-13T08:03:20.170Z",
+  "version": 10640,
+  "last_updated": "2026-12-13T08:03:27.404Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4yugZvBYaoREkJKtbG08Qr",
+      "title": "Take It Easy - 2013 Remaster",
+      "artist": "Eagles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:03:27.404Z"
+    },
     {
       "id": "3cUJCudQaw4DE3EpFuDnnY",
       "title": "עוד שיר מעולה",
