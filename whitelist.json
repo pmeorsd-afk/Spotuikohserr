@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10786,
-  "last_updated": "2026-12-13T16:06:06.571Z",
+  "version": 10788,
+  "last_updated": "2026-12-13T16:06:10.788Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fpj0sZhwoeiWoCuFHp6sj",
+      "title": "בא מלמטה",
+      "artist": "Ortega",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:10.788Z"
+    },
+    {
+      "id": "0wA6wr8nrUCJ3WV9qniMQf",
+      "title": "תהילה",
+      "artist": "Ravid Plotnik, Shlomi Alon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:10.788Z"
+    },
     {
       "id": "2Vq5AgDr9qfp1J0xi8sMK1",
       "title": "את יפה / חושב עליה - Live",
