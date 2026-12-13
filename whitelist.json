@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10711,
-  "last_updated": "2026-12-13T11:59:58.085Z",
+  "version": 10713,
+  "last_updated": "2026-12-13T12:00:02.800Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "46ePz37ejKrWqTt9SjkoZj",
+      "title": "יפה שלי, יפה שלו",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:02.800Z"
+    },
+    {
+      "id": "1AfQFNUdlpaR8Sua5jvuHq",
+      "title": "עקיבא",
+      "artist": "אברהם פריד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:00:02.800Z"
+    },
     {
       "id": "4bqUsyfcVM8YWW3mMtdNUZ",
       "title": "אש",
