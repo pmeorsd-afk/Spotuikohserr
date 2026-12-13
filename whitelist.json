@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10677,
-  "last_updated": "2026-12-13T11:58:27.902Z",
+  "version": 10678,
+  "last_updated": "2026-12-13T11:58:32.075Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4L1Oe0qjyj9UVgcTqw5Ai1",
+      "title": "שיר נבואי קוסמי עליז",
+      "artist": "Yoni Rechter, Eli Mohar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:32.075Z"
+    },
     {
       "id": "2PzbxsUrjEtNIdD6X4XPqZ",
       "title": "Love Is Everywhere",
