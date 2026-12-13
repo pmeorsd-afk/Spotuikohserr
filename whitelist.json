@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10772,
-  "last_updated": "2026-12-13T15:30:45.418Z",
+  "version": 10773,
+  "last_updated": "2026-12-13T15:30:49.968Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3GCdLUSnKSMJhs4Tj6CV3s",
+      "title": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
+      "artist": "Kendrick Lamar, SZA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:49.968Z"
+    },
     {
       "id": "3TlIt0ReIxPsVZcOEivT5U",
       "title": "It's Not Unusual",
