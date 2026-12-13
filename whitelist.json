@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10825,
-  "last_updated": "2026-12-13T19:23:16.969Z",
+  "version": 10826,
+  "last_updated": "2026-12-13T19:23:21.135Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3zz9A60TKdULYOXhbCxF1h",
+      "title": "שני פסים ורודים",
+      "artist": "Gaya Shaki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T19:23:21.135Z"
+    },
     {
       "id": "1fcz0bjCaoAo4APleIRTut",
       "title": "While My Heart Is Still Beating",
