@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10722,
-  "last_updated": "2026-12-13T12:12:44.087Z",
+  "version": 10724,
+  "last_updated": "2026-12-13T12:12:48.265Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bOQFha0w5HVuJqPJUp3KC",
+      "title": "שווים",
+      "artist": "Elai Botner, Ran Danker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:12:48.265Z"
+    },
+    {
+      "id": "6TlZ8qAvdOKqNP0ZM8yQo9",
+      "title": "Head Over Heels",
+      "artist": "Tears For Fears",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:12:48.265Z"
+    },
     {
       "id": "5Yg45DuQgNc1dRw11pixQi",
       "title": "New Divide",
