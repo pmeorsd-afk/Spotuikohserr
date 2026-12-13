@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10681,
-  "last_updated": "2026-12-13T11:58:45.116Z",
+  "version": 10683,
+  "last_updated": "2026-12-13T11:58:49.299Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1xTUDmYirBGpNgQLJ3WMej",
+      "title": "אגדת השמש והירח",
+      "artist": "Ethnix",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:49.299Z"
+    },
+    {
+      "id": "2OktsfiD9EeNBriJvy4KZm",
+      "title": "I Don't Mind (Slowed)",
+      "artist": "Meyo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:49.299Z"
+    },
     {
       "id": "3EaJDYHA0KnX88JvDhL9oa",
       "title": "Dark Red",
