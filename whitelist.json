@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10678,
-  "last_updated": "2026-12-13T11:58:32.075Z",
+  "version": 10679,
+  "last_updated": "2026-12-13T11:58:36.629Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ZnGXbSxE2XukkzNZ9St9m",
+      "title": "זה טוב",
+      "artist": "Netta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:58:36.629Z"
+    },
     {
       "id": "4L1Oe0qjyj9UVgcTqw5Ai1",
       "title": "שיר נבואי קוסמי עליז",
