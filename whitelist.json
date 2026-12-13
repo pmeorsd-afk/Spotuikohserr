@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10759,
-  "last_updated": "2026-12-13T15:30:02.847Z",
+  "version": 10760,
+  "last_updated": "2026-12-13T15:30:07.371Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4S0pEv5ULvWECqCBDLRUaR",
+      "title": "Work For Me",
+      "artist": "Deraj Global",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:07.371Z"
+    },
     {
       "id": "2TOpsfIPGZNtuuQpBwX6Af",
       "title": "אין יותר טוב מזה",
