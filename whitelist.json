@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10649,
-  "last_updated": "2026-12-13T08:04:33.637Z",
+  "version": 10650,
+  "last_updated": "2026-12-13T08:04:41.130Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1B5Tp2Ml9nLlmTSJx8xVfI",
+      "title": "Always On My Mind",
+      "artist": "Elvis Presley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:04:41.130Z"
+    },
     {
       "id": "0PT1VnLsw0Qv4IUYbBss5x",
       "title": "נפגשנו",
