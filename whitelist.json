@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10782,
-  "last_updated": "2026-12-13T16:05:57.749Z",
+  "version": 10784,
+  "last_updated": "2026-12-13T16:06:02.274Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5smZQGYiDRMM4B3xWYnmfA",
+      "title": "Money",
+      "artist": "LOVIXX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:02.274Z"
+    },
+    {
+      "id": "514joG57v4yKTsfQmz7stz",
+      "title": "Janice STFU",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:06:02.274Z"
+    },
     {
       "id": "1qxtOvwwixXYnEKQ2Rj3RY",
       "title": "אפור",
