@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10707,
-  "last_updated": "2026-12-13T11:59:50.031Z",
+  "version": 10709,
+  "last_updated": "2026-12-13T11:59:54.122Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2NBQmPrOEEjA8VbeWOQGxO",
+      "title": "Drop It Like It's Hot",
+      "artist": "Snoop Dogg, Pharrell Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:54.122Z"
+    },
+    {
+      "id": "5D2mYZuzcgjpchVY1pmTPh",
+      "title": "Candy Shop",
+      "artist": "50 Cent, Olivia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:54.122Z"
+    },
     {
       "id": "5ZLl0KyYWzIC3EUJxrX1du",
       "title": "From Where I Stand",
