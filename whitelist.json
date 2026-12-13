@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10741,
-  "last_updated": "2026-12-13T13:47:42.837Z",
+  "version": 10743,
+  "last_updated": "2026-12-13T13:47:48.760Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HLICLbx3foebEWqYbICRc",
+      "title": "את לא נשארת לבד",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:48.760Z"
+    },
+    {
+      "id": "38eQnwl7LZk8qtcFH1YkzZ",
+      "title": "שנים חסומות - Remastered",
+      "artist": "Monica Sex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T13:47:48.760Z"
+    },
     {
       "id": "4fFxkU9C7prSviiYtvlV8V",
       "title": "Johnny Come Home",
