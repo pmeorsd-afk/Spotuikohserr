@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10836,
-  "last_updated": "2026-12-13T20:15:56.293Z",
+  "version": 10837,
+  "last_updated": "2026-12-13T20:16:00.714Z",
   "artists": [
     {
       "id": "4DReWUqvseNZ1ZghTUHgWw",
@@ -5127,6 +5127,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "07RzAzno3NWjzsKc3klglu",
+      "title": "אגודה אחת | שיר תפילה לאחדות",
+      "artist": "להקת אורות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T20:16:00.714Z"
+    },
     {
       "id": "0EeIcWhgkMWaBsvIQ0JkjM",
       "title": "אני בחוץ",
