@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10747,
-  "last_updated": "2026-12-13T15:29:20.392Z",
+  "version": 10748,
+  "last_updated": "2026-12-13T15:29:24.676Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TqpqOV7rmlBJ0FyP17Kk0",
+      "title": "פרפרי הקצב",
+      "artist": "Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:29:24.676Z"
+    },
     {
       "id": "1qISYWDKYZiMsSWxcOgZp4",
       "title": "אולי תבואי",
