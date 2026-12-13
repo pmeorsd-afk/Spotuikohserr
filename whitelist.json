@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10692,
-  "last_updated": "2026-12-13T11:59:18.663Z",
+  "version": 10693,
+  "last_updated": "2026-12-13T11:59:22.817Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "52uU5uNt9lOstGCc6C7QEJ",
+      "title": "The Good, The Bad, The Ugly (feat. Kanye West) - Explicit Album Version",
+      "artist": "Consequence, Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:22.817Z"
+    },
     {
       "id": "33I3oS8UkebR3KRvqxD9X0",
       "title": "Close To You",
