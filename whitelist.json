@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10781,
-  "last_updated": "2026-12-13T15:39:41.419Z",
+  "version": 10782,
+  "last_updated": "2026-12-13T16:05:57.749Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1qxtOvwwixXYnEKQ2Rj3RY",
+      "title": "אפור",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T16:05:57.749Z"
+    },
     {
       "id": "1OI96Sjy0t75ITVfsn8X5E",
       "title": "פלורנטין - Remastered",
