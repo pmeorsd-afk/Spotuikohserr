@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10636,
-  "last_updated": "2026-12-13T08:03:10.625Z",
+  "version": 10638,
+  "last_updated": "2026-12-13T08:03:15.074Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6WKzagnmhmRmilKlBTzJBM",
+      "title": "את הסיבה",
+      "artist": "Noifeld's Glasses, אסי ישראלוף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:03:15.074Z"
+    },
+    {
+      "id": "02VImootRBEYoGOlJYjSuu",
+      "title": "כמו בחיים",
+      "artist": "Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:03:15.074Z"
+    },
     {
       "id": "0SK6dAkWy9GSWds4JC67Jh",
       "title": "סטנדאפ: לא פשוט להיות נשוי",
