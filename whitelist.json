@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10763,
-  "last_updated": "2026-12-13T15:30:16.195Z",
+  "version": 10765,
+  "last_updated": "2026-12-13T15:30:20.534Z",
   "artists": [
     {
       "id": "3L29gxOkmWRqFEFACIAfj2",
@@ -5105,6 +5105,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6z1WMgEAVzKnGjhRpFAgFc",
+      "title": "FUZE (REMASTERED)",
+      "artist": "J€AN-MARC, YXNG D.I, Ali Fiero",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:20.534Z"
+    },
+    {
+      "id": "2Wowjd7C6RDrMYlkkw5bFI",
+      "title": "מלך",
+      "artist": "Maor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T15:30:20.534Z"
+    },
     {
       "id": "4DAmM3fMAhVyvmEFA3ENdr",
       "title": "I WANT IT ALL",
