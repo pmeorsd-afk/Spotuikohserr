@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10733,
-  "last_updated": "2026-12-13T12:51:52.198Z",
+  "version": 10734,
+  "last_updated": "2026-12-13T12:51:56.942Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4lSOLjTcinry3rI93psVx8",
+      "title": "סטלות",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T12:51:56.942Z"
+    },
     {
       "id": "7i8FcYQYGVq021t23y4FMp",
       "title": "תראי שננצח",
