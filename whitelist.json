@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10661,
-  "last_updated": "2026-12-13T08:05:27.348Z",
+  "version": 10662,
+  "last_updated": "2026-12-13T08:05:31.853Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qw7SL8yGab5A9OzIeT1u7",
+      "title": "The Dash",
+      "artist": "Lil Loaded",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:31.853Z"
+    },
     {
       "id": "0CexK6zmSNcd2d1GTScj3i",
       "title": "Switches",
