@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10662,
-  "last_updated": "2026-12-13T08:05:31.853Z",
+  "version": 10664,
+  "last_updated": "2026-12-13T08:05:38.240Z",
   "artists": [
     {
       "id": "0I9avLLBInFGDcEtmAiQF4",
@@ -5072,6 +5072,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ddn5cwRYMGeqFe1UIDGNZ",
+      "title": "Struggle",
+      "artist": "YBG Lo, King Von",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:38.240Z"
+    },
+    {
+      "id": "3VBhGoh5K6sbGYq6HMYx7H",
+      "title": "אני אוהב אותך",
+      "artist": "The Friends of Natasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T08:05:38.240Z"
+    },
     {
       "id": "0qw7SL8yGab5A9OzIeT1u7",
       "title": "The Dash",
