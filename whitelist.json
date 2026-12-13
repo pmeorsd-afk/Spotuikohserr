@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10689,
-  "last_updated": "2026-12-13T11:59:09.570Z",
+  "version": 10690,
+  "last_updated": "2026-12-13T11:59:13.816Z",
   "artists": [
     {
       "id": "3JLPHUoCk0YTlnHbm1iXYy",
@@ -5094,6 +5094,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pu53yqMkT7CVG5nNr11SP",
+      "title": "I'd Die Without You (Re-Recorded)",
+      "artist": "P.M. Dawn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-13T11:59:13.816Z"
+    },
     {
       "id": "5VIl6CJdYQ3nx0C6yBt8lI",
       "title": "Even Better Than The Real Thing - The Perfecto Mix",
