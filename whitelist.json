@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11045,
-  "last_updated": "2026-12-14T19:01:18.012Z",
+  "version": 11047,
+  "last_updated": "2026-12-14T19:01:22.915Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pswfg0I1B3rrZoj4VAvRm",
+      "title": "Monkey Mind (Ievan Polkka)",
+      "artist": "Max + Johann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:01:22.915Z"
+    },
+    {
+      "id": "1iY2DB9Bpn1r8mBgoFLBOG",
+      "title": "By Any Means",
+      "artist": "ScHoolboy Q",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:01:22.915Z"
+    },
     {
       "id": "15S3t3fAWyy5vpd4X92Nz9",
       "title": "2pac faded",
