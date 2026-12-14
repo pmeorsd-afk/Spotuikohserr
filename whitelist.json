@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10895,
-  "last_updated": "2026-12-14T18:41:34.802Z",
+  "version": 10899,
+  "last_updated": "2026-12-14T18:41:39.809Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6825upeGpYA3rrEosDKsGR",
+      "title": "Ooops Up",
+      "artist": "SNAP!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:39.809Z"
+    },
+    {
+      "id": "4qe38LXj9C897DF4QFaUyE",
+      "title": "Colour Of Love",
+      "artist": "SNAP!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:39.809Z"
+    },
+    {
+      "id": "5tziUBjOFi4LbriOd4B9Eu",
+      "title": "Believe The Hype",
+      "artist": "SNAP!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:39.809Z"
+    },
+    {
+      "id": "2xlOJSbScxrHHOmlNmILpD",
+      "title": "Neighbors (feat. BIG30)",
+      "artist": "Pooh Shiesty, BIG30",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:39.809Z"
+    },
     {
       "id": "0nQLxiNGbbUoSGrxksETLm",
       "title": "The Power",
