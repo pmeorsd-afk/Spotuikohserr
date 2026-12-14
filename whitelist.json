@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11068,
-  "last_updated": "2026-12-14T19:02:25.082Z",
+  "version": 11071,
+  "last_updated": "2026-12-14T19:02:29.752Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "23a5dvp7xHE00EuBD4PVwT",
+      "title": "Dopamine Lit (Intro)",
+      "artist": "Lupe Fiasco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:29.752Z"
+    },
+    {
+      "id": "4THQndTcSLGsgGEDVig6j0",
+      "title": "תקוע בין דברים",
+      "artist": "חן פורתי, ליעד מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:29.752Z"
+    },
+    {
+      "id": "4HkL56dqkFEO3bcTomMax2",
+      "title": "הלוך חזור",
+      "artist": "Shazamat, דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:29.752Z"
+    },
     {
       "id": "7yDRyZIm4qklOmR5ovbUxr",
       "title": "ניגוני חבד מרגיעים",
