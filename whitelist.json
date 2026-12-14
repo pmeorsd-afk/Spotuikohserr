@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10911,
-  "last_updated": "2026-12-14T18:42:43.269Z",
+  "version": 10914,
+  "last_updated": "2026-12-14T18:42:48.387Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tI5B2wqzBTwma5Z4flzk2",
+      "title": "So Long Ago, So Clear",
+      "artist": "Jon Anderson, Vangelis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:42:48.387Z"
+    },
+    {
+      "id": "0I0i0baAjsJMlTq4rw8w5Q",
+      "title": "Come to Me",
+      "artist": "Vangelis, Caroline Lavelle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:42:48.387Z"
+    },
+    {
+      "id": "3G1IGof2jk3f0145rbhQLI",
+      "title": "Flower’s Love",
+      "artist": "Joël Fajerman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:42:48.387Z"
+    },
     {
       "id": "0JBgcm4YbjZ656OkRRQJc9",
       "title": "Adiemus - 1999 New Version",
