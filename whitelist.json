@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11075,
-  "last_updated": "2026-12-14T19:02:46.449Z",
+  "version": 11076,
+  "last_updated": "2026-12-14T19:02:51.489Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4YaB8Mnq3PNyEk3njS0UVS",
+      "title": "Lecha Atzmi",
+      "artist": "Yaakov Shwekey, Moshe David Shwekey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:51.489Z"
+    },
     {
       "id": "2H3sy1rOv2bbsnKYYEvy6X",
       "title": "Bring Em Out",
