@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10996,
-  "last_updated": "2026-12-14T18:55:02.798Z",
+  "version": 10999,
+  "last_updated": "2026-12-14T18:55:07.331Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oN8KeMcKxDssqEA2NRDOB",
+      "title": "והיו למשיסה",
+      "artist": "Petachya Spolter, Binyamin Blank, דרור כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:55:07.331Z"
+    },
+    {
+      "id": "52MmeQqOodoa6jD75VinWD",
+      "title": "Eitz Chayim",
+      "artist": "A.K.A. Pella",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:55:07.331Z"
+    },
+    {
+      "id": "4xrBHEdAdnd3vUEpewNbCX",
+      "title": "איך קוראים לאהבה שלי",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:55:07.331Z"
+    },
     {
       "id": "7JYsArznYOjX2jsrT3UEnL",
       "title": "OOOUUU",
