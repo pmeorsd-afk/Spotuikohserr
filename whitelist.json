@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11006,
-  "last_updated": "2026-12-14T18:55:46.821Z",
+  "version": 11007,
+  "last_updated": "2026-12-14T18:55:52.361Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1X1GhFhCYplR2ZInMqdEtM",
+      "title": "It's f*cking Friday",
+      "artist": "Max + Johann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:55:52.361Z"
+    },
     {
       "id": "596aF6MCEeosfFzeuFO1Q8",
       "title": "Okay Okay Okay",
