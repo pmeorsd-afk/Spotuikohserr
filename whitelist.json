@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11099,
-  "last_updated": "2026-12-14T19:04:19.683Z",
+  "version": 11101,
+  "last_updated": "2026-12-14T19:04:24.250Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FzmWEUMpn2j2M5NCQK0WP",
+      "title": "Str8 Ballin",
+      "artist": "ScHoolboy Q",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:24.250Z"
+    },
+    {
+      "id": "2l2ImRwdOn7mxuNn2zVeJH",
+      "title": "Machete",
+      "artist": "EARTHGANG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:24.250Z"
+    },
     {
       "id": "0pgCd8tZhZCo2mC0AnFSZo",
       "title": "Dynasty",
