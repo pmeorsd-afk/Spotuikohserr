@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10879,
-  "last_updated": "2026-12-14T18:40:06.410Z",
+  "version": 10880,
+  "last_updated": "2026-12-14T18:40:24.769Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:XLVqaDqMFU4",
+      "title": "תקופה חרא",
+      "artist": "עומר אדם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:40:24.769Z"
+    },
     {
       "id": "youtube:ZhpAA3N5bBg",
       "title": "עוף מוזר (Live)",
