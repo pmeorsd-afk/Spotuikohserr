@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10861,
-  "last_updated": "2026-12-14T18:34:07.294Z",
+  "version": 10864,
+  "last_updated": "2026-12-14T18:34:11.098Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ldr9Ea1LlKuvWYbIpfdl4",
+      "title": "אבא מעלי",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:11.098Z"
+    },
+    {
+      "id": "3CwqtYtBpsUppMw17zgT5q",
+      "title": "לשם יחוד",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:11.098Z"
+    },
+    {
+      "id": "0NkvxdSwGIuioTikNLEL2t",
+      "title": "Bridges",
+      "artist": "Ike Dweck",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:11.098Z"
+    },
     {
       "id": "6aSBvBKYuz4egSR4by7AQf",
       "title": "כל כך יפה לך",
