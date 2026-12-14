@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10934,
-  "last_updated": "2026-12-14T18:44:14.200Z",
+  "version": 10935,
+  "last_updated": "2026-12-14T18:44:18.738Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "79zbbqdbNXtRY6govKU8Z9",
+      "title": "U Got 2 Let The Music",
+      "artist": "Cappella",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:18.738Z"
+    },
     {
       "id": "5uyeJungzdP1TMq24h9EIQ",
       "title": "אמת חיי",
