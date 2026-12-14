@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10961,
-  "last_updated": "2026-12-14T18:48:43.603Z",
+  "version": 10963,
+  "last_updated": "2026-12-14T18:48:48.673Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lTm559tuIvatlT1u0JYG2",
+      "title": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:48:48.673Z"
+    },
+    {
+      "id": "7nzsY8vlnKdvGOEE0rjAXZ",
+      "title": "Arabella",
+      "artist": "Arctic Monkeys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:48:48.673Z"
+    },
     {
       "id": "5ZYfHaY9Y5QcZiXENW0hp6",
       "title": "Lose Control",
