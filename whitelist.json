@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11072,
-  "last_updated": "2026-12-14T19:02:35.022Z",
+  "version": 11074,
+  "last_updated": "2026-12-14T19:02:40.110Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5oBRQssnOW4n8S5VnqfXZr",
+      "title": "סוף דבר",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:40.110Z"
+    },
+    {
+      "id": "6pEXWSHV0kXstfcJGqcvCZ",
+      "title": "הדור נאה",
+      "artist": "עמיחי פלסר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:40.110Z"
+    },
     {
       "id": "5QcTwY2zSTX2hrVj2oHIbu",
       "title": "Nas Album Done (feat. Nas)",
