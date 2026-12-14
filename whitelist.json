@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10989,
-  "last_updated": "2026-12-14T18:54:36.860Z",
+  "version": 10990,
+  "last_updated": "2026-12-14T18:54:43.940Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20vfcKHFVXJJDihODs5PT0",
+      "title": "מחרוזת קעקוע על הלב - Live",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:54:43.940Z"
+    },
     {
       "id": "6fL8iaSdwmSTQiUv9K6L4h",
       "title": "Faneto",
