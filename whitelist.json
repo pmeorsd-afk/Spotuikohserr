@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11084,
-  "last_updated": "2026-12-14T19:03:29.896Z",
+  "version": 11087,
+  "last_updated": "2026-12-14T19:03:34.243Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0j7cf4wWPAvvvLPbCA6nBC",
+      "title": "Jaded (feat. Ella Langley)",
+      "artist": "Koe Wetzel, Ella Langley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:34.243Z"
+    },
+    {
+      "id": "2SIdGJTWirTxRNEyCp9ocI",
+      "title": "Vice City (feat. Black Hippy)",
+      "artist": "Jay Rock, Black Hippy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:34.243Z"
+    },
+    {
+      "id": "7m5G6KKawZ7WZfnlFuH30K",
+      "title": "אל אדון",
+      "artist": "הלב והמעיין, Chilik Frank, נאור כרמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:34.243Z"
+    },
     {
       "id": "1TRHueVybrb8OwQm3Xviu1",
       "title": "לך דודי",
