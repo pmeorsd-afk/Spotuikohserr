@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11138,
-  "last_updated": "2026-12-14T21:08:13.775Z",
+  "version": 11139,
+  "last_updated": "2026-12-14T21:20:33.066Z",
   "artists": [
     {
       "id": "3a4vEcDW0FzLgVkU8MQKaK",
@@ -5281,6 +5281,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7eXcxHF8xrfhlCFjn3baHO",
+      "title": "איפה את?",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:20:33.066Z"
+    },
     {
       "id": "51tjGa6mBxB1DEqsqUCwDG",
       "title": "שיעורי תורה באוזניות",
