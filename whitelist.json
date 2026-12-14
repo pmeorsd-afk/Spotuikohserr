@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11135,
-  "last_updated": "2026-12-14T21:02:24.096Z",
+  "version": 11136,
+  "last_updated": "2026-12-14T21:08:08.329Z",
   "artists": [
     {
       "id": "6lYO0oM8RvSSwSbgMuuvvI",
@@ -5270,6 +5270,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nBbmYtp4oKUOxH5rFRuPd",
+      "title": "תג מחיר",
+      "artist": "איתם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:08:08.329Z"
+    },
     {
       "id": "20KAjGJpUvQUjjSwPtRJgd",
       "title": "תקופה יפה",
