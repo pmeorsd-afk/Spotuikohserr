@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10972,
-  "last_updated": "2026-12-14T18:49:33.553Z",
+  "version": 10973,
+  "last_updated": "2026-12-14T18:49:38.688Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6r46lnXFbE9fr2d3KNaGbe",
+      "title": "Imitadora",
+      "artist": "Romeo Santos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:49:38.688Z"
+    },
     {
       "id": "2UVbBKQOdFAekPTRsnkzcf",
       "title": "Stir Fry",
