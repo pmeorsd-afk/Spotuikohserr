@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11119,
-  "last_updated": "2026-12-14T20:03:21.735Z",
+  "version": 11120,
+  "last_updated": "2026-12-14T20:03:25.561Z",
   "artists": [
     {
       "id": "3fXj9NX919e2RzeayIah8S",
@@ -5259,6 +5259,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iKvay3umRJpzmrkbV9iZv",
+      "title": "מחרוזת סיום - יעשו לנו כבוד + מהפכה של שמחה + מודה אני - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:03:25.561Z"
+    },
     {
       "id": "5twXLZnoT3oUEnArD8WBW1",
       "title": "להיאבד ברוח + חורף באוטו + חוזה בנשמה + מאמי זה נגמר - Live",
