@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11042,
-  "last_updated": "2026-12-14T19:01:08.705Z",
+  "version": 11044,
+  "last_updated": "2026-12-14T19:01:13.375Z",
   "artists": [
+    {
+      "id": "4UjcWXCtzDmLA1ZchuR0iV",
+      "canonical_name": "Yehudah Pinsker",
+      "aliases": [
+        "Yehudah Pinsker"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:01:13.375Z"
+    },
     {
       "id": "4pj2gOj07tIIX73bMi0vQB",
       "canonical_name": "Werntatty",
@@ -5215,6 +5226,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3KiEydhjn7yf58h9jBD5Sa",
+      "title": "U Mad",
+      "artist": "VIC MENSA, Kanye West",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:01:13.375Z"
+    },
     {
       "id": "73ZC86oToiMqb3mCEbpCH0",
       "title": "I Need A Rebbe",
