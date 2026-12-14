@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10857,
-  "last_updated": "2026-12-14T18:33:57.473Z",
+  "version": 10859,
+  "last_updated": "2026-12-14T18:34:02.315Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3R008nhWhMu1fU4Dj5vxrm",
+      "title": "רק תחזור",
+      "artist": "Rotem Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:02.315Z"
+    },
+    {
+      "id": "6sH1yIalUixZMhJhAZgyBV",
+      "title": "סימני דרך",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:02.315Z"
+    },
     {
       "id": "3sFrkoNcywybkuFNyzVa5U",
       "title": "Horizon",
