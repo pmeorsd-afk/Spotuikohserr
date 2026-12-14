@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10916,
-  "last_updated": "2026-12-14T18:42:52.922Z",
+  "version": 10917,
+  "last_updated": "2026-12-14T18:42:56.739Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EypbzIsKaO15ewmN9bAMM",
+      "title": "Fly",
+      "artist": "Ludovico Einaudi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:42:56.739Z"
+    },
     {
       "id": "0UJ62ao2FxeDE4cLzpYdtw",
       "title": "Cousins (feat. JusBlow600)",
