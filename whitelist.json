@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11020,
-  "last_updated": "2026-12-14T18:57:08.831Z",
+  "version": 11021,
+  "last_updated": "2026-12-14T18:59:06.476Z",
   "artists": [
     {
       "id": "4gOeHYKog3WZqzxcIgyxrC",
@@ -5193,6 +5193,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jXQ3AmQKsJTGUWWj80m6D",
+      "title": "Numb - Dark Country",
+      "artist": "Deadwood Revival",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:59:06.476Z"
+    },
     {
       "id": "4Rr5kLG92HxdBtBJXq8Q81",
       "title": "Let That Money Talk",
