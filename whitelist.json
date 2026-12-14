@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11056,
-  "last_updated": "2026-12-14T19:02:05.515Z",
+  "version": 11058,
+  "last_updated": "2026-12-14T19:02:10.001Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KlGXUJ6vxZCr79VJJAPij",
+      "title": "Jump (feat. Gizzle)",
+      "artist": "Lupe Fiasco, Gizzle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:10.001Z"
+    },
+    {
+      "id": "5uScXIrzSyKkg2nyPgt2wy",
+      "title": "Speed of Soul - Querox Remix",
+      "artist": "Ghost Rider, Querox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:10.001Z"
+    },
     {
       "id": "7hsulgRNgbyczeAg8tChCB",
       "title": "NEVER",
