@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10870,
-  "last_updated": "2026-12-14T18:34:26.135Z",
+  "version": 10872,
+  "last_updated": "2026-12-14T18:34:31.072Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5a3VSwCoymmybJoEyBUbT0",
+      "title": "כך ברא אותך הטבע",
+      "artist": "Erez Halevi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:31.072Z"
+    },
+    {
+      "id": "40S76wf72wsYYLN1SGE858",
+      "title": "הלילה",
+      "artist": "Erez Halevi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:31.072Z"
+    },
     {
       "id": "6Z0oJGgRHCDQsawb1YO0wE",
       "title": "חלון",
