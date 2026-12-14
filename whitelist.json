@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10938,
-  "last_updated": "2026-12-14T18:44:23.867Z",
+  "version": 10940,
+  "last_updated": "2026-12-14T18:44:29.200Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "12MLkjwb8FbUtPLhoUC2Nc",
+      "title": "שוטים",
+      "artist": "דודא, ליעד מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:29.200Z"
+    },
+    {
+      "id": "7MoopdKGRZiXrCnBGtFIT5",
+      "title": "Keep on Dancing",
+      "artist": "DJ BoBo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:29.200Z"
+    },
     {
       "id": "7D3PE4CtwBKpkUvICGK2OB",
       "title": "Whiskey in the Jar",
