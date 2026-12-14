@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10925,
-  "last_updated": "2026-12-14T18:43:15.170Z",
+  "version": 10926,
+  "last_updated": "2026-12-14T18:43:22.398Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WCCiyYjAn3r8697p5e04h",
+      "title": "Open Your Mind - Radio Mix",
+      "artist": "U.S.U.R.A.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:43:22.398Z"
+    },
     {
       "id": "0n2SEXB2qoRQg171q7XqeW",
       "title": "Smooth (feat. Rob Thomas)",
