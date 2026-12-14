@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10882,
-  "last_updated": "2026-12-14T18:40:40.768Z",
+  "version": 10883,
+  "last_updated": "2026-12-14T18:40:45.080Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2btpylMMykwmQiCKqElbvU",
+      "title": "היו לילות",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:40:45.080Z"
+    },
     {
       "id": "70o5I0tUek526RvqwlzlEQ",
       "title": "גבעול",
