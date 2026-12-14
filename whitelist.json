@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11140,
-  "last_updated": "2026-12-14T21:20:37.431Z",
+  "version": 11141,
+  "last_updated": "2026-12-14T21:20:41.835Z",
   "artists": [
     {
       "id": "3a4vEcDW0FzLgVkU8MQKaK",
@@ -5281,6 +5281,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0STzvu6H3DVa8kJzc5SLHl",
+      "title": "אבא גדול-קאבר",
+      "artist": "היוצרים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:20:41.835Z"
+    },
     {
       "id": "6Ie8YlvYj9WyE3pGiafc7P",
       "title": "עשית איתי טעות",
