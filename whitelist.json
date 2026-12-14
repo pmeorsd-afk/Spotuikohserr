@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10958,
-  "last_updated": "2026-12-14T18:48:19.372Z",
+  "version": 10959,
+  "last_updated": "2026-12-14T18:48:29.944Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7e4dsuG5kkDadWilxDoYvm",
+      "title": "תקווה",
+      "artist": "Subliminal, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:48:29.944Z"
+    },
     {
       "id": "6By7UvDHUOS6ZrY2dcisGE",
       "title": "Tehilas Hashem",
