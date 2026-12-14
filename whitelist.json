@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11025,
-  "last_updated": "2026-12-14T18:59:25.842Z",
+  "version": 11026,
+  "last_updated": "2026-12-14T18:59:31.534Z",
   "artists": [
     {
       "id": "4gOeHYKog3WZqzxcIgyxrC",
@@ -5193,6 +5193,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lV2MSQmRIkycDScNtrBXO",
+      "title": "Airplanes (feat. Hayley Williams of Paramore)",
+      "artist": "B.o.B, Hayley Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:59:31.534Z"
+    },
     {
       "id": "2ooF4088y5L72c4YTEJQoB",
       "title": "YuNg BrAtZ",
