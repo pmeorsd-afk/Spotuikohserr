@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11103,
-  "last_updated": "2026-12-14T19:04:34.390Z",
+  "version": 11104,
+  "last_updated": "2026-12-14T19:04:40.154Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jjTnT9bcdOPUaIffNp8kZ",
+      "title": "הראש נדלק",
+      "artist": "כפיר עטיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:40.154Z"
+    },
     {
       "id": "5ww3wyfbglufcpw1qTzZuf",
       "title": "Waste",
