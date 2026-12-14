@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11052,
-  "last_updated": "2026-12-14T19:01:56.203Z",
+  "version": 11055,
+  "last_updated": "2026-12-14T19:02:00.977Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1J2P9PK88E2I76NtbLHE57",
+      "title": "Die On This Hill",
+      "artist": "הכוכב הבא, יונה קריאף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:00.977Z"
+    },
+    {
+      "id": "5P6VQjwiwhIJcXQjJvd2vR",
+      "title": "Shrouded",
+      "artist": "Querox, Monod",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:00.977Z"
+    },
+    {
+      "id": "0YNpeNvtCkw0lH4yymP1Ws",
+      "title": "As the World Caves In",
+      "artist": "הכוכב הבא, אוריה פטיטו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:00.977Z"
+    },
     {
       "id": "79reBHqpRoWXaQbjBBY3UC",
       "title": "All Day",
