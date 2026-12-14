@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10923,
-  "last_updated": "2026-12-14T18:43:10.630Z",
+  "version": 10925,
+  "last_updated": "2026-12-14T18:43:15.170Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0n2SEXB2qoRQg171q7XqeW",
+      "title": "Smooth (feat. Rob Thomas)",
+      "artist": "Santana, Rob Thomas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:43:15.170Z"
+    },
+    {
+      "id": "youtube:Gn-pYg8pSC8",
+      "title": "🎶 נשמת כל חי – מקאם נהוונד | ביצוע חי ומרגש 🎼 // החזן שלמה סעייד נחמיאס",
+      "artist": "שלמה סעייד נחמיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:43:15.170Z"
+    },
     {
       "id": "225xvV8r1yKMHErSWivnow",
       "title": "I Don't Want to Miss a Thing - From \"Armageddon\" Soundtrack",
