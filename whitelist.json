@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11139,
-  "last_updated": "2026-12-14T21:20:33.066Z",
+  "version": 11140,
+  "last_updated": "2026-12-14T21:20:37.431Z",
   "artists": [
     {
       "id": "3a4vEcDW0FzLgVkU8MQKaK",
@@ -5281,6 +5281,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Ie8YlvYj9WyE3pGiafc7P",
+      "title": "עשית איתי טעות",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:20:37.431Z"
+    },
     {
       "id": "7eXcxHF8xrfhlCFjn3baHO",
       "title": "איפה את?",
