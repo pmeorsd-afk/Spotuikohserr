@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10890,
-  "last_updated": "2026-12-14T18:41:12.479Z",
+  "version": 10893,
+  "last_updated": "2026-12-14T18:41:16.898Z",
   "artists": [
+    {
+      "id": "6kOPdg9GatF2CYFPSJGvkD",
+      "canonical_name": "Dovid Haziza",
+      "aliases": [
+        "Dovid Haziza"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:16.898Z"
+    },
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
       "canonical_name": "Uziya Tzadok",
@@ -5149,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TFB7lf5mVOWOyLseNk0gp",
+      "title": "ילד רע",
+      "artist": "Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:16.898Z"
+    },
+    {
+      "id": "2gFDkC2WrpEZD8qgxa4VHr",
+      "title": "Zeh Tov",
+      "artist": "Dovid Haziza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:16.898Z"
+    },
     {
       "id": "5VALtPLhtWzpiGzRB5OmZA",
       "title": "אולי הלילה",
