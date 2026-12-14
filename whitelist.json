@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11121,
-  "last_updated": "2026-12-14T20:23:02.576Z",
+  "version": 11122,
+  "last_updated": "2026-12-14T20:28:13.047Z",
   "artists": [
     {
       "id": "3fXj9NX919e2RzeayIah8S",
@@ -5259,6 +5259,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15LD4yna2CsBvNGtyu9N8g",
+      "title": "רק ביחד",
+      "artist": "Adi Avrahami",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:28:13.047Z"
+    },
     {
       "id": "36gcliMRX1vCpgnrZE3dFZ",
       "title": "10:35",
