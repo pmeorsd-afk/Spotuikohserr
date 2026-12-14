@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10932,
-  "last_updated": "2026-12-14T18:44:04.678Z",
+  "version": 10933,
+  "last_updated": "2026-12-14T18:44:09.051Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "04yfprdwbPNibN8M6vE8NQ",
+      "title": "Hopa",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:09.051Z"
+    },
     {
       "id": "3Rmj5bpH6nSI9pNEWP3wBQ",
       "title": "Tell Me When",
