@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11097,
-  "last_updated": "2026-12-14T19:03:56.807Z",
+  "version": 11098,
+  "last_updated": "2026-12-14T19:04:13.282Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IruBrVHO0XS9SfXGoYBXn",
+      "title": "Headlock (feat. Offset)",
+      "artist": "Cousin Stizz, Offset",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:13.282Z"
+    },
     {
       "id": "1TMxW5OEdkayAwLGAEbUcu",
       "title": "עומד לבד",
