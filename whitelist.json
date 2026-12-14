@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11080,
-  "last_updated": "2026-12-14T19:03:00.585Z",
+  "version": 11081,
+  "last_updated": "2026-12-14T19:03:05.126Z",
   "artists": [
     {
       "id": "2cPzsIfqnXJshBcCJOf6df",
@@ -5237,6 +5237,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4rVecW8bF3YUoJm0dILNNy",
+      "title": "נרקוד הלילה",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:05.126Z"
+    },
     {
       "id": "7a9nLlBXfBnCuIYEa8GP4f",
       "title": "העולם המתוקן",
