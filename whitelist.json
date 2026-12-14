@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10873,
-  "last_updated": "2026-12-14T18:34:36.913Z",
+  "version": 10874,
+  "last_updated": "2026-12-14T18:34:58.946Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:FZbw5fD-7aU",
+      "title": "יובל אבידן - רחובות ירושלים",
+      "artist": "יובל אבידן - הערוץ הרשמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:58.946Z"
+    },
     {
       "id": "6sqAAzM5AKZF1Vbg0hGCR0",
       "title": "תפסת לי מקום",
