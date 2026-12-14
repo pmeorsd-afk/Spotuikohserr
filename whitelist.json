@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10956,
-  "last_updated": "2026-12-14T18:47:17.955Z",
+  "version": 10957,
+  "last_updated": "2026-12-14T18:47:45.030Z",
   "artists": [
+    {
+      "id": "4WheEF5ffzcNPfHcMVW85e",
+      "canonical_name": "עמיחי פלסר",
+      "aliases": [
+        "עמיחי פלסר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:47:45.030Z"
+    },
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
       "canonical_name": "Dovid Haziza",
