@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10976,
-  "last_updated": "2026-12-14T18:49:48.002Z",
+  "version": 10977,
+  "last_updated": "2026-12-14T18:50:05.391Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0fea68AdmYNygeTGI4RC18",
+      "title": "LA CANCIÓN",
+      "artist": "J Balvin, Bad Bunny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:50:05.391Z"
+    },
     {
       "id": "0hliYGBRdUfadM7y9mUkGe",
       "title": "האבי",
