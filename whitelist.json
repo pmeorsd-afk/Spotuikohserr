@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10868,
-  "last_updated": "2026-12-14T18:34:21.418Z",
+  "version": 10870,
+  "last_updated": "2026-12-14T18:34:26.135Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Z0oJGgRHCDQsawb1YO0wE",
+      "title": "חלון",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:26.135Z"
+    },
+    {
+      "id": "31RA9z1OsxRDdMJja08kV1",
+      "title": "מאה שנה",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:26.135Z"
+    },
     {
       "id": "1fwp0g3nbangvK2Q8WAMpA",
       "title": "אל העולם שלך",
