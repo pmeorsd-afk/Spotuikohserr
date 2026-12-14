@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11024,
-  "last_updated": "2026-12-14T18:59:21.016Z",
+  "version": 11025,
+  "last_updated": "2026-12-14T18:59:25.842Z",
   "artists": [
     {
       "id": "4gOeHYKog3WZqzxcIgyxrC",
@@ -5193,15 +5193,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "0eopYwwTvvAY4VN856MAav",
-      "title": "Suspects",
-      "artist": "Rob $tone, J Spooks",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-14T18:59:21.016Z"
-    },
     {
       "id": "2ooF4088y5L72c4YTEJQoB",
       "title": "YuNg BrAtZ",
