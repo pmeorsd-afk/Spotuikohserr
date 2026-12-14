@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10884,
-  "last_updated": "2026-12-14T18:40:56.820Z",
+  "version": 10886,
+  "last_updated": "2026-12-14T18:41:01.917Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ws5COVtdJoCjK8Zumn43b",
+      "title": "p:Machinery",
+      "artist": "Propaganda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:01.917Z"
+    },
+    {
+      "id": "5rx6oNTY0Xlx0gKRUi5vnP",
+      "title": "דינה דינה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:01.917Z"
+    },
     {
       "id": "7urKM53abEsMnKa2OzOMk5",
       "title": "True Faith-94 - 2025 Remaster",
