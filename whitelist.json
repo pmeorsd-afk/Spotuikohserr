@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10921,
-  "last_updated": "2026-12-14T18:43:05.922Z",
+  "version": 10923,
+  "last_updated": "2026-12-14T18:43:10.630Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "225xvV8r1yKMHErSWivnow",
+      "title": "I Don't Want to Miss a Thing - From \"Armageddon\" Soundtrack",
+      "artist": "Aerosmith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:43:10.630Z"
+    },
+    {
+      "id": "youtube:zGaRbI54XYU",
+      "title": "תקסים בקאנון ופתיחה במקאם נהוונד | החזן שלמה סעייד נחמיאס | מתוך הקורס הדיגיטלי של makamat",
+      "artist": "קורס מקאמים החזן שלמה סעייד נחמיאס | Makamat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:43:10.630Z"
+    },
     {
       "id": "6cek07GWlOKptM7PaV0vm5",
       "title": "Problems",
