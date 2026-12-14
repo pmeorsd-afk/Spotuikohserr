@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10935,
-  "last_updated": "2026-12-14T18:44:18.738Z",
+  "version": 10938,
+  "last_updated": "2026-12-14T18:44:23.867Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7D3PE4CtwBKpkUvICGK2OB",
+      "title": "Whiskey in the Jar",
+      "artist": "Velvet Sky22",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:23.867Z"
+    },
+    {
+      "id": "6DRojandMydJcrdIX6XM7h",
+      "title": "כמה דברים כבר באלי",
+      "artist": "קיזל, מאיה אמיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:23.867Z"
+    },
+    {
+      "id": "5zfabIbnQVeQME9aQLLk4I",
+      "title": "Sweat",
+      "artist": "U.S.U.R.A.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:44:23.867Z"
+    },
     {
       "id": "79zbbqdbNXtRY6govKU8Z9",
       "title": "U Got 2 Let The Music",
