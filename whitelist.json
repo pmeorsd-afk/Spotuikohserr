@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11010,
-  "last_updated": "2026-12-14T18:56:39.137Z",
+  "version": 11013,
+  "last_updated": "2026-12-14T18:56:54.873Z",
   "artists": [
+    {
+      "id": "7M6q0flTyEcYewJN1C43Yd",
+      "canonical_name": "ברוך הומינר",
+      "aliases": [
+        "ברוך הומינר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:56:54.873Z"
+    },
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
       "canonical_name": "עמיחי פלסר",
@@ -5171,6 +5182,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6y2QviWhKGZJqzk1GHCYzS",
+      "title": "מחרוזת חביב זכריה - מתוך מופע לייב אקוסטי",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:56:54.873Z"
+    },
+    {
+      "id": "7zCIRPxPPZ1ibmHJI2cdRL",
+      "title": "מקווה נייעס",
+      "artist": "ברוך הומינר, מקהלת מלכות, מוטי גולדמן, פנחס ביכלר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:56:54.873Z"
+    },
     {
       "id": "2JI71GHwq2LN8mtq3iCLYo",
       "title": "CoCo",
