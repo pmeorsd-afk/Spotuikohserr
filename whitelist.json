@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10881,
-  "last_updated": "2026-12-14T18:40:35.907Z",
+  "version": 10882,
+  "last_updated": "2026-12-14T18:40:40.768Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70o5I0tUek526RvqwlzlEQ",
+      "title": "גבעול",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:40:40.768Z"
+    },
     {
       "id": "2MD7fg7nyVHFAG1npbTiKf",
       "title": "YA RAYAH",
