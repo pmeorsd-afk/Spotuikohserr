@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10877,
-  "last_updated": "2026-12-14T18:39:54.711Z",
+  "version": 10878,
+  "last_updated": "2026-12-14T18:40:00.381Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:-1WKUg0v9II",
+      "title": "הנשמה שלי רוקדת",
+      "artist": "יובל אבידן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:40:00.381Z"
+    },
     {
       "id": "2nd1j7rB3tCX44nmwYvSRG",
       "title": "שלום עליכם",
