@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11082,
-  "last_updated": "2026-12-14T19:03:10.059Z",
+  "version": 11083,
+  "last_updated": "2026-12-14T19:03:25.537Z",
   "artists": [
+    {
+      "id": "0N54OOB24zHpdhzlPcb72S",
+      "canonical_name": "Teramid Music.",
+      "aliases": [
+        "Teramid Music."
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:25.537Z"
+    },
     {
       "id": "2cPzsIfqnXJshBcCJOf6df",
       "canonical_name": "Moshe David Shwekey",
