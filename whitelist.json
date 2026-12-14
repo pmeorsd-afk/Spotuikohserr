@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10946,
-  "last_updated": "2026-12-14T18:46:07.700Z",
+  "version": 10948,
+  "last_updated": "2026-12-14T18:46:13.235Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56YfxWKh3ZOkvRtHWBss98",
+      "title": "יום הולדת",
+      "artist": "Eliad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:46:13.235Z"
+    },
+    {
+      "id": "6FSVfrf7KPXz6oZpgbpxxa",
+      "title": "Ballistic",
+      "artist": "Invasion, Organic Soup",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:46:13.235Z"
+    },
     {
       "id": "0HM5ZZwvFi7LOKa8T3bphT",
       "title": "Koi",
