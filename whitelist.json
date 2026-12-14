@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11078,
-  "last_updated": "2026-12-14T19:02:56.563Z",
+  "version": 11080,
+  "last_updated": "2026-12-14T19:03:00.585Z",
   "artists": [
     {
       "id": "2cPzsIfqnXJshBcCJOf6df",
@@ -5237,6 +5237,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7a9nLlBXfBnCuIYEa8GP4f",
+      "title": "העולם המתוקן",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:00.585Z"
+    },
+    {
+      "id": "22WAUl0FS8GQRM1e4qSk6m",
+      "title": "100K",
+      "artist": "Goodbye Tomorrow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:00.585Z"
+    },
     {
       "id": "0WFFeHWis2kP2GDgUJ4wZ5",
       "title": "Artifacts (feat. The Underachievers)",
