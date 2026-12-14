@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11127,
-  "last_updated": "2026-12-14T20:46:53.124Z",
+  "version": 11129,
+  "last_updated": "2026-12-14T20:46:56.367Z",
   "artists": [
+    {
+      "id": "6lYO0oM8RvSSwSbgMuuvvI",
+      "canonical_name": "Zalman Pollack",
+      "aliases": [
+        "Zalman Pollack"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:46:56.367Z"
+    },
     {
       "id": "3fXj9NX919e2RzeayIah8S",
       "canonical_name": "ניגון מלב מדבר",
@@ -5259,6 +5270,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rG9LV3TJauDep6QhH1av5",
+      "title": "Ivdu",
+      "artist": "Zalman Pollack",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:46:56.367Z"
+    },
     {
       "id": "7fKmgKI73PJe676x6dunL8",
       "title": "כאיל תערוג",
