@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11136,
-  "last_updated": "2026-12-14T21:08:08.329Z",
+  "version": 11138,
+  "last_updated": "2026-12-14T21:08:13.775Z",
   "artists": [
+    {
+      "id": "3a4vEcDW0FzLgVkU8MQKaK",
+      "canonical_name": "איתם",
+      "aliases": [
+        "איתם"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:08:13.775Z"
+    },
     {
       "id": "6lYO0oM8RvSSwSbgMuuvvI",
       "canonical_name": "Zalman Pollack",
@@ -5270,6 +5281,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "51tjGa6mBxB1DEqsqUCwDG",
+      "title": "שיעורי תורה באוזניות",
+      "artist": "Adir Getz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T21:08:13.775Z"
+    },
     {
       "id": "0nBbmYtp4oKUOxH5rFRuPd",
       "title": "תג מחיר",
