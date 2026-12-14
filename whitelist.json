@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11129,
-  "last_updated": "2026-12-14T20:46:56.367Z",
+  "version": 11130,
+  "last_updated": "2026-12-14T20:48:42.471Z",
   "artists": [
     {
       "id": "6lYO0oM8RvSSwSbgMuuvvI",
@@ -5270,6 +5270,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2htXh4b5BL47SxpYOMBq7v",
+      "title": "שמש בלילה",
+      "artist": "May Sfadia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:48:42.471Z"
+    },
     {
       "id": "2rG9LV3TJauDep6QhH1av5",
       "title": "Ivdu",
