@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11112,
-  "last_updated": "2026-12-14T20:02:20.007Z",
+  "version": 11114,
+  "last_updated": "2026-12-14T20:02:25.107Z",
   "artists": [
     {
       "id": "3fXj9NX919e2RzeayIah8S",
@@ -5259,6 +5259,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fHCOSg0zqmdsSyHAxvZCE",
+      "title": "השיר שאת אהבת + לילות וקללות - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:02:25.107Z"
+    },
+    {
+      "id": "3ctNTRcA79VLNpzn88L2Jo",
+      "title": "רק שלך - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:02:25.107Z"
+    },
     {
       "id": "0lizgQ7Qw35od7CYaoMBZb",
       "title": "Santa Tell Me",
