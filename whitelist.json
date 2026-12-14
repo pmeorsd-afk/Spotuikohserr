@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11092,
-  "last_updated": "2026-12-14T19:03:47.755Z",
+  "version": 11094,
+  "last_updated": "2026-12-14T19:03:52.458Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1sYSuVBFXfSxv3pNF6OTdL",
+      "title": "זה לא נורמלי (גולסטאר)",
+      "artist": "Ron Shoval",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:52.458Z"
+    },
+    {
+      "id": "5D25PvvgqMJcpXR22gnfiA",
+      "title": "God Said Trap (King Trappy III)",
+      "artist": "IDK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:52.458Z"
+    },
     {
       "id": "1rX0zUiBF9oC5zXLRVkWdb",
       "title": "אזמר בשבחין",
