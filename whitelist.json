@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10993,
-  "last_updated": "2026-12-14T18:54:53.290Z",
+  "version": 10994,
+  "last_updated": "2026-12-14T18:54:57.909Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tndztSp95N6ufMfqFRBHi",
+      "title": "Faucet Failure",
+      "artist": "Ski Mask The Slump God",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:54:57.909Z"
+    },
     {
       "id": "6uuMiIyLLAzH0vrPU9dcE2",
       "title": "קונגפוצ'ו",
