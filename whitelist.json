@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10878,
-  "last_updated": "2026-12-14T18:40:00.381Z",
+  "version": 10879,
+  "last_updated": "2026-12-14T18:40:06.410Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ZhpAA3N5bBg",
+      "title": "עוף מוזר (Live)",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:40:06.410Z"
+    },
     {
       "id": "youtube:-1WKUg0v9II",
       "title": "הנשמה שלי רוקדת",
