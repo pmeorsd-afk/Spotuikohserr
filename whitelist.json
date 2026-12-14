@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11017,
-  "last_updated": "2026-12-14T18:57:03.334Z",
+  "version": 11020,
+  "last_updated": "2026-12-14T18:57:08.831Z",
   "artists": [
+    {
+      "id": "4gOeHYKog3WZqzxcIgyxrC",
+      "canonical_name": "מקהלת קאפלה",
+      "aliases": [
+        "מקהלת קאפלה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:57:08.831Z"
+    },
     {
       "id": "7M6q0flTyEcYewJN1C43Yd",
       "canonical_name": "ברוך הומינר",
@@ -5182,6 +5193,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Rr5kLG92HxdBtBJXq8Q81",
+      "title": "Let That Money Talk",
+      "artist": "Quise.B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:57:08.831Z"
+    },
+    {
+      "id": "0wDRwcoqHq6hxSw1DxVhlQ",
+      "title": "פיינע נייעס מיט הרשי קופמן",
+      "artist": "מקהלת קאפלה, מוטי גולדמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:57:08.831Z"
+    },
     {
       "id": "0eHuUKvdaquMps3Dv3JTnN",
       "title": "עמדו בתור (BTK) פריסטייל",
