@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10900,
-  "last_updated": "2026-12-14T18:41:48.643Z",
+  "version": 10901,
+  "last_updated": "2026-12-14T18:41:55.470Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ATyw3P0cHny7Aq0prbLZD",
+      "title": "חורף",
+      "artist": "Gidi Gov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:55.470Z"
+    },
     {
       "id": "12eSOIJY9T3NlxEgUEXweX",
       "title": "PIPE DOWN",
