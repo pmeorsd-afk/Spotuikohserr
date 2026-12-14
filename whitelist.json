@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11130,
-  "last_updated": "2026-12-14T20:48:42.471Z",
+  "version": 11131,
+  "last_updated": "2026-12-14T20:59:52.239Z",
   "artists": [
     {
       "id": "6lYO0oM8RvSSwSbgMuuvvI",
@@ -5270,6 +5270,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2vNxL1mYYUMOOjIGC1fd2Z",
+      "title": "הציוני האחרון",
+      "artist": "The Shadow, Metro, Subliminal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:59:52.239Z"
+    },
     {
       "id": "2htXh4b5BL47SxpYOMBq7v",
       "title": "שמש בלילה",
