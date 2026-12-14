@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11098,
-  "last_updated": "2026-12-14T19:04:13.282Z",
+  "version": 11099,
+  "last_updated": "2026-12-14T19:04:19.683Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pgCd8tZhZCo2mC0AnFSZo",
+      "title": "Dynasty",
+      "artist": "VIC MENSA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:19.683Z"
+    },
     {
       "id": "1IruBrVHO0XS9SfXGoYBXn",
       "title": "Headlock (feat. Offset)",
