@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11101,
-  "last_updated": "2026-12-14T19:04:24.250Z",
+  "version": 11102,
+  "last_updated": "2026-12-14T19:04:28.981Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0x1c3J9ZooubzdwZGEJpJf",
+      "title": "Wilson Place",
+      "artist": "Dougie F",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:28.981Z"
+    },
     {
       "id": "3FzmWEUMpn2j2M5NCQK0WP",
       "title": "Str8 Ballin",
