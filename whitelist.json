@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10856,
-  "last_updated": "2026-12-14T18:33:53.262Z",
+  "version": 10857,
+  "last_updated": "2026-12-14T18:33:57.473Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sFrkoNcywybkuFNyzVa5U",
+      "title": "Horizon",
+      "artist": "Skazka-Agada",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:33:57.473Z"
+    },
     {
       "id": "15hWRb7qtLU8dbNWoomKBZ",
       "title": "רוזה",
