@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11083,
-  "last_updated": "2026-12-14T19:03:25.537Z",
+  "version": 11084,
+  "last_updated": "2026-12-14T19:03:29.896Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1TRHueVybrb8OwQm3Xviu1",
+      "title": "לך דודי",
+      "artist": "הלב והמעיין, Chilik Frank, נאור כרמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:29.896Z"
+    },
     {
       "id": "2RF2LiOkXgndcCKjrgLM9k",
       "title": "מוזיקה מרגיעה עם צלילי מים עדינים לשינה עמוקה ואיכותית",
