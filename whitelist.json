@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11074,
-  "last_updated": "2026-12-14T19:02:40.110Z",
+  "version": 11075,
+  "last_updated": "2026-12-14T19:02:46.449Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2H3sy1rOv2bbsnKYYEvy6X",
+      "title": "Bring Em Out",
+      "artist": "Bodega Bamz, V Don, Flatbush Zombies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:46.449Z"
+    },
     {
       "id": "5oBRQssnOW4n8S5VnqfXZr",
       "title": "סוף דבר",
