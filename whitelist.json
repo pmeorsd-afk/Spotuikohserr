@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10865,
-  "last_updated": "2026-12-14T18:34:16.250Z",
+  "version": 10868,
+  "last_updated": "2026-12-14T18:34:21.418Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fwp0g3nbangvK2Q8WAMpA",
+      "title": "אל העולם שלך",
+      "artist": "Pablo Rosenberg, Rotem Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:21.418Z"
+    },
+    {
+      "id": "0Ny5OzPfR476uWkWaQrcc8",
+      "title": "תשמור על העולם ילד",
+      "artist": "David D'Or, Kobi Aflalo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:21.418Z"
+    },
+    {
+      "id": "6x1ylbq3urSzdxyAEv8OI4",
+      "title": "הדייגים",
+      "artist": "Erez Halevi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:21.418Z"
+    },
     {
       "id": "1AgcC6Xyhp5gw0BnedjCJh",
       "title": "More Than A Feeling",
