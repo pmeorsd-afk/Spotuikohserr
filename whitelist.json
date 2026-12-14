@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11104,
-  "last_updated": "2026-12-14T19:04:40.154Z",
+  "version": 11105,
+  "last_updated": "2026-12-14T19:04:44.647Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OSYNi0bPLcn6BNzkp2dX2",
+      "title": "מחרוזת קלאסיקה",
+      "artist": "Koko from Eilat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:44.647Z"
+    },
     {
       "id": "0jjTnT9bcdOPUaIffNp8kZ",
       "title": "הראש נדלק",
