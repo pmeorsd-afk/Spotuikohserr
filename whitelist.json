@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11009,
-  "last_updated": "2026-12-14T18:56:23.265Z",
+  "version": 11010,
+  "last_updated": "2026-12-14T18:56:39.137Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JI71GHwq2LN8mtq3iCLYo",
+      "title": "CoCo",
+      "artist": "O.T. Genasis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:56:39.137Z"
+    },
     {
       "id": "6kRQXulH2bdANeHIXYwqul",
       "title": "Kerosene",
