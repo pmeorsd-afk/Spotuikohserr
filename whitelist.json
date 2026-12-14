@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 10854,
-  "last_updated": "2026-12-14T18:33:48.793Z",
+  "version": 10856,
+  "last_updated": "2026-12-14T18:33:53.262Z",
   "artists": [
+    {
+      "id": "4oj3UzQdheKhYevdMIkNGO",
+      "canonical_name": "Uziya Tzadok",
+      "aliases": [
+        "Uziya Tzadok"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:33:53.262Z"
+    },
     {
       "id": "5oRWP22b2mW1UiTPr8E3gY",
       "canonical_name": "להקת אורות",
@@ -5138,6 +5149,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15hWRb7qtLU8dbNWoomKBZ",
+      "title": "רוזה",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:33:53.262Z"
+    },
     {
       "id": "2mwS0l3PFw22vSVbauDBGV",
       "title": "אל תשטה באהבה - Live",
