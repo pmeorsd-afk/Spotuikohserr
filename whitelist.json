@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10950,
-  "last_updated": "2026-12-14T18:46:23.730Z",
+  "version": 10951,
+  "last_updated": "2026-12-14T18:46:28.248Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Ty0Y5NwrazFMLaWI7cQs7",
+      "title": "Children of the Demon",
+      "artist": "Magic Mizrahi, Agneton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:46:28.248Z"
+    },
     {
       "id": "7Aa1d1IszxvemItLgAHvw4",
       "title": "Temple Road",
