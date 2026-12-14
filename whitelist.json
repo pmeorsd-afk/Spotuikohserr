@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10887,
-  "last_updated": "2026-12-14T18:41:06.781Z",
+  "version": 10890,
+  "last_updated": "2026-12-14T18:41:12.479Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5VALtPLhtWzpiGzRB5OmZA",
+      "title": "אולי הלילה",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:12.479Z"
+    },
+    {
+      "id": "3BZ0PszZqTIZ59IOnOANDp",
+      "title": "אלייך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:12.479Z"
+    },
+    {
+      "id": "2FQjrdNshC2ADJQaZrs2oP",
+      "title": "דוקטור",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:41:12.479Z"
+    },
     {
       "id": "0TrFOyr9BwXcGKnhZGrgid",
       "title": "אל המנוחה - אקוסטי",
