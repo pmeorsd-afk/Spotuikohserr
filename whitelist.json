@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10966,
-  "last_updated": "2026-12-14T18:49:03.552Z",
+  "version": 10967,
+  "last_updated": "2026-12-14T18:49:08.284Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2wWbBrOB9p9PV0GASoGxTz",
+      "title": "SUNSET SECRET",
+      "artist": "LUX.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:49:08.284Z"
+    },
     {
       "id": "73b31URZJuJLTikwRPvaQh",
       "title": "בחורה לחתונה",
