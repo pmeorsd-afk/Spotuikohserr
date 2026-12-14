@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10859,
-  "last_updated": "2026-12-14T18:34:02.315Z",
+  "version": 10861,
+  "last_updated": "2026-12-14T18:34:07.294Z",
   "artists": [
     {
       "id": "4oj3UzQdheKhYevdMIkNGO",
@@ -5149,6 +5149,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6aSBvBKYuz4egSR4by7AQf",
+      "title": "כל כך יפה לך",
+      "artist": "Rotem Cohen, Descemer Bueno",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:07.294Z"
+    },
+    {
+      "id": "26o6KYVdmCmh7AY0nhBoKj",
+      "title": "תל אביב",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:34:07.294Z"
+    },
     {
       "id": "3R008nhWhMu1fU4Dj5vxrm",
       "title": "רק תחזור",
