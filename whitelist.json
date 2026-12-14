@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10960,
-  "last_updated": "2026-12-14T18:48:38.632Z",
+  "version": 10961,
+  "last_updated": "2026-12-14T18:48:43.603Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ZYfHaY9Y5QcZiXENW0hp6",
+      "title": "Lose Control",
+      "artist": "AVC",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:48:43.603Z"
+    },
     {
       "id": "1KTObLMW9mwk2iPjP3daHb",
       "title": "Jungle",
