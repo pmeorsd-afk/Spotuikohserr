@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10941,
-  "last_updated": "2026-12-14T18:45:22.979Z",
+  "version": 10942,
+  "last_updated": "2026-12-14T18:45:28.825Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7BpBtYwG503V8ObyM6kO5P",
+      "title": "שיר הפריכה - Remastered",
+      "artist": "Ofra Haza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:45:28.825Z"
+    },
     {
       "id": "0uG2OAt0ONdvVrhNlLv7S4",
       "title": "המראה",
