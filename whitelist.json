@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11088,
-  "last_updated": "2026-12-14T19:03:38.588Z",
+  "version": 11091,
+  "last_updated": "2026-12-14T19:03:43.326Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7H9vXBSDhThRamLyUsupIR",
+      "title": "צ'לה בלה",
+      "artist": "Vic Ohana Jan, אוראל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:43.326Z"
+    },
+    {
+      "id": "0JzhBcgNizyq06JgYoMVGW",
+      "title": "Just In Case",
+      "artist": "Jazz Cartier",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:43.326Z"
+    },
+    {
+      "id": "2mq5MarZFRCm4kaITmjmNU",
+      "title": "I Got It",
+      "artist": "Cousin Stizz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:03:43.326Z"
+    },
     {
       "id": "3z8c7walF8ixr9HAvvMiUf",
       "title": "שבענו מטובך",
