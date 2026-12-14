@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10984,
-  "last_updated": "2026-12-14T18:54:18.916Z",
+  "version": 10986,
+  "last_updated": "2026-12-14T18:54:23.429Z",
   "artists": [
     {
       "id": "4WheEF5ffzcNPfHcMVW85e",
@@ -5171,6 +5171,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4SJHHpKhcuXwDsCsPqshXj",
+      "title": "El Efecto",
+      "artist": "Rauw Alejandro, Chencho Corleone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:54:23.429Z"
+    },
+    {
+      "id": "5uAqN06nSD4MB2RlAsWwqc",
+      "title": "Hello",
+      "artist": "Pop Smoke, A Boogie Wit da Hoodie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:54:23.429Z"
+    },
     {
       "id": "7dnxI6EOJnwXhl82ZkTApa",
       "title": "לפעמים",
