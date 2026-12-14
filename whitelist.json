@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11044,
-  "last_updated": "2026-12-14T19:01:13.375Z",
+  "version": 11045,
+  "last_updated": "2026-12-14T19:01:18.012Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15S3t3fAWyy5vpd4X92Nz9",
+      "title": "2pac faded",
+      "artist": "Djmacjuniocell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:01:18.012Z"
+    },
     {
       "id": "3KiEydhjn7yf58h9jBD5Sa",
       "title": "U Mad",
