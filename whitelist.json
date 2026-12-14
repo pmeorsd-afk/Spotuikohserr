@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11126,
-  "last_updated": "2026-12-14T20:46:49.037Z",
+  "version": 11127,
+  "last_updated": "2026-12-14T20:46:53.124Z",
   "artists": [
     {
       "id": "3fXj9NX919e2RzeayIah8S",
@@ -5259,6 +5259,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fKmgKI73PJe676x6dunL8",
+      "title": "כאיל תערוג",
+      "artist": "Gaya Shaki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:46:53.124Z"
+    },
     {
       "id": "0zJWxs9N1pkwF1eKOepZFq",
       "title": "It's My Life - Techno Remix",
