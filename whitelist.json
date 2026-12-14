@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11102,
-  "last_updated": "2026-12-14T19:04:28.981Z",
+  "version": 11103,
+  "last_updated": "2026-12-14T19:04:34.390Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ww3wyfbglufcpw1qTzZuf",
+      "title": "Waste",
+      "artist": "Jazz Cartier",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:04:34.390Z"
+    },
     {
       "id": "0x1c3J9ZooubzdwZGEJpJf",
       "title": "Wilson Place",
