@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11108,
-  "last_updated": "2026-12-14T19:04:54.952Z",
+  "version": 11109,
+  "last_updated": "2026-12-14T19:09:03.695Z",
   "artists": [
     {
       "id": "0N54OOB24zHpdhzlPcb72S",
@@ -5248,6 +5248,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1TfIrYaQhskKzirSdFYPdh",
+      "title": "וטהר ליבנו - קרליבך",
+      "artist": "ניגון מלב מדבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:09:03.695Z"
+    },
     {
       "id": "3JZRfkDx5eJee93ij73J6I",
       "title": "Down - J King Y Maximan RMX",
