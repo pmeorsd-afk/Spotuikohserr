@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11076,
-  "last_updated": "2026-12-14T19:02:51.489Z",
+  "version": 11078,
+  "last_updated": "2026-12-14T19:02:56.563Z",
   "artists": [
+    {
+      "id": "2cPzsIfqnXJshBcCJOf6df",
+      "canonical_name": "Moshe David Shwekey",
+      "aliases": [
+        "Moshe David Shwekey"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:56.563Z"
+    },
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
       "canonical_name": "Yehudah Pinsker",
@@ -5226,6 +5237,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0WFFeHWis2kP2GDgUJ4wZ5",
+      "title": "Artifacts (feat. The Underachievers)",
+      "artist": "Barclay Crenshaw, The Underachievers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:56.563Z"
+    },
     {
       "id": "4YaB8Mnq3PNyEk3njS0UVS",
       "title": "Lecha Atzmi",
