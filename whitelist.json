@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11065,
-  "last_updated": "2026-12-14T19:02:19.917Z",
+  "version": 11068,
+  "last_updated": "2026-12-14T19:02:25.082Z",
   "artists": [
     {
       "id": "4UjcWXCtzDmLA1ZchuR0iV",
@@ -5226,6 +5226,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yDRyZIm4qklOmR5ovbUxr",
+      "title": "ניגוני חבד מרגיעים",
+      "artist": "שניאור לרר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:25.082Z"
+    },
+    {
+      "id": "youtube:tM_1LvZ4U9M",
+      "title": "סטלות",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:25.082Z"
+    },
+    {
+      "id": "1dMRwAGThjgwoJetd21QLs",
+      "title": "The Devil Is A Lie",
+      "artist": "Rick Ross, JAŸ-Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T19:02:25.082Z"
+    },
     {
       "id": "3ile5ry0if8OCjlngQv6NQ",
       "title": "ספא",
