@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11131,
-  "last_updated": "2026-12-14T20:59:52.239Z",
+  "version": 11133,
+  "last_updated": "2026-12-14T20:59:56.412Z",
   "artists": [
     {
       "id": "6lYO0oM8RvSSwSbgMuuvvI",
@@ -5270,6 +5270,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oeKR6jFOjE0Q26N4wA2vW",
+      "title": "Even More Good (Tamid Ohev Oti)",
+      "artist": "SHATZ, Mendel Moses",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:59:56.412Z"
+    },
+    {
+      "id": "1ugjWzPek3YqiGlftecI2e",
+      "title": "שיר לאסף",
+      "artist": "Adi Ulmansky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T20:59:56.412Z"
+    },
     {
       "id": "2vNxL1mYYUMOOjIGC1fd2Z",
       "title": "הציוני האחרון",
