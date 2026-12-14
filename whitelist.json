@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 10952,
-  "last_updated": "2026-12-14T18:46:37.706Z",
+  "version": 10954,
+  "last_updated": "2026-12-14T18:46:42.494Z",
   "artists": [
     {
       "id": "6kOPdg9GatF2CYFPSJGvkD",
@@ -5160,6 +5160,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Zekv9t4QA9SwhI8dOlquC",
+      "title": "סעי יונה",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:46:42.494Z"
+    },
+    {
+      "id": "4XmPkLQyXjwu6HxmKio0N6",
+      "title": "לשיר בקול ערב",
+      "artist": "Daklon, Sagiv Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-14T18:46:42.494Z"
+    },
     {
       "id": "6ep83kBvrDauMO3F1oTffB",
       "title": "גלבי",
