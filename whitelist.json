@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11386,
-  "last_updated": "2026-12-15T21:16:23.267Z",
+  "version": 11387,
+  "last_updated": "2026-12-15T21:16:29.275Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4wn7nVPu4GtfgaZRwMsLwN",
+      "title": "Matonoh Toivoh",
+      "artist": "Yiddish Nachas Boys Choir, Yossi Green",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T21:16:29.275Z"
+    },
     {
       "id": "youtube:uR-DkjzXPTs",
       "title": "אפוקליפסה - אוהב לשנוא",
