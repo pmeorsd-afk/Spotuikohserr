@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11190,
-  "last_updated": "2026-12-15T12:01:24.864Z",
+  "version": 11191,
+  "last_updated": "2026-12-15T12:01:30.917Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vaHVmMKvajDN4IwtNslnI",
+      "title": "Par amour",
+      "artist": "Dadju, GIMS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:30.917Z"
+    },
     {
       "id": "6xOiC7SgWCFsipcM69jIDO",
       "title": "Piano",
