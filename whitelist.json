@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11187,
-  "last_updated": "2026-12-15T12:01:15.066Z",
+  "version": 11188,
+  "last_updated": "2026-12-15T12:01:20.475Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Hff1IjRbLGeLgFgxvHflk",
+      "title": "DARE (feat. Shaun Ryder & Roses Gabor)",
+      "artist": "Gorillaz, Shaun Ryder, Roses Gabor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:20.475Z"
+    },
     {
       "id": "1yprOqYJUnQTrguFt0aFno",
       "title": "בנזונה",
