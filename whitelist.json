@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11314,
-  "last_updated": "2026-12-15T18:46:40.342Z",
+  "version": 11315,
+  "last_updated": "2026-12-15T18:46:44.847Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zWZHY3GWc6PG0Bm8JhP6F",
+      "title": "SWITZERLAND MONEY",
+      "artist": "Matt Corman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:44.847Z"
+    },
     {
       "id": "4ZVwyIN4laYr7KDWgjWXcF",
       "title": "Ice Cup",
