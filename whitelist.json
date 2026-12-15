@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11283,
-  "last_updated": "2026-12-15T18:45:14.433Z",
+  "version": 11284,
+  "last_updated": "2026-12-15T18:45:18.979Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1iKb3Z8NtkTf9auS0lzKbh",
+      "title": "Outta Sight Outta Mind",
+      "artist": "Gunna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:18.979Z"
+    },
     {
       "id": "0Lztp0wEBoch8sPiZxKUi9",
       "title": "Nothin Like Me",
