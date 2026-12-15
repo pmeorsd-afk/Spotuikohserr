@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11199,
-  "last_updated": "2026-12-15T12:02:38.694Z",
+  "version": 11200,
+  "last_updated": "2026-12-15T12:02:43.457Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70waR0TuhMp9qjNPQiLUp7",
+      "title": "Per sempre sì",
+      "artist": "Sal Da Vinci",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:02:43.457Z"
+    },
     {
       "id": "7ak4JXeONvywF8bZs9YbIW",
       "title": "רחוב סומסום",
