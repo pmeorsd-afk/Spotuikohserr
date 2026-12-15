@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11207,
-  "last_updated": "2026-12-15T12:04:29.312Z",
+  "version": 11209,
+  "last_updated": "2026-12-15T12:04:34.252Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JjPBQfI2Y8nIjnm65X6Pw",
+      "title": "X (feat. Maluma & Ozuna) - Remix",
+      "artist": "Nicky Jam, J Balvin, Maluma, Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:04:34.252Z"
+    },
+    {
+      "id": "609E1JCInJncactoMmkDon",
+      "title": "BESO",
+      "artist": "ROSALÍA, Rauw Alejandro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:04:34.252Z"
+    },
     {
       "id": "71wFwRo8xGc4lrcyKwsvba",
       "title": "Callaita",
