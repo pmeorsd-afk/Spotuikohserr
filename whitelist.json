@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11293,
-  "last_updated": "2026-12-15T18:45:46.365Z",
+  "version": 11297,
+  "last_updated": "2026-12-15T18:45:52.129Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5LxpDOalyKhYAbcApcy17d",
+      "title": "SO GO HEAD",
+      "artist": "Matt Corman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:52.129Z"
+    },
+    {
+      "id": "53nEDUTKZNkZ1bwXrH9gBR",
+      "title": "Motion Party",
+      "artist": "BossMan Dlow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:52.129Z"
+    },
+    {
+      "id": "0iCk3PxmisD8uRUHdt5K2l",
+      "title": "Want Me Dead",
+      "artist": "Foogiano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:52.129Z"
+    },
+    {
+      "id": "4Dfw6eHgJ9sum4xlzkZPuE",
+      "title": "Hey I'm On My Way",
+      "artist": "Chel Strong",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:52.129Z"
+    },
     {
       "id": "2KlbAYe9uDsdIb4kcU5YsH",
       "title": "Better Than Ever",
