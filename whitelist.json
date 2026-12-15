@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11378,
-  "last_updated": "2026-12-15T20:52:50.917Z",
+  "version": 11379,
+  "last_updated": "2026-12-15T20:52:57.196Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:0JUHfB1-rms",
+      "title": "אפוקליפסה - מודעות עצמית",
+      "artist": "אפוקליפסה הערוץ הרשמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:52:57.196Z"
+    },
     {
       "id": "31zMh1puMmcjTt7sCj7G0J",
       "title": "432 Hz Deep Relaxation",
