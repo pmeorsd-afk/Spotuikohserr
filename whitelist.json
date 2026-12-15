@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11216,
-  "last_updated": "2026-12-15T12:05:06.817Z",
+  "version": 11217,
+  "last_updated": "2026-12-15T12:05:11.180Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Fim1gaXBgsiFfsQAfQSDS",
+      "title": "Hasta el Amanecer",
+      "artist": "Nicky Jam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:05:11.180Z"
+    },
     {
       "id": "5adqS3stLaSPAEOszOnpXG",
       "title": "DUELE EL CORAZON",
