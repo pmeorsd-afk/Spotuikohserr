@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11332,
-  "last_updated": "2026-12-15T18:47:45.863Z",
+  "version": 11333,
+  "last_updated": "2026-12-15T18:47:50.313Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lQwNaqTrExzpmjYwtFAzU",
+      "title": "Into the light",
+      "artist": "Miami Nights, Brent LeVasseur, Will Hetho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:50.313Z"
+    },
     {
       "id": "2AYEOC02WLhUiOoaig2SEH",
       "title": "Out of My League",
