@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11171,
-  "last_updated": "2026-12-15T11:59:47.650Z",
+  "version": 11172,
+  "last_updated": "2026-12-15T11:59:51.756Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66vpUtbwdvdW8fpNOX27yp",
+      "title": "Many Rivers To Cross",
+      "artist": "Joe Cocker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:51.756Z"
+    },
     {
       "id": "5DrXqLSs6HnpcW5j2APe7u",
       "title": "Haner Dolek",
