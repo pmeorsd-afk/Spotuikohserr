@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11327,
-  "last_updated": "2026-12-15T18:47:29.422Z",
+  "version": 11329,
+  "last_updated": "2026-12-15T18:47:34.095Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "62pda7dZSs2JAXTNk2BMP4",
+      "title": "Hearts Are Free",
+      "artist": "Angel District, shooshan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:34.095Z"
+    },
+    {
+      "id": "5hM5arv9KDbCHS0k9uqwjr",
+      "title": "Borderline",
+      "artist": "Tame Impala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:34.095Z"
+    },
     {
       "id": "7hJP4yhnFg9Pq4KtMmclIT",
       "title": "שירי שינה לתינוקות מנגינת לילה",
