@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11230,
-  "last_updated": "2026-12-15T12:28:45.442Z",
+  "version": 11232,
+  "last_updated": "2026-12-15T12:28:49.802Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JmegRyMZ49bW1g3oGrpqI",
+      "title": "לראות רק את הטוב",
+      "artist": "יוסף נטיב, דניאל ישי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:28:49.802Z"
+    },
+    {
+      "id": "06eFje58zJIumineWg3vft",
+      "title": "כל השבילים",
+      "artist": "יוסף נטיב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:28:49.802Z"
+    },
     {
       "id": "5tYCl2bT9bDjMuTyn6OVb0",
       "title": "MALA (feat. Anuel AA)",
