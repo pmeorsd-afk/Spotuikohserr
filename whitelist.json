@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11374,
-  "last_updated": "2026-12-15T20:52:12.867Z",
+  "version": 11375,
+  "last_updated": "2026-12-15T20:52:27.839Z",
   "artists": [
+    {
+      "id": "764rWEaOJkUJ02Vbih3tN0",
+      "canonical_name": "דניאל ישראל",
+      "aliases": [
+        "דניאל ישראל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:52:27.839Z"
+    },
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
       "canonical_name": "Shea Berko",
