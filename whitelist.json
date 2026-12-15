@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11196,
-  "last_updated": "2026-12-15T12:01:49.867Z",
+  "version": 11197,
+  "last_updated": "2026-12-15T12:02:34.235Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CFVtjbrMmbVyRHoGX0JxW",
+      "title": "מריומה",
+      "artist": "ג'קי מקייטן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:02:34.235Z"
+    },
     {
       "id": "2jdfJyoKHfeYfcWdGBy5Hf",
       "title": "בא לשכונה בחור חדש",
