@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11267,
-  "last_updated": "2026-12-15T18:44:12.796Z",
+  "version": 11269,
+  "last_updated": "2026-12-15T18:44:17.079Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1aHN6ce30qzXKuaMYjE01H",
+      "title": "לב שבור",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:17.079Z"
+    },
+    {
+      "id": "1iEwyiSLAunPR6uouANE0O",
+      "title": "El Perdedor",
+      "artist": "Maluma",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:17.079Z"
+    },
     {
       "id": "3Gyilz7GlJfzbClkIqf3hE",
       "title": "עוד כמה רגעים",
