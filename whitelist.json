@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11355,
-  "last_updated": "2026-12-15T19:22:05.543Z",
+  "version": 11358,
+  "last_updated": "2026-12-15T19:22:09.988Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "59WiHC6djTa97XxqawF8SX",
+      "title": "פינה של שקט",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:22:09.988Z"
+    },
+    {
+      "id": "youtube:lhxBEvP4vew",
+      "title": "חיים ישראל חומות של תקווה  ♫ (אודיו)",
+      "artist": "חיים ישראל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:22:09.988Z"
+    },
+    {
+      "id": "57E0SRQ5sRvbtY0yUL4ZFm",
+      "title": "יפו",
+      "artist": "Shimi Ron",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:22:09.988Z"
+    },
     {
       "id": "2MTNt59BKQCGSW9pbfhqzh",
       "title": "שיר לאחותי",
