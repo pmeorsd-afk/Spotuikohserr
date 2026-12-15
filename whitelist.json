@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11251,
-  "last_updated": "2026-12-15T18:43:11.855Z",
+  "version": 11252,
+  "last_updated": "2026-12-15T18:43:17.161Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fKIXve2XpxZZYgJ99V5hy",
+      "title": "הוד שבהוד",
+      "artist": "R' Cheskie Weisz, Shea Berko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:17.161Z"
+    },
     {
       "id": "5bdx9G3tqcrszg65bABWt5",
       "title": "האמנם (את תלכי בשדה)",
