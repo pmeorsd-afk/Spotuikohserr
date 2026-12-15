@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11262,
-  "last_updated": "2026-12-15T18:43:53.734Z",
+  "version": 11264,
+  "last_updated": "2026-12-15T18:43:58.729Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2UW7JaomAMuX9pZrjVpHAU",
+      "title": "La Bebe - Remix",
+      "artist": "Yng Lvcas, Peso Pluma",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:58.729Z"
+    },
+    {
+      "id": "2PVGEohvC7HAazRGdUrqCW",
+      "title": "ניתן להם בראש",
+      "artist": "Yishay Swissa, דודא, ליעד מאיר, Michael Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:58.729Z"
+    },
     {
       "id": "6XUhm8HUzw0BFNf7NKk1E4",
       "title": "Pégate",
