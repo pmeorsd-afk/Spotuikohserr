@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11272,
-  "last_updated": "2026-12-15T18:44:32.784Z",
+  "version": 11275,
+  "last_updated": "2026-12-15T18:44:38.142Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wNmBZcYBdIf3Dp6P96Vn8",
+      "title": "VIVE LA MONNAIE",
+      "artist": "GIMS, Mauvais djo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:38.142Z"
+    },
+    {
+      "id": "67HQg94ATsXVuKvIBJEG9h",
+      "title": "SHUT THE F*CK UP",
+      "artist": "Outlaw RapNation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:38.142Z"
+    },
+    {
+      "id": "0wLCA75tmsos5ZcVzqHFQ1",
+      "title": "PARISIENNE",
+      "artist": "GIMS, La Mano 1.9",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:38.142Z"
+    },
     {
       "id": "58son9HwAiNUz1Utm14hYJ",
       "title": "שער החיים",
