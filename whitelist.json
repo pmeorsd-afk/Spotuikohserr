@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 11180,
-  "last_updated": "2026-12-15T12:00:34.574Z",
+  "version": 11182,
+  "last_updated": "2026-12-15T12:01:00.154Z",
   "artists": [
+    {
+      "id": "4rrHXAb1bEJEE0qrJqEmcW",
+      "canonical_name": "דניאל ישי",
+      "aliases": [
+        "דניאל ישי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:00.154Z"
+    },
+    {
+      "id": "6bB86DJQ1VCPUhCgA7kohV",
+      "canonical_name": "נריה גרנות",
+      "aliases": [
+        "נריה גרנות"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:00.154Z"
+    },
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
       "canonical_name": "ישיבת בני צבי",
