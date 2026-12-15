@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11301,
-  "last_updated": "2026-12-15T18:46:01.364Z",
+  "version": 11303,
+  "last_updated": "2026-12-15T18:46:06.906Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4YYq7ydl17GkAtYfeu4jPu",
+      "title": "פרפר נחמד",
+      "artist": "גולי והגיטרה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:06.906Z"
+    },
+    {
+      "id": "2d0UrqT7OYP0gcntGV2rsp",
+      "title": "Konnichiwa",
+      "artist": "Future",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:06.906Z"
+    },
     {
       "id": "3lsOd2UXiKRZalwRVqvQsD",
       "title": "I See Why",
