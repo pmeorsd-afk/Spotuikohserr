@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11370,
-  "last_updated": "2026-12-15T20:34:16.710Z",
+  "version": 11371,
+  "last_updated": "2026-12-15T20:34:20.883Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5N9I2p1Z9K4hi6Rs6FmgNF",
+      "title": "אהבות ליום אחד",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:34:20.883Z"
+    },
     {
       "id": "3zU9rdflI65tK4dkkNSp77",
       "title": "Heroes (we could be)",
