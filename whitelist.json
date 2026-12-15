@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11169,
-  "last_updated": "2026-12-15T11:59:38.862Z",
+  "version": 11170,
+  "last_updated": "2026-12-15T11:59:43.899Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0b9RNAzGtDRRMQS1cF9HXT",
+      "title": "C'est La Vie",
+      "artist": "Claude",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:43.899Z"
+    },
     {
       "id": "4pZmzPmIxYKzskFkJTkFwP",
       "title": "בקבוק על המרפסת",
