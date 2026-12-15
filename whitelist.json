@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11368,
-  "last_updated": "2026-12-15T20:34:06.093Z",
+  "version": 11369,
+  "last_updated": "2026-12-15T20:34:12.215Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1rkd9AlXkSvg0ALnAx7iNb",
+      "title": "זוכר אותנו",
+      "artist": "מיתר רובין, בן צור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:34:12.215Z"
+    },
     {
       "id": "7cwLbWHs42c8JmrW9BJZos",
       "title": "German",
