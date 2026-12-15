@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11179,
-  "last_updated": "2026-12-15T12:00:18.923Z",
+  "version": 11180,
+  "last_updated": "2026-12-15T12:00:34.574Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0gi2C9A0VHI214WASezFOo",
+      "title": "מי שברך לחיילי צה\"ל",
+      "artist": "דניאל ישי, נריה גרנות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:00:34.574Z"
+    },
     {
       "id": "3QFFaYebipZjvtWRN8Erwe",
       "title": "9 ממ כל מה ששורט",
