@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11260,
-  "last_updated": "2026-12-15T18:43:44.661Z",
+  "version": 11261,
+  "last_updated": "2026-12-15T18:43:49.191Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "46HNZY1i7O6jwTA7Slo2PI",
+      "title": "My Universe",
+      "artist": "Coldplay, BTS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:49.191Z"
+    },
     {
       "id": "71uYkWcQuqEAyyxwT1wQoe",
       "title": "על פי תנועת הרכבות",
