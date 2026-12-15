@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11243,
-  "last_updated": "2026-12-15T13:09:16.598Z",
+  "version": 11244,
+  "last_updated": "2026-12-15T13:09:21.355Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Ft0391aLVNtCPPseh98lp",
+      "title": "Traicionera",
+      "artist": "Sebastian Yatra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T13:09:21.355Z"
+    },
     {
       "id": "0JcNysfWVWaMS7R6vzGB2k",
       "title": "Robarte un Beso",
