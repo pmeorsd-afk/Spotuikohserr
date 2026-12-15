@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11317,
-  "last_updated": "2026-12-15T18:46:49.547Z",
+  "version": 11320,
+  "last_updated": "2026-12-15T18:46:54.570Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3rdAz1fbUfZxYgaCviYhRo",
+      "title": "Todo De Ti",
+      "artist": "Rauw Alejandro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:54.570Z"
+    },
+    {
+      "id": "54VgAcBMZba13HxdQcrajg",
+      "title": "Smoked",
+      "artist": "Kritikal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:54.570Z"
+    },
+    {
+      "id": "43dbWtyNbOVD7vlF4GbUxp",
+      "title": "Strong Enough",
+      "artist": "Thorb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:54.570Z"
+    },
     {
       "id": "2wGg5sgLwwpJ4lSksNqOxQ",
       "title": "Real Fast",
