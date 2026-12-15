@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11227,
-  "last_updated": "2026-12-15T12:28:36.916Z",
+  "version": 11228,
+  "last_updated": "2026-12-15T12:28:41.169Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KLksY3eoBE9ehQrXcpgwQ",
+      "title": "זה אתה",
+      "artist": "יוסף נטיב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:28:41.169Z"
+    },
     {
       "id": "1IHWl5LamUGEuP4ozKQSXZ",
       "title": "Tití Me Preguntó",
