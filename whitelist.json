@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11212,
-  "last_updated": "2026-12-15T12:04:52.810Z",
+  "version": 11214,
+  "last_updated": "2026-12-15T12:04:57.789Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mlAOSILGRys2IbvyOT5VJ",
+      "title": "Échame La Culpa",
+      "artist": "Luis Fonsi, Demi Lovato",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:04:57.789Z"
+    },
+    {
+      "id": "0KoiMHhqKLoL4xM54rcWYY",
+      "title": "Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",
+      "artist": "DJ Snake, Selena Gomez, Ozuna, Cardi B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:04:57.789Z"
+    },
     {
       "id": "1aePnUSba3582jOqYzGXHH",
       "title": "המזרח התיכון",
