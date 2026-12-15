@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11236,
-  "last_updated": "2026-12-15T12:41:16.288Z",
+  "version": 11237,
+  "last_updated": "2026-12-15T12:43:59.984Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5TVwrpFPB1sDaS33WEccWA",
+      "title": "(Sittin’ On) The Dock of the Bay",
+      "artist": "Otis Redding",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:43:59.984Z"
+    },
     {
       "id": "46HdsiK0uR26B2dY9QPzda",
       "title": "Deja vu",
