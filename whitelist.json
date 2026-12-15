@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11284,
-  "last_updated": "2026-12-15T18:45:18.979Z",
+  "version": 11286,
+  "last_updated": "2026-12-15T18:45:23.369Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jvJIo9MbqqLQ6s5FUQ823",
+      "title": "WTF GOIN (feat. 21 Savage)",
+      "artist": "Belly Gang Kushington, 21 Savage",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:23.369Z"
+    },
+    {
+      "id": "2MzTqKr8Fsu3I5iLUPjLOP",
+      "title": "OUTTA TOWN (feat. BossMan Dlow)",
+      "artist": "Moneybagg Yo, BossMan Dlow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:23.369Z"
+    },
     {
       "id": "1iKb3Z8NtkTf9auS0lzKbh",
       "title": "Outta Sight Outta Mind",
