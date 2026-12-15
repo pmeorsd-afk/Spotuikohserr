@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11358,
-  "last_updated": "2026-12-15T19:22:09.988Z",
+  "version": 11359,
+  "last_updated": "2026-12-15T19:22:14.782Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HTLIvqe7MoSlsqw2DAynt",
+      "title": "Gives You Hell",
+      "artist": "The All-American Rejects",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:22:14.782Z"
+    },
     {
       "id": "59WiHC6djTa97XxqawF8SX",
       "title": "פינה של שקט",
