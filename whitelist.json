@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11288,
-  "last_updated": "2026-12-15T18:45:27.914Z",
+  "version": 11289,
+  "last_updated": "2026-12-15T18:45:31.828Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7catwNsmz9tHX68C1SOfcj",
+      "title": "Me Quedo",
+      "artist": "Daddy Yankee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:31.828Z"
+    },
     {
       "id": "6JBfPAlnz4nAjkTSKinOZ2",
       "title": "FDO - Bonus",
