@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11195,
-  "last_updated": "2026-12-15T12:01:45.781Z",
+  "version": 11196,
+  "last_updated": "2026-12-15T12:01:49.867Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2jdfJyoKHfeYfcWdGBy5Hf",
+      "title": "בא לשכונה בחור חדש",
+      "artist": "Alon Oleartchik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:49.867Z"
+    },
     {
       "id": "0uMMLry3hzWGn3q3loqMkm",
       "title": "La Bamba",
