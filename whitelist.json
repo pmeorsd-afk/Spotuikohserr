@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11388,
-  "last_updated": "2026-12-15T21:16:34.299Z",
+  "version": 11389,
+  "last_updated": "2026-12-15T21:48:04.711Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zewMooDOc2wSHPwL3lyBb",
+      "title": "Abaye Ve'rava - אביי ורבא",
+      "artist": "Lipa Schmeltzer, Shimmy Schmeltzer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T21:48:04.711Z"
+    },
     {
       "id": "0LArL1WfuR0TtzoBss9O5H",
       "title": "Laasos - לעשות",
