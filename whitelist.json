@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11225,
-  "last_updated": "2026-12-15T12:06:08.028Z",
+  "version": 11226,
+  "last_updated": "2026-12-15T12:12:15.369Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48VFYDqh4NPB1MEE8aQX5v",
+      "title": "יבוא היום",
+      "artist": "יוסף נטיב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:12:15.369Z"
+    },
     {
       "id": "3gE4eQH3K83Sght0ZLvuBK",
       "title": "MIA",
