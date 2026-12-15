@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11244,
-  "last_updated": "2026-12-15T13:09:21.355Z",
+  "version": 11245,
+  "last_updated": "2026-12-15T18:42:04.126Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2C2TGgFzrTRIOdQS1vUN5h",
+      "title": "Ginza",
+      "artist": "J Balvin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:42:04.126Z"
+    },
     {
       "id": "4Ft0391aLVNtCPPseh98lp",
       "title": "Traicionera",
