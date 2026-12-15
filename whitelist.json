@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11220,
-  "last_updated": "2026-12-15T12:05:16.442Z",
+  "version": 11221,
+  "last_updated": "2026-12-15T12:05:22.559Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48zFZh27QU5qsrBjn4C2FA",
+      "title": "Vaina Loca",
+      "artist": "Ozuna, Manuel Turizo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:05:22.559Z"
+    },
     {
       "id": "5cepAtqnEQ6yVG6088zMMu",
       "title": "Corazón (feat. Nego do Borel)",
