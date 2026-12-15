@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11346,
-  "last_updated": "2026-12-15T18:48:22.158Z",
+  "version": 11347,
+  "last_updated": "2026-12-15T18:48:26.557Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0gSNi1CGG7ExDV8UvUsSoj",
+      "title": "Dirty Little Secret",
+      "artist": "The All-American Rejects",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:26.557Z"
+    },
     {
       "id": "285hMzLhJwHVLe9QT9qilk",
       "title": "Breakeven",
