@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11340,
-  "last_updated": "2026-12-15T18:48:07.369Z",
+  "version": 11342,
+  "last_updated": "2026-12-15T18:48:11.927Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "086myS9r57YsLbJpU0TgK9",
+      "title": "Why'd You Only Call Me When You're High?",
+      "artist": "Arctic Monkeys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:11.927Z"
+    },
+    {
+      "id": "1k0F05tJAJkpJwj6kpi8vv",
+      "title": "Al Levuvecho",
+      "artist": "Mendy Hershkowitz, Motty Ilowitz, Yiddish Nachas, Yanky Green, The Shira Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:11.927Z"
+    },
     {
       "id": "4ercRiJZl8kBm8vfPaNjrl",
       "title": "On Melancholy Hill",
