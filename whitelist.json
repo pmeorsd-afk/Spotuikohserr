@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11184,
-  "last_updated": "2026-12-15T12:01:10.495Z",
+  "version": 11187,
+  "last_updated": "2026-12-15T12:01:15.066Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1yprOqYJUnQTrguFt0aFno",
+      "title": "בנזונה",
+      "artist": "Yishay Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:15.066Z"
+    },
+    {
+      "id": "5UBBJnFxsfjFxfrtvErQoH",
+      "title": "Crystalised",
+      "artist": "The xx",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:15.066Z"
+    },
+    {
+      "id": "1RKUoGiLEbcXN4GY4spQDx",
+      "title": "Clint Eastwood",
+      "artist": "Gorillaz, Del The Funky Homosapien",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:15.066Z"
+    },
     {
       "id": "2usrT8QIbIk9y0NEtQwS4j",
       "title": "Intro",
