@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11351,
-  "last_updated": "2026-12-15T19:02:41.841Z",
+  "version": 11353,
+  "last_updated": "2026-12-15T19:02:46.945Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "25FTMokYEbEWHEdss5JLZS",
+      "title": "Teenage Dirtbag",
+      "artist": "Wheatus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:02:46.945Z"
+    },
+    {
+      "id": "youtube:SOFYFR-xJNA",
+      "title": "מלכת הדור",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:02:46.945Z"
+    },
     {
       "id": "24V7TJdyrJWRVI8sa4BE4c",
       "title": "We Not Done",
