@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11342,
-  "last_updated": "2026-12-15T18:48:11.927Z",
+  "version": 11344,
+  "last_updated": "2026-12-15T18:48:17.366Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0GziAumw4zM5pz8rA41c0b",
+      "title": "הרעות",
+      "artist": "Lehakat HaNachal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:17.366Z"
+    },
+    {
+      "id": "0mO6oS60RST2sWmN2FKknP",
+      "title": "One More Hour",
+      "artist": "Tame Impala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:17.366Z"
+    },
     {
       "id": "086myS9r57YsLbJpU0TgK9",
       "title": "Why'd You Only Call Me When You're High?",
