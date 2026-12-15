@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11175,
-  "last_updated": "2026-12-15T12:00:02.358Z",
+  "version": 11177,
+  "last_updated": "2026-12-15T12:00:07.526Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1O8d2pWtBclzuY3FctBPVa",
+      "title": "Closer",
+      "artist": "Kings of Leon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:00:07.526Z"
+    },
+    {
+      "id": "4dyx5SzxPPaD8xQIid5Wjj",
+      "title": "Young Folks",
+      "artist": "Peter Bjorn and John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:00:07.526Z"
+    },
     {
       "id": "7ANprWfKB8UoNggroXtfUv",
       "title": "You are the only one",
