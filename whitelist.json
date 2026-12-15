@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11363,
-  "last_updated": "2026-12-15T19:48:56.050Z",
+  "version": 11365,
+  "last_updated": "2026-12-15T19:49:00.698Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7JBx3bV21BaSntbfjrheg3",
+      "title": "Tshwala Bam (feat. S.N.E & Eeque)",
+      "artist": "TitoM, Yuppe, S.N.E, EeQue",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:49:00.698Z"
+    },
+    {
+      "id": "6FE2iI43OZnszFLuLtvvmg",
+      "title": "Classic",
+      "artist": "MKTO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:49:00.698Z"
+    },
     {
       "id": "3bWLBVZz9Vur3OLy05SpfF",
       "title": "Verge",
