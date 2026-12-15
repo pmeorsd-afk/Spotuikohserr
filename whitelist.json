@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11237,
-  "last_updated": "2026-12-15T12:43:59.984Z",
+  "version": 11238,
+  "last_updated": "2026-12-15T13:09:07.124Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ntSbcc2Jylklnuoxb9sfH",
+      "title": "Captain",
+      "artist": "MiyaGi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T13:09:07.124Z"
+    },
     {
       "id": "5TVwrpFPB1sDaS33WEccWA",
       "title": "(Sittin’ On) The Dock of the Bay",
