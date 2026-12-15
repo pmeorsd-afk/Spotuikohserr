@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11373,
-  "last_updated": "2026-12-15T20:34:24.894Z",
+  "version": 11374,
+  "last_updated": "2026-12-15T20:52:12.867Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gnBslkAejVgwOZ8HNzP3M",
+      "title": "בוא ילדי",
+      "artist": "Haim Israel, דניאל ישראל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:52:12.867Z"
+    },
     {
       "id": "48NXpYRuvv9izul4oXhqS9",
       "title": "Salió El Sol",
