@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11320,
-  "last_updated": "2026-12-15T18:46:54.570Z",
+  "version": 11322,
+  "last_updated": "2026-12-15T18:46:59.986Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3uDrobyjB0GKbWfI9RYiN2",
+      "title": "Yin & Yang",
+      "artist": "Iso Indies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:59.986Z"
+    },
+    {
+      "id": "5MFx3nX3rO7H49RomWdKl7",
+      "title": "No Loss",
+      "artist": "Canon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:59.986Z"
+    },
     {
       "id": "3rdAz1fbUfZxYgaCviYhRo",
       "title": "Todo De Ti",
