@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11247,
-  "last_updated": "2026-12-15T18:42:09.245Z",
+  "version": 11248,
+  "last_updated": "2026-12-15T18:42:14.560Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6C1RD7YQVvt3YQj0CmuTeu",
+      "title": "Diles",
+      "artist": "Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:42:14.560Z"
+    },
     {
       "id": "4bk5TCRJT3ekpg4rbTvrXZ",
       "title": "Дорогу молодым (Prod. by Karimbeatz)",
