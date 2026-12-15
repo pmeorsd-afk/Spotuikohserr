@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11146,
-  "last_updated": "2026-12-15T11:58:24.020Z",
+  "version": 11147,
+  "last_updated": "2026-12-15T11:58:28.945Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qaVrFrLa6x4wfDfHtNz2C",
+      "title": "גומות - Live",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:28.945Z"
+    },
     {
       "id": "6gVF2GmmmU1h3tiQSNnoxW",
       "title": "You're Not Alone",
