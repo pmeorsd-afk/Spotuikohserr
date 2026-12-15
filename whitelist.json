@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11228,
-  "last_updated": "2026-12-15T12:28:41.169Z",
+  "version": 11230,
+  "last_updated": "2026-12-15T12:28:45.442Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tYCl2bT9bDjMuTyn6OVb0",
+      "title": "MALA (feat. Anuel AA)",
+      "artist": "6ix9ine, Anuel AA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:28:45.442Z"
+    },
+    {
+      "id": "5vxLe6Svx74LUNq0Znrf1V",
+      "title": "אהבה כנה",
+      "artist": "Neria Hovav",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:28:45.442Z"
+    },
     {
       "id": "7KLksY3eoBE9ehQrXcpgwQ",
       "title": "זה אתה",
