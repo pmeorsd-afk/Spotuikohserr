@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11188,
-  "last_updated": "2026-12-15T12:01:20.475Z",
+  "version": 11190,
+  "last_updated": "2026-12-15T12:01:24.864Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6xOiC7SgWCFsipcM69jIDO",
+      "title": "Piano",
+      "artist": "Werenoi, GIMS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:24.864Z"
+    },
+    {
+      "id": "6ewQE1dNPv9qqlnB1CxrvM",
+      "title": "Mind Mischief",
+      "artist": "Tame Impala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:24.864Z"
+    },
     {
       "id": "4Hff1IjRbLGeLgFgxvHflk",
       "title": "DARE (feat. Shaun Ryder & Roses Gabor)",
