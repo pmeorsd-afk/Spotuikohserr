@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11250,
-  "last_updated": "2026-12-15T18:42:36.529Z",
+  "version": 11251,
+  "last_updated": "2026-12-15T18:43:11.855Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5bdx9G3tqcrszg65bABWt5",
+      "title": "האמנם (את תלכי בשדה)",
+      "artist": "Shlomi Saranga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:11.855Z"
+    },
     {
       "id": "1XeGAB97NRD91sOsU9jeRs",
       "title": "Automatic",
