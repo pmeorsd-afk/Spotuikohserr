@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11155,
-  "last_updated": "2026-12-15T11:58:51.990Z",
+  "version": 11157,
+  "last_updated": "2026-12-15T11:58:56.019Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6qAWJdpqAhaE6Yqy15Omax",
+      "title": "Strangers In The Night - Remastered ) The Frank Sinatra Collection",
+      "artist": "Frank Sinatra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:56.019Z"
+    },
+    {
+      "id": "6UGpcXcENaUqQKPc6oqOe4",
+      "title": "The Book of Love",
+      "artist": "The Magnetic Fields",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:56.019Z"
+    },
     {
       "id": "5DeXQ3qADuDmqsosnZAK3o",
       "title": "I Want to Know What Love Is - 2008 Remaster",
