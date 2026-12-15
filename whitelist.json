@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11261,
-  "last_updated": "2026-12-15T18:43:49.191Z",
+  "version": 11262,
+  "last_updated": "2026-12-15T18:43:53.734Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XUhm8HUzw0BFNf7NKk1E4",
+      "title": "Pégate",
+      "artist": "Standly",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:53.734Z"
+    },
     {
       "id": "46HNZY1i7O6jwTA7Slo2PI",
       "title": "My Universe",
