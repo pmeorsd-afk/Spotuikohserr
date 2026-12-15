@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11241,
-  "last_updated": "2026-12-15T13:09:12.822Z",
+  "version": 11243,
+  "last_updated": "2026-12-15T13:09:16.598Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JcNysfWVWaMS7R6vzGB2k",
+      "title": "Robarte un Beso",
+      "artist": "Carlos Vives, Sebastian Yatra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T13:09:16.598Z"
+    },
+    {
+      "id": "4JA49QkyBs2TogxXRKqWR2",
+      "title": "Memories",
+      "artist": "Xcho, MACAN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T13:09:16.598Z"
+    },
     {
       "id": "2DAULesb1U4Qz4FSTZpEUJ",
       "title": "Por Fin Te Encontré",
