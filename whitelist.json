@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11258,
-  "last_updated": "2026-12-15T18:43:39.193Z",
+  "version": 11260,
+  "last_updated": "2026-12-15T18:43:44.661Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "71uYkWcQuqEAyyxwT1wQoe",
+      "title": "על פי תנועת הרכבות",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:44.661Z"
+    },
+    {
+      "id": "2cRtuTadVm0JzoW4NNTIqI",
+      "title": "Candy",
+      "artist": "Plan B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:44.661Z"
+    },
     {
       "id": "6YKZKm01THHjT8mMcaXWnM",
       "title": "אין לי אהבה",
