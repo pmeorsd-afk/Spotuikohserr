@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11375,
-  "last_updated": "2026-12-15T20:52:27.839Z",
+  "version": 11376,
+  "last_updated": "2026-12-15T20:52:32.496Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ryf43D7QKV4M6iHml3h4o",
+      "title": "בריאת העולם",
+      "artist": "Haim Israel, Nati Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:52:32.496Z"
+    },
     {
       "id": "5gnBslkAejVgwOZ8HNzP3M",
       "title": "בוא ילדי",
