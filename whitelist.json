@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11197,
-  "last_updated": "2026-12-15T12:02:34.235Z",
+  "version": 11199,
+  "last_updated": "2026-12-15T12:02:38.694Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ak4JXeONvywF8bZs9YbIW",
+      "title": "רחוב סומסום",
+      "artist": "סנופקינים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:02:38.694Z"
+    },
+    {
+      "id": "2QJY23JG5UVbs6SDHQINHd",
+      "title": "רק אלוקים",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:02:38.694Z"
+    },
     {
       "id": "7CFVtjbrMmbVyRHoGX0JxW",
       "title": "מריומה",
