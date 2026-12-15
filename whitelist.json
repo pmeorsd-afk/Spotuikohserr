@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11276,
-  "last_updated": "2026-12-15T18:44:42.715Z",
+  "version": 11277,
+  "last_updated": "2026-12-15T18:44:47.517Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mw3zId9qOGkWlBogptIB1",
+      "title": "CHICA ATRACTIVA",
+      "artist": "FloyyMenor, Lewis Somes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:47.517Z"
+    },
     {
       "id": "0s2BwueTHEKFjXlYf9GVLk",
       "title": "שר מאהבה",
