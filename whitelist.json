@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11381,
-  "last_updated": "2026-12-15T20:58:59.938Z",
+  "version": 11384,
+  "last_updated": "2026-12-15T20:59:04.742Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:7CTMcob_jIE",
+      "title": "הכל ורוד",
+      "artist": "אפוקליפסה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:59:04.742Z"
+    },
+    {
+      "id": "1nh2vR1M5KJvMrtUgTbG6I",
+      "title": "בזמן האחרון",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:59:04.742Z"
+    },
+    {
+      "id": "0N4RpHNLs8KiizcvC6OnI3",
+      "title": "בזמן האחרון - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:59:04.742Z"
+    },
     {
       "id": "2ecOiztHexLhowbqS5xnpP",
       "title": "432 Hz Deep Theta Meditation",
