@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11389,
-  "last_updated": "2026-12-15T21:48:04.711Z",
+  "version": 11391,
+  "last_updated": "2026-12-15T21:48:09.254Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Cz9a0HWDYG4sbtd2JS0mq",
+      "title": "הלב יתעורר",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T21:48:09.254Z"
+    },
+    {
+      "id": "1bhJBUi9cXjXCOEGvNLLw6",
+      "title": "אוהד שרוף",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T21:48:09.254Z"
+    },
     {
       "id": "7zewMooDOc2wSHPwL3lyBb",
       "title": "Abaye Ve'rava - אביי ורבא",
