@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11310,
-  "last_updated": "2026-12-15T18:46:31.005Z",
+  "version": 11312,
+  "last_updated": "2026-12-15T18:46:35.906Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0SfRvkI1Tz6DOvkgVoklT4",
+      "title": "Uncover one love",
+      "artist": "Djmacjuniocell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:35.906Z"
+    },
+    {
+      "id": "3TR9w3v7XOf0tHEajf2dNR",
+      "title": "Linkup",
+      "artist": "Iso Indies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:35.906Z"
+    },
     {
       "id": "12R696Bpd3z3XFWkggs1O2",
       "title": "Free Foo",
