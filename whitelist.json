@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11330,
-  "last_updated": "2026-12-15T18:47:40.277Z",
+  "version": 11332,
+  "last_updated": "2026-12-15T18:47:45.863Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2AYEOC02WLhUiOoaig2SEH",
+      "title": "Out of My League",
+      "artist": "Fitz and The Tantrums",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:45.863Z"
+    },
+    {
+      "id": "5o126gjHW5VqsPQb7Rf2IM",
+      "title": "Instant Crush (feat. Julian Casablancas)",
+      "artist": "Daft Punk, Julian Casablancas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:45.863Z"
+    },
     {
       "id": "4kha6sARGjqzoZOG0qS8I5",
       "title": "Zombie - Afro House",
