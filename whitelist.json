@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11280,
-  "last_updated": "2026-12-15T18:44:56.809Z",
+  "version": 11282,
+  "last_updated": "2026-12-15T18:45:01.395Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CJ31BEjjl1tPIj0CKi9kH",
+      "title": "Sapés comme jamais (feat. Niska) - Pilule bleue",
+      "artist": "GIMS, Niska",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:01.395Z"
+    },
+    {
+      "id": "34dx8DACTJsc3rsJdaEIQw",
+      "title": "Papaoutai",
+      "artist": "Stromae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:01.395Z"
+    },
     {
       "id": "4XLXS10SZ9BrSUVywNwmzl",
       "title": "Bela",
