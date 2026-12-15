@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11174,
-  "last_updated": "2026-12-15T11:59:56.913Z",
+  "version": 11175,
+  "last_updated": "2026-12-15T12:00:02.358Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ANprWfKB8UoNggroXtfUv",
+      "title": "You are the only one",
+      "artist": "Sergey Lazarev",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:00:02.358Z"
+    },
     {
       "id": "5CNRRqcfxEe96xDaxUaYCJ",
       "title": "Heaven Is Here",
