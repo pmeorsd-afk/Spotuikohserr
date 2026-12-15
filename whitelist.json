@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11157,
-  "last_updated": "2026-12-15T11:58:56.019Z",
+  "version": 11158,
+  "last_updated": "2026-12-15T11:59:00.508Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "07iHAswcApphvyllRDQrEa",
+      "title": "Nothing Compares 2 U",
+      "artist": "Sinéad O'Connor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:00.508Z"
+    },
     {
       "id": "6qAWJdpqAhaE6Yqy15Omax",
       "title": "Strangers In The Night - Remastered ) The Frank Sinatra Collection",
