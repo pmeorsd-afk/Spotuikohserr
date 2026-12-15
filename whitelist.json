@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11307,
-  "last_updated": "2026-12-15T18:46:26.292Z",
+  "version": 11310,
+  "last_updated": "2026-12-15T18:46:31.005Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "12R696Bpd3z3XFWkggs1O2",
+      "title": "Free Foo",
+      "artist": "Foogiano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:31.005Z"
+    },
+    {
+      "id": "2w5gIrPuqVUZJJ9iwNygkG",
+      "title": "Next Please",
+      "artist": "Mardyny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:31.005Z"
+    },
+    {
+      "id": "4vOTz1kznr5mDvk3lAHwFD",
+      "title": "We the Best",
+      "artist": "Myth Of Unity",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:31.005Z"
+    },
     {
       "id": "4ss5dbCWS90LRINPRxDjE6",
       "title": "600 Racks",
