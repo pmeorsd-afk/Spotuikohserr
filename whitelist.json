@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11271,
-  "last_updated": "2026-12-15T18:44:28.147Z",
+  "version": 11272,
+  "last_updated": "2026-12-15T18:44:32.784Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58son9HwAiNUz1Utm14hYJ",
+      "title": "שער החיים",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:32.784Z"
+    },
     {
       "id": "0JGTfiC4Z41GEEpMYLbWwO",
       "title": "Gata Only (Remix)",
