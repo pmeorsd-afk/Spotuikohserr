@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11367,
-  "last_updated": "2026-12-15T20:34:01.812Z",
+  "version": 11368,
+  "last_updated": "2026-12-15T20:34:06.093Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7cwLbWHs42c8JmrW9BJZos",
+      "title": "German",
+      "artist": "EO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:34:06.093Z"
+    },
     {
       "id": "2kebNtlS7DqWE54Z66FZIt",
       "title": "Keep Your Head Up",
