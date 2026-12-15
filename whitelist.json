@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11278,
-  "last_updated": "2026-12-15T18:44:52.307Z",
+  "version": 11280,
+  "last_updated": "2026-12-15T18:44:56.809Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XLXS10SZ9BrSUVywNwmzl",
+      "title": "Bela",
+      "artist": "Oseias Gime, Button Rose, Kletuz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:56.809Z"
+    },
+    {
+      "id": "5NsOnvpjvH9sCz8TyVOmOz",
+      "title": "Désolé",
+      "artist": "Sexion d'Assaut",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:56.809Z"
+    },
     {
       "id": "7pvrmNfukNltsvlOOe2C2a",
       "title": "AIN'T YOUR B*TCH",
