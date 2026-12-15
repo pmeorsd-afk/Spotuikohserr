@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11325,
-  "last_updated": "2026-12-15T18:47:23.900Z",
+  "version": 11327,
+  "last_updated": "2026-12-15T18:47:29.422Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7hJP4yhnFg9Pq4KtMmclIT",
+      "title": "שירי שינה לתינוקות מנגינת לילה",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:29.422Z"
+    },
+    {
+      "id": "2K7W7iXlIa6mt5XO479vzy",
+      "title": "Drown",
+      "artist": "EBEN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:47:29.422Z"
+    },
     {
       "id": "1dDfSQisLmZhhAJ3XhdKkx",
       "title": "Mana Flows",
