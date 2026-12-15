@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11349,
-  "last_updated": "2026-12-15T18:48:32.273Z",
+  "version": 11350,
+  "last_updated": "2026-12-15T19:02:36.898Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xIzkKqp7oe37NEVrcPjGS",
+      "title": "TROLLZ",
+      "artist": "6ix9ine, Nicki Minaj",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:02:36.898Z"
+    },
     {
       "id": "62oLxos6R04SVYL1lXidvu",
       "title": "2 Slippery (feat. BossMan Dlow)",
