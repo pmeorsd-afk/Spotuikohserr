@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11344,
-  "last_updated": "2026-12-15T18:48:17.366Z",
+  "version": 11346,
+  "last_updated": "2026-12-15T18:48:22.158Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "285hMzLhJwHVLe9QT9qilk",
+      "title": "Breakeven",
+      "artist": "The Script",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:22.158Z"
+    },
+    {
+      "id": "4TIhMVCkqOrurzy7qyyjQx",
+      "title": "Melech",
+      "artist": "Simcha Jacoby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:48:22.158Z"
+    },
     {
       "id": "0GziAumw4zM5pz8rA41c0b",
       "title": "הרעות",
