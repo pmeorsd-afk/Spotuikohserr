@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11221,
-  "last_updated": "2026-12-15T12:05:22.559Z",
+  "version": 11222,
+  "last_updated": "2026-12-15T12:05:28.529Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2uzZpkdWJw8ZR1KGlgX4ty",
+      "title": "חושב עליה",
+      "artist": "Idan Yaniv, ליאור דטאקר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:05:28.529Z"
+    },
     {
       "id": "48zFZh27QU5qsrBjn4C2FA",
       "title": "Vaina Loca",
