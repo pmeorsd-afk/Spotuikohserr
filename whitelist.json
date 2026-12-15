@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11233,
-  "last_updated": "2026-12-15T12:28:54.140Z",
+  "version": 11234,
+  "last_updated": "2026-12-15T12:41:07.444Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Al0Kpd4VrRZ0Z4kTThNPa",
+      "title": "Volví a Nacer",
+      "artist": "Carlos Vives",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:41:07.444Z"
+    },
     {
       "id": "4s0XFC3J6bRc0o8BhBGCUO",
       "title": "הלב והמעיין",
