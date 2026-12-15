@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11167,
-  "last_updated": "2026-12-15T11:59:34.061Z",
+  "version": 11169,
+  "last_updated": "2026-12-15T11:59:38.862Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pZmzPmIxYKzskFkJTkFwP",
+      "title": "בקבוק על המרפסת",
+      "artist": "Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:38.862Z"
+    },
+    {
+      "id": "4fwtP5khM1iEoa6BP1QQsX",
+      "title": "Chocolat (feat. Awa Imani)",
+      "artist": "Lartiste, Awa Imani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:38.862Z"
+    },
     {
       "id": "69uB6YytnIM2YtKAFifbVT",
       "title": "Heaven Knows My Name",
