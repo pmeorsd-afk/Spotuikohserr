@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11369,
-  "last_updated": "2026-12-15T20:34:12.215Z",
+  "version": 11370,
+  "last_updated": "2026-12-15T20:34:16.710Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3zU9rdflI65tK4dkkNSp77",
+      "title": "Heroes (we could be)",
+      "artist": "Alesso, Tove Lo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T20:34:16.710Z"
+    },
     {
       "id": "1rkd9AlXkSvg0ALnAx7iNb",
       "title": "זוכר אותנו",
