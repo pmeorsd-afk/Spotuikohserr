@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11145,
-  "last_updated": "2026-12-15T11:58:19.440Z",
+  "version": 11146,
+  "last_updated": "2026-12-15T11:58:24.020Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gVF2GmmmU1h3tiQSNnoxW",
+      "title": "You're Not Alone",
+      "artist": "Olive",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:24.020Z"
+    },
     {
       "id": "3b0bJag8rgKaYcRBuaChQC",
       "title": "ותוסף אסתר",
