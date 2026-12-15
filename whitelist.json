@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11234,
-  "last_updated": "2026-12-15T12:41:07.444Z",
+  "version": 11235,
+  "last_updated": "2026-12-15T12:41:11.107Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2L2zLsybbySytu4RI5z3aK",
+      "title": "Ella Es Mi Fiesta",
+      "artist": "Carlos Vives",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:41:11.107Z"
+    },
     {
       "id": "6Al0Kpd4VrRZ0Z4kTThNPa",
       "title": "Volví a Nacer",
