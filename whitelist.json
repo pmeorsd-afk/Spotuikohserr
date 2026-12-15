@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11290,
-  "last_updated": "2026-12-15T18:45:36.468Z",
+  "version": 11292,
+  "last_updated": "2026-12-15T18:45:41.992Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pSpNlqyYsSjdVKdrxvgHn",
+      "title": "Mo Chicken (feat. French Montana)",
+      "artist": "BossMan Dlow, French Montana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:41.992Z"
+    },
+    {
+      "id": "388TMEQacQ8rSEEoP6hffv",
+      "title": "Pressure",
+      "artist": "Witchitaw Slim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:41.992Z"
+    },
     {
       "id": "1dHrqeqT6HZeBiirww4ryJ",
       "title": "The Trip Continues",
