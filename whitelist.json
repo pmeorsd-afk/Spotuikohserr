@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11254,
-  "last_updated": "2026-12-15T18:43:26.210Z",
+  "version": 11255,
+  "last_updated": "2026-12-15T18:43:30.717Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BsvzSvw98mLqpZznMjuLX",
+      "title": "ZIZI",
+      "artist": "Ozuna, Omar Courtz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:43:30.717Z"
+    },
     {
       "id": "2ODAJ2vPpbKyhEjs7XRiyF",
       "title": "שר עופר לוי - מתוך חדר החזרות",
