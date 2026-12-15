@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11299,
-  "last_updated": "2026-12-15T18:45:56.874Z",
+  "version": 11301,
+  "last_updated": "2026-12-15T18:46:01.364Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3lsOd2UXiKRZalwRVqvQsD",
+      "title": "I See Why",
+      "artist": "Moneybagg Yo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:01.364Z"
+    },
+    {
+      "id": "0SN26lNl4kDUjil8Z7yLjq",
+      "title": "Reverse Psychology",
+      "artist": "Temper City",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:46:01.364Z"
+    },
     {
       "id": "5EId1m4DNwTf3at31w8bPJ",
       "title": "El Farsante",
