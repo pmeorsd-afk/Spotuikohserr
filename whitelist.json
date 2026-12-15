@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11265,
-  "last_updated": "2026-12-15T18:44:03.462Z",
+  "version": 11266,
+  "last_updated": "2026-12-15T18:44:08.161Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2btNsI4OvcVl7SAHQQDHFB",
+      "title": "Mírame",
+      "artist": "Blessd, Ovy On The Drums",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:08.161Z"
+    },
     {
       "id": "6P7hFYOwVc5JaCaWkmVTaT",
       "title": "תרקדי",
