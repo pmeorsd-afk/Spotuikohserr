@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11160,
-  "last_updated": "2026-12-15T11:59:10.119Z",
+  "version": 11162,
+  "last_updated": "2026-12-15T11:59:15.247Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -5292,6 +5292,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53uQlJf7olPyqiWKNgkLDN",
+      "title": "Ace Of Wands",
+      "artist": "Akasha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:15.247Z"
+    },
+    {
+      "id": "52hsj9IiWytx8nm0BODCPo",
+      "title": "L.S.D",
+      "artist": "Hallucinogen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:59:15.247Z"
+    },
     {
       "id": "2V4A1lYgPT5gjffHHnXwP3",
       "title": "קאקדילה",
