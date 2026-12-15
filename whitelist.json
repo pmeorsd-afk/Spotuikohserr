@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11286,
-  "last_updated": "2026-12-15T18:45:23.369Z",
+  "version": 11288,
+  "last_updated": "2026-12-15T18:45:27.914Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JBfPAlnz4nAjkTSKinOZ2",
+      "title": "FDO - Bonus",
+      "artist": "Pooh Shiesty",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:27.914Z"
+    },
+    {
+      "id": "4l5lF04xjhTfYSopCXc4FU",
+      "title": "All There",
+      "artist": "Jeezy, Bankroll Fresh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:27.914Z"
+    },
     {
       "id": "3jvJIo9MbqqLQ6s5FUQ823",
       "title": "WTF GOIN (feat. 21 Savage)",
