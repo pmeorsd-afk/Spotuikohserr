@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11361,
-  "last_updated": "2026-12-15T19:29:39.880Z",
+  "version": 11362,
+  "last_updated": "2026-12-15T19:48:51.441Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2SGyf0hCuB81F85cHXuRjl",
+      "title": "So Cold",
+      "artist": "Balu Brigada",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T19:48:51.441Z"
+    },
     {
       "id": "5ZkAx8zjLiSs1nMmBwJoZS",
       "title": "When Can I See You Again? - From \"Wreck-It Ralph\"/Soundtrack Version",
