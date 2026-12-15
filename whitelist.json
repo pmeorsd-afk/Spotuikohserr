@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11143,
-  "last_updated": "2026-12-15T11:58:14.754Z",
+  "version": 11145,
+  "last_updated": "2026-12-15T11:58:19.440Z",
   "artists": [
+    {
+      "id": "2a1LxqIZrfdcmbW71PPdZE",
+      "canonical_name": "ישיבת בני צבי",
+      "aliases": [
+        "ישיבת בני צבי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:19.440Z"
+    },
     {
       "id": "3a4vEcDW0FzLgVkU8MQKaK",
       "canonical_name": "איתם",
@@ -5281,6 +5292,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3b0bJag8rgKaYcRBuaChQC",
+      "title": "ותוסף אסתר",
+      "artist": "להקת אורות, ישיבת בני צבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T11:58:19.440Z"
+    },
     {
       "id": "3TjewuZyuIMtiPwMr937Wg",
       "title": "Not over Yet - Perfecto Edit",
