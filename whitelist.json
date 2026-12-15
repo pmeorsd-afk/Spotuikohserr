@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11191,
-  "last_updated": "2026-12-15T12:01:30.917Z",
+  "version": 11192,
+  "last_updated": "2026-12-15T12:01:35.565Z",
   "artists": [
     {
       "id": "4rrHXAb1bEJEE0qrJqEmcW",
@@ -5314,6 +5314,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5PXsZaT8cOxb4mXrA20PMQ",
+      "title": "Baila Baila Baila",
+      "artist": "Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T12:01:35.565Z"
+    },
     {
       "id": "7vaHVmMKvajDN4IwtNslnI",
       "title": "Par amour",
