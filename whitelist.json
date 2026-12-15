@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11387,
-  "last_updated": "2026-12-15T21:16:29.275Z",
+  "version": 11388,
+  "last_updated": "2026-12-15T21:16:34.299Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LArL1WfuR0TtzoBss9O5H",
+      "title": "Laasos - לעשות",
+      "artist": "Moishy Schwartz, Yanky Green",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T21:16:34.299Z"
+    },
     {
       "id": "4wn7nVPu4GtfgaZRwMsLwN",
       "title": "Matonoh Toivoh",
