@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11297,
-  "last_updated": "2026-12-15T18:45:52.129Z",
+  "version": 11299,
+  "last_updated": "2026-12-15T18:45:56.874Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5EId1m4DNwTf3at31w8bPJ",
+      "title": "El Farsante",
+      "artist": "Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:56.874Z"
+    },
+    {
+      "id": "4AqF2ck3poQOxxKLa8WkYT",
+      "title": "7.62 God",
+      "artist": "Pooh Shiesty",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:56.874Z"
+    },
     {
       "id": "5LxpDOalyKhYAbcApcy17d",
       "title": "SO GO HEAD",
