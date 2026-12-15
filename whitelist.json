@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11292,
-  "last_updated": "2026-12-15T18:45:41.992Z",
+  "version": 11293,
+  "last_updated": "2026-12-15T18:45:46.365Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KlbAYe9uDsdIb4kcU5YsH",
+      "title": "Better Than Ever",
+      "artist": "Vic Sage",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:45:46.365Z"
+    },
     {
       "id": "5pSpNlqyYsSjdVKdrxvgHn",
       "title": "Mo Chicken (feat. French Montana)",
