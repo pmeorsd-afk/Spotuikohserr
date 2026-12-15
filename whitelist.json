@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11264,
-  "last_updated": "2026-12-15T18:43:58.729Z",
+  "version": 11265,
+  "last_updated": "2026-12-15T18:44:03.462Z",
   "artists": [
     {
       "id": "1Qc2bbJZNvRBHXvIT6cFOH",
@@ -5336,6 +5336,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6P7hFYOwVc5JaCaWkmVTaT",
+      "title": "תרקדי",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:44:03.462Z"
+    },
     {
       "id": "2UW7JaomAMuX9pZrjVpHAU",
       "title": "La Bebe - Remix",
