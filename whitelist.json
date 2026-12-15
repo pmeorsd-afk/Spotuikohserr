@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11178,
-  "last_updated": "2026-12-15T12:00:13.365Z",
+  "version": 11179,
+  "last_updated": "2026-12-15T12:00:18.923Z",
   "artists": [
     {
       "id": "2a1LxqIZrfdcmbW71PPdZE",
@@ -87851,6 +87851,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-14T18:50:36.812Z"
+    },
+    {
+      "id": "17c51e1ad57844264620c1fb13479c3ea4d52095db11cf0e",
+      "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761700000591030aa5f240b250125cb5c9356",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-15T12:00:18.923Z"
     }
   ],
   "search_images": [
