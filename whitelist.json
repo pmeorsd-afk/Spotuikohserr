@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11245,
-  "last_updated": "2026-12-15T18:42:04.126Z",
+  "version": 11247,
+  "last_updated": "2026-12-15T18:42:09.245Z",
   "artists": [
     {
       "id": "34PrAKI1e5DOYwwvlAIwBR",
@@ -5325,6 +5325,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bk5TCRJT3ekpg4rbTvrXZ",
+      "title": "Дорогу молодым (Prod. by Karimbeatz)",
+      "artist": "Goro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:42:09.245Z"
+    },
+    {
+      "id": "059bcIhyc2SBwm6sw2AZzd",
+      "title": "Te Vi",
+      "artist": "Piso 21, Micro TDH",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-15T18:42:09.245Z"
+    },
     {
       "id": "2C2TGgFzrTRIOdQS1vUN5h",
       "title": "Ginza",
