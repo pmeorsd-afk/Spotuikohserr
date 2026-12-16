@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11437,
-  "last_updated": "2026-12-16T11:48:12.009Z",
+  "version": 11438,
+  "last_updated": "2026-12-16T11:48:16.675Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hKgwx4vPENaoSIN0cpZ59",
+      "title": "Lonely No More - Acoustic",
+      "artist": "Rob Thomas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:16.675Z"
+    },
     {
       "id": "4tzP91HHev23iOQCdbD0x5",
       "title": "החברים ברחו לי",
