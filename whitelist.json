@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11570,
-  "last_updated": "2026-12-16T18:52:57.862Z",
+  "version": 11573,
+  "last_updated": "2026-12-16T18:53:03.161Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oiyzPYcG5mgxffDsCWZ6X",
+      "title": "כמו פרפר",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:03.161Z"
+    },
+    {
+      "id": "3T06rGO2dVEntMvym0vpQu",
+      "title": "Empty",
+      "artist": "Juice WRLD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:03.161Z"
+    },
+    {
+      "id": "4yhT3hlDDz230dKFVcm5Tb",
+      "title": "רוח לילה",
+      "artist": "Ofer Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:03.161Z"
+    },
     {
       "id": "6A4hgJdwriera4WSUl4moW",
       "title": "Weight On Me",
