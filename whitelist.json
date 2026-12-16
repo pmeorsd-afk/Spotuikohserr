@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11405,
-  "last_updated": "2026-12-16T11:46:24.727Z",
+  "version": 11407,
+  "last_updated": "2026-12-16T11:46:29.522Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6sHBvzRsuGunQTfCk18KXi",
+      "title": "Bailando por Ahi",
+      "artist": "Juan Magán",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:29.522Z"
+    },
+    {
+      "id": "6cJLfIqwh0tCKRjYM3WpZ5",
+      "title": "Darte un Beso",
+      "artist": "Prince Royce",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:29.522Z"
+    },
     {
       "id": "34dg2JBsFPXav0mo2VhFwG",
       "title": "Voice of north",
