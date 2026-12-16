@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11445,
-  "last_updated": "2026-12-16T11:48:36.790Z",
+  "version": 11447,
+  "last_updated": "2026-12-16T11:48:41.479Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0QbJEm7Hz1yoZjO6doihbD",
+      "title": "אמא תמיד אמרה",
+      "artist": "טליסמאן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:41.479Z"
+    },
+    {
+      "id": "4AmeqAPHFBIAXE8WXrYhpT",
+      "title": "מייחל לבואך",
+      "artist": "Shimi Ron",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:41.479Z"
+    },
     {
       "id": "7wBOjV4TIq2YzPFDc3mFmA",
       "title": "Price Tag - Sped Up",
