@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11403,
-  "last_updated": "2026-12-16T11:46:19.579Z",
+  "version": 11405,
+  "last_updated": "2026-12-16T11:46:24.727Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34dg2JBsFPXav0mo2VhFwG",
+      "title": "Voice of north",
+      "artist": "CYNTHIA COX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:24.727Z"
+    },
+    {
+      "id": "2OjXqGygbV9EiO4dk9TzgX",
+      "title": "F*CK AROUND AND DIE",
+      "artist": "Outlaw RapNation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:24.727Z"
+    },
     {
       "id": "456xBIOmLRoLzCvCzZrWge",
       "title": "Safari",
