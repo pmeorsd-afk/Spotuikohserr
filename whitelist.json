@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11509,
-  "last_updated": "2026-12-16T12:26:21.805Z",
+  "version": 11510,
+  "last_updated": "2026-12-16T12:26:25.916Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3NqzZ9c9mUiKrsEUHceN3c",
+      "title": "Swollen",
+      "artist": "Bent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:25.916Z"
+    },
     {
       "id": "2DP0vWxcHtO4Y6i6tvfTCN",
       "title": "Remember",
