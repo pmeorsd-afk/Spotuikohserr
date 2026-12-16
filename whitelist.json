@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11407,
-  "last_updated": "2026-12-16T11:46:29.522Z",
+  "version": 11408,
+  "last_updated": "2026-12-16T11:46:34.002Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "71iAechwVKGu26pahzFL0k",
+      "title": "Cuando Nadie Ve",
+      "artist": "Morat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:34.002Z"
+    },
     {
       "id": "6sHBvzRsuGunQTfCk18KXi",
       "title": "Bailando por Ahi",
