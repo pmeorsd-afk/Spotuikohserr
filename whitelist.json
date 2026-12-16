@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11493,
-  "last_updated": "2026-12-16T11:50:58.952Z",
+  "version": 11494,
+  "last_updated": "2026-12-16T11:51:03.323Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "55htqHPMaOkOQxlRIEifxZ",
+      "title": "מעוז צור",
+      "artist": "יעקב מרקוסון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:51:03.323Z"
+    },
     {
       "id": "6emDtNpF5C6Byosoxn3GoD",
       "title": "Blue Monday",
