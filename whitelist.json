@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11471,
-  "last_updated": "2026-12-16T11:49:53.371Z",
+  "version": 11472,
+  "last_updated": "2026-12-16T11:49:58.734Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7duACChN0fO3s3DcJOUVmG",
+      "title": "בלילה",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:58.734Z"
+    },
     {
       "id": "1Qk375wjdeNv068ZyB5l8d",
       "title": "Enjoy the Ride - feat. Judie Tzuke",
