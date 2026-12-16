@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11467,
-  "last_updated": "2026-12-16T11:49:36.855Z",
+  "version": 11468,
+  "last_updated": "2026-12-16T11:49:41.874Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:m4D6tdEv8Ng",
+      "title": "אהבת השם",
+      "artist": "Ben Zur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:41.874Z"
+    },
     {
       "id": "youtube:y5Nxw7lWIBo",
       "title": "בית מזכוכית",
