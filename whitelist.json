@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11629,
-  "last_updated": "2026-12-16T19:27:44.375Z",
+  "version": 11630,
+  "last_updated": "2026-12-16T19:41:05.159Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0YRRGpjzeTlehsDMZ4myJ5",
+      "title": "מכופף הבננות",
+      "artist": "Arik Einstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T19:41:05.159Z"
+    },
     {
       "id": "3H46d8yKy2KA38ZKBECK4X",
       "title": "Finding My Feet",
