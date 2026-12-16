@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11412,
-  "last_updated": "2026-12-16T11:46:52.034Z",
+  "version": 11413,
+  "last_updated": "2026-12-16T11:46:57.768Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LDTkZ4LPV7CaVQV2zFnke",
+      "title": "מודעות עצמית",
+      "artist": "שי בן ארויה, ליאל ג'ורנו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:57.768Z"
+    },
     {
       "id": "2VTCuDxKljCW5dCp8cxlzB",
       "title": "סיפור ישן",
