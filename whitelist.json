@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11476,
-  "last_updated": "2026-12-16T11:50:03.154Z",
+  "version": 11478,
+  "last_updated": "2026-12-16T11:50:07.615Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7A0jLbzwArFMQedGmLAhaU",
+      "title": "לא חוזר אחורה",
+      "artist": "סטילה, חובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:07.615Z"
+    },
+    {
+      "id": "6dGYJnHZ2N1rpuBbJq6es9",
+      "title": "אוחילה",
+      "artist": "Elior Zandani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:07.615Z"
+    },
     {
       "id": "2BndJYJQ17UcEeUFJP5JmY",
       "title": "Paradise Circus",
