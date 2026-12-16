@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11478,
-  "last_updated": "2026-12-16T11:50:07.615Z",
+  "version": 11480,
+  "last_updated": "2026-12-16T11:50:11.961Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "793aqjK9JsCEWvUhuKicGd",
+      "title": "כמה אפסים",
+      "artist": "Avihai Naftali",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:11.961Z"
+    },
+    {
+      "id": "0NTSwjegwCGXjm5zMX12VW",
+      "title": "Otherwise",
+      "artist": "Morcheeba",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:11.961Z"
+    },
     {
       "id": "7A0jLbzwArFMQedGmLAhaU",
       "title": "לא חוזר אחורה",
