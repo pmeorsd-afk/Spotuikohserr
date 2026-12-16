@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11586,
-  "last_updated": "2026-12-16T18:54:01.459Z",
+  "version": 11588,
+  "last_updated": "2026-12-16T18:54:06.309Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4K3pdJtaHzsK6XwvxfnJI9",
+      "title": "I Bet The Title",
+      "artist": "Blacktop",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:06.309Z"
+    },
+    {
+      "id": "0QBDmhUqCEFtxA6OoAktKC",
+      "title": "Lonely (feat. Young Scooter) - Remix",
+      "artist": "Speaker Knockerz, Young Scooter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:06.309Z"
+    },
     {
       "id": "6dEPa7HFFOBC4A6kdGjwdX",
       "title": "Friends to Lovers",
