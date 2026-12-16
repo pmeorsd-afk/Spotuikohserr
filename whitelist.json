@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11627,
-  "last_updated": "2026-12-16T19:09:13.536Z",
+  "version": 11628,
+  "last_updated": "2026-12-16T19:10:22.254Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3H46d8yKy2KA38ZKBECK4X",
+      "title": "Finding My Feet",
+      "artist": "JERUB",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T19:10:22.254Z"
+    },
     {
       "id": "1Wh4f7xKkh2N2ZjbDGxh8W",
       "title": "Ten Times Worse",
