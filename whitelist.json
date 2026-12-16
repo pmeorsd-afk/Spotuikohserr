@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11462,
-  "last_updated": "2026-12-16T11:49:21.903Z",
+  "version": 11464,
+  "last_updated": "2026-12-16T11:49:26.741Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7biQkknj6nAmu87p4Pdlbk",
+      "title": "Total Disguise",
+      "artist": "Serhat, Viktor Lazlo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:26.741Z"
+    },
+    {
+      "id": "30qGaZmdZrTPrikQuAXROS",
+      "title": "קונקשן לליבך",
+      "artist": "אור אדרי - בן לולו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:26.741Z"
+    },
     {
       "id": "youtube:SXRxs902aw4",
       "title": "פוקח עיניים",
