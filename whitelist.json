@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11545,
-  "last_updated": "2026-12-16T18:50:26.055Z",
+  "version": 11546,
+  "last_updated": "2026-12-16T18:50:43.759Z",
   "artists": [
+    {
+      "id": "6EidJ9WNvfCMdwpqVkHvqP",
+      "canonical_name": "Lenitas Harmony",
+      "aliases": [
+        "Lenitas Harmony"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:50:43.759Z"
+    },
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
       "canonical_name": "חיים פולק",
