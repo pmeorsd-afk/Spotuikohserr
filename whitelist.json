@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11634,
-  "last_updated": "2026-12-16T20:08:54.574Z",
+  "version": 11635,
+  "last_updated": "2026-12-16T20:08:59.319Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:re3Gj-Q70Bc",
+      "title": "אפוקליפסה - נגד כל הסיכויים",
+      "artist": "אפוקליפסה הערוץ הרשמי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:08:59.319Z"
+    },
     {
       "id": "youtube:wmppDI_tpz4",
       "title": "אפוקליפסה - נכות רגשית",
