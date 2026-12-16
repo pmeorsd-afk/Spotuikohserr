@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11584,
-  "last_updated": "2026-12-16T18:53:56.297Z",
+  "version": 11586,
+  "last_updated": "2026-12-16T18:54:01.459Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dEPa7HFFOBC4A6kdGjwdX",
+      "title": "Friends to Lovers",
+      "artist": "Kevin Chung",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:01.459Z"
+    },
+    {
+      "id": "20Qzs32nMoi0qlaOqEObPd",
+      "title": "W2LEEZY",
+      "artist": "Justin Rarri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:01.459Z"
+    },
     {
       "id": "0J6UvGEMuJvzPKvlDbBvLz",
       "title": "Adam & Eve",
