@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11575,
-  "last_updated": "2026-12-16T18:53:08.510Z",
+  "version": 11576,
+  "last_updated": "2026-12-16T18:53:14.072Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "26BMsCXJpD7eYtP7ufhApC",
+      "title": "Outside (Better Days)",
+      "artist": "Blueface, OG Bobby Billions",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:14.072Z"
+    },
     {
       "id": "4qZLvqy5Wg4sgQ9gKusb1B",
       "title": "Not So Bad (Leans Gone Cold)",
