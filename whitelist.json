@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11411,
-  "last_updated": "2026-12-16T11:46:44.758Z",
+  "version": 11412,
+  "last_updated": "2026-12-16T11:46:52.034Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2VTCuDxKljCW5dCp8cxlzB",
+      "title": "סיפור ישן",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:52.034Z"
+    },
     {
       "id": "77fL8ATR0dpUDLI0XLmDBV",
       "title": "Orbiter",
