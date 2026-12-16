@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11505,
-  "last_updated": "2026-12-16T12:23:02.378Z",
+  "version": 11506,
+  "last_updated": "2026-12-16T12:26:12.507Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hGy2eLcmC8eKx7qr1tOqx",
+      "title": "Beautiful Girls",
+      "artist": "Sean Kingston",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:12.507Z"
+    },
     {
       "id": "09j7kPcaKRM0JiFgr70LnT",
       "title": "האהבה הישנה",
