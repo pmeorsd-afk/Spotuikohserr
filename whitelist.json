@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11416,
-  "last_updated": "2026-12-16T11:47:03.392Z",
+  "version": 11419,
+  "last_updated": "2026-12-16T11:47:08.351Z",
   "artists": [
+    {
+      "id": "1PHKczpeJwq4toEZ7KBoZZ",
+      "canonical_name": "חיים פולק",
+      "aliases": [
+        "חיים פולק"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:08.351Z"
+    },
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
       "canonical_name": "דניאל ישראל",
@@ -5347,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sTc75CCyIw4FPs6cXkOe7",
+      "title": "Save Room",
+      "artist": "John Legend",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:08.351Z"
+    },
+    {
+      "id": "1EIDXiQdejU2jahVr2TYMf",
+      "title": "Dance With Me Tonight",
+      "artist": "Marietta Fafouti, Katerina Bournaka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:08.351Z"
+    },
     {
       "id": "7tdHGsmZhgvg4u0lpdYUdi",
       "title": "שמחת יום טוב",
