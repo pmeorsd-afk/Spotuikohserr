@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11408,
-  "last_updated": "2026-12-16T11:46:34.002Z",
+  "version": 11410,
+  "last_updated": "2026-12-16T11:46:39.161Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rDYKMOuCq4kYmaMcDuLO3",
+      "title": "מחרוזת סוד המזלות",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:39.161Z"
+    },
     {
       "id": "71iAechwVKGu26pahzFL0k",
       "title": "Cuando Nadie Ve",
@@ -89929,6 +89938,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-15T12:00:18.923Z"
+    },
+    {
+      "id": "847957656d016ca6dab5bba38a29d71b07a6bfa8db328d78",
+      "url": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/topic/upbeat/4G9NDjRyZFDlJKMRL8hx3S/en",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-16T11:46:39.161Z"
     }
   ],
   "search_images": [
