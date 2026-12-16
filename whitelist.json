@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11402,
-  "last_updated": "2026-12-16T11:46:15.530Z",
+  "version": 11403,
+  "last_updated": "2026-12-16T11:46:19.579Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "456xBIOmLRoLzCvCzZrWge",
+      "title": "Safari",
+      "artist": "J Balvin, Pharrell Williams, BIA, Sky Rompiendo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:19.579Z"
+    },
     {
       "id": "7lOzUJzsELALh5FQsPKTEn",
       "title": "Humanos a Marte",
