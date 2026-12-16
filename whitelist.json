@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11600,
-  "last_updated": "2026-12-16T18:54:52.957Z",
+  "version": 11602,
+  "last_updated": "2026-12-16T18:54:57.381Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1woxfUqNlTLk14HFvZgzte",
+      "title": "אנצל",
+      "artist": "Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:57.381Z"
+    },
+    {
+      "id": "4hyyqhO9s5nvCJng5Mpv00",
+      "title": "I Beat The Train",
+      "artist": "Bo Switchblade",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:57.381Z"
+    },
     {
       "id": "719EJi81gecfj46PX2k7Fv",
       "title": "Lovesick",
