@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11555,
-  "last_updated": "2026-12-16T18:51:49.307Z",
+  "version": 11556,
+  "last_updated": "2026-12-16T18:52:18.676Z",
   "artists": [
+    {
+      "id": "48o5eFRaB5dWk9vsT83DXJ",
+      "canonical_name": "Serge Praded",
+      "aliases": [
+        "Serge Praded"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:18.676Z"
+    },
     {
       "id": "6NtVze6vSYtDCWDXi8AYdW",
       "canonical_name": "Moonlight Mirage",
