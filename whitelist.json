@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11510,
-  "last_updated": "2026-12-16T12:26:25.916Z",
+  "version": 11511,
+  "last_updated": "2026-12-16T12:26:30.669Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6J8j3SkIFWRR2IaqDNIBum",
+      "title": "Fire Burning (feat. Pitbull)",
+      "artist": "Sean Kingston, Pitbull",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:30.669Z"
+    },
     {
       "id": "3NqzZ9c9mUiKrsEUHceN3c",
       "title": "Swollen",
