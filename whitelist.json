@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11547,
-  "last_updated": "2026-12-16T18:50:52.660Z",
+  "version": 11549,
+  "last_updated": "2026-12-16T18:50:58.357Z",
   "artists": [
     {
       "id": "6NtVze6vSYtDCWDXi8AYdW",
@@ -5380,6 +5380,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xm1puvbLw7uDKiYwEG64Y",
+      "title": "Hardest Ese Ever",
+      "artist": "That Mexican OT",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:50:58.357Z"
+    },
+    {
+      "id": "5QrldYecPx7otrOPp4KOw3",
+      "title": "I Handle My Own",
+      "artist": "Rhett Blood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:50:58.357Z"
+    },
     {
       "id": "3uOQdkuWv1iPtRQW6H7eEj",
       "title": "Soft Whisper Of The Forest",
