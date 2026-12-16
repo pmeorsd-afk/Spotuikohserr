@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11643,
-  "last_updated": "2026-12-16T20:35:55.687Z",
+  "version": 11644,
+  "last_updated": "2026-12-16T20:54:32.707Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DUpPjxB55Mb9TrOrm45E3",
+      "title": "מחרוזת צלצולי פעמונים",
+      "artist": "היוצרים, יואב יצחק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:54:32.707Z"
+    },
     {
       "id": "643Lqq20Nr2uIZKey9JAuH",
       "title": "לבכות לך",
