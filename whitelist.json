@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11468,
-  "last_updated": "2026-12-16T11:49:41.874Z",
+  "version": 11470,
+  "last_updated": "2026-12-16T11:49:47.882Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xA6u2mvxtV1IxvToCKNON",
+      "title": "Discover Me",
+      "artist": "Ian Ikon, Maria Zlatani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:47.882Z"
+    },
+    {
+      "id": "2ZJZ6rqbGFGiXxBkzvsH5B",
+      "title": "Gained the World - feat. Amanda Zamolo",
+      "artist": "Morcheeba, Amanda Zamolo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:47.882Z"
+    },
     {
       "id": "youtube:m4D6tdEv8Ng",
       "title": "אהבת השם",
