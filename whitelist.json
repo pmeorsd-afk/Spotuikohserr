@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11497,
-  "last_updated": "2026-12-16T11:51:18.040Z",
+  "version": 11499,
+  "last_updated": "2026-12-16T11:51:23.216Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6aaV3fCQJVVsElJc1pcBPL",
+      "title": "Valid Without Photo",
+      "artist": "Sofa Surfers, Mani Obeya",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:51:23.216Z"
+    },
+    {
+      "id": "3kKVqFF4pv4EXeQe428zl2",
+      "title": "Protection",
+      "artist": "Massive Attack, Tracey Thorn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:51:23.216Z"
+    },
     {
       "id": "1BQlFMbF8D0V0gutMmeSaA",
       "title": "Blind My Mind",
