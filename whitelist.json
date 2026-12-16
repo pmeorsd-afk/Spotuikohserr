@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11526,
-  "last_updated": "2026-12-16T18:47:15.996Z",
+  "version": 11528,
+  "last_updated": "2026-12-16T18:47:20.884Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "12P1XMdKVQ2Ju0kX4xgPBK",
+      "title": "Homeland - From \"Spirit: Stallion Of The Cimarron\" Soundtrack",
+      "artist": "Hans Zimmer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:20.884Z"
+    },
+    {
+      "id": "06Fora692aYFlELT7HQcl2",
+      "title": "Private Road",
+      "artist": "Bent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:20.884Z"
+    },
     {
       "id": "4NuUMINSOHYveoXHgzUP5j",
       "title": "Romantic Flight",
