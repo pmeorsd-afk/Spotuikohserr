@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11464,
-  "last_updated": "2026-12-16T11:49:26.741Z",
+  "version": 11465,
+  "last_updated": "2026-12-16T11:49:31.887Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:WxJsXiMtKpI",
+      "title": "נועם בתן - היום (לייב במנורה 2026)",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:31.887Z"
+    },
     {
       "id": "7biQkknj6nAmu87p4Pdlbk",
       "title": "Total Disguise",
