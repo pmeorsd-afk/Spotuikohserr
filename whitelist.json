@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11588,
-  "last_updated": "2026-12-16T18:54:06.309Z",
+  "version": 11590,
+  "last_updated": "2026-12-16T18:54:11.794Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6nOWlsO3oBGDhOK0GS67aQ",
+      "title": "dark professional",
+      "artist": "Riostra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:11.794Z"
+    },
+    {
+      "id": "3Zcv9IeYgCvEhxFTfsduaQ",
+      "title": "Lil Boat",
+      "artist": "88GLAM",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:11.794Z"
+    },
     {
       "id": "4K3pdJtaHzsK6XwvxfnJI9",
       "title": "I Bet The Title",
