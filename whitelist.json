@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11637,
-  "last_updated": "2026-12-16T20:09:20.611Z",
+  "version": 11638,
+  "last_updated": "2026-12-16T20:09:28.605Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27NovPIUIRrOZoCHxABJwK",
+      "title": "INDUSTRY BABY (feat. Jack Harlow)",
+      "artist": "Lil Nas X, Jack Harlow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:09:28.605Z"
+    },
     {
       "id": "youtube:dh7hNiK7y9s",
       "title": "9 מ\"מ (אפוקליפסה) - כל מה ששורט",
