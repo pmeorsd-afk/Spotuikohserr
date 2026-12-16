@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11522,
-  "last_updated": "2026-12-16T18:47:02.450Z",
+  "version": 11523,
+  "last_updated": "2026-12-16T18:47:06.133Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1GiM6FU0cl4ncCTj4L03Ym",
+      "title": "The Spoils",
+      "artist": "Massive Attack, Hope Sandoval",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:06.133Z"
+    },
     {
       "id": "5GbVzc6Ex5LYlLJqzRQhuy",
       "title": "Mystery of Love",
