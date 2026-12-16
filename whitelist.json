@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11641,
-  "last_updated": "2026-12-16T20:16:16.779Z",
+  "version": 11642,
+  "last_updated": "2026-12-16T20:35:51.202Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "71gq6wGamTbqhB8PRlcPvs",
+      "title": "אדום",
+      "artist": "Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:35:51.202Z"
+    },
     {
       "id": "50But4XctlBYGuQ4GKEyOT",
       "title": "נתת לי אותה",
