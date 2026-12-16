@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11480,
-  "last_updated": "2026-12-16T11:50:11.961Z",
+  "version": 11482,
+  "last_updated": "2026-12-16T11:50:16.597Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XpJO7x4y6MLdwo5QU2sA8",
+      "title": "Goodnight Moon",
+      "artist": "Shivaree",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:16.597Z"
+    },
+    {
+      "id": "5tjqhNKvt5j2FTAeJ8Xjiq",
+      "title": "אף אחד לא זכה באהבה",
+      "artist": "Vic Ohana Jan, Nitan Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:16.597Z"
+    },
     {
       "id": "793aqjK9JsCEWvUhuKicGd",
       "title": "כמה אפסים",
