@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11602,
-  "last_updated": "2026-12-16T18:54:57.381Z",
+  "version": 11605,
+  "last_updated": "2026-12-16T18:55:02.585Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0TXMvaQeFDyK1sdJzMt1Yi",
+      "title": "paid in dirt",
+      "artist": "Jett Blue",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:02.585Z"
+    },
+    {
+      "id": "0FB5ILDICqwK6xj7W1RP9u",
+      "title": "Hall of Fame",
+      "artist": "The Script",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:02.585Z"
+    },
+    {
+      "id": "13jprtAV7tDyboeer8E0A1",
+      "title": "no gold on my hand",
+      "artist": "Buck Mercy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:02.585Z"
+    },
     {
       "id": "1woxfUqNlTLk14HFvZgzte",
       "title": "אנצל",
