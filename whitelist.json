@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11620,
-  "last_updated": "2026-12-16T18:55:39.750Z",
+  "version": 11621,
+  "last_updated": "2026-12-16T18:55:51.875Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40a82F3K2UTbeoLlXXXZBd",
+      "title": "Lo Que Pasó, Pasó",
+      "artist": "Daddy Yankee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:51.875Z"
+    },
     {
       "id": "18XlJEroUwFo0tLZxscgXE",
       "title": "Lost",
