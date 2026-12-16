@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11592,
-  "last_updated": "2026-12-16T18:54:22.484Z",
+  "version": 11594,
+  "last_updated": "2026-12-16T18:54:27.711Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Am3fwJi1NF1sD2McZfVWi",
+      "title": "Topanga",
+      "artist": "Trippie Redd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:27.711Z"
+    },
+    {
+      "id": "06s3QtMJVXw1AJX3UfvZG1",
+      "title": "Hasta Que Dios Diga",
+      "artist": "Anuel AA, Bad Bunny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:27.711Z"
+    },
     {
       "id": "6nOWlsO3oBGDhOK0GS67aQ",
       "title": "dark professional",
