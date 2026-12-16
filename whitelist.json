@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11529,
-  "last_updated": "2026-12-16T18:47:25.978Z",
+  "version": 11530,
+  "last_updated": "2026-12-16T18:47:31.522Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0S7XIu0dn63ayGxjefd5It",
+      "title": "Forbidden Friendship",
+      "artist": "John Powell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:31.522Z"
+    },
     {
       "id": "6zK6tHtbYjmc8zesa7e8br",
       "title": "Original - Remastered",
