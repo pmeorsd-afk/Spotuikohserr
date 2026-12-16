@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11523,
-  "last_updated": "2026-12-16T18:47:06.133Z",
+  "version": 11524,
+  "last_updated": "2026-12-16T18:47:10.988Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3l1bpC1lrAZ911bplYydPb",
+      "title": "Courtyard Apocalypse",
+      "artist": "Alexandre Desplat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:10.988Z"
+    },
     {
       "id": "1GiM6FU0cl4ncCTj4L03Ym",
       "title": "The Spoils",
