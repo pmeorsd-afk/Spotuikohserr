@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11459,
-  "last_updated": "2026-12-16T11:49:10.074Z",
+  "version": 11461,
+  "last_updated": "2026-12-16T11:49:15.189Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lQr9rDrcy1wywWhX7hzxv",
+      "title": "Adios",
+      "artist": "Zimpala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:15.189Z"
+    },
+    {
+      "id": "5gW8CwStSOep4f7LvMrf8S",
+      "title": "Ladino Song",
+      "artist": "Oi Va Voi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:15.189Z"
+    },
     {
       "id": "73awNm2nHlTkUilOkrk7MR",
       "title": "5:15",
