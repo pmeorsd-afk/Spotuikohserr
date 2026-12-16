@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11565,
-  "last_updated": "2026-12-16T18:52:47.053Z",
+  "version": 11568,
+  "last_updated": "2026-12-16T18:52:52.670Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ya8ejoKgw906Y8LWclqrp",
+      "title": "Racks in the Middle (feat. Roddy Ricch and Hit-Boy)",
+      "artist": "Nipsey Hussle, Roddy Ricch, Hit-Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:52.670Z"
+    },
+    {
+      "id": "6PkRNUvByY3Wb6UJjSWZ49",
+      "title": "The Bottom",
+      "artist": "C Clip Beatz, Roddy Ricch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:52.670Z"
+    },
+    {
+      "id": "0EF4KrU0dJ0lBEkqMyzlIi",
+      "title": "Love Reign O'er Me",
+      "artist": "The Who",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:52.670Z"
+    },
     {
       "id": "7IgNgM3S0M3TqXEvSBWB73",
       "title": "The Rock",
