@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11442,
-  "last_updated": "2026-12-16T11:48:26.943Z",
+  "version": 11443,
+  "last_updated": "2026-12-16T11:48:31.789Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3fTPxECrrq7Zl5IIPDJEEY",
+      "title": "Cut My Hair",
+      "artist": "The Who",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:31.789Z"
+    },
     {
       "id": "0bNdtECaLZcHA4B9QPjeUk",
       "title": "The Real Me",
