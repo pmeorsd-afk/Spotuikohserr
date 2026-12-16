@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11578,
-  "last_updated": "2026-12-16T18:53:18.730Z",
+  "version": 11579,
+  "last_updated": "2026-12-16T18:53:22.884Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21CkzgKCBCq5V4XKjiGSIj",
+      "title": "Stay High",
+      "artist": "Juice WRLD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:22.884Z"
+    },
     {
       "id": "4wBzWNjUMwQg541J8cAciN",
       "title": "Die Young (feat. 347aidan)",
