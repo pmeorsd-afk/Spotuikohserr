@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11556,
-  "last_updated": "2026-12-16T18:52:18.676Z",
+  "version": 11557,
+  "last_updated": "2026-12-16T18:52:23.747Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BOstQsB5CCUOe1a2pJkeL",
+      "title": "מחרוזת: זה הזמן לסלוח",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:23.747Z"
+    },
     {
       "id": "6OEwMGucMyqLuxeJBtOCKM",
       "title": "Music for deep sleep and relaxation",
