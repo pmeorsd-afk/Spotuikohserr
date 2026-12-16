@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11447,
-  "last_updated": "2026-12-16T11:48:41.479Z",
+  "version": 11449,
+  "last_updated": "2026-12-16T11:48:45.803Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6uIamhPtriYGY0T7v3pgyB",
+      "title": "Somewhere Else",
+      "artist": "Federico Aubele, Melody Gardot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:45.803Z"
+    },
+    {
+      "id": "4yLKrbpfDou64pknD62S2U",
+      "title": "I'm One",
+      "artist": "The Who",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:45.803Z"
+    },
     {
       "id": "0QbJEm7Hz1yoZjO6doihbD",
       "title": "אמא תמיד אמרה",
