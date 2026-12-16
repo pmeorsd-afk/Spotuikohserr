@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11626,
-  "last_updated": "2026-12-16T19:08:51.650Z",
+  "version": 11627,
+  "last_updated": "2026-12-16T19:09:13.536Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Wh4f7xKkh2N2ZjbDGxh8W",
+      "title": "Ten Times Worse",
+      "artist": "Someone Else's Rain",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T19:09:13.536Z"
+    },
     {
       "id": "2hHPU9YQKYOLbMGmSbk4Ic",
       "title": "Under the Radar",
