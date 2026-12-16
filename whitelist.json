@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11607,
-  "last_updated": "2026-12-16T18:55:07.490Z",
+  "version": 11609,
+  "last_updated": "2026-12-16T18:55:11.797Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0lDpYvVgYylNs792Xnwks2",
+      "title": "Always Ready 2 Run",
+      "artist": "Blackmouth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:11.797Z"
+    },
+    {
+      "id": "43LjOAYjued7JYfgTW7aXZ",
+      "title": "DEAD MAN SMIRK",
+      "artist": "Southern Phantoms",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:11.797Z"
+    },
     {
       "id": "3RhFwpzEmldHJFA2jGNhQ5",
       "title": "Was It Real",
