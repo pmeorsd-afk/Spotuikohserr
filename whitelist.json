@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11573,
-  "last_updated": "2026-12-16T18:53:03.161Z",
+  "version": 11575,
+  "last_updated": "2026-12-16T18:53:08.510Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4qZLvqy5Wg4sgQ9gKusb1B",
+      "title": "Not So Bad (Leans Gone Cold)",
+      "artist": "Rae Sremmurd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:08.510Z"
+    },
+    {
+      "id": "5IwqKgwUuKiNKtbEJjK0en",
+      "title": "Oouuh",
+      "artist": "Fredo Bang",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:08.510Z"
+    },
     {
       "id": "0oiyzPYcG5mgxffDsCWZ6X",
       "title": "כמו פרפר",
