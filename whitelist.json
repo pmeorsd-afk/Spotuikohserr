@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11461,
-  "last_updated": "2026-12-16T11:49:15.189Z",
+  "version": 11462,
+  "last_updated": "2026-12-16T11:49:21.903Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:SXRxs902aw4",
+      "title": "פוקח עיניים",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:49:21.903Z"
+    },
     {
       "id": "6lQr9rDrcy1wywWhX7hzxv",
       "title": "Adios",
