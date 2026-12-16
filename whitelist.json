@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11506,
-  "last_updated": "2026-12-16T12:26:12.507Z",
+  "version": 11507,
+  "last_updated": "2026-12-16T12:26:17.503Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3SAwljDF42OZ2WF504Z2fi",
+      "title": "נכות רגשית",
+      "artist": "Apocalipsa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:17.503Z"
+    },
     {
       "id": "1hGy2eLcmC8eKx7qr1tOqx",
       "title": "Beautiful Girls",
