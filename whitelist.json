@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11495,
-  "last_updated": "2026-12-16T11:51:08.939Z",
+  "version": 11496,
+  "last_updated": "2026-12-16T11:51:14.166Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41GuiJkDxfMUryXZbe9uRr",
+      "title": "מחרוזת אלול",
+      "artist": "קובי מירסקי, ישיבת רש\"י",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:51:14.166Z"
+    },
     {
       "id": "1zCn7jmXyfLW4mqyl3Vqsb",
       "title": "One of These Mornings",
