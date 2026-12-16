@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11397,
-  "last_updated": "2026-12-16T11:46:00.639Z",
+  "version": 11399,
+  "last_updated": "2026-12-16T11:46:05.651Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0UjbeGg7L23UJoBnQbi4yM",
+      "title": "סטלות (קאבר)",
+      "artist": "גפן גרינברג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:05.651Z"
+    },
+    {
+      "id": "3euOa8U8cnPgMtLrjDDy8u",
+      "title": "לבד על המיטה + וואי - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:05.651Z"
+    },
     {
       "id": "27ze5t5tIDPlVits0KRbxT",
       "title": "El Perdedor",
