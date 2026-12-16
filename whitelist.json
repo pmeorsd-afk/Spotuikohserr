@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11400,
-  "last_updated": "2026-12-16T11:46:10.565Z",
+  "version": 11402,
+  "last_updated": "2026-12-16T11:46:15.530Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7lOzUJzsELALh5FQsPKTEn",
+      "title": "Humanos a Marte",
+      "artist": "Chayanne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:15.530Z"
+    },
+    {
+      "id": "0atfY1ew83Ql9nNnJiD2t5",
+      "title": "Bonita",
+      "artist": "J Balvin, Jowell & Randy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:15.530Z"
+    },
     {
       "id": "3UI9I3e1g1y5T3SMfdgfGO",
       "title": "Colgando en tus manos (con Marta Sánchez)",
