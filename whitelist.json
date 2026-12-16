@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11511,
-  "last_updated": "2026-12-16T12:26:30.669Z",
+  "version": 11512,
+  "last_updated": "2026-12-16T12:28:32.257Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01TuObJVd7owWchVRuQbQw",
+      "title": "#thatPOWER",
+      "artist": "will.i.am, Justin Bieber",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:28:32.257Z"
+    },
     {
       "id": "6J8j3SkIFWRR2IaqDNIBum",
       "title": "Fire Burning (feat. Pitbull)",
