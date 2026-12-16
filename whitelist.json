@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11568,
-  "last_updated": "2026-12-16T18:52:52.670Z",
+  "version": 11570,
+  "last_updated": "2026-12-16T18:52:57.862Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6A4hgJdwriera4WSUl4moW",
+      "title": "Weight On Me",
+      "artist": "Sheff G, Sleepy Hallow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:57.862Z"
+    },
+    {
+      "id": "0RLKbfl2iZZyDdAHDbAHkw",
+      "title": "Project Dreams",
+      "artist": "Marshmello, Roddy Ricch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:52:57.862Z"
+    },
     {
       "id": "6ya8ejoKgw906Y8LWclqrp",
       "title": "Racks in the Middle (feat. Roddy Ricch and Hit-Boy)",
