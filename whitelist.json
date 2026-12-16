@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11399,
-  "last_updated": "2026-12-16T11:46:05.651Z",
+  "version": 11400,
+  "last_updated": "2026-12-16T11:46:10.565Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3UI9I3e1g1y5T3SMfdgfGO",
+      "title": "Colgando en tus manos (con Marta Sánchez)",
+      "artist": "Carlos Baute, Marta Sánchez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:10.565Z"
+    },
     {
       "id": "0UjbeGg7L23UJoBnQbi4yM",
       "title": "סטלות (קאבר)",
