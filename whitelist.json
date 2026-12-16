@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11542,
-  "last_updated": "2026-12-16T18:49:06.164Z",
+  "version": 11544,
+  "last_updated": "2026-12-16T18:49:10.846Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ZwBFPv0p6TzhD8Vfb6J9j",
+      "title": "שינה מרגיעה ב-432 הרץ – מוזיקת לילה",
+      "artist": "Lenitas Harmony, Teramid Music.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:49:10.846Z"
+    },
+    {
+      "id": "6MbhjBsn3wSrJpXow9OUSp",
+      "title": "GIVE IT ALL",
+      "artist": "BigXthaPlug",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:49:10.846Z"
+    },
     {
       "id": "7KVPsVMOK3NL7subwJ0dZj",
       "title": "Who You Foolin",
