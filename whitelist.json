@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11617,
-  "last_updated": "2026-12-16T18:55:30.128Z",
+  "version": 11619,
+  "last_updated": "2026-12-16T18:55:35.160Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1CJ47A9BE3zhxwOLWqshvZ",
+      "title": "כבר לא כזה",
+      "artist": "נדב חנציס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:35.160Z"
+    },
+    {
+      "id": "42tjyCC2rvOGBsapCYIDap",
+      "title": "את על הלב שלי",
+      "artist": "נדב חנציס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:55:35.160Z"
+    },
     {
       "id": "1HKbWgJm1kYJvuU1yl7Aoy",
       "title": "I Am The Sea",
