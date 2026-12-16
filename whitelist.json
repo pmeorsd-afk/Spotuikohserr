@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11504,
-  "last_updated": "2026-12-16T12:15:23.049Z",
+  "version": 11505,
+  "last_updated": "2026-12-16T12:23:02.378Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09j7kPcaKRM0JiFgr70LnT",
+      "title": "האהבה הישנה",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:23:02.378Z"
+    },
     {
       "id": "25hSb3fNB8XWowvSrty4s8",
       "title": "Think Twice",
