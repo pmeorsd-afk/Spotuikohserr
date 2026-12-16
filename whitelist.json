@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11520,
-  "last_updated": "2026-12-16T18:46:51.441Z",
+  "version": 11521,
+  "last_updated": "2026-12-16T18:46:57.896Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dYaFUrx5sn4vRbyn0AzWK",
+      "title": "עבר פלילי",
+      "artist": "יוסף חיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:46:57.896Z"
+    },
     {
       "id": "6eDApnV9Jdb1nYahOlbbUh",
       "title": "One Time",
