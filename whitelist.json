@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11596,
-  "last_updated": "2026-12-16T18:54:37.214Z",
+  "version": 11597,
+  "last_updated": "2026-12-16T18:54:41.998Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hUPOCqOukEl03lOs16DtN",
+      "title": "Lover Of Mine",
+      "artist": "5 Seconds of Summer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:54:41.998Z"
+    },
     {
       "id": "6dX5y0Wa8W83qDBymeia8n",
       "title": "Tricky",
