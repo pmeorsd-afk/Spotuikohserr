@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11521,
-  "last_updated": "2026-12-16T18:46:57.896Z",
+  "version": 11522,
+  "last_updated": "2026-12-16T18:47:02.450Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GbVzc6Ex5LYlLJqzRQhuy",
+      "title": "Mystery of Love",
+      "artist": "Sufjan Stevens",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:47:02.450Z"
+    },
     {
       "id": "7dYaFUrx5sn4vRbyn0AzWK",
       "title": "עבר פלילי",
