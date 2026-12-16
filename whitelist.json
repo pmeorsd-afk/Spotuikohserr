@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11484,
-  "last_updated": "2026-12-16T11:50:26.895Z",
+  "version": 11486,
+  "last_updated": "2026-12-16T11:50:31.075Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5y7DaS3jAc9eZzcSOoUIwU",
+      "title": "Una Locura",
+      "artist": "Ozuna, J Balvin, Chencho Corleone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:31.075Z"
+    },
+    {
+      "id": "0FHCSr9zTvjYT3Z7FkcUY1",
+      "title": "Ven Bailalo - Reggaeton Mix",
+      "artist": "Angel Y Khriz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:31.075Z"
+    },
     {
       "id": "279LczresTWVkCsdLwgJSZ",
       "title": "Love's a Stranger",
