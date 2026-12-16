@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11546,
-  "last_updated": "2026-12-16T18:50:43.759Z",
+  "version": 11547,
+  "last_updated": "2026-12-16T18:50:52.660Z",
   "artists": [
+    {
+      "id": "6NtVze6vSYtDCWDXi8AYdW",
+      "canonical_name": "Moonlight Mirage",
+      "aliases": [
+        "Moonlight Mirage"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:50:52.660Z"
+    },
     {
       "id": "6EidJ9WNvfCMdwpqVkHvqP",
       "canonical_name": "Lenitas Harmony",
