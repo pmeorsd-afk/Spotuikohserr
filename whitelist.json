@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11623,
-  "last_updated": "2026-12-16T18:56:00.890Z",
+  "version": 11624,
+  "last_updated": "2026-12-16T19:04:08.195Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XUsGyO1emW5HizPPRoKnP",
+      "title": "Love You Right",
+      "artist": "Chanin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T19:04:08.195Z"
+    },
     {
       "id": "4lh0nTg431kh1pihkaBKIB",
       "title": "אהבת עולם - Ahavat Olam",
