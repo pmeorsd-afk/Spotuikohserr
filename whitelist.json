@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11639,
-  "last_updated": "2026-12-16T20:09:33.664Z",
+  "version": 11640,
+  "last_updated": "2026-12-16T20:12:17.561Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5kITqlHH4ZJXWbczDmvWQB",
+      "title": "Start Again (with Vegas Jones)",
+      "artist": "OneRepublic, Vegas Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:12:17.561Z"
+    },
     {
       "id": "youtube:862PZHPoZLw",
       "title": "אודימן & 9 מ\"מ - באמת אחים (Prod. By FlashBack | אפוקליפסה)",
