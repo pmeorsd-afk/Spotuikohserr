@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11544,
-  "last_updated": "2026-12-16T18:49:10.846Z",
+  "version": 11545,
+  "last_updated": "2026-12-16T18:50:26.055Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3uOQdkuWv1iPtRQW6H7eEj",
+      "title": "Soft Whisper Of The Forest",
+      "artist": "Moonlight Mirage",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:50:26.055Z"
+    },
     {
       "id": "3ZwBFPv0p6TzhD8Vfb6J9j",
       "title": "שינה מרגיעה ב-432 הרץ – מוזיקת לילה",
