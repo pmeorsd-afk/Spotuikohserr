@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11395,
-  "last_updated": "2026-12-16T11:45:55.259Z",
+  "version": 11397,
+  "last_updated": "2026-12-16T11:46:00.639Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27ze5t5tIDPlVits0KRbxT",
+      "title": "El Perdedor",
+      "artist": "Aventura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:00.639Z"
+    },
+    {
+      "id": "74bGXEHIb2JPEHI3YpyBoc",
+      "title": "שום דבר ממך",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:46:00.639Z"
+    },
     {
       "id": "72YttnPRxyHe8zCG50jYhj",
       "title": "NO BATIDÃO - Slowed",
