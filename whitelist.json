@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11576,
-  "last_updated": "2026-12-16T18:53:14.072Z",
+  "version": 11578,
+  "last_updated": "2026-12-16T18:53:18.730Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4wBzWNjUMwQg541J8cAciN",
+      "title": "Die Young (feat. 347aidan)",
+      "artist": "Sleepy Hallow, 347aidan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:18.730Z"
+    },
+    {
+      "id": "1ERmOm8uBAtMNm4v37m8Xt",
+      "title": "גשם טפטף",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:53:18.730Z"
+    },
     {
       "id": "26BMsCXJpD7eYtP7ufhApC",
       "title": "Outside (Better Days)",
