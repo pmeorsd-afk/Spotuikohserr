@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11419,
-  "last_updated": "2026-12-16T11:47:08.351Z",
+  "version": 11421,
+  "last_updated": "2026-12-16T11:47:12.724Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7miQy9hI0WevxPPe4DcbmN",
+      "title": "סוודר-קאבר",
+      "artist": "היוצרים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:12.724Z"
+    },
+    {
+      "id": "1CmHIlutM5gz3oDgpqrI0E",
+      "title": "Love Story",
+      "artist": "Monsieur Minimal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:12.724Z"
+    },
     {
       "id": "3sTc75CCyIw4FPs6cXkOe7",
       "title": "Save Room",
