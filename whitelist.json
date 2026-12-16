@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11507,
-  "last_updated": "2026-12-16T12:26:17.503Z",
+  "version": 11509,
+  "last_updated": "2026-12-16T12:26:21.805Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DP0vWxcHtO4Y6i6tvfTCN",
+      "title": "Remember",
+      "artist": "Groove Armada",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:21.805Z"
+    },
+    {
+      "id": "69WYO71kHQ349OreZm9HxA",
+      "title": "Why?",
+      "artist": "GusGus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T12:26:21.805Z"
+    },
     {
       "id": "3SAwljDF42OZ2WF504Z2fi",
       "title": "נכות רגשית",
