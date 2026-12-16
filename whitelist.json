@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11632,
-  "last_updated": "2026-12-16T20:08:34.524Z",
+  "version": 11633,
+  "last_updated": "2026-12-16T20:08:39.023Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6FvSS3Goz7OC8oCC2eWqe8",
+      "title": "Jalebi Baby (Tesher x Jason Derulo)",
+      "artist": "Tesher, Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:08:39.023Z"
+    },
     {
       "id": "youtube:A-qQkuQigK8",
       "title": "תן לי לבד",
