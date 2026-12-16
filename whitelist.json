@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11483,
-  "last_updated": "2026-12-16T11:50:21.446Z",
+  "version": 11484,
+  "last_updated": "2026-12-16T11:50:26.895Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "279LczresTWVkCsdLwgJSZ",
+      "title": "Love's a Stranger",
+      "artist": "Warhaus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:50:26.895Z"
+    },
     {
       "id": "1kWgLB20nu1jxtPPE6AHNA",
       "title": "ביזנס",
