@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11630,
-  "last_updated": "2026-12-16T19:41:05.159Z",
+  "version": 11631,
+  "last_updated": "2026-12-16T20:08:30.358Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mATp9d7wmghAHvOV47pFy",
+      "title": "מי יודע מדוע ולמה לובשת הזברה פיג`מה",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T20:08:30.358Z"
+    },
     {
       "id": "0YRRGpjzeTlehsDMZ4myJ5",
       "title": "מכופף הבננות",
