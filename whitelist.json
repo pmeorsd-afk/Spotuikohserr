@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11449,
-  "last_updated": "2026-12-16T11:48:45.803Z",
+  "version": 11451,
+  "last_updated": "2026-12-16T11:48:50.750Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2WJ8fPLaTEPfep22iCw44u",
+      "title": "מחרוזת זר בעולם",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:50.750Z"
+    },
+    {
+      "id": "164fXVq2STSUorItsuHg6o",
+      "title": "The Dirty Jobs",
+      "artist": "The Who",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:48:50.750Z"
+    },
     {
       "id": "6uIamhPtriYGY0T7v3pgyB",
       "title": "Somewhere Else",
