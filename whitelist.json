@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11622,
-  "last_updated": "2026-12-16T18:55:56.218Z",
+  "version": 11623,
+  "last_updated": "2026-12-16T18:56:00.890Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4lh0nTg431kh1pihkaBKIB",
+      "title": "אהבת עולם - Ahavat Olam",
+      "artist": "אלנתן, Yaakov Shwekey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:56:00.890Z"
+    },
     {
       "id": "4lJNen4SMTIJMahALc3DcB",
       "title": "Thunderclouds (feat. Sia, Diplo, and Labrinth)",
