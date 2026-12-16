@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11518,
-  "last_updated": "2026-12-16T18:46:31.472Z",
+  "version": 11519,
+  "last_updated": "2026-12-16T18:46:45.916Z",
   "artists": [
     {
       "id": "1PHKczpeJwq4toEZ7KBoZZ",
@@ -5358,6 +5358,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4j5ffIFh7bFT7GZciP1TCy",
+      "title": "10,000 Hours (with Justin Bieber)",
+      "artist": "Dan + Shay, Justin Bieber",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T18:46:45.916Z"
+    },
     {
       "id": "6AAaMqpMVkscrwOOKu791A",
       "title": "At the River",
