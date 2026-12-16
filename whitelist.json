@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11413,
-  "last_updated": "2026-12-16T11:46:57.768Z",
+  "version": 11416,
+  "last_updated": "2026-12-16T11:47:03.392Z",
   "artists": [
     {
       "id": "764rWEaOJkUJ02Vbih3tN0",
@@ -5347,6 +5347,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tdHGsmZhgvg4u0lpdYUdi",
+      "title": "שמחת יום טוב",
+      "artist": "יואלי דוידוביץ, שוכי גולדשטיין, הרשי סגל, חיים פולק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:03.392Z"
+    },
+    {
+      "id": "4gPnKC5eNWa3pjMocIPeL7",
+      "title": "That Ain’t You",
+      "artist": "Mulaa Joans",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:03.392Z"
+    },
+    {
+      "id": "01pgHbtziFmLnaIdTbz3FK",
+      "title": "Bella Luna",
+      "artist": "Jason Mraz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-16T11:47:03.392Z"
+    },
     {
       "id": "1LDTkZ4LPV7CaVQV2zFnke",
       "title": "מודעות עצמית",
