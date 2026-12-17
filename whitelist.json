@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11919,
-  "last_updated": "2026-12-17T22:39:58.958Z",
+  "version": 11921,
+  "last_updated": "2026-12-17T22:40:03.656Z",
   "artists": [
+    {
+      "id": "4sNHVozYrrv9jadu7PWgI8",
+      "canonical_name": "Chaim Ghoori",
+      "aliases": [
+        "Chaim Ghoori"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:40:03.656Z"
+    },
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
       "canonical_name": "עמי כהן",
@@ -5622,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3lo5tBaiUmNXsIWGPuD0yn",
+      "title": "Mamleches Kohanim",
+      "artist": "Thank You Hashem, Chaim Ghoori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:40:03.656Z"
+    },
     {
       "id": "youtube:4aUBc2CCpI4",
       "title": "טונה - אבודים בחלל מארח את Tuna - Lost in Space ft. A-WA \\\\ A-WA",
