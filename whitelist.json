@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11682,
-  "last_updated": "2026-12-17T18:56:31.608Z",
+  "version": 11685,
+  "last_updated": "2026-12-17T18:56:36.691Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:6WqvYZiEDrM",
+      "title": "דני סנדרסון ומזי כהן - זה הכל בשבילך",
+      "artist": "שלישיית גשר הירקון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:36.691Z"
+    },
+    {
+      "id": "youtube:3Fg4o2WiG9w",
+      "title": "שלומי שבת - האישה של חיי",
+      "artist": "yair661",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:36.691Z"
+    },
+    {
+      "id": "youtube:OOl-whkmO-k",
+      "title": "בראשית עולם - שלומי שבת מילים",
+      "artist": "adi brunin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:36.691Z"
+    },
     {
       "id": "10CMOxYSZzkBHHZYEM8yHz",
       "title": "Closing Together",
