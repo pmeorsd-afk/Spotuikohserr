@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 11839,
-  "last_updated": "2026-12-17T19:07:26.322Z",
+  "version": 11841,
+  "last_updated": "2026-12-17T19:07:31.395Z",
   "artists": [
+    {
+      "id": "6lYBynvqqzGHT6HFFpII3F",
+      "canonical_name": "עמנואל זאודה",
+      "aliases": [
+        "עמנואל זאודה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:31.395Z"
+    },
+    {
+      "id": "6eECrximxDjmI5sme4ZqNC",
+      "canonical_name": "אשר בן דוד",
+      "aliases": [
+        "אשר בן דוד"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:31.395Z"
+    },
     {
       "id": "38juKhakV1hvC174L2bHBx",
       "canonical_name": "משה דואק",
