@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11804,
-  "last_updated": "2026-12-17T19:04:12.210Z",
+  "version": 11807,
+  "last_updated": "2026-12-17T19:04:17.567Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VqHuw0wFlIHcIPWkhIbdQ",
+      "title": "Enter Sandman (Remastered)",
+      "artist": "Metallica",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:17.567Z"
+    },
+    {
+      "id": "0dtFevDp9cX3tI3cttbHCQ",
+      "title": "GF",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:17.567Z"
+    },
+    {
+      "id": "6LEkxwumT3ZE5giGDsEgn3",
+      "title": "Surrender",
+      "artist": "George Truly",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:17.567Z"
+    },
     {
       "id": "3GfOAdcoc3X5GPiiXmpBjK",
       "title": "Song 2",
