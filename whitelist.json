@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11877,
-  "last_updated": "2026-12-17T20:38:08.195Z",
+  "version": 11879,
+  "last_updated": "2026-12-17T20:38:12.564Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "38s5RTkLDmMs3wQi7E2MNC",
+      "title": "ניגונים",
+      "artist": "Ra'ash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:12.564Z"
+    },
+    {
+      "id": "7yNC1tUeAgaEe3yshd6Tno",
+      "title": "You Don't Own Me",
+      "artist": "אלה לי להב, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:12.564Z"
+    },
     {
       "id": "2unqiEdHtabnsbv6TJ7gCW",
       "title": "Lose Control",
