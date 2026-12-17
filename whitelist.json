@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11733,
-  "last_updated": "2026-12-17T18:59:53.849Z",
+  "version": 11734,
+  "last_updated": "2026-12-17T18:59:59.803Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uzGNGMpyYg86f5o8UfGRT",
+      "title": "כל יום - חי סיישן",
+      "artist": "Asaf Hertz, חי סיישן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:59.803Z"
+    },
     {
       "id": "345GxUpLp9AHNxU4p20iA2",
       "title": "בין קירות ביתי",
