@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 11837,
-  "last_updated": "2026-12-17T19:06:07.129Z",
+  "version": 11839,
+  "last_updated": "2026-12-17T19:07:26.322Z",
   "artists": [
+    {
+      "id": "38juKhakV1hvC174L2bHBx",
+      "canonical_name": "משה דואק",
+      "aliases": [
+        "משה דואק"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:26.322Z"
+    },
+    {
+      "id": "4GZXF1VjtFQAwyOiG3mZjP",
+      "canonical_name": "יוסף חיים בוסקילה",
+      "aliases": [
+        "יוסף חיים בוסקילה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:26.322Z"
+    },
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
       "canonical_name": "ר' פנחס מרדכי וועבער",
