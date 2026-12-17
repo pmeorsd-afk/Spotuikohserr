@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11831,
-  "last_updated": "2026-12-17T19:05:42.867Z",
+  "version": 11833,
+  "last_updated": "2026-12-17T19:05:47.520Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3n0pSMk0DxV5L3WFPCdgD3",
+      "title": "I Wish",
+      "artist": "Kid Kenzi, Tyler Gifted, YC Beatz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:47.520Z"
+    },
+    {
+      "id": "38nI6lGyFFhsQSAeUDA2bK",
+      "title": "פתק 4# | 15.09.2025",
+      "artist": "שירה אטיאס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:47.520Z"
+    },
     {
       "id": "6nyEtbG20D44JGYw27Oita",
       "title": "שקט",
