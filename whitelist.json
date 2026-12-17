@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11821,
-  "last_updated": "2026-12-17T19:05:01.351Z",
+  "version": 11822,
+  "last_updated": "2026-12-17T19:05:06.682Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VxocBntP1XTZRsR9ZURPS",
+      "title": "La Vie En Rose",
+      "artist": "Daniela Andrade",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:06.682Z"
+    },
     {
       "id": "5IkofYa6Ac1plKIf6nYkDE",
       "title": "Scellé part.2",
