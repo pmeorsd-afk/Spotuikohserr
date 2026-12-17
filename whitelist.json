@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11708,
-  "last_updated": "2026-12-17T18:58:15.917Z",
+  "version": 11709,
+  "last_updated": "2026-12-17T18:58:20.389Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oTYdYuO18baBxYyT92W2d",
+      "title": "Something Moves",
+      "artist": "Mike Mana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:20.389Z"
+    },
     {
       "id": "7HKez549fwJQDzx3zLjHKC",
       "title": "Start Me Up - Remastered 2009",
