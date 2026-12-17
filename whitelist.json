@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11830,
-  "last_updated": "2026-12-17T19:05:38.504Z",
+  "version": 11831,
+  "last_updated": "2026-12-17T19:05:42.867Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6nyEtbG20D44JGYw27Oita",
+      "title": "שקט",
+      "artist": "בצלאל שמיר, יוסף חיים בוסקילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:42.867Z"
+    },
     {
       "id": "27BWO2qjfTFcgGYnLOCY3N",
       "title": "סטטוס מאוהב",
