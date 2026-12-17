@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11807,
-  "last_updated": "2026-12-17T19:04:17.567Z",
+  "version": 11809,
+  "last_updated": "2026-12-17T19:04:22.709Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4XBpcfSlTn1jadQ4DHDLoo",
+      "title": "All Night",
+      "artist": "Ferreira",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:22.709Z"
+    },
+    {
+      "id": "5kRsht2xR6ZUu4ejJxrHih",
+      "title": "Devil In The Sun",
+      "artist": "Lucas Estrada, RUSSI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:22.709Z"
+    },
     {
       "id": "3VqHuw0wFlIHcIPWkhIbdQ",
       "title": "Enter Sandman (Remastered)",
