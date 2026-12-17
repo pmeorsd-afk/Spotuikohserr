@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11907,
-  "last_updated": "2026-12-17T22:39:04.490Z",
+  "version": 11908,
+  "last_updated": "2026-12-17T22:39:10.807Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53Ji6ZvVjsBl4pIuiETfhN",
+      "title": "Bones (feat. OneRepublic)",
+      "artist": "Galantis, OneRepublic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:10.807Z"
+    },
     {
       "id": "43gB0O60DQf7zCeCaIEC11",
       "title": "If You Fall",
