@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11739,
-  "last_updated": "2026-12-17T19:00:39.608Z",
+  "version": 11740,
+  "last_updated": "2026-12-17T19:00:44.764Z",
   "artists": [
     {
       "id": "7z9fK4Y5cnXdmk9K8PQuvL",
@@ -5468,6 +5468,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2IyDi8kKF7GYBtjmgUYbhB",
+      "title": "Yeshuat Hashem",
+      "artist": "Ariel Tzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:44.764Z"
+    },
     {
       "id": "1v1mISIJopYD5rlp8wEMDS",
       "title": "שב",
