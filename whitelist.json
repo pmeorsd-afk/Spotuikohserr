@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11829,
-  "last_updated": "2026-12-17T19:05:33.292Z",
+  "version": 11830,
+  "last_updated": "2026-12-17T19:05:38.504Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27BWO2qjfTFcgGYnLOCY3N",
+      "title": "סטטוס מאוהב",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:38.504Z"
+    },
     {
       "id": "1BuNnKmFpD8xrZdQ3gDPxc",
       "title": "מחרוזת שקטים",
