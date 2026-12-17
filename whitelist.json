@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11825,
-  "last_updated": "2026-12-17T19:05:18.855Z",
+  "version": 11826,
+  "last_updated": "2026-12-17T19:05:23.583Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cTitJ7nqx8eeJCNIgdHjp",
+      "title": "Polémique",
+      "artist": "Freeze corleone, Central Cee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:23.583Z"
+    },
     {
       "id": "4I5We3zm0o8WCeydM98xBO",
       "title": "CARTIER",
