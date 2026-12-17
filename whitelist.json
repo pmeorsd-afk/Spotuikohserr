@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11847,
-  "last_updated": "2026-12-17T19:07:54.294Z",
+  "version": 11848,
+  "last_updated": "2026-12-17T19:08:02.008Z",
   "artists": [
+    {
+      "id": "7DyiXQo48fciHdMGjfxlmI",
+      "canonical_name": "אהרון אברג'יל",
+      "aliases": [
+        "אהרון אברג'יל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:02.008Z"
+    },
     {
       "id": "2IP5B6rH4WDrEYLAh1gsVg",
       "canonical_name": "מוטי דרעי",
