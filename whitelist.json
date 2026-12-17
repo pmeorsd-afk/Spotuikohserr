@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11724,
-  "last_updated": "2026-12-17T18:59:13.295Z",
+  "version": 11725,
+  "last_updated": "2026-12-17T18:59:17.960Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2UUrhVrNnY7eQFhAoahckN",
+      "title": "לא רוצה להתאהב יותר",
+      "artist": "חובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:17.960Z"
+    },
     {
       "id": "5wY2T8qV3u2WE45JpQzQn2",
       "title": "אור יום",
