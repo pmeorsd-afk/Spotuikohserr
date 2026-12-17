@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11655,
-  "last_updated": "2026-12-17T18:54:55.187Z",
+  "version": 11656,
+  "last_updated": "2026-12-17T18:55:00.693Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6PMISuM7X99eiQb79EgsYZ",
+      "title": "The Rapture",
+      "artist": "Echodrum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:00.693Z"
+    },
     {
       "id": "3FDkUlftFois8otwUXoQxS",
       "title": "Tomorrow Today - Burning Man Edit",
