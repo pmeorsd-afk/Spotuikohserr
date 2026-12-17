@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11673,
-  "last_updated": "2026-12-17T18:56:02.067Z",
+  "version": 11674,
+  "last_updated": "2026-12-17T18:56:07.997Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41RlddzA83TuPLTQk1u9U7",
+      "title": "Monkey Mind on Overdrive",
+      "artist": "Max + Johann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:07.997Z"
+    },
     {
       "id": "67HYRqPmDFxjstA2XWITbv",
       "title": "Tomorrow (feat. Jason Mraz)",
