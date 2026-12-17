@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11689,
-  "last_updated": "2026-12-17T18:56:46.478Z",
+  "version": 11691,
+  "last_updated": "2026-12-17T18:56:52.112Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "37KdS89TpMJCk9XEn3tsaT",
+      "title": "אני אוהב אותך לאה",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:52.112Z"
+    },
+    {
+      "id": "youtube:5ejT8FqglLM",
+      "title": "שלמים",
+      "artist": "עידן רפאל חביב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:52.112Z"
+    },
     {
       "id": "youtube:hy4HdhFE8eY",
       "title": "עכשיו התור לאהבה אריק איינשטיין",
