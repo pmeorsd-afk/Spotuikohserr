@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11649,
-  "last_updated": "2026-12-17T18:54:25.614Z",
+  "version": 11650,
+  "last_updated": "2026-12-17T18:54:33.731Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6X9pruVpGWGGbNeAKYtMmY",
+      "title": "כלום לא טעים",
+      "artist": "Keren Peles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:33.731Z"
+    },
     {
       "id": "0uwx6g96xdNcTAtwvwQmWL",
       "title": "נחליאלי",
