@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11880,
-  "last_updated": "2026-12-17T20:38:16.748Z",
+  "version": 11881,
+  "last_updated": "2026-12-17T20:38:20.562Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "647ApDC8JCH0CRKNYAwos9",
+      "title": "I'll Fly With You (L'Amour Toujours)",
+      "artist": "Jovani, Chris Crone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:20.562Z"
+    },
     {
       "id": "1gnsTpqq53M8CRZemLyzF0",
       "title": "פעם בחיים",
