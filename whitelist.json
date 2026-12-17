@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11645,
-  "last_updated": "2026-12-16T20:54:36.955Z",
+  "version": 11646,
+  "last_updated": "2026-12-17T18:53:29.585Z",
   "artists": [
     {
       "id": "48o5eFRaB5dWk9vsT83DXJ",
@@ -5391,6 +5391,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "10YXAYo65RAeQQWNSDpeTQ",
+      "title": "B'ezrat Hashem Nenatseach",
+      "artist": "Ari Goldwag, Zevi Kaufman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:53:29.585Z"
+    },
     {
       "id": "5Hr7Bu2mpfUntvvq0rDaYe",
       "title": "מחרוזת: משתוללת בחוץ",
