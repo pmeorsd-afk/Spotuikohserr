@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11760,
-  "last_updated": "2026-12-17T19:01:31.669Z",
+  "version": 11761,
+  "last_updated": "2026-12-17T19:01:36.267Z",
   "artists": [
+    {
+      "id": "7g9OeYhOOq5MTG5OJczsNd",
+      "canonical_name": "David Berg",
+      "aliases": [
+        "David Berg"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:36.267Z"
+    },
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
       "canonical_name": "Ariel Tzur",
