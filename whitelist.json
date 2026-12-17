@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11711,
-  "last_updated": "2026-12-17T18:58:29.115Z",
+  "version": 11714,
+  "last_updated": "2026-12-17T18:58:33.549Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3IhM5Mber8KA0NaRNpK2px",
+      "title": "Lay Low",
+      "artist": "Tiësto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:33.549Z"
+    },
+    {
+      "id": "4HDC7Mo6uLTujRvHymiXDf",
+      "title": "Mwaki",
+      "artist": "Zerb, Sofiya Nzau",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:33.549Z"
+    },
+    {
+      "id": "480j122Gpi252OIfy4SNzm",
+      "title": "Yamore",
+      "artist": "MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:33.549Z"
+    },
     {
       "id": "5XCL6BUWmIHSHBY7fTHMuk",
       "title": "Survivor",
