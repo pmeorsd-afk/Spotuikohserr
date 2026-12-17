@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11730,
-  "last_updated": "2026-12-17T18:59:48.712Z",
+  "version": 11733,
+  "last_updated": "2026-12-17T18:59:53.849Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "345GxUpLp9AHNxU4p20iA2",
+      "title": "בין קירות ביתי",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:53.849Z"
+    },
+    {
+      "id": "0oPdaY4dXtc3ZsaG17V972",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:53.849Z"
+    },
+    {
+      "id": "7fUYUcWy853HS8YJn0b3Sr",
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:53.849Z"
+    },
     {
       "id": "youtube:mHT14qfFzeM",
       "title": "Gerak F La",
