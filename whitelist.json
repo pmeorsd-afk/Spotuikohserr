@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11885,
-  "last_updated": "2026-12-17T20:38:34.377Z",
+  "version": 11887,
+  "last_updated": "2026-12-17T20:38:39.045Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4P1FCiBFxm9b8GDhL65xqg",
+      "title": "Write This Down",
+      "artist": "SoulChef, Nieve",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:39.045Z"
+    },
+    {
+      "id": "0rA19IYeDDFrAPIYT0oknX",
+      "title": "Via Do Lo Rosa",
+      "artist": "Laroz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:39.045Z"
+    },
     {
       "id": "68mTYx1M1G7HoJ1Y650UXd",
       "title": "DEATH RATTLE - Super Slowed",
