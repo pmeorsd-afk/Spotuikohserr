@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11773,
-  "last_updated": "2026-12-17T19:02:19.063Z",
+  "version": 11774,
+  "last_updated": "2026-12-17T19:02:23.761Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "30CD5eLg6buV9SSAdGBRBC",
+      "title": "שיעור מולדת",
+      "artist": "Eitan Masuri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:23.761Z"
+    },
     {
       "id": "15kLz0zNFdtsaJdXKSGmTU",
       "title": "The Drugs Don't Work",
