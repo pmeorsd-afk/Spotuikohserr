@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11767,
-  "last_updated": "2026-12-17T19:02:03.901Z",
+  "version": 11768,
+  "last_updated": "2026-12-17T19:02:08.512Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2v7zJGihX0gedS8ZilS24F",
+      "title": "1000 פעם",
+      "artist": "Yishay Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:08.512Z"
+    },
     {
       "id": "6F4urAngMq4zjjD7y6ErOM",
       "title": "הזמן של השמחה",
