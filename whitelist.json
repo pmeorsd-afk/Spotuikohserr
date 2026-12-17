@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11702,
-  "last_updated": "2026-12-17T18:57:57.285Z",
+  "version": 11704,
+  "last_updated": "2026-12-17T18:58:01.631Z",
   "artists": [
+    {
+      "id": "7lSsZj9eopJNZu1ftpUjXv",
+      "canonical_name": "Heedy Rosenberg",
+      "aliases": [
+        "Heedy Rosenberg"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:01.631Z"
+    },
     {
       "id": "7upbgC8liAdB9CS8TYqAq6",
       "canonical_name": "Hershel Rosenberg",
@@ -5435,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2nrG5UtAcqXbYttu7MXP1p",
+      "title": "Under Pressure (feat. David Bowie)",
+      "artist": "Queen, David Bowie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:01.631Z"
+    },
     {
       "id": "7rGRup5tzLReTfJ7DjEIEa",
       "title": "Yancheini - ינחני",
