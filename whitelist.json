@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11846,
-  "last_updated": "2026-12-17T19:07:47.032Z",
+  "version": 11847,
+  "last_updated": "2026-12-17T19:07:54.294Z",
   "artists": [
     {
       "id": "2IP5B6rH4WDrEYLAh1gsVg",
@@ -5589,6 +5589,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XJFbhmBwEXVv9HGFW7IHl",
+      "title": "הגאווה שלי",
+      "artist": "אהרון אברג'יל, יצחק אברג'יל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:54.294Z"
+    },
     {
       "id": "7mgQwD2IPLHofAT9BDiJsA",
       "title": "לא הכל פרחים",
