@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11774,
-  "last_updated": "2026-12-17T19:02:23.761Z",
+  "version": 11775,
+  "last_updated": "2026-12-17T19:02:28.382Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7M2bUcEDPgWf5d8gyQbhxQ",
+      "title": "אהבתיה",
+      "artist": "Eitan Masuri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:28.382Z"
+    },
     {
       "id": "30CD5eLg6buV9SSAdGBRBC",
       "title": "שיעור מולדת",
