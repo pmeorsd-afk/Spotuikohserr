@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11722,
-  "last_updated": "2026-12-17T18:59:07.902Z",
+  "version": 11724,
+  "last_updated": "2026-12-17T18:59:13.295Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5wY2T8qV3u2WE45JpQzQn2",
+      "title": "אור יום",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:13.295Z"
+    },
+    {
+      "id": "2sgNGtGYEGStGOYLFjKyhm",
+      "title": "לא סתם",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:13.295Z"
+    },
     {
       "id": "2rd9ETlulTbz6BYZcdvIE1",
       "title": "War Pigs / Luke's Wall - 2012 - Remaster",
