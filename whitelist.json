@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11747,
-  "last_updated": "2026-12-17T19:01:01.874Z",
+  "version": 11749,
+  "last_updated": "2026-12-17T19:01:06.978Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2B0ii14Z3bTXkFejpUXs6v",
+      "title": "More Than Life",
+      "artist": "Chanin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:06.978Z"
+    },
+    {
+      "id": "1W0wCfu4UQfMcch1fap37P",
+      "title": "Call My Name",
+      "artist": "Chanin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:06.978Z"
+    },
     {
       "id": "5SzPoxOGAl1mGWsT36KLcC",
       "title": "Sweat",
