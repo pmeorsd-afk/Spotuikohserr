@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11858,
-  "last_updated": "2026-12-17T19:15:52.510Z",
+  "version": 11860,
+  "last_updated": "2026-12-17T19:15:56.990Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ICs2KDqYRFNMQGhxambP9",
+      "title": "מנגינה מרגיעה לזמן שינה לתינוקות",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:15:56.990Z"
+    },
+    {
+      "id": "1erKbQI37pg7Bpq0rAWDjn",
+      "title": "עוף מוזר - Live",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:15:56.990Z"
+    },
     {
       "id": "6YGQ5RwZQGVMQzTnz0p3XZ",
       "title": "לא כוחות",
