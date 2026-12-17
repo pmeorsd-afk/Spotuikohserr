@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11651,
-  "last_updated": "2026-12-17T18:54:39.607Z",
+  "version": 11652,
+  "last_updated": "2026-12-17T18:54:44.949Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4NLLGrdclcdRjSbb5ovupT",
+      "title": "Blur The Lights",
+      "artist": "Ayden J, Rory Kite",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:44.949Z"
+    },
     {
       "id": "09IWle6IridpvpgIKF58H2",
       "title": "Som Bom",
