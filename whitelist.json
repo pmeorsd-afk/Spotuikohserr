@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11699,
-  "last_updated": "2026-12-17T18:57:39.727Z",
+  "version": 11700,
+  "last_updated": "2026-12-17T18:57:45.187Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2PzU4IB8Dr6mxV3lHuaG34",
+      "title": "(I Can't Get No) Satisfaction - Mono",
+      "artist": "The Rolling Stones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:57:45.187Z"
+    },
     {
       "id": "5Y5wiwFCKvdwQIZIqupcP1",
       "title": "גם וגם",
