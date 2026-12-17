@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11883,
-  "last_updated": "2026-12-17T20:38:29.990Z",
+  "version": 11885,
+  "last_updated": "2026-12-17T20:38:34.377Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "68mTYx1M1G7HoJ1Y650UXd",
+      "title": "DEATH RATTLE - Super Slowed",
+      "artist": "konsuke",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:34.377Z"
+    },
+    {
+      "id": "3to6TGGAES6njhZbVwzaIN",
+      "title": "עיר זרה",
+      "artist": "Shalom Hanoch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:34.377Z"
+    },
     {
       "id": "5ptGnU9bA8SIEVNHJjS6kT",
       "title": "Your Lies",
