@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11826,
-  "last_updated": "2026-12-17T19:05:23.583Z",
+  "version": 11828,
+  "last_updated": "2026-12-17T19:05:28.665Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Y1Po2tKU4OQHRjByVYNvO",
+      "title": "בן אדם",
+      "artist": "Roee Sendler, דפנה אליקים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:28.665Z"
+    },
+    {
+      "id": "2APwDsIavDeJRJFcz6s8Ow",
+      "title": "CELINE 3X",
+      "artist": "Gazo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:28.665Z"
+    },
     {
       "id": "5cTitJ7nqx8eeJCNIgdHjp",
       "title": "Polémique",
