@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11757,
-  "last_updated": "2026-12-17T19:01:26.547Z",
+  "version": 11760,
+  "last_updated": "2026-12-17T19:01:31.669Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "69AnWgS5GvbYWeAngRFMUf",
+      "title": "גשם כבד עומד ליפול",
+      "artist": "Aviv Geffen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:31.669Z"
+    },
+    {
+      "id": "0eoclYz4hHFOqO8yq1w5Nu",
+      "title": "זה לטובה",
+      "artist": "David Berg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:31.669Z"
+    },
+    {
+      "id": "3wwo0bJvDSorOpNfzEkfXx",
+      "title": "Let Me Know (I Wonder Why Freestyle)",
+      "artist": "Juice WRLD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:31.669Z"
+    },
     {
       "id": "4vVg1xZJ4KSe7akNzA0Lwd",
       "title": "בלילות הסתיו",
