@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11756,
-  "last_updated": "2026-12-17T19:01:22.292Z",
+  "version": 11757,
+  "last_updated": "2026-12-17T19:01:26.547Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4vVg1xZJ4KSe7akNzA0Lwd",
+      "title": "בלילות הסתיו",
+      "artist": "Sheshet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:26.547Z"
+    },
     {
       "id": "6Lydi4zZF9qPeV7kQ76D7E",
       "title": "אני מנסה",
