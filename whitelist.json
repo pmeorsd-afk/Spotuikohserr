@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11822,
-  "last_updated": "2026-12-17T19:05:06.682Z",
+  "version": 11824,
+  "last_updated": "2026-12-17T19:05:11.705Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3eGnvpFOpf2CEffcKjbC5m",
+      "title": "Drill FR 4",
+      "artist": "Gazo, Freeze corleone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:11.705Z"
+    },
+    {
+      "id": "7dSbwrigBF6Mp89GA7pvxJ",
+      "title": "סינדרלה",
+      "artist": "הזמר במסכה, סוריקטה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:11.705Z"
+    },
     {
       "id": "0VxocBntP1XTZRsR9ZURPS",
       "title": "La Vie En Rose",
