@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11652,
-  "last_updated": "2026-12-17T18:54:44.949Z",
+  "version": 11654,
+  "last_updated": "2026-12-17T18:54:49.279Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1viVPtC0ybuMHbZE97WhxO",
+      "title": "Mon Amour",
+      "artist": "הכוכב הבא, יובל רפאל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:49.279Z"
+    },
+    {
+      "id": "3atmekyAIFHoBdUbkRCSA3",
+      "title": "OUD PRECIOUS",
+      "artist": "ALTurkTwins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:49.279Z"
+    },
     {
       "id": "4NLLGrdclcdRjSbb5ovupT",
       "title": "Blur The Lights",
