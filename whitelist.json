@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11870,
-  "last_updated": "2026-12-17T19:34:24.056Z",
+  "version": 11872,
+  "last_updated": "2026-12-17T19:34:29.269Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "68UW3plyDDNg1dkNIZRezJ",
+      "title": "Tinted Eyes",
+      "artist": "DVBBS, blackbear, 24kGoldn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:34:29.269Z"
+    },
+    {
+      "id": "2iXAVnyCM6dWqoNWY3kqYA",
+      "title": "Tokyo Drift",
+      "artist": "Robbe, Danny Ores, Casper Yu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:34:29.269Z"
+    },
     {
       "id": "0mEKGMRcGwJkvmodhreytE",
       "title": "אם את עדיין אוהבת אותי",
