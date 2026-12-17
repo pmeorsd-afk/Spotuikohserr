@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11654,
-  "last_updated": "2026-12-17T18:54:49.279Z",
+  "version": 11655,
+  "last_updated": "2026-12-17T18:54:55.187Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FDkUlftFois8otwUXoQxS",
+      "title": "Tomorrow Today - Burning Man Edit",
+      "artist": "Echodrum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:55.187Z"
+    },
     {
       "id": "1viVPtC0ybuMHbZE97WhxO",
       "title": "Mon Amour",
