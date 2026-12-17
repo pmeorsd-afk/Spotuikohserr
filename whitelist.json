@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11915,
-  "last_updated": "2026-12-17T22:39:44.597Z",
+  "version": 11916,
+  "last_updated": "2026-12-17T22:39:49.058Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:R9cVn4bMjIk",
+      "title": "בין העיר לפרדס",
+      "artist": "טונה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:49.058Z"
+    },
     {
       "id": "1D3MRDmZXkFWalJdrky1Nx",
       "title": "רואים רחוק רואים שקוף - LIVE",
