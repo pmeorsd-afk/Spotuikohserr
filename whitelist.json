@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11725,
-  "last_updated": "2026-12-17T18:59:17.960Z",
+  "version": 11728,
+  "last_updated": "2026-12-17T18:59:22.984Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1racCU4iQ26wUkpMbQQLQk",
+      "title": "שינויים",
+      "artist": "חובי, Roisha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:22.984Z"
+    },
+    {
+      "id": "0SRVzMXR6BhkqTcFZM0TDT",
+      "title": "הסיפור שלי",
+      "artist": "רון חיון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:22.984Z"
+    },
+    {
+      "id": "youtube:9-QQcf0Qb6s",
+      "title": "الحب كده -El Hob Keda",
+      "artist": "Oriental Melodies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:59:22.984Z"
+    },
     {
       "id": "2UUrhVrNnY7eQFhAoahckN",
       "title": "לא רוצה להתאהב יותר",
