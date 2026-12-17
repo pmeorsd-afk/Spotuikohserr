@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11922,
-  "last_updated": "2026-12-17T23:19:17.093Z",
+  "version": 11923,
+  "last_updated": "2026-12-17T23:19:21.462Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1L4vEagWByjQXwvH2M9eyv",
+      "title": "הלל-יה",
+      "artist": "סיני תור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:21.462Z"
+    },
     {
       "id": "1NFIHnJxuYwfQ8BWGrTcva",
       "title": "לא חוזר",
