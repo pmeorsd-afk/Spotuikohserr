@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11741,
-  "last_updated": "2026-12-17T19:00:50.624Z",
+  "version": 11744,
+  "last_updated": "2026-12-17T19:00:56.234Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0sD5Blwx8dehCf7KnuiJwB",
+      "title": "ננעל במבטו",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:56.234Z"
+    },
+    {
+      "id": "2ltNJJHhWPv06CTnNEHfzN",
+      "title": "Min Nhar Li Mshiti",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:56.234Z"
+    },
+    {
+      "id": "5qiIxojpo8YTFgOOcDuOaB",
+      "title": "Rock This Party (Everybody Dance Now)",
+      "artist": "Bob Sinclar, Cutee B., DollarMan, Big Ali, Makedah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:56.234Z"
+    },
     {
       "id": "2IyDi8kKF7GYBtjmgUYbhB",
       "title": "Yeshuat Hashem",
