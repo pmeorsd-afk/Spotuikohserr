@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11860,
-  "last_updated": "2026-12-17T19:15:56.990Z",
+  "version": 11861,
+  "last_updated": "2026-12-17T19:28:56.651Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kbtFzqP2AFHeqF9OtPsXx",
+      "title": "Moonbeam Lullaby",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:28:56.651Z"
+    },
     {
       "id": "2ICs2KDqYRFNMQGhxambP9",
       "title": "מנגינה מרגיעה לזמן שינה לתינוקות",
