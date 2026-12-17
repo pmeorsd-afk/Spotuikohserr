@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11834,
-  "last_updated": "2026-12-17T19:05:51.651Z",
+  "version": 11835,
+  "last_updated": "2026-12-17T19:05:56.935Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XlEJwmN2n7uNRRJINNBSJ",
+      "title": "מחרוזת חפלה",
+      "artist": "יוסף חיים בוסקילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:56.935Z"
+    },
     {
       "id": "0F4WmeRmV7DtirbqCxCt3Q",
       "title": "ציפור נפשי",
