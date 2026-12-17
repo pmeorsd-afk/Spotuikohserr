@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11856,
-  "last_updated": "2026-12-17T19:08:32.921Z",
+  "version": 11858,
+  "last_updated": "2026-12-17T19:15:52.510Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6YGQ5RwZQGVMQzTnz0p3XZ",
+      "title": "לא כוחות",
+      "artist": "בןבן, Liam Hachmon, שחר אדמוני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:15:52.510Z"
+    },
+    {
+      "id": "0YU17F0BlVXvmx5ytsR43w",
+      "title": "Monster",
+      "artist": "LUM!X, Gabry Ponte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:15:52.510Z"
+    },
     {
       "id": "6PbShyfVPrxfLIxmHfzEMf",
       "title": "Nobody Else But Me",
