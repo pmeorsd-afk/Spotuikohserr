@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11786,
-  "last_updated": "2026-12-17T19:03:10.823Z",
+  "version": 11787,
+  "last_updated": "2026-12-17T19:03:15.878Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4FlJvwe1A7mSZKM3fH7lpP",
+      "title": "Swear",
+      "artist": "Dr Duru, Jane Fuentez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:15.878Z"
+    },
     {
       "id": "0LfyQA5NMs9eVUp3KTbm8v",
       "title": "Anim Z’miros",
