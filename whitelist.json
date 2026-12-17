@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11763,
-  "last_updated": "2026-12-17T19:01:46.214Z",
+  "version": 11764,
+  "last_updated": "2026-12-17T19:01:51.401Z",
   "artists": [
     {
       "id": "7g9OeYhOOq5MTG5OJczsNd",
@@ -5490,6 +5490,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63JlrI6AKFk1NkyMLjmiAK",
+      "title": "ליקוטי תפילות",
+      "artist": "Shir David Gadasi, Argaman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:51.401Z"
+    },
     {
       "id": "2v1TNEjNoUDWEYnVDlJGEy",
       "title": "אתמול חלפו הציפורים - Remastered",
