@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11881,
-  "last_updated": "2026-12-17T20:38:20.562Z",
+  "version": 11882,
+  "last_updated": "2026-12-17T20:38:25.572Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bzIzyoZAi8Yvrx8Kngy7Y",
+      "title": "Mask Off",
+      "artist": "A3R0, Elliot Norlander",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:25.572Z"
+    },
     {
       "id": "647ApDC8JCH0CRKNYAwos9",
       "title": "I'll Fly With You (L'Amour Toujours)",
