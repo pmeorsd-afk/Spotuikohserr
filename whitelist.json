@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11781,
-  "last_updated": "2026-12-17T19:03:02.112Z",
+  "version": 11785,
+  "last_updated": "2026-12-17T19:03:06.635Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OJYpUVqcmLg6p9dyGjDDb",
+      "title": "My Drip",
+      "artist": "Quise.B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:06.635Z"
+    },
+    {
+      "id": "0Gfeak7RQttA0j9r4fHkCa",
+      "title": "Wide Awake",
+      "artist": "Bazanji",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:06.635Z"
+    },
+    {
+      "id": "2b3wtagwNWEkhNL7xQIw0h",
+      "title": "אתמול",
+      "artist": "Eitan Masuri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:06.635Z"
+    },
+    {
+      "id": "3hEtikqJXwlhC6Erz6pBrO",
+      "title": "Mi Chico",
+      "artist": "DJ Goja",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:06.635Z"
+    },
     {
       "id": "7jYwtZLZuHCLzYGhYaerag",
       "title": "ליל אמש",
