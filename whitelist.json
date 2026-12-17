@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11764,
-  "last_updated": "2026-12-17T19:01:51.401Z",
+  "version": 11765,
+  "last_updated": "2026-12-17T19:01:59.548Z",
   "artists": [
+    {
+      "id": "066lcsIs52qbEz6LvnTR8i",
+      "canonical_name": "Argaman",
+      "aliases": [
+        "Argaman"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:59.548Z"
+    },
     {
       "id": "7g9OeYhOOq5MTG5OJczsNd",
       "canonical_name": "David Berg",
