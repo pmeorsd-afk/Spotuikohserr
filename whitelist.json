@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11761,
-  "last_updated": "2026-12-17T19:01:36.267Z",
+  "version": 11762,
+  "last_updated": "2026-12-17T19:01:42.060Z",
   "artists": [
     {
       "id": "7g9OeYhOOq5MTG5OJczsNd",
@@ -5490,6 +5490,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1AHfovSnGPVYKaahRtA0U6",
+      "title": "The Message",
+      "artist": "Nas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:42.060Z"
+    },
     {
       "id": "69AnWgS5GvbYWeAngRFMUf",
       "title": "גשם כבד עומד ליפול",
