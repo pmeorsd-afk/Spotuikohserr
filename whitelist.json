@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11867,
-  "last_updated": "2026-12-17T19:29:10.732Z",
+  "version": 11868,
+  "last_updated": "2026-12-17T19:29:15.294Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KssYnbJIdLCtQlg1cJGFo",
+      "title": "בלילה",
+      "artist": "הכוכב הבא, שחר אזריה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:29:15.294Z"
+    },
     {
       "id": "27bRqScwu5ufIgeccQkdUF",
       "title": "אבא",
