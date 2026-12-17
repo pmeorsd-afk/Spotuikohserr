@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11740,
-  "last_updated": "2026-12-17T19:00:44.764Z",
+  "version": 11741,
+  "last_updated": "2026-12-17T19:00:50.624Z",
   "artists": [
+    {
+      "id": "3hoJngOQo0ND8zfRXrYxcd",
+      "canonical_name": "Ariel Tzur",
+      "aliases": [
+        "Ariel Tzur"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:50.624Z"
+    },
     {
       "id": "7z9fK4Y5cnXdmk9K8PQuvL",
       "canonical_name": "חי סיישן",
