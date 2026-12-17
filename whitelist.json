@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11734,
-  "last_updated": "2026-12-17T18:59:59.803Z",
+  "version": 11735,
+  "last_updated": "2026-12-17T19:00:20.746Z",
   "artists": [
+    {
+      "id": "4WxgsT3gdVixycvG3xTjEK",
+      "canonical_name": "Asaf Hertz",
+      "aliases": [
+        "Asaf Hertz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:20.746Z"
+    },
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
       "canonical_name": "Heedy Rosenberg",
