@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11694,
-  "last_updated": "2026-12-17T18:57:09.106Z",
+  "version": 11695,
+  "last_updated": "2026-12-17T18:57:13.524Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18OMrZoyyZuVy06FttIFhq",
+      "title": "Somebody To Love",
+      "artist": "Queen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:57:13.524Z"
+    },
     {
       "id": "02fzASnh4pwvxrx2Bhk14q",
       "title": "08 - Live",
