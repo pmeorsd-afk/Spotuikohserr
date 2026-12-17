@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11828,
-  "last_updated": "2026-12-17T19:05:28.665Z",
+  "version": 11829,
+  "last_updated": "2026-12-17T19:05:33.292Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1BuNnKmFpD8xrZdQ3gDPxc",
+      "title": "מחרוזת שקטים",
+      "artist": "יוסף חיים בוסקילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:33.292Z"
+    },
     {
       "id": "4Y1Po2tKU4OQHRjByVYNvO",
       "title": "בן אדם",
