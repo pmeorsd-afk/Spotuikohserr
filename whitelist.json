@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11765,
-  "last_updated": "2026-12-17T19:01:59.548Z",
+  "version": 11767,
+  "last_updated": "2026-12-17T19:02:03.901Z",
   "artists": [
+    {
+      "id": "4jOPYyiC25RR9GjtLWl2PS",
+      "canonical_name": "שלום ברנהולץ",
+      "aliases": [
+        "שלום ברנהולץ"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:03.901Z"
+    },
     {
       "id": "066lcsIs52qbEz6LvnTR8i",
       "canonical_name": "Argaman",
@@ -5501,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6F4urAngMq4zjjD7y6ErOM",
+      "title": "הזמן של השמחה",
+      "artist": "שלום ברנהולץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:03.901Z"
+    },
     {
       "id": "63JlrI6AKFk1NkyMLjmiAK",
       "title": "ליקוטי תפילות",
