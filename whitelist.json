@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11650,
-  "last_updated": "2026-12-17T18:54:33.731Z",
+  "version": 11651,
+  "last_updated": "2026-12-17T18:54:39.607Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09IWle6IridpvpgIKF58H2",
+      "title": "Som Bom",
+      "artist": "Toran, Groove Cantina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:39.607Z"
+    },
     {
       "id": "6X9pruVpGWGGbNeAKYtMmY",
       "title": "כלום לא טעים",
