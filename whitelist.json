@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11802,
-  "last_updated": "2026-12-17T19:04:07.062Z",
+  "version": 11804,
+  "last_updated": "2026-12-17T19:04:12.210Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3GfOAdcoc3X5GPiiXmpBjK",
+      "title": "Song 2",
+      "artist": "Blur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:12.210Z"
+    },
+    {
+      "id": "1TfqLAPs4K3s2rJMoCokcS",
+      "title": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+      "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:12.210Z"
+    },
     {
       "id": "17jzSOtNdIRzgoc5PCPWLw",
       "title": "לעשן ולשתות",
