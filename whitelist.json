@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11737,
-  "last_updated": "2026-12-17T19:00:34.417Z",
+  "version": 11739,
+  "last_updated": "2026-12-17T19:00:39.608Z",
   "artists": [
     {
       "id": "7z9fK4Y5cnXdmk9K8PQuvL",
@@ -5468,6 +5468,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1v1mISIJopYD5rlp8wEMDS",
+      "title": "שב",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:39.608Z"
+    },
+    {
+      "id": "5gJFUuqfaNCliivXn6D5Kp",
+      "title": "כמה אהבה",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:39.608Z"
+    },
     {
       "id": "59KdPHuPNsmhyBmBgaJRsR",
       "title": "ארבע בבוקר",
