@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11897,
-  "last_updated": "2026-12-17T20:39:11.547Z",
+  "version": 11899,
+  "last_updated": "2026-12-17T20:39:16.184Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2FgBUXmxxaREYSo6jn8vh3",
+      "title": "Положение 2",
+      "artist": "dioronabeat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:39:16.184Z"
+    },
+    {
+      "id": "45FM49xWXbWcuzI4iZTrWc",
+      "title": "מחרוזת דבקות",
+      "artist": "Shlomo Cohen, עמי כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:39:16.184Z"
+    },
     {
       "id": "4glSdPPo8JwFAdb98fAfRa",
       "title": "Paradise",
