@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11934,
-  "last_updated": "2026-12-17T23:19:51.945Z",
+  "version": 11935,
+  "last_updated": "2026-12-17T23:19:56.294Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pwe6ne12KNaNYXyxquuPl",
+      "title": "לתת לחיים לרקוד",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:56.294Z"
+    },
     {
       "id": "1r2NwWWxOz3zpWC4dDAY4Z",
       "title": "לא נשבר",
