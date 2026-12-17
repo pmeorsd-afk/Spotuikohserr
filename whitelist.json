@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11841,
-  "last_updated": "2026-12-17T19:07:31.395Z",
+  "version": 11842,
+  "last_updated": "2026-12-17T19:07:36.893Z",
   "artists": [
+    {
+      "id": "5q1Sv39HHr78mB9IHRBhx2",
+      "canonical_name": "יוחאי טויטו",
+      "aliases": [
+        "יוחאי טויטו"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:36.893Z"
+    },
     {
       "id": "6lYBynvqqzGHT6HFFpII3F",
       "canonical_name": "עמנואל זאודה",
