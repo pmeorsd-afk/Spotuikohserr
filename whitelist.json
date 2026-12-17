@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11701,
-  "last_updated": "2026-12-17T18:57:49.212Z",
+  "version": 11702,
+  "last_updated": "2026-12-17T18:57:57.285Z",
   "artists": [
+    {
+      "id": "7upbgC8liAdB9CS8TYqAq6",
+      "canonical_name": "Hershel Rosenberg",
+      "aliases": [
+        "Hershel Rosenberg"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:57:57.285Z"
+    },
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
       "canonical_name": "Martin Mesar",
