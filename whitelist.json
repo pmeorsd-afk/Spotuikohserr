@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11809,
-  "last_updated": "2026-12-17T19:04:22.709Z",
+  "version": 11813,
+  "last_updated": "2026-12-17T19:04:29.080Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6j13gtaP8VAmDgOHkh89d4",
+      "title": "Kuya",
+      "artist": "RUSH AVENUE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:29.080Z"
+    },
+    {
+      "id": "youtube:GksScytgUXE",
+      "title": "קטנתי",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:29.080Z"
+    },
+    {
+      "id": "33a7G2WrUtD9rDSgnDj6V2",
+      "title": "בלילות",
+      "artist": "ליעם חכמון, ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:29.080Z"
+    },
+    {
+      "id": "1l0ZAcltzwtQ6QawaCYQCo",
+      "title": "Back a Yaad",
+      "artist": "MASTAFRIK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:29.080Z"
+    },
     {
       "id": "4XBpcfSlTn1jadQ4DHDLoo",
       "title": "All Night",
