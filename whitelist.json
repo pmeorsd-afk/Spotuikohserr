@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11818,
-  "last_updated": "2026-12-17T19:04:49.793Z",
+  "version": 11820,
+  "last_updated": "2026-12-17T19:04:54.398Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7oLD7tckKSDBhTJh7NCMiS",
+      "title": "אין לך דאגות (Ein Lach De'agot)",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:54.398Z"
+    },
+    {
+      "id": "4SMnPkAHaLX4dhHrCiqck1",
+      "title": "מחכים לנס",
+      "artist": "אורי כלטוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:54.398Z"
+    },
     {
       "id": "1nd9moIZkGvWoHtReFqkRY",
       "title": "At Last",
