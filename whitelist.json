@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11903,
-  "last_updated": "2026-12-17T22:38:48.330Z",
+  "version": 11905,
+  "last_updated": "2026-12-17T22:38:52.691Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VPVjl4B428AzCgHPvGqmM",
+      "title": "Dangerous Night",
+      "artist": "Thirty Seconds To Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:38:52.691Z"
+    },
+    {
+      "id": "4PFG4RWPvqD6OD67dKOZaJ",
+      "title": "אחרי שאוותר",
+      "artist": "עלי הרטום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:38:52.691Z"
+    },
     {
       "id": "503OTo2dSqe7qk76rgsbep",
       "title": "Still D.R.E.",
