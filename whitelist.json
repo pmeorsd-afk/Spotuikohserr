@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11933,
-  "last_updated": "2026-12-17T23:19:47.137Z",
+  "version": 11934,
+  "last_updated": "2026-12-17T23:19:51.945Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1r2NwWWxOz3zpWC4dDAY4Z",
+      "title": "לא נשבר",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:51.945Z"
+    },
     {
       "id": "3zA6RHP5uKmuimsHBN6fxc",
       "title": "קטמין וטכנו",
