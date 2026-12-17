@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11879,
-  "last_updated": "2026-12-17T20:38:12.564Z",
+  "version": 11880,
+  "last_updated": "2026-12-17T20:38:16.748Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1gnsTpqq53M8CRZemLyzF0",
+      "title": "פעם בחיים",
+      "artist": "Amir Lev",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:16.748Z"
+    },
     {
       "id": "38s5RTkLDmMs3wQi7E2MNC",
       "title": "ניגונים",
