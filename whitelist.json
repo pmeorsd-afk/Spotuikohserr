@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11666,
-  "last_updated": "2026-12-17T18:55:43.532Z",
+  "version": 11668,
+  "last_updated": "2026-12-17T18:55:48.311Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6jiJjDUcqZTR4cfB2tl8j2",
+      "title": "Idle",
+      "artist": "Jett Blue",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:48.311Z"
+    },
+    {
+      "id": "5EXwrt5OTuBNf6oOBXaABZ",
+      "title": "כאבים של אהבה",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:48.311Z"
+    },
     {
       "id": "4TBQKj4mI59IakVPe03ISb",
       "title": "something to remember",
