@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11895,
-  "last_updated": "2026-12-17T20:39:07.222Z",
+  "version": 11897,
+  "last_updated": "2026-12-17T20:39:11.547Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4glSdPPo8JwFAdb98fAfRa",
+      "title": "Paradise",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:39:11.547Z"
+    },
+    {
+      "id": "0DvTYHQpJKsLryjFfyiGbE",
+      "title": "Down For Life (DeeP House)",
+      "artist": "XloveSF, ZsFlovexl",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:39:11.547Z"
+    },
     {
       "id": "2uIBbwO3Y2jJn8acBP9IbK",
       "title": "Calling",
