@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11916,
-  "last_updated": "2026-12-17T22:39:49.058Z",
+  "version": 11918,
+  "last_updated": "2026-12-17T22:39:53.986Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3p9KkxJWMPORbSqeKJRIPF",
+      "title": "ערבה בוכיה",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:53.986Z"
+    },
+    {
+      "id": "6JT3xZecFuLxn7vDCsjMag",
+      "title": "רומנטיקנוס",
+      "artist": "The Ultras, Pablo Rosenberg, Eli Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:53.986Z"
+    },
     {
       "id": "youtube:R9cVn4bMjIk",
       "title": "בין העיר לפרדס",
