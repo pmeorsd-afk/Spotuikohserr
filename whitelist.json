@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11909,
-  "last_updated": "2026-12-17T22:39:23.150Z",
+  "version": 11910,
+  "last_updated": "2026-12-17T22:39:27.518Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Z3GHaZ6ec9bsiI5BenrbY",
+      "title": "Young Dumb & Broke",
+      "artist": "Khalid",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:27.518Z"
+    },
     {
       "id": "0otRX6Z89qKkHkQ9OqJpKt",
       "title": "Car's Outside",
