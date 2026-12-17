@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11863,
-  "last_updated": "2026-12-17T19:29:01.409Z",
+  "version": 11865,
+  "last_updated": "2026-12-17T19:29:05.847Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7BiA5xta2WA8cSYMAbR0wW",
+      "title": "לראות את האור",
+      "artist": "Agam Buhbut, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:29:05.847Z"
+    },
+    {
+      "id": "2RG4BjccZsPWxnyWfto1kW",
+      "title": "Hallelujah",
+      "artist": "Red Band, Moran Aharoni, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:29:05.847Z"
+    },
     {
       "id": "3sjXrU2c5XymUdeMpfFBMl",
       "title": "Sen Olmayınca",
