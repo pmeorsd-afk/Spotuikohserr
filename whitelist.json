@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11817,
-  "last_updated": "2026-12-17T19:04:42.674Z",
+  "version": 11818,
+  "last_updated": "2026-12-17T19:04:49.793Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1nd9moIZkGvWoHtReFqkRY",
+      "title": "At Last",
+      "artist": "Etta James",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:49.793Z"
+    },
     {
       "id": "2YPt8K65lMfKSBW3Q04fji",
       "title": "ושמרו",
