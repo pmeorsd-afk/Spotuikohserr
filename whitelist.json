@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11675,
-  "last_updated": "2026-12-17T18:56:13.455Z",
+  "version": 11677,
+  "last_updated": "2026-12-17T18:56:17.933Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ju6uArFxLBc8VSrImod0Z",
+      "title": "Summer Óde",
+      "artist": "Ian Metty",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:17.933Z"
+    },
+    {
+      "id": "6LHLXY1r1wXffyPzFv14BG",
+      "title": "Call Your Mommy",
+      "artist": "Noga Erez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:17.933Z"
+    },
     {
       "id": "2T942a9KQxXVMJkHHURmnj",
       "title": "People, I hope you know the world is ending.",
