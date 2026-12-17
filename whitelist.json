@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11648,
-  "last_updated": "2026-12-17T18:54:19.711Z",
+  "version": 11649,
+  "last_updated": "2026-12-17T18:54:25.614Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0uwx6g96xdNcTAtwvwQmWL",
+      "title": "נחליאלי",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:25.614Z"
+    },
     {
       "id": "03AyKgaOZ1x1b7rlrla22E",
       "title": "שני ילדים",
