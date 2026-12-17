@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11899,
-  "last_updated": "2026-12-17T20:39:16.184Z",
+  "version": 11900,
+  "last_updated": "2026-12-17T20:39:20.842Z",
   "artists": [
+    {
+      "id": "7cnxUOfAxCPtxiPnvv2cPs",
+      "canonical_name": "עמי כהן",
+      "aliases": [
+        "עמי כהן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:39:20.842Z"
+    },
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
       "canonical_name": "יצחק אברג'יל",
