@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11685,
-  "last_updated": "2026-12-17T18:56:36.691Z",
+  "version": 11687,
+  "last_updated": "2026-12-17T18:56:41.224Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18WTAKXMsrMYSn5rWinyeI",
+      "title": "קה ריבון",
+      "artist": "Eli Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:41.224Z"
+    },
+    {
+      "id": "youtube:xfAYFEw3_ig",
+      "title": "החולמים אחר השמש",
+      "artist": "Haparvarim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:41.224Z"
+    },
     {
       "id": "youtube:6WqvYZiEDrM",
       "title": "דני סנדרסון ומזי כהן - זה הכל בשבילך",
