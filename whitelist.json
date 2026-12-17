@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11754,
-  "last_updated": "2026-12-17T19:01:17.055Z",
+  "version": 11756,
+  "last_updated": "2026-12-17T19:01:22.292Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Lydi4zZF9qPeV7kQ76D7E",
+      "title": "אני מנסה",
+      "artist": "נועם אבבה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:22.292Z"
+    },
+    {
+      "id": "3gdPwk2wyOXNRnTA1KXnEr",
+      "title": "Wish You The Best",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:22.292Z"
+    },
     {
       "id": "17Pzko9i7abF9jSal7hyhM",
       "title": "שני סיפורי אהבה קטנים",
