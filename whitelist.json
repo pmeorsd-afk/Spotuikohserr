@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11647,
-  "last_updated": "2026-12-17T18:54:15.145Z",
+  "version": 11648,
+  "last_updated": "2026-12-17T18:54:19.711Z",
   "artists": [
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
@@ -5402,6 +5402,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03AyKgaOZ1x1b7rlrla22E",
+      "title": "שני ילדים",
+      "artist": "רועי מזוז",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:54:19.711Z"
+    },
     {
       "id": "10YXAYo65RAeQQWNSDpeTQ",
       "title": "B'ezrat Hashem Nenatseach",
