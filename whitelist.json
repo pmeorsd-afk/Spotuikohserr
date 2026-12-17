@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11848,
-  "last_updated": "2026-12-17T19:08:02.008Z",
+  "version": 11850,
+  "last_updated": "2026-12-17T19:08:07.786Z",
   "artists": [
+    {
+      "id": "5ENQWpPOKvG3dhP4BksoCW",
+      "canonical_name": "יצחק אברג'יל",
+      "aliases": [
+        "יצחק אברג'יל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:07.786Z"
+    },
     {
       "id": "7DyiXQo48fciHdMGjfxlmI",
       "canonical_name": "אהרון אברג'יל",
@@ -5600,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0OMuWA3gTxVvJmEnlfAygH",
+      "title": "Come with Me",
+      "artist": "ForesTT, Orka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:07.786Z"
+    },
     {
       "id": "3XJFbhmBwEXVv9HGFW7IHl",
       "title": "הגאווה שלי",
