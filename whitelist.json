@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11792,
-  "last_updated": "2026-12-17T19:03:35.805Z",
+  "version": 11793,
+  "last_updated": "2026-12-17T19:03:40.504Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XOc3zSeAxrn5YY4KSXTfk",
+      "title": "Ego",
+      "artist": "Dj Navega",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:40.504Z"
+    },
     {
       "id": "4gGNFTiBiMiG3HU75Tg8rl",
       "title": "Ki Hinei Kachomer",
