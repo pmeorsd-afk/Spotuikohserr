@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11913,
-  "last_updated": "2026-12-17T22:39:38.896Z",
+  "version": 11915,
+  "last_updated": "2026-12-17T22:39:44.597Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1D3MRDmZXkFWalJdrky1Nx",
+      "title": "רואים רחוק רואים שקוף - LIVE",
+      "artist": "Zehu Ze, Gidi Gov, Avi Kushnir, Moni Moshonov, Shlomo Bar-Aba, Dova'le Glickman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:44.597Z"
+    },
+    {
+      "id": "2yHq8J4HFvszCemz7uu0YO",
+      "title": "שבת של קודש",
+      "artist": "Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:44.597Z"
+    },
     {
       "id": "6vVWv7NfmWHgj7FxUrTdgT",
       "title": "אצל הדודה והדוד",
