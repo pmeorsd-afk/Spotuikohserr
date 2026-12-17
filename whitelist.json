@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11800,
-  "last_updated": "2026-12-17T19:04:01.374Z",
+  "version": 11802,
+  "last_updated": "2026-12-17T19:04:07.062Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17jzSOtNdIRzgoc5PCPWLw",
+      "title": "לעשן ולשתות",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:07.062Z"
+    },
+    {
+      "id": "4k9EkhkFZY8Bk41Qi0Ob7P",
+      "title": "The Choice Is Yours (Revisited)",
+      "artist": "Black Sheep",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:07.062Z"
+    },
     {
       "id": "5A8q9cXouKWbluqDN4jp4u",
       "title": "יה שמע אביונך",
