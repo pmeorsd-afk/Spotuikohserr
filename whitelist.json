@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11736,
-  "last_updated": "2026-12-17T19:00:29.651Z",
+  "version": 11737,
+  "last_updated": "2026-12-17T19:00:34.417Z",
   "artists": [
     {
       "id": "7z9fK4Y5cnXdmk9K8PQuvL",
@@ -5468,6 +5468,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "59KdPHuPNsmhyBmBgaJRsR",
+      "title": "ארבע בבוקר",
+      "artist": "Moti Taka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:00:34.417Z"
+    },
     {
       "id": "7uzGNGMpyYg86f5o8UfGRT",
       "title": "כל יום - חי סיישן",
