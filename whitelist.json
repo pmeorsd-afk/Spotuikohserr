@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11875,
-  "last_updated": "2026-12-17T20:38:03.590Z",
+  "version": 11877,
+  "last_updated": "2026-12-17T20:38:08.195Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2unqiEdHtabnsbv6TJ7gCW",
+      "title": "Lose Control",
+      "artist": "MEDUZA, Becky Hill, Goodboys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:08.195Z"
+    },
+    {
+      "id": "0uNnZbbeGhttFz3vW6cAa2",
+      "title": "The Age of Love India.wav Hardmix",
+      "artist": "India.wav",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:08.195Z"
+    },
     {
       "id": "1436RQrfw6VKQmrf4ucF0u",
       "title": "ברית עולם",
