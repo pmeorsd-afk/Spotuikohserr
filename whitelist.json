@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11815,
-  "last_updated": "2026-12-17T19:04:38.112Z",
+  "version": 11817,
+  "last_updated": "2026-12-17T19:04:42.674Z",
   "artists": [
+    {
+      "id": "0bwlJOOOzJwY8jly8BsxGM",
+      "canonical_name": "ר' פנחס מרדכי וועבער",
+      "aliases": [
+        "ר' פנחס מרדכי וועבער"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:42.674Z"
+    },
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
       "canonical_name": "שלום ברנהולץ",
@@ -5512,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YPt8K65lMfKSBW3Q04fji",
+      "title": "ושמרו",
+      "artist": "יואלי קליין, ר' פנחס מרדכי וועבער",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:42.674Z"
+    },
     {
       "id": "2EGxOEb40hKyPzdIb1p4Jo",
       "title": "Gonna Fly Now - Theme From \"Rocky\" / Remastered 2006",
