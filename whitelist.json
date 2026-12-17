@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11910,
-  "last_updated": "2026-12-17T22:39:27.518Z",
+  "version": 11912,
+  "last_updated": "2026-12-17T22:39:33.298Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27SAWyQSmAKRARS9o72Mka",
+      "title": "Lecho Etain",
+      "artist": "Dedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:33.298Z"
+    },
+    {
+      "id": "6pi0IbIf9BbaSEaDummRT8",
+      "title": "מה התכלית - Live",
+      "artist": "אלנבי סשן, Shuli Rand",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:33.298Z"
+    },
     {
       "id": "5Z3GHaZ6ec9bsiI5BenrbY",
       "title": "Young Dumb & Broke",
