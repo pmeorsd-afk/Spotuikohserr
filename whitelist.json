@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11814,
-  "last_updated": "2026-12-17T19:04:33.786Z",
+  "version": 11815,
+  "last_updated": "2026-12-17T19:04:38.112Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EGxOEb40hKyPzdIb1p4Jo",
+      "title": "Gonna Fly Now - Theme From \"Rocky\" / Remastered 2006",
+      "artist": "Bill Conti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:38.112Z"
+    },
     {
       "id": "0FeVfJULLFzARZb1TvZroq",
       "title": "Bring Some Acid",
