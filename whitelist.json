@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11820,
-  "last_updated": "2026-12-17T19:04:54.398Z",
+  "version": 11821,
+  "last_updated": "2026-12-17T19:05:01.351Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IkofYa6Ac1plKIf6nYkDE",
+      "title": "Scellé part.2",
+      "artist": "Freeze corleone, ASHE 22",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:05:01.351Z"
+    },
     {
       "id": "7oLD7tckKSDBhTJh7NCMiS",
       "title": "אין לך דאגות (Ein Lach De'agot)",
