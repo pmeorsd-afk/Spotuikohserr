@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11749,
-  "last_updated": "2026-12-17T19:01:06.978Z",
+  "version": 11752,
+  "last_updated": "2026-12-17T19:01:11.794Z",
   "artists": [
     {
       "id": "3hoJngOQo0ND8zfRXrYxcd",
@@ -5479,6 +5479,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5EqPddsR0GeSUsPiuIOiVl",
+      "title": "Idaho",
+      "artist": "Deeps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:11.794Z"
+    },
+    {
+      "id": "15hTzLsZmLFkIAaejDkVG0",
+      "title": "גשם בעיתו",
+      "artist": "Zehu Ze, Gidi Gov, Moni Moshonov, Shlomo Bar-Aba, Doval'e Glickman, Avi Kushnir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:11.794Z"
+    },
+    {
+      "id": "6asVcOKj9xQqhONhBRsZ3W",
+      "title": "Atmosphere",
+      "artist": "Isaac Butler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:01:11.794Z"
+    },
     {
       "id": "2B0ii14Z3bTXkFejpUXs6v",
       "title": "More Than Life",
