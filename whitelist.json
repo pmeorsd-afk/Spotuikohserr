@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11843,
-  "last_updated": "2026-12-17T19:07:41.980Z",
+  "version": 11846,
+  "last_updated": "2026-12-17T19:07:47.032Z",
   "artists": [
+    {
+      "id": "2IP5B6rH4WDrEYLAh1gsVg",
+      "canonical_name": "מוטי דרעי",
+      "aliases": [
+        "מוטי דרעי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:47.032Z"
+    },
     {
       "id": "5q1Sv39HHr78mB9IHRBhx2",
       "canonical_name": "יוחאי טויטו",
@@ -5578,6 +5589,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mgQwD2IPLHofAT9BDiJsA",
+      "title": "לא הכל פרחים",
+      "artist": "Coral Bismuth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:47.032Z"
+    },
+    {
+      "id": "6fI9Yw6xLt1I3Ey5oBAzkc",
+      "title": "מרן אור העולם",
+      "artist": "מוטי דרעי, יוחאי טויטו, אליה והב, אלחנן משמרתי, משה דואק, Moshe Louk, יוסף חיים בוסקילה, אופיר סלומון, עמנואל זאודה, אשר בן דוד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:07:47.032Z"
+    },
     {
       "id": "5dmW1hAlU1TQlfakM9RQ6D",
       "title": "שומר עלי",
