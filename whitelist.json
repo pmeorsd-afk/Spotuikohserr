@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11852,
-  "last_updated": "2026-12-17T19:08:17.411Z",
+  "version": 11854,
+  "last_updated": "2026-12-17T19:08:21.910Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3afwNqH6PB0WVSK4VtURkJ",
+      "title": "Follow the Heart - Acoustic",
+      "artist": "Yaima",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:21.910Z"
+    },
+    {
+      "id": "4hcXjfu6oeTXgyMqeFhd0O",
+      "title": "יפה לך השמש",
+      "artist": "Tohar Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:21.910Z"
+    },
     {
       "id": "7g5Se3ppFoUyYnIGmEckr3",
       "title": "Alive",
