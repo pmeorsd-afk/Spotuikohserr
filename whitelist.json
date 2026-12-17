@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11714,
-  "last_updated": "2026-12-17T18:58:33.549Z",
+  "version": 11715,
+  "last_updated": "2026-12-17T18:58:45.690Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5nPbKG04fhLkIAjcPFaZq7",
+      "title": "I Adore You (feat. Daecolm)",
+      "artist": "HUGEL, Topic, Arash, Daecolm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:45.690Z"
+    },
     {
       "id": "3IhM5Mber8KA0NaRNpK2px",
       "title": "Lay Low",
