@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11925,
-  "last_updated": "2026-12-17T23:19:25.641Z",
+  "version": 11927,
+  "last_updated": "2026-12-17T23:19:29.897Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gQEqkUXFMazaaQd517wsa",
+      "title": "לוליטה",
+      "artist": "אוראל דהרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:29.897Z"
+    },
+    {
+      "id": "4Isc3Z8USv1GimnaW5If3N",
+      "title": "Cash Cash",
+      "artist": "Don Xhoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:29.897Z"
+    },
     {
       "id": "2VOvW3maZJ4Ezb3Eq9vg0c",
       "title": "Meek Meek",
