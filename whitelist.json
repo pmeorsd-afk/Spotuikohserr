@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11705,
-  "last_updated": "2026-12-17T18:58:07.010Z",
+  "version": 11706,
+  "last_updated": "2026-12-17T18:58:11.802Z",
   "artists": [
     {
       "id": "7lSsZj9eopJNZu1ftpUjXv",
@@ -5446,6 +5446,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01hcW5pT2FIiazcsPIqGNP",
+      "title": "Walk This Way",
+      "artist": "Aerosmith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:58:11.802Z"
+    },
     {
       "id": "6FDs6KxDX1uFDWvQGeZLCp",
       "title": "I Want to Break Free - Single Remix",
