@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11923,
-  "last_updated": "2026-12-17T23:19:21.462Z",
+  "version": 11925,
+  "last_updated": "2026-12-17T23:19:25.641Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2VOvW3maZJ4Ezb3Eq9vg0c",
+      "title": "Meek Meek",
+      "artist": "Marin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:25.641Z"
+    },
+    {
+      "id": "4izgS1YBYVdiAimj7CS7pt",
+      "title": "Freestyle",
+      "artist": "Don Xhoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T23:19:25.641Z"
+    },
     {
       "id": "1L4vEagWByjQXwvH2M9eyv",
       "title": "הלל-יה",
