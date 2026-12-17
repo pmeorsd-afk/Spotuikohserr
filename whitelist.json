@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11656,
-  "last_updated": "2026-12-17T18:55:00.693Z",
+  "version": 11657,
+  "last_updated": "2026-12-17T18:55:17.263Z",
   "artists": [
+    {
+      "id": "71flx3haG6qEem0rIoLOrg",
+      "canonical_name": "Echodrum",
+      "aliases": [
+        "Echodrum"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:17.263Z"
+    },
     {
       "id": "25nIclZPi9cGC9NfLg0JST",
       "canonical_name": "Zevi Kaufman",
