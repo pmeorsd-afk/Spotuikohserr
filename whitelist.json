@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11680,
-  "last_updated": "2026-12-17T18:56:27.307Z",
+  "version": 11682,
+  "last_updated": "2026-12-17T18:56:31.608Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "10CMOxYSZzkBHHZYEM8yHz",
+      "title": "Closing Together",
+      "artist": "command.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:31.608Z"
+    },
+    {
+      "id": "7HB9OCmy1fFXbMPBi2eppZ",
+      "title": "Echoes In Bloom",
+      "artist": "Night Breeze, Leon Lobato",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:56:31.608Z"
+    },
     {
       "id": "7I6KzkjjmTUqJ4EmjFRVcW",
       "title": "remember me,",
