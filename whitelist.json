@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11835,
-  "last_updated": "2026-12-17T19:05:56.935Z",
+  "version": 11836,
+  "last_updated": "2026-12-17T19:06:01.705Z",
   "artists": [
     {
       "id": "0bwlJOOOzJwY8jly8BsxGM",
@@ -5523,6 +5523,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5dmW1hAlU1TQlfakM9RQ6D",
+      "title": "שומר עלי",
+      "artist": "אופיר סלומון, יוסף חיים בוסקילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:06:01.705Z"
+    },
     {
       "id": "3XlEJwmN2n7uNRRJINNBSJ",
       "title": "מחרוזת חפלה",
