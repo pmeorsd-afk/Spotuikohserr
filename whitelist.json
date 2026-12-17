@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11872,
-  "last_updated": "2026-12-17T19:34:29.269Z",
+  "version": 11873,
+  "last_updated": "2026-12-17T20:37:58.268Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0xcHT8JWS2uACJnXwYPyQu",
+      "title": "וחוזר ורודף",
+      "artist": "עלי הרטום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:37:58.268Z"
+    },
     {
       "id": "68UW3plyDDNg1dkNIZRezJ",
       "title": "Tinted Eyes",
