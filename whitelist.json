@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11659,
-  "last_updated": "2026-12-17T18:55:21.426Z",
+  "version": 11660,
+  "last_updated": "2026-12-17T18:55:29.797Z",
   "artists": [
+    {
+      "id": "5vxjejRBJG2ScOlQG4hJFx",
+      "canonical_name": "Martin Mesar",
+      "aliases": [
+        "Martin Mesar"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:29.797Z"
+    },
     {
       "id": "71flx3haG6qEem0rIoLOrg",
       "canonical_name": "Echodrum",
