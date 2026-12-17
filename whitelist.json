@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11868,
-  "last_updated": "2026-12-17T19:29:15.294Z",
+  "version": 11869,
+  "last_updated": "2026-12-17T19:29:19.526Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Q7L9BRI0cTd6jDWImLKax",
+      "title": "הראנו חסדך",
+      "artist": "יובל סלע, פורת נוב, ביני לנדאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:29:19.526Z"
+    },
     {
       "id": "2KssYnbJIdLCtQlg1cJGFo",
       "title": "בלילה",
