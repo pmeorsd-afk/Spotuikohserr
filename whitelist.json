@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11775,
-  "last_updated": "2026-12-17T19:02:28.382Z",
+  "version": 11776,
+  "last_updated": "2026-12-17T19:02:33.074Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ZOBP3NvffbU4SZcrnt1k6",
+      "title": "Kryptonite",
+      "artist": "3 Doors Down",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:02:33.074Z"
+    },
     {
       "id": "7M2bUcEDPgWf5d8gyQbhxQ",
       "title": "אהבתיה",
