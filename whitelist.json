@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11793,
-  "last_updated": "2026-12-17T19:03:40.504Z",
+  "version": 11795,
+  "last_updated": "2026-12-17T19:03:45.524Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4WHnbNz37ca1j4jDNlVGfZ",
+      "title": "GOT IT",
+      "artist": "J€AN-MARC",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:45.524Z"
+    },
+    {
+      "id": "2aPOw4eAPdXUbPfZe4kvy7",
+      "title": "Rat Race",
+      "artist": "Matty Wavez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:03:45.524Z"
+    },
     {
       "id": "2XOc3zSeAxrn5YY4KSXTfk",
       "title": "Ego",
