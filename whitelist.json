@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11797,
-  "last_updated": "2026-12-17T19:03:55.147Z",
+  "version": 11800,
+  "last_updated": "2026-12-17T19:04:01.374Z",
   "artists": [
     {
       "id": "4jOPYyiC25RR9GjtLWl2PS",
@@ -5512,6 +5512,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5A8q9cXouKWbluqDN4jp4u",
+      "title": "יה שמע אביונך",
+      "artist": "Gaya Shaki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:01.374Z"
+    },
+    {
+      "id": "1n0hcg33MU6i2bVZwYsMig",
+      "title": "יש כאן יותר מזה - Live",
+      "artist": "Zehu Ze, חנן בן ארי, Gidi Gov, Avi Kushnir, Moni Moshonov, Shlomo Bar-Aba, Dova'le Glickman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:01.374Z"
+    },
+    {
+      "id": "5ITV0zqzjOYfFWpW0xBmRa",
+      "title": "Show Me Love",
+      "artist": "WizTheMc, bees & honey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:04:01.374Z"
+    },
     {
       "id": "3Yxmpx64AdWAzG3qAD4Dty",
       "title": "It Takes Two",
