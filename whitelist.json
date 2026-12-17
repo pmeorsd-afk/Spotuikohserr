@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11854,
-  "last_updated": "2026-12-17T19:08:21.910Z",
+  "version": 11855,
+  "last_updated": "2026-12-17T19:08:26.316Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4KfALxHbdOorW7ZgkxpVZY",
+      "title": "On My Body",
+      "artist": "DnD Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T19:08:26.316Z"
+    },
     {
       "id": "3afwNqH6PB0WVSK4VtURkJ",
       "title": "Follow the Heart - Acoustic",
