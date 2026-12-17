@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11912,
-  "last_updated": "2026-12-17T22:39:33.298Z",
+  "version": 11913,
+  "last_updated": "2026-12-17T22:39:38.896Z",
   "artists": [
     {
       "id": "7cnxUOfAxCPtxiPnvv2cPs",
@@ -5622,6 +5622,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vVWv7NfmWHgj7FxUrTdgT",
+      "title": "אצל הדודה והדוד",
+      "artist": "Danny Sanderson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T22:39:38.896Z"
+    },
     {
       "id": "27SAWyQSmAKRARS9o72Mka",
       "title": "Lecho Etain",
