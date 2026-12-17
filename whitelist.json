@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11890,
-  "last_updated": "2026-12-17T20:38:48.112Z",
+  "version": 11891,
+  "last_updated": "2026-12-17T20:38:53.170Z",
   "artists": [
     {
       "id": "5ENQWpPOKvG3dhP4BksoCW",
@@ -5611,6 +5611,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OavQ1PNky3lYlqM4HbihZ",
+      "title": "Energy",
+      "artist": "ARKAM, Nyukyung, G King",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T20:38:53.170Z"
+    },
     {
       "id": "2DRtAE3n0dkxjl6BulDfXn",
       "title": "Play It Cool",
