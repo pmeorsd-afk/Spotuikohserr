@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11661,
-  "last_updated": "2026-12-17T18:55:34.228Z",
+  "version": 11663,
+  "last_updated": "2026-12-17T18:55:38.417Z",
   "artists": [
     {
       "id": "5vxjejRBJG2ScOlQG4hJFx",
@@ -5424,6 +5424,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0caP0FZz8NTw9yvtHUnQ63",
+      "title": "Find Me (Odyssey to Anyoona) (feat. Plavka) - Radio Mix",
+      "artist": "Jam & Spoon, PLAVKA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:38.417Z"
+    },
+    {
+      "id": "2teMANSvSERd3QT2p4mLKv",
+      "title": "Be.Angeled - New Generation Remix - Extended Version",
+      "artist": "Jam & Spoon, Rea",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-17T18:55:38.417Z"
+    },
     {
       "id": "2QVPdMJdLAdCenGzDjhNnB",
       "title": "Born Slippy - Original Mix",
