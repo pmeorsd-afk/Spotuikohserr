@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12064,
-  "last_updated": "2026-12-18T11:11:22.631Z",
+  "version": 12065,
+  "last_updated": "2026-12-18T11:11:26.962Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4lXOg3UiW9oli5gT8Lt0pi",
+      "title": "Permission",
+      "artist": "New Hope Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:11:26.962Z"
+    },
     {
       "id": "3M5QUxoy0GmziYohs1Qrmh",
       "title": "אל תהיה כבד",
