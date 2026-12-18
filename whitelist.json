@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12028,
-  "last_updated": "2026-12-18T09:28:27.973Z",
+  "version": 12029,
+  "last_updated": "2026-12-18T11:08:24.804Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2PSbgBaXGSd4pBh84y0j7n",
+      "title": "Snap Yo Fingers - Street",
+      "artist": "Lil Jon, E-40, Sean Paul",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:24.804Z"
+    },
     {
       "id": "3Qodjv2Kmx4KY1j34HpKJp",
       "title": "מחרוזת חפלה - רמיקס",
