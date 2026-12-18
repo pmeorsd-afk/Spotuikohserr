@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12056,
-  "last_updated": "2026-12-18T11:10:37.365Z",
+  "version": 12057,
+  "last_updated": "2026-12-18T11:10:55.486Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "426utyJ4B1l4vi5i5ULU5k",
+      "title": "Stack It Up (feat. A Boogie Wit da Hoodie)",
+      "artist": "Liam Payne, A Boogie Wit da Hoodie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:55.486Z"
+    },
     {
       "id": "7vOoK6jX9c2hgTafBy0YLq",
       "title": "Mafia",
