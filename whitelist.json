@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11963,
-  "last_updated": "2026-12-18T08:01:38.343Z",
+  "version": 11964,
+  "last_updated": "2026-12-18T08:01:42.533Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3psey2VRpZBEhTfRh8g98m",
+      "title": "Angels Are Crying",
+      "artist": "DJ Chipstyler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:42.533Z"
+    },
     {
       "id": "2b2CcUqfkzBCxag6xFMBNI",
       "title": "Fade to Grey (Techno)",
