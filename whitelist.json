@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12071,
-  "last_updated": "2026-12-18T12:08:54.435Z",
+  "version": 12074,
+  "last_updated": "2026-12-18T12:08:58.188Z",
   "artists": [
+    {
+      "id": "7IFhZV2rj8szalYfEqE3Ua",
+      "canonical_name": "ישיבת ירוחם",
+      "aliases": [
+        "ישיבת ירוחם"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:58.188Z"
+    },
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
       "canonical_name": "Haim Habari",
@@ -5666,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3FQUyY57TjHYMzJz9AVnhp",
+      "title": "In Betweenin'",
+      "artist": "AUSTN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:58.188Z"
+    },
+    {
+      "id": "7hiq7wcjrkmoT8WjSmMnry",
+      "title": "התנערי",
+      "artist": "ישראל סוסנה ותזמורתו, ישיבת ירוחם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:58.188Z"
+    },
     {
       "id": "2chTI4GpZ4GcXdm7fr5w56",
       "title": "מחרוזת: חנה'לה התבלבלה",
