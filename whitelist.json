@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12012,
-  "last_updated": "2026-12-18T08:50:54.866Z",
+  "version": 12014,
+  "last_updated": "2026-12-18T08:50:59.973Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ckWvrTzaZhuH479Uu5etS",
+      "title": "זמן להתעורר",
+      "artist": "Hadag Nahash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:59.973Z"
+    },
+    {
+      "id": "7J8BWWJBJS7dvWK4uwb6xK",
+      "title": "כולם קנאים",
+      "artist": "נהוראי תורג'מן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:59.973Z"
+    },
     {
       "id": "1p1MJbzP3BkETkUraClys4",
       "title": "אני לא מלאך",
