@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12055,
-  "last_updated": "2026-12-18T11:10:33.116Z",
+  "version": 12056,
+  "last_updated": "2026-12-18T11:10:37.365Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vOoK6jX9c2hgTafBy0YLq",
+      "title": "Mafia",
+      "artist": "Moza Kaliza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:37.365Z"
+    },
     {
       "id": "1iQEZmSVHt5aAywZTFi6Xc",
       "title": "הראשונה",
