@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11971,
-  "last_updated": "2026-12-18T08:02:01.557Z",
+  "version": 11972,
+  "last_updated": "2026-12-18T08:02:06.174Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6QXK2VsF2RD1kA1IPvsIBI",
+      "title": "misery.",
+      "artist": "pupsies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:06.174Z"
+    },
     {
       "id": "5Qm9JlsWm55fz4X6usbAaB",
       "title": "bedrott",
