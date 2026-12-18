@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12019,
-  "last_updated": "2026-12-18T09:03:42.246Z",
+  "version": 12020,
+  "last_updated": "2026-12-18T09:15:24.473Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7yg4Z8CMYPB8gIrnxJotK4",
+      "title": "זוכר כמעט הכל - Unplugged",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:15:24.473Z"
+    },
     {
       "id": "3GZzbLkifk7e0F27dDSJZd",
       "title": "מפה לשם - Unplugged",
