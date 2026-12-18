@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12101,
-  "last_updated": "2026-12-18T12:10:07.365Z",
+  "version": 12102,
+  "last_updated": "2026-12-18T12:10:11.600Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eCTQhsNA31FcwyNcJcf86",
+      "title": "Eyes Blue Like The Atlantic, Pt. 2 (feat. Powfu, Alec Benjamin & Rxseboy)",
+      "artist": "Sista Prod, Powfu, Alec Benjamin, Rxseboy, Sarcastic Sounds",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:11.600Z"
+    },
     {
       "id": "7G0YdTdrB7EOovBNzbucCg",
       "title": "תמונות",
