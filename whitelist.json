@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12095,
-  "last_updated": "2026-12-18T12:09:45.868Z",
+  "version": 12097,
+  "last_updated": "2026-12-18T12:09:50.592Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "673eOvrAwx1mqED2ohX7li",
+      "title": "Shuvu Elay",
+      "artist": "Sruli Broncher, Avrumi Weinberg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:09:50.592Z"
+    },
+    {
+      "id": "0uLPKDuIhkIhttiwezNdiG",
+      "title": "Jesus in LA",
+      "artist": "Alec Benjamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:09:50.592Z"
+    },
     {
       "id": "6ri2bsWO1sjRt4HYFsR2mv",
       "title": "איש חי עלה שמיים",
