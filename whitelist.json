@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11994,
-  "last_updated": "2026-12-18T08:03:15.963Z",
+  "version": 11995,
+  "last_updated": "2026-12-18T08:03:37.942Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vYXt7VSjH9JIM5oRRo7vA",
+      "title": "Dance The Night - From Barbie The Album",
+      "artist": "Dua Lipa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:37.942Z"
+    },
     {
       "id": "7dfBgaIUtAV1ZG7lr6CV2d",
       "title": "גשר צר",
