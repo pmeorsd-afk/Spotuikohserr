@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11998,
-  "last_updated": "2026-12-18T08:09:12.904Z",
+  "version": 11999,
+  "last_updated": "2026-12-18T08:50:24.380Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Y7XAxTANhu3lmnLAzhWJW",
+      "title": "Fireball (feat. John Ryan)",
+      "artist": "Pitbull, John Ryan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:24.380Z"
+    },
     {
       "id": "2H4uy0CjtH8RNRFhC9SLgN",
       "title": "כאן",
