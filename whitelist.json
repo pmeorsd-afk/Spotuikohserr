@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12040,
-  "last_updated": "2026-12-18T11:09:51.098Z",
+  "version": 12042,
+  "last_updated": "2026-12-18T11:09:55.495Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Zr7Kzw91ragcuFOn7JECm",
+      "title": "Castle",
+      "artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:55.495Z"
+    },
+    {
+      "id": "77mzfubMIZrl6I9Zs3HczF",
+      "title": "הפרח בגני - LIVE 2023",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:55.495Z"
+    },
     {
       "id": "0UDINkrnB3REMbInnJiAAf",
       "title": "Shlom Lekh Bthulto Maryam",
