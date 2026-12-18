@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11942,
-  "last_updated": "2026-12-18T08:00:54.777Z",
+  "version": 11944,
+  "last_updated": "2026-12-18T08:00:59.240Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Lljw3WNaVu1ksEI6u4kKs",
+      "title": "Tzama Lecha Nafshi",
+      "artist": "Gershon Wachtel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:59.240Z"
+    },
+    {
+      "id": "0dFtb1t2DDhdDbLU4rGtSj",
+      "title": "ברצלונה",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:59.240Z"
+    },
     {
       "id": "2NbZhdkMBxKyTXf8Cw2OEp",
       "title": "תרוצי אליי",
