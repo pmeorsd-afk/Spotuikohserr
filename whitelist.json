@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11974,
-  "last_updated": "2026-12-18T08:02:15.072Z",
+  "version": 11975,
+  "last_updated": "2026-12-18T08:02:20.072Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0tCL3blXcyvDvEeDOGRVib",
+      "title": "Yoter tov",
+      "artist": "מנחם קובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:20.072Z"
+    },
     {
       "id": "78UQgWOzIIqp87843nim77",
       "title": "tesla - slowed electro mix",
