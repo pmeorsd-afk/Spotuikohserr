@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 11975,
-  "last_updated": "2026-12-18T08:02:20.072Z",
+  "version": 11977,
+  "last_updated": "2026-12-18T08:02:24.475Z",
   "artists": [
+    {
+      "id": "3kbB440T6tUY5zcUIUNvcx",
+      "canonical_name": "מנחם קובי",
+      "aliases": [
+        "מנחם קובי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:24.475Z"
+    },
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
       "canonical_name": "Chaim Ghoori",
@@ -5633,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oqzgbjKt1EtjnvMX9ADwd",
+      "title": "רצים באוויר",
+      "artist": "Guy & Yahel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:24.475Z"
+    },
     {
       "id": "0tCL3blXcyvDvEeDOGRVib",
       "title": "Yoter tov",
