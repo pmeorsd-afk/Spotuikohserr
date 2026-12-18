@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12068,
-  "last_updated": "2026-12-18T12:08:38.441Z",
+  "version": 12069,
+  "last_updated": "2026-12-18T12:08:43.351Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0E4rL5EWA0LKxI9KxJCuS4",
+      "title": "Deaf Man in the Shteeble",
+      "artist": "Lev Tahor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:43.351Z"
+    },
     {
       "id": "0zNrge6vQWFa6TfMwGcDOa",
       "title": "פשע מאורגן",
