@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11978,
-  "last_updated": "2026-12-18T08:02:29.000Z",
+  "version": 11979,
+  "last_updated": "2026-12-18T08:02:41.598Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3pAVk6Ydn0dcGpG8gDyxSJ",
+      "title": "Hell At Night (feat. Ella Langley)",
+      "artist": "BigXthaPlug, Ella Langley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:41.598Z"
+    },
     {
       "id": "6rY27aNbTO3bNnqFIGCx8o",
       "title": "מה עם אהבה?",
