@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12002,
-  "last_updated": "2026-12-18T08:50:33.498Z",
+  "version": 12004,
+  "last_updated": "2026-12-18T08:50:38.428Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tBPDXHF0lev2cfmxilPNQ",
+      "title": "Shneinu Le'Olam",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:38.428Z"
+    },
+    {
+      "id": "1ey8s7kbMtGt8XjNXaF0P7",
+      "title": "אל תעירי לי את החלום",
+      "artist": "Shlomi Shabat, Lior Farhi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:38.428Z"
+    },
     {
       "id": "76By9whhALpdr5UmRYKNXc",
       "title": "נבראתי לך",
