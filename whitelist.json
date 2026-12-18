@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11997,
-  "last_updated": "2026-12-18T08:09:07.543Z",
+  "version": 11998,
+  "last_updated": "2026-12-18T08:09:12.904Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2H4uy0CjtH8RNRFhC9SLgN",
+      "title": "כאן",
+      "artist": "Fortisakharof, Rami Fortis, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:09:12.904Z"
+    },
     {
       "id": "4FgeldELaWL5lQcfjhEoGx",
       "title": "ריבונו של עולם",
