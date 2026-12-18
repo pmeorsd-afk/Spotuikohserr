@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11991,
-  "last_updated": "2026-12-18T08:03:11.579Z",
+  "version": 11994,
+  "last_updated": "2026-12-18T08:03:15.963Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dfBgaIUtAV1ZG7lr6CV2d",
+      "title": "גשר צר",
+      "artist": "Shalom Hanoch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:15.963Z"
+    },
+    {
+      "id": "0EaeD5Vr3LpQBgBnLcJVD6",
+      "title": "Saint Barth",
+      "artist": "B'Bach, Natty Rico",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:15.963Z"
+    },
+    {
+      "id": "6ztstiyZL6FXzh4aG46ZPD",
+      "title": "Boogie Wonderland (with The Emotions)",
+      "artist": "Earth, Wind & Fire, The Emotions",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:15.963Z"
+    },
     {
       "id": "3JiLN9rQZGcvCT34h64jlR",
       "title": "רומאוהב",
