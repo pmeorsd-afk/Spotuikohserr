@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12027,
-  "last_updated": "2026-12-18T09:28:23.267Z",
+  "version": 12028,
+  "last_updated": "2026-12-18T09:28:27.973Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Qodjv2Kmx4KY1j34HpKJp",
+      "title": "מחרוזת חפלה - רמיקס",
+      "artist": "מאור אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:28:27.973Z"
+    },
     {
       "id": "5OqphBIRCPPjRpFE8AvFJg",
       "title": "מקום לשנינו - Unplugged",
