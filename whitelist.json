@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12036,
-  "last_updated": "2026-12-18T11:09:08.234Z",
+  "version": 12038,
+  "last_updated": "2026-12-18T11:09:11.839Z",
   "artists": [
     {
       "id": "6s22t5Y3prQHyaHWUN1R1C",
@@ -5655,6 +5655,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4TCdJRSt1Q7xDoh9ZA8xVR",
+      "title": "עימנו אל",
+      "artist": "אברומי וינברג, Haim Habari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:11.839Z"
+    },
+    {
+      "id": "0h6fNot9cjasuPONcDm5N5",
+      "title": "אם את הולכת",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:11.839Z"
+    },
     {
       "id": "0WmH9fXWCQ51RQi1kWPJrI",
       "title": "100 Bad Days",
