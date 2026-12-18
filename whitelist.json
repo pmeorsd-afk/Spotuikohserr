@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12020,
-  "last_updated": "2026-12-18T09:15:24.473Z",
+  "version": 12022,
+  "last_updated": "2026-12-18T09:15:28.967Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4xiMjqvVgZ0sYjPN4VPwGF",
+      "title": "בייבי, השיר הזה מוקדש לך - Unplugged",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:15:28.967Z"
+    },
+    {
+      "id": "4RUAr9jSAZyqfYiVxqAOkO",
+      "title": "Let's Go",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:15:28.967Z"
+    },
     {
       "id": "7yg4Z8CMYPB8gIrnxJotK4",
       "title": "זוכר כמעט הכל - Unplugged",
