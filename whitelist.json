@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12042,
-  "last_updated": "2026-12-18T11:09:55.495Z",
+  "version": 12043,
+  "last_updated": "2026-12-18T11:09:59.850Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gHvcnr3Y4qZwPUaKAvjeK",
+      "title": "נשכח או נסלח",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:59.850Z"
+    },
     {
       "id": "5Zr7Kzw91ragcuFOn7JECm",
       "title": "Castle",
