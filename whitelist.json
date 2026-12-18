@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12035,
-  "last_updated": "2026-12-18T11:08:38.130Z",
+  "version": 12036,
+  "last_updated": "2026-12-18T11:09:08.234Z",
   "artists": [
+    {
+      "id": "6s22t5Y3prQHyaHWUN1R1C",
+      "canonical_name": "AJR",
+      "aliases": [
+        "AJR"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:08.234Z"
+    },
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
       "canonical_name": "מנחם קובי",
