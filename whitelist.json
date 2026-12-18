@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11968,
-  "last_updated": "2026-12-18T08:01:56.713Z",
+  "version": 11971,
+  "last_updated": "2026-12-18T08:02:01.557Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Qm9JlsWm55fz4X6usbAaB",
+      "title": "bedrott",
+      "artist": "duskydemise",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:01.557Z"
+    },
+    {
+      "id": "6xuU641VsO42KonLF0A4mb",
+      "title": "stalk ur socials",
+      "artist": "s0rrow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:01.557Z"
+    },
+    {
+      "id": "1MFG3lHse5V6rLal3ab9U1",
+      "title": "im so obsessed with you",
+      "artist": "irenicdoli, paga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:01.557Z"
+    },
     {
       "id": "6mA0ZktN1QMQNdkE1wPms7",
       "title": "lucy~",
