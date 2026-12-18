@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12100,
-  "last_updated": "2026-12-18T12:10:02.743Z",
+  "version": 12101,
+  "last_updated": "2026-12-18T12:10:07.365Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7G0YdTdrB7EOovBNzbucCg",
+      "title": "תמונות",
+      "artist": "Dor Daniel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:07.365Z"
+    },
     {
       "id": "0I07axhdFNPPqu8ob5e9jT",
       "title": "Good Thing",
