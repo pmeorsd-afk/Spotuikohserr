@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12039,
-  "last_updated": "2026-12-18T11:09:46.454Z",
+  "version": 12040,
+  "last_updated": "2026-12-18T11:09:51.098Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0UDINkrnB3REMbInnJiAAf",
+      "title": "Shlom Lekh Bthulto Maryam",
+      "artist": "tali",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:51.098Z"
+    },
     {
       "id": "4TCdJRSt1Q7xDoh9ZA8xVR",
       "title": "עימנו אל",
