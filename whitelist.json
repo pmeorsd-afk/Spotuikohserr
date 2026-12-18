@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11966,
-  "last_updated": "2026-12-18T08:01:52.379Z",
+  "version": 11968,
+  "last_updated": "2026-12-18T08:01:56.713Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mA0ZktN1QMQNdkE1wPms7",
+      "title": "lucy~",
+      "artist": "Corbon Amodio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:56.713Z"
+    },
+    {
+      "id": "youtube:y82DnI6rq0U",
+      "title": "נסרין קדרי - בנאדיק Nasrin Kadri",
+      "artist": "נסרין קדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:56.713Z"
+    },
     {
       "id": "1Bt7WLvevsqRmqTSzNTa1o",
       "title": "Meant To Be - Slowed",
