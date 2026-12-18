@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12048,
-  "last_updated": "2026-12-18T11:10:08.873Z",
+  "version": 12050,
+  "last_updated": "2026-12-18T11:10:13.941Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6xrHbGl4LgaMtF1E9N6MaR",
+      "title": "Snack",
+      "artist": "Ivan Ooze",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:13.941Z"
+    },
+    {
+      "id": "0BszlhPEklSMjCUYoXvS1O",
+      "title": "עכשיו",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:13.941Z"
+    },
     {
       "id": "2DNHy7NQNQO40EkGlrgtkY",
       "title": "Carnage (feat. Little Simz)",
