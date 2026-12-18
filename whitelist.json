@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12052,
-  "last_updated": "2026-12-18T11:10:22.382Z",
+  "version": 12053,
+  "last_updated": "2026-12-18T11:10:28.465Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4YWxPaQyZPF8jTqKUJ2RvZ",
+      "title": "Shoulda Known Better",
+      "artist": "MKTO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:28.465Z"
+    },
     {
       "id": "youtube:vl8t5jnQgUs",
       "title": "עוזי חיטמן - עכשיו התור לאהבה",
