@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11989,
-  "last_updated": "2026-12-18T08:03:07.173Z",
+  "version": 11991,
+  "last_updated": "2026-12-18T08:03:11.579Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JiLN9rQZGcvCT34h64jlR",
+      "title": "רומאוהב",
+      "artist": "Ron Sky Nesher, Shaked Komemy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:11.579Z"
+    },
+    {
+      "id": "4JDK5vedqTMzr0oun6j961",
+      "title": "ככה זה (לאהוב אותך) - גרסה מוקדמת",
+      "artist": "Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:11.579Z"
+    },
     {
       "id": "3m4oSxgFmK4DFtEKDAAfne",
       "title": "רואים שלא רואים",
