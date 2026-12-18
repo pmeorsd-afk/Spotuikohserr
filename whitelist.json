@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12032,
-  "last_updated": "2026-12-18T11:08:33.565Z",
+  "version": 12035,
+  "last_updated": "2026-12-18T11:08:38.130Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0WmH9fXWCQ51RQi1kWPJrI",
+      "title": "100 Bad Days",
+      "artist": "AJR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:38.130Z"
+    },
+    {
+      "id": "2cOUlop2ZakjOKe4WinesN",
+      "title": "Slow Hands",
+      "artist": "Niall Horan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:38.130Z"
+    },
+    {
+      "id": "6TK8v3cAfA1XCy6nZ1JOMe",
+      "title": "How Can I Forget",
+      "artist": "MKTO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:38.130Z"
+    },
     {
       "id": "525IyHzf3ZsydmsRfDu0Vp",
       "title": "אינסוף",
