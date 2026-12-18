@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12108,
-  "last_updated": "2026-12-18T12:10:25.887Z",
+  "version": 12109,
+  "last_updated": "2026-12-18T12:10:30.156Z",
   "artists": [
+    {
+      "id": "1VNMvWnfYYj2CqWBHZE4kL",
+      "canonical_name": "Danny Palgon",
+      "aliases": [
+        "Danny Palgon"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:30.156Z"
+    },
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
       "canonical_name": "ישיבת ירוחם",
