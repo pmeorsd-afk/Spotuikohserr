@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11941,
-  "last_updated": "2026-12-18T08:00:49.923Z",
+  "version": 11942,
+  "last_updated": "2026-12-18T08:00:54.777Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2NbZhdkMBxKyTXf8Cw2OEp",
+      "title": "תרוצי אליי",
+      "artist": "מושיקו מור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:54.777Z"
+    },
     {
       "id": "0X7tpkr57wqcLMCZXULrfX",
       "title": "אריק",
