@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12053,
-  "last_updated": "2026-12-18T11:10:28.465Z",
+  "version": 12055,
+  "last_updated": "2026-12-18T11:10:33.116Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1iQEZmSVHt5aAywZTFi6Xc",
+      "title": "הראשונה",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:33.116Z"
+    },
+    {
+      "id": "3TLtCHUaiMHcQcJVGVW2p2",
+      "title": "Do You Remember? - 2016 Remaster",
+      "artist": "Phil Collins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:33.116Z"
+    },
     {
       "id": "4YWxPaQyZPF8jTqKUJ2RvZ",
       "title": "Shoulda Known Better",
