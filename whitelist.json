@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12051,
-  "last_updated": "2026-12-18T11:10:18.266Z",
+  "version": 12052,
+  "last_updated": "2026-12-18T11:10:22.382Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:vl8t5jnQgUs",
+      "title": "עוזי חיטמן - עכשיו התור לאהבה",
+      "artist": "ISRAELmusic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:10:22.382Z"
+    },
     {
       "id": "7sS8ZsixA3296MXWtrIDtx",
       "title": "Start Over Again",
