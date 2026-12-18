@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12030,
-  "last_updated": "2026-12-18T11:08:29.189Z",
+  "version": 12032,
+  "last_updated": "2026-12-18T11:08:33.565Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "525IyHzf3ZsydmsRfDu0Vp",
+      "title": "אינסוף",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:33.565Z"
+    },
+    {
+      "id": "4uhfjYZjEPnM2pTG8nXE4A",
+      "title": "למה זה מגיע לנו",
+      "artist": "Idan Raichel, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:08:33.565Z"
+    },
     {
       "id": "1mkNaUsWxioAA2DaYZlnCJ",
       "title": "Angel - Acoustic",
