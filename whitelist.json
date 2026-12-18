@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11977,
-  "last_updated": "2026-12-18T08:02:24.475Z",
+  "version": 11978,
+  "last_updated": "2026-12-18T08:02:29.000Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rY27aNbTO3bNnqFIGCx8o",
+      "title": "מה עם אהבה?",
+      "artist": "Idan Yaniv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:29.000Z"
+    },
     {
       "id": "0oqzgbjKt1EtjnvMX9ADwd",
       "title": "רצים באוויר",
