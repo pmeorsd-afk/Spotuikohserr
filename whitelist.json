@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12058,
-  "last_updated": "2026-12-18T11:11:01.291Z",
+  "version": 12059,
+  "last_updated": "2026-12-18T11:11:08.485Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0vB4Vd6PtkJSEnWsmqATnZ",
+      "title": "Nothing's Gonna Change My Love for You",
+      "artist": "George Benson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:11:08.485Z"
+    },
     {
       "id": "3diJq8zw8HG6ocfAyGDmXf",
       "title": "תופעת לוואי",
