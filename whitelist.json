@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11944,
-  "last_updated": "2026-12-18T08:00:59.240Z",
+  "version": 11945,
+  "last_updated": "2026-12-18T08:01:03.360Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6MZcqdMItbntitpScRMNpo",
+      "title": "My Mind",
+      "artist": "BATMAZ, Izzy Drai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:03.360Z"
+    },
     {
       "id": "4Lljw3WNaVu1ksEI6u4kKs",
       "title": "Tzama Lecha Nafshi",
