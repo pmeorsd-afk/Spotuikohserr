@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12000,
-  "last_updated": "2026-12-18T08:50:28.930Z",
+  "version": 12002,
+  "last_updated": "2026-12-18T08:50:33.498Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76By9whhALpdr5UmRYKNXc",
+      "title": "נבראתי לך",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:33.498Z"
+    },
+    {
+      "id": "3j11iDncb7ZeDMw7lFucqM",
+      "title": "The Motto",
+      "artist": "Tiësto, Ava Max",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:33.498Z"
+    },
     {
       "id": "5Hl5kIsyZcEhg2bDWp1bKf",
       "title": "Shake The Room",
