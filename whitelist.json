@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11954,
-  "last_updated": "2026-12-18T08:01:25.551Z",
+  "version": 11958,
+  "last_updated": "2026-12-18T08:01:29.731Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4jvjzW7Hm0yK4LvvE0Paz9",
+      "title": "Falling Down - Bonus Track",
+      "artist": "Lil Peep, XXXTENTACION",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:29.731Z"
+    },
+    {
+      "id": "3GVkPk8mqxz0itaAriG1L7",
+      "title": "Everybody Dies In Their Nightmares",
+      "artist": "XXXTENTACION",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:29.731Z"
+    },
+    {
+      "id": "5joCtaA9MfDAGakWRpSb66",
+      "title": "Failure",
+      "artist": "NEFFEX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:29.731Z"
+    },
+    {
+      "id": "3RbNcjVnQixKa1sULcwd2K",
+      "title": "Losing Interest",
+      "artist": "Stract, Shiloh Dynasty",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:29.731Z"
+    },
     {
       "id": "3CpoeW0cZSDzIRv5z34F87",
       "title": "Sing For The Moment",
