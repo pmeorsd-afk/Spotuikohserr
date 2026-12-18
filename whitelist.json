@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11961,
-  "last_updated": "2026-12-18T08:01:33.850Z",
+  "version": 11963,
+  "last_updated": "2026-12-18T08:01:38.343Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2b2CcUqfkzBCxag6xFMBNI",
+      "title": "Fade to Grey (Techno)",
+      "artist": "B.T.R",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:38.343Z"
+    },
+    {
+      "id": "7aYJZSxnMQXEnVnraecqhJ",
+      "title": "הזמן רץ",
+      "artist": "הלם תרבות, סטילה, אנדרדוג, חן פורתי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:38.343Z"
+    },
     {
       "id": "2lktsCeoZ9HJ4q88EB6RQL",
       "title": "עובד על עצמי",
