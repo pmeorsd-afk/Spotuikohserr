@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12102,
-  "last_updated": "2026-12-18T12:10:11.600Z",
+  "version": 12104,
+  "last_updated": "2026-12-18T12:10:16.328Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6s49xpTwPeyeUHocg10yxh",
+      "title": "שיר אהובת הספן",
+      "artist": "מארינה מקסימיליאן בלומין, כוכב נולד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:16.328Z"
+    },
+    {
+      "id": "4mnjwMLCk3JZkhkok3u5g1",
+      "title": "Change My Clothes",
+      "artist": "Dream, Alec Benjamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:16.328Z"
+    },
     {
       "id": "1eCTQhsNA31FcwyNcJcf86",
       "title": "Eyes Blue Like The Atlantic, Pt. 2 (feat. Powfu, Alec Benjamin & Rxseboy)",
