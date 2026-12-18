@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12008,
-  "last_updated": "2026-12-18T08:50:46.488Z",
+  "version": 12010,
+  "last_updated": "2026-12-18T08:50:50.592Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mVY5dWp6eCQf2yXqOT9GR",
+      "title": "בואי נדבר בינינו",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:50.592Z"
+    },
+    {
+      "id": "0g7Gl7A7OeraOfCAY2XsYD",
+      "title": "באוויר - Remastered",
+      "artist": "Rami Fortis, Berry Sakharof, Fortisakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:50.592Z"
+    },
     {
       "id": "4wdY9cieu3E25Z22QBZefh",
       "title": "ריחות של יום שישי",
