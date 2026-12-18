@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12098,
-  "last_updated": "2026-12-18T12:09:58.218Z",
+  "version": 12100,
+  "last_updated": "2026-12-18T12:10:02.743Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0I07axhdFNPPqu8ob5e9jT",
+      "title": "Good Thing",
+      "artist": "Suriel Hess",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:02.743Z"
+    },
+    {
+      "id": "3tUOGNhHRtmC1PJuA5FIZB",
+      "title": "שישטוף אותו",
+      "artist": "Dor Daniel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:02.743Z"
+    },
     {
       "id": "270iaJdZrMMhQM5rZeL43u",
       "title": "יש ימים",
