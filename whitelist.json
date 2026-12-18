@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11996,
-  "last_updated": "2026-12-18T08:03:42.234Z",
+  "version": 11997,
+  "last_updated": "2026-12-18T08:09:07.543Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4FgeldELaWL5lQcfjhEoGx",
+      "title": "ריבונו של עולם",
+      "artist": "Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:09:07.543Z"
+    },
     {
       "id": "3lkGYeb5Hv4vXLPWH0GsOq",
       "title": "ענה לי",
