@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11984,
-  "last_updated": "2026-12-18T08:02:50.256Z",
+  "version": 11986,
+  "last_updated": "2026-12-18T08:02:54.413Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hu2s7qkm5bo03eODpRQO3",
+      "title": "Wanna Be Startin' Somethin'",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:54.413Z"
+    },
+    {
+      "id": "2IGMVunIBsBLtEQyoI1Mu7",
+      "title": "Paint The Town Red",
+      "artist": "Doja Cat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:54.413Z"
+    },
     {
       "id": "0ARKW62l9uWIDYMZTUmJHF",
       "title": "Shut Down",
