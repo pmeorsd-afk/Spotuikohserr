@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11995,
-  "last_updated": "2026-12-18T08:03:37.942Z",
+  "version": 11996,
+  "last_updated": "2026-12-18T08:03:42.234Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3lkGYeb5Hv4vXLPWH0GsOq",
+      "title": "ענה לי",
+      "artist": "Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:42.234Z"
+    },
     {
       "id": "1vYXt7VSjH9JIM5oRRo7vA",
       "title": "Dance The Night - From Barbie The Album",
