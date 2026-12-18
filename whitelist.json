@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12090,
-  "last_updated": "2026-12-18T12:09:36.875Z",
+  "version": 12092,
+  "last_updated": "2026-12-18T12:09:41.145Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2YbEsxAH2TOpOfZJ1avh49",
+      "title": "ידידי השכחת",
+      "artist": "יוצאי שפתיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:09:41.145Z"
+    },
+    {
+      "id": "6AumazcOf2aD1G54PR81uw",
+      "title": "יגדל אלוהים חי וישתבח",
+      "artist": "הרב חיים לוק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:09:41.145Z"
+    },
     {
       "id": "4eRwsUMWSmLa0KqgzcaMbW",
       "title": "פרויקט הדיכאון 1 - Live האנגר 11",
