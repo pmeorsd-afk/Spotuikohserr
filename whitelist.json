@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11986,
-  "last_updated": "2026-12-18T08:02:54.413Z",
+  "version": 11987,
+  "last_updated": "2026-12-18T08:02:58.725Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3U5VAnQD1JH6tBNZwUKK1x",
+      "title": "אם אני לא אחזור",
+      "artist": "Avi Aburomi, Mor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:58.725Z"
+    },
     {
       "id": "1hu2s7qkm5bo03eODpRQO3",
       "title": "Wanna Be Startin' Somethin'",
