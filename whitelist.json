@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12004,
-  "last_updated": "2026-12-18T08:50:38.428Z",
+  "version": 12006,
+  "last_updated": "2026-12-18T08:50:42.962Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XS3I5zFW2P6hQljCWMhq9",
+      "title": "עד הבוקר",
+      "artist": "Tuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:42.962Z"
+    },
+    {
+      "id": "3QFInJAm9eyaho5vBzxInN",
+      "title": "family ties (with Kendrick Lamar)",
+      "artist": "Baby Keem, Kendrick Lamar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:50:42.962Z"
+    },
     {
       "id": "6tBPDXHF0lev2cfmxilPNQ",
       "title": "Shneinu Le'Olam",
