@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11937,
-  "last_updated": "2026-12-18T08:00:36.956Z",
+  "version": 11938,
+  "last_updated": "2026-12-18T08:00:41.208Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -94650,6 +94650,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-16T11:46:39.161Z"
+    },
+    {
+      "id": "9bc100d290c3d83bd12efa040910418ea043ad0b836614d5",
+      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42288256/42288256-1736519940053-946f48cf86b32.jpg",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-18T08:00:41.208Z"
     }
   ],
   "search_images": [
