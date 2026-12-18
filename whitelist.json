@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12067,
-  "last_updated": "2026-12-18T11:11:36.226Z",
+  "version": 12068,
+  "last_updated": "2026-12-18T12:08:38.441Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0zNrge6vQWFa6TfMwGcDOa",
+      "title": "פשע מאורגן",
+      "artist": "מבוא הדודאים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:38.441Z"
+    },
     {
       "id": "0e3yhVeNaTfKIWQRw9U9sY",
       "title": "Sacrifice",
