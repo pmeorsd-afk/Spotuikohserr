@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12104,
-  "last_updated": "2026-12-18T12:10:16.328Z",
+  "version": 12106,
+  "last_updated": "2026-12-18T12:10:20.560Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Ys68FZdQFcFw7IgkANVoM",
+      "title": "1994",
+      "artist": "Alec Benjamin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:20.560Z"
+    },
+    {
+      "id": "73T3hMti2mHA8cKENF9FmA",
+      "title": "וידוי",
+      "artist": "מארינה מקסימיליאן בלומין, כוכב נולד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:20.560Z"
+    },
     {
       "id": "6s49xpTwPeyeUHocg10yxh",
       "title": "שיר אהובת הספן",
