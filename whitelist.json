@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11979,
-  "last_updated": "2026-12-18T08:02:41.598Z",
+  "version": 11981,
+  "last_updated": "2026-12-18T08:02:45.934Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tp719tywjlgVXVvlCBsFJ",
+      "title": "Sex On Fire - Remastered",
+      "artist": "Guy & Yahel, RevelDay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:45.934Z"
+    },
+    {
+      "id": "0ZqGGze9bdWG8kZaxmHVa1",
+      "title": "What Else Can I Say",
+      "artist": "Tsuky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:45.934Z"
+    },
     {
       "id": "3pAVk6Ydn0dcGpG8gDyxSJ",
       "title": "Hell At Night (feat. Ella Langley)",
