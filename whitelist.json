@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11958,
-  "last_updated": "2026-12-18T08:01:29.731Z",
+  "version": 11961,
+  "last_updated": "2026-12-18T08:01:33.850Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2lktsCeoZ9HJ4q88EB6RQL",
+      "title": "עובד על עצמי",
+      "artist": "חן פורתי, עידן רז",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:33.850Z"
+    },
+    {
+      "id": "6xbZaeFj8BPE3HGXF7VVjX",
+      "title": "Soldier",
+      "artist": "NEFFEX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:33.850Z"
+    },
+    {
+      "id": "0WSa1sucoNRcEeULlZVQXj",
+      "title": "Can You Feel My Heart",
+      "artist": "Bring Me The Horizon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:33.850Z"
+    },
     {
       "id": "4jvjzW7Hm0yK4LvvE0Paz9",
       "title": "Falling Down - Bonus Track",
