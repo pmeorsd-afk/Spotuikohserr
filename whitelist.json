@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12023,
-  "last_updated": "2026-12-18T09:15:34.092Z",
+  "version": 12024,
+  "last_updated": "2026-12-18T09:21:57.933Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7GbEQ9iK15kVLDE9g9lC53",
+      "title": "בקרוב יפתחו השמיים - Unplugged",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:21:57.933Z"
+    },
     {
       "id": "3sfD4e4lvAUyNhRSymxH1q",
       "title": "Moorea",
