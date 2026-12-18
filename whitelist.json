@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11949,
-  "last_updated": "2026-12-18T08:01:12.133Z",
+  "version": 11951,
+  "last_updated": "2026-12-18T08:01:16.454Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00aGlLGTpFjcavjEgoS0Nh",
+      "title": "גבר אל גבר",
+      "artist": "וידי אילן, רועי מזוז",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:16.454Z"
+    },
+    {
+      "id": "65fpYBrI8o2cfrwf2US4gq",
+      "title": "Rewrite The Stars",
+      "artist": "Zac Efron, Zendaya",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:16.454Z"
+    },
     {
       "id": "3C5vp2npkAanMp278Znhgd",
       "title": "Escape This Season",
