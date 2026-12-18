@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12065,
-  "last_updated": "2026-12-18T11:11:26.962Z",
+  "version": 12066,
+  "last_updated": "2026-12-18T11:11:31.361Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4GNSY3tnM436GgLh2x6pBO",
+      "title": "שיר שבת",
+      "artist": "Nati Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:11:31.361Z"
+    },
     {
       "id": "4lXOg3UiW9oli5gT8Lt0pi",
       "title": "Permission",
