@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11938,
-  "last_updated": "2026-12-18T08:00:41.208Z",
+  "version": 11939,
+  "last_updated": "2026-12-18T08:00:45.761Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "493jYzAPtKaTK6WJrLw3LF",
+      "title": "עד מתי",
+      "artist": "ישי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:45.761Z"
+    },
     {
       "id": "4LmSxJVbKgclgUXcwZEisI",
       "title": "Hard Rock Hallelujah - Eurovicious Radio Edit",
