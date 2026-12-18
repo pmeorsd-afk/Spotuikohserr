@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11951,
-  "last_updated": "2026-12-18T08:01:16.454Z",
+  "version": 11952,
+  "last_updated": "2026-12-18T08:01:20.935Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0EItG9IYrhffJ2MOU9pW0Q",
+      "title": "Mi'Ma'amakim (Out Of The Depths)",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:01:20.935Z"
+    },
     {
       "id": "00aGlLGTpFjcavjEgoS0Nh",
       "title": "גבר אל גבר",
