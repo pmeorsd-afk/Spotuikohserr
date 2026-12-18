@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12038,
-  "last_updated": "2026-12-18T11:09:11.839Z",
+  "version": 12039,
+  "last_updated": "2026-12-18T11:09:46.454Z",
   "artists": [
+    {
+      "id": "7zdAYVLkQK9SAvE2V7RSWR",
+      "canonical_name": "Haim Habari",
+      "aliases": [
+        "Haim Habari"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:09:46.454Z"
+    },
     {
       "id": "6s22t5Y3prQHyaHWUN1R1C",
       "canonical_name": "AJR",
