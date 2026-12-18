@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12026,
-  "last_updated": "2026-12-18T09:22:02.878Z",
+  "version": 12027,
+  "last_updated": "2026-12-18T09:28:23.267Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OqphBIRCPPjRpFE8AvFJg",
+      "title": "מקום לשנינו - Unplugged",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:28:23.267Z"
+    },
     {
       "id": "6TS0qfE6n4VhdgGSf3Y0az",
       "title": "תסתכלי לי בעיניים - Unplugged",
