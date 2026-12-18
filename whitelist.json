@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12017,
-  "last_updated": "2026-12-18T08:56:03.732Z",
+  "version": 12018,
+  "last_updated": "2026-12-18T09:03:37.877Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4TFUdjroXOEYhzxmYbem4J",
+      "title": "אני רוצה - Unplugged",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T09:03:37.877Z"
+    },
     {
       "id": "2sFvGjS0qPboBCNQijqm4v",
       "title": "מה את מרגישה - Unplugged",
