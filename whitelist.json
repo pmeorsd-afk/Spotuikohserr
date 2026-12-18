@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11972,
-  "last_updated": "2026-12-18T08:02:06.174Z",
+  "version": 11973,
+  "last_updated": "2026-12-18T08:02:10.560Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wtN68pgYcPyc7H6GRd31a",
+      "title": "I'm so fucked up please help me",
+      "artist": "Rebzyyx",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:10.560Z"
+    },
     {
       "id": "6QXK2VsF2RD1kA1IPvsIBI",
       "title": "misery.",
