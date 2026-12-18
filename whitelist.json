@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11936,
-  "last_updated": "2026-12-18T08:00:32.195Z",
+  "version": 11937,
+  "last_updated": "2026-12-18T08:00:36.956Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4LmSxJVbKgclgUXcwZEisI",
+      "title": "Hard Rock Hallelujah - Eurovicious Radio Edit",
+      "artist": "Lordi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:36.956Z"
+    },
     {
       "id": "1tA0Y0HK2fgP0QRhY35aZ3",
       "title": "חוף בגבעתיים",
