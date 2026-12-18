@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12081,
-  "last_updated": "2026-12-18T12:09:18.869Z",
+  "version": 12082,
+  "last_updated": "2026-12-18T12:09:23.126Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0wMn9a0GyXlBtISUtAevxY",
+      "title": "כוכבים בשמיים",
+      "artist": "Shai Tsabari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:09:23.126Z"
+    },
     {
       "id": "7E9ZkhPuYvTo72hebDicUl",
       "title": "Lecha Dodi (Greet the Bride)",
