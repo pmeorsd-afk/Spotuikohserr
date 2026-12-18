@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12106,
-  "last_updated": "2026-12-18T12:10:20.560Z",
+  "version": 12108,
+  "last_updated": "2026-12-18T12:10:25.887Z",
   "artists": [
     {
       "id": "7IFhZV2rj8szalYfEqE3Ua",
@@ -5677,6 +5677,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6csWAiuh03xPOIyggrKbiD",
+      "title": "Ashira",
+      "artist": "Danny Palgon, Yoni Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:25.887Z"
+    },
+    {
+      "id": "2gZft4xyHs4adoMdU3tWjG",
+      "title": "אישה שלי",
+      "artist": "Alon Eder",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:10:25.887Z"
+    },
     {
       "id": "5Ys68FZdQFcFw7IgkANVoM",
       "title": "1994",
