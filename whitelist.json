@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12070,
-  "last_updated": "2026-12-18T12:08:50.131Z",
+  "version": 12071,
+  "last_updated": "2026-12-18T12:08:54.435Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2chTI4GpZ4GcXdm7fr5w56",
+      "title": "מחרוזת: חנה'לה התבלבלה",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T12:08:54.435Z"
+    },
     {
       "id": "5OffRcIbXG8TxTBafCCALL",
       "title": "תן לי פה לייק",
