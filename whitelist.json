@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11935,
-  "last_updated": "2026-12-17T23:19:56.294Z",
+  "version": 11936,
+  "last_updated": "2026-12-18T08:00:32.195Z",
   "artists": [
     {
       "id": "4sNHVozYrrv9jadu7PWgI8",
@@ -5633,6 +5633,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1tA0Y0HK2fgP0QRhY35aZ3",
+      "title": "חוף בגבעתיים",
+      "artist": "Kobi Maman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:00:32.195Z"
+    },
     {
       "id": "0pwe6ne12KNaNYXyxquuPl",
       "title": "לתת לחיים לרקוד",
