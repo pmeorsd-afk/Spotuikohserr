@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11988,
-  "last_updated": "2026-12-18T08:03:02.891Z",
+  "version": 11989,
+  "last_updated": "2026-12-18T08:03:07.173Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3m4oSxgFmK4DFtEKDAAfne",
+      "title": "רואים שלא רואים",
+      "artist": "Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:03:07.173Z"
+    },
     {
       "id": "4HPdaVcrsIzBJDaxz9brp3",
       "title": "שיר סתיו",
