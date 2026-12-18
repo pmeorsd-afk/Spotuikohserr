@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 11981,
-  "last_updated": "2026-12-18T08:02:45.934Z",
+  "version": 11984,
+  "last_updated": "2026-12-18T08:02:50.256Z",
   "artists": [
     {
       "id": "3kbB440T6tUY5zcUIUNvcx",
@@ -5644,6 +5644,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ARKW62l9uWIDYMZTUmJHF",
+      "title": "Shut Down",
+      "artist": "BLACKPINK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:50.256Z"
+    },
+    {
+      "id": "469Ku9v1wenmm61pB1GYaG",
+      "title": "באתי ממך",
+      "artist": "Mooki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:50.256Z"
+    },
+    {
+      "id": "14E0fPijhRbA3mY0Tq96VP",
+      "title": "שווארמה",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T08:02:50.256Z"
+    },
     {
       "id": "6tp719tywjlgVXVvlCBsFJ",
       "title": "Sex On Fire - Remastered",
