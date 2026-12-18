@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12059,
-  "last_updated": "2026-12-18T11:11:08.485Z",
+  "version": 12061,
+  "last_updated": "2026-12-18T11:11:13.369Z",
   "artists": [
     {
       "id": "7zdAYVLkQK9SAvE2V7RSWR",
@@ -5666,6 +5666,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2bSgHMsMu6Hze878NDUcEr",
+      "title": "FLEXIBLE",
+      "artist": "Jordan McGraw",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:11:13.369Z"
+    },
+    {
+      "id": "57WDCSlWgDtWEKrVSEY40I",
+      "title": "צביעות",
+      "artist": "Hoodyman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-18T11:11:13.369Z"
+    },
     {
       "id": "0vB4Vd6PtkJSEnWsmqATnZ",
       "title": "Nothing's Gonna Change My Love for You",
