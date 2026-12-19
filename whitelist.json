@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12345,
-  "last_updated": "2026-12-19T21:52:40.580Z",
+  "version": 12348,
+  "last_updated": "2026-12-19T21:52:44.921Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7K4tDCQIsZgOaM8Tu1zZxN",
+      "title": "הולך להתהפך",
+      "artist": "Ron Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:44.921Z"
+    },
+    {
+      "id": "7LqyrZRChL74oFbjYx7QX8",
+      "title": "היה נחמד",
+      "artist": "הכוכב הבא, Yuval Gold",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:44.921Z"
+    },
+    {
+      "id": "7imaV2wJIQ7vfd2NGXo58B",
+      "title": "That's Why (You Go Away) - 2014 Remaster",
+      "artist": "Michael Learns To Rock",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:44.921Z"
+    },
     {
       "id": "50cZJ9FB4U0qDHd4hywCG0",
       "title": "You Are the Love of My Life",
