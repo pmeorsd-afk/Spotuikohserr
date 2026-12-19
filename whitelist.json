@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12303,
-  "last_updated": "2026-12-19T18:53:57.143Z",
+  "version": 12305,
+  "last_updated": "2026-12-19T18:54:02.413Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6W9qtw3ddhkYznaOxB50p8",
+      "title": "The Feeling",
+      "artist": "Lost Frequencies, Bonn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:02.413Z"
+    },
+    {
+      "id": "4ofwffwvvnbSkrMSCKQDaC",
+      "title": "Shotgun",
+      "artist": "George Ezra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:02.413Z"
+    },
     {
       "id": "2cTCH7iKWAG3Gojf22ZNdk",
       "title": "הכי קרוב שיש - בארבי Live",
