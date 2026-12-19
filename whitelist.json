@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12330,
-  "last_updated": "2026-12-19T19:05:48.885Z",
+  "version": 12331,
+  "last_updated": "2026-12-19T19:05:53.127Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2uBd3nPFBiNcFTxsRQRcsv",
+      "title": "אין תסביך-1800(סקיט)",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:05:53.127Z"
+    },
     {
       "id": "7b6htbJnRzDhQL0RyptHvU",
       "title": "חורף באילת",
