@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12139,
-  "last_updated": "2026-12-19T16:08:06.631Z",
+  "version": 12140,
+  "last_updated": "2026-12-19T16:08:10.669Z",
   "artists": [
     {
       "id": "555F2SGAx0hiPKasmBPjrR",
@@ -5732,6 +5732,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34dS8UC4Wc3WHqS5lbwJ3U",
+      "title": "You're the Inspiration",
+      "artist": "Chicago",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:10.669Z"
+    },
     {
       "id": "0QzHit4gSQJSQllPPKWxaI",
       "title": "Don't Know Why (Piano Instrumental)",
