@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12178,
-  "last_updated": "2026-12-19T16:11:13.748Z",
+  "version": 12179,
+  "last_updated": "2026-12-19T16:11:23.242Z",
   "artists": [
+    {
+      "id": "4Tk1aS21lipIcgpMnKzVXX",
+      "canonical_name": "אריאל עדן",
+      "aliases": [
+        "אריאל עדן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:11:23.242Z"
+    },
     {
       "id": "2WFX4EBw5r1LI8myKD06E5",
       "canonical_name": "Yehezkel Zion",
