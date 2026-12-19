@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12121,
-  "last_updated": "2026-12-19T16:06:02.037Z",
+  "version": 12122,
+  "last_updated": "2026-12-19T16:06:06.317Z",
   "artists": [
     {
       "id": "6W8rk6H6C3Mcj0lALuLVg1",
@@ -5710,6 +5710,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:td1O9VSWMCs",
+      "title": "מחרוזת נעימות שבת המלאה - מזרחי",
+      "artist": "גאולה וישועה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:06:06.317Z"
+    },
     {
       "id": "youtube:vfY4xC6uhMo",
       "title": "כבוד",
