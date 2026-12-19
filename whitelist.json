@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12321,
-  "last_updated": "2026-12-19T18:54:42.651Z",
+  "version": 12323,
+  "last_updated": "2026-12-19T18:54:46.806Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3b3GcGRxjcvmHr0ySWnGrp",
+      "title": "שמש וענן - בארבי Live",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:46.806Z"
+    },
+    {
+      "id": "5zqJlEJcn0EfnvAScH8swK",
+      "title": "All You Need Is Love",
+      "artist": "The Beatles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:46.806Z"
+    },
     {
       "id": "2okXNKtTJwBdYyrKcbjmfw",
       "title": "Take On Me - Live at Oslo Spektrum, Oslo, Norway, 12/4/2010",
