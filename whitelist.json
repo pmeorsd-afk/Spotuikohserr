@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12143,
-  "last_updated": "2026-12-19T16:08:19.896Z",
+  "version": 12144,
+  "last_updated": "2026-12-19T16:08:24.131Z",
   "artists": [
     {
       "id": "555F2SGAx0hiPKasmBPjrR",
@@ -5732,6 +5732,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7MFsLdEb5V395J9Zsy9xls",
+      "title": "Canción del Mariachi (Ilia Topuria \"El Matador\" Anthem)",
+      "artist": "Antonio Banderas, Los Lobos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:24.131Z"
+    },
     {
       "id": "7ktxXsACTciz3gAtuzd1uV",
       "title": "Cherish",
