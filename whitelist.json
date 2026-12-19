@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12335,
-  "last_updated": "2026-12-19T21:52:17.673Z",
+  "version": 12337,
+  "last_updated": "2026-12-19T21:52:22.858Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7jSQaXLzpLHjSQTev2krvT",
+      "title": "Nemo Egg (Main Title)",
+      "artist": "Thomas Newman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:22.858Z"
+    },
+    {
+      "id": "1ZQ29jG01dCtiNfkW1sy72",
+      "title": "לך תביא ת'וויסקי",
+      "artist": "הלם תרבות, חן פורתי, אנדרדוג, סטילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:22.858Z"
+    },
     {
       "id": "1iQ0KzBbzROygStCUzQcoT",
       "title": "הפרח שנבל",
