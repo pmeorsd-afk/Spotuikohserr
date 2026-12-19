@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12294,
-  "last_updated": "2026-12-19T17:36:54.214Z",
+  "version": 12295,
+  "last_updated": "2026-12-19T17:40:07.752Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "55VvJHiPwwAsShOVGuYQt9",
+      "title": "רוחי רוחי",
+      "artist": "Yossi Shua, Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:40:07.752Z"
+    },
     {
       "id": "2aLQeOFCOm0PBJxbcWvfnr",
       "title": "מוואל צ'אן צ'אן",
