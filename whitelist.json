@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12308,
-  "last_updated": "2026-12-19T18:54:07.155Z",
+  "version": 12309,
+  "last_updated": "2026-12-19T18:54:11.453Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OgwXdylh75fHfwUzJTUqg",
+      "title": "Rockstar",
+      "artist": "Ilkay Sencan, Dynoro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:11.453Z"
+    },
     {
       "id": "7qNujNltTvjYdUK4coZ0Ky",
       "title": "Million",
