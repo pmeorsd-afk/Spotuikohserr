@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12314,
-  "last_updated": "2026-12-19T18:54:25.142Z",
+  "version": 12317,
+  "last_updated": "2026-12-19T18:54:29.367Z",
   "artists": [
+    {
+      "id": "16MkPn5NwSOt7xc4OqjOHp",
+      "canonical_name": "Knesiyat Hasechel",
+      "aliases": [
+        "Knesiyat Hasechel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:29.367Z"
+    },
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
       "canonical_name": "מוישי דוידוביץ'",
@@ -5952,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17TzeAyWk2LNYXtTvA66f8",
+      "title": "ATLANTA",
+      "artist": "EZOW",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:29.367Z"
+    },
+    {
+      "id": "59arwfbB5CPRIEH6lwPjjW",
+      "title": "שער הרחמים",
+      "artist": "Shuli Rand, Knesiyat Hasechel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:29.367Z"
+    },
     {
       "id": "4c0cLqLajvbc3QDSOOJMnC",
       "title": "Beastmode",
