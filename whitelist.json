@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12357,
-  "last_updated": "2026-12-19T21:53:18.378Z",
+  "version": 12359,
+  "last_updated": "2026-12-19T21:53:22.938Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qPQcfUgizNDOIv1orkTAd",
+      "title": "Bloodline",
+      "artist": "Alex Warren, Jelly Roll",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:22.938Z"
+    },
+    {
+      "id": "3HAZ5q1DrbHuudtj5saPbd",
+      "title": "לא גבה ליבי",
+      "artist": "David D'Or, Tomer Adaddi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:22.938Z"
+    },
     {
       "id": "697dLIxlHULKBbiOnvLbcj",
       "title": "כנפי רוח",
