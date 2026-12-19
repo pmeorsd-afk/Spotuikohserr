@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12340,
-  "last_updated": "2026-12-19T21:52:27.769Z",
+  "version": 12341,
+  "last_updated": "2026-12-19T21:52:32.002Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "14gsfpTRN1VSBZS3wEqJlb",
+      "title": "ממריא איתי",
+      "artist": "Eliad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:32.002Z"
+    },
     {
       "id": "186hH3PSyUzA7mbbllugpB",
       "title": "כל מה שביקשתי",
