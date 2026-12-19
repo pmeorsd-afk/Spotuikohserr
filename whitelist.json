@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12385,
-  "last_updated": "2026-12-19T23:11:51.579Z",
+  "version": 12386,
+  "last_updated": "2026-12-19T23:11:55.835Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2j4AiVgPhAHaIDL3bJpY2y",
+      "title": "דווקא",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T23:11:55.835Z"
+    },
     {
       "id": "0mfITWCP3oDr7PnEsdNxvb",
       "title": "כל פעם קצת",
