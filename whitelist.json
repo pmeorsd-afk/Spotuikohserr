@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12323,
-  "last_updated": "2026-12-19T18:54:46.806Z",
+  "version": 12325,
+  "last_updated": "2026-12-19T18:54:51.472Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4IUuctG736RauTKMbWCP3T",
+      "title": "להיות לבד - בארבי Live",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:51.472Z"
+    },
+    {
+      "id": "2eepqn6QwHxhMPLZxgpgnP",
+      "title": "Supreme - Live From Manchester",
+      "artist": "Robbie Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:51.472Z"
+    },
     {
       "id": "3b3GcGRxjcvmHr0ySWnGrp",
       "title": "שמש וענן - בארבי Live",
