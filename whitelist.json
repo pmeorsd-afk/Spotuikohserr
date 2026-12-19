@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12241,
-  "last_updated": "2026-12-19T16:16:37.649Z",
+  "version": 12242,
+  "last_updated": "2026-12-19T16:16:42.809Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5buEW4XTtfMdJaaYbYUvFI",
+      "title": "חצבים פורחים - 1990",
+      "artist": "T-Slam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:16:42.809Z"
+    },
     {
       "id": "2fvl37e9dC6VZ2KgQmrbpr",
       "title": "The Great Commandment - 7\" Version / Remastered 2014",
