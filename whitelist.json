@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12248,
-  "last_updated": "2026-12-19T16:49:55.831Z",
+  "version": 12250,
+  "last_updated": "2026-12-19T16:50:00.598Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "44aTAUBF0g6sMkMNE8I5kd",
+      "title": "Every Little Thing She Does Is Magic",
+      "artist": "The Police",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:00.598Z"
+    },
+    {
+      "id": "2I5H5U7QijDZ5aKdS9EPmx",
+      "title": "Albana",
+      "artist": "ARBËR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:00.598Z"
+    },
     {
       "id": "0tW2gwaRzFQQrgr2UCO56G",
       "title": "Alfaaz",
