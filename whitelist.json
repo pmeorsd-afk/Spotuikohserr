@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12145,
-  "last_updated": "2026-12-19T16:08:28.377Z",
+  "version": 12147,
+  "last_updated": "2026-12-19T16:08:33.011Z",
   "artists": [
     {
       "id": "555F2SGAx0hiPKasmBPjrR",
@@ -5732,6 +5732,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Wdiap8T4o7naPIsGwnQzB",
+      "title": "שערי ניגון",
+      "artist": "שלמה ברונר, Eli Herzlich",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:33.011Z"
+    },
+    {
+      "id": "7oNtMKSqY7cjNBF5b3DyJF",
+      "title": "אבא אוהב",
+      "artist": "נמואל, יאיר שובל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:33.011Z"
+    },
     {
       "id": "3s0FPZyQMbhRW9N1uinh2V",
       "title": "I Just Might (Instrumental Piano)",
