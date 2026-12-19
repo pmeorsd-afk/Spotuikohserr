@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12369,
-  "last_updated": "2026-12-19T21:53:57.130Z",
+  "version": 12371,
+  "last_updated": "2026-12-19T21:54:01.786Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rwlccwISlpzV42drQpAMP",
+      "title": "חוזר אלי",
+      "artist": "אליאב זוהר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:54:01.786Z"
+    },
+    {
+      "id": "70Z7qEKeHArlTpuWsfRxGj",
+      "title": "Follow You",
+      "artist": "Noizy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:54:01.786Z"
+    },
     {
       "id": "5UgyvUi1X78yV3rshrWSEN",
       "title": "Iku Buza",
