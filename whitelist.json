@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12257,
-  "last_updated": "2026-12-19T17:02:46.598Z",
+  "version": 12259,
+  "last_updated": "2026-12-19T17:02:51.183Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "72fkDQ85fm0dMFAnPWaGN2",
+      "title": "PR-TR",
+      "artist": "Marin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:02:51.183Z"
+    },
+    {
+      "id": "1ugKb7oSOPbx2O6gyNrDvT",
+      "title": "Chasof",
+      "artist": "Yosef Gestetner, Archie Rabi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:02:51.183Z"
+    },
     {
       "id": "4s2bMJ9r4QsWDa0Z8Qu6XO",
       "title": "מחרוזת עראקית סיגה",
