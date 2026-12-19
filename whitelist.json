@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12374,
-  "last_updated": "2026-12-19T21:54:12.391Z",
+  "version": 12375,
+  "last_updated": "2026-12-19T22:21:57.515Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1t4ExIDSG7PkeqR6sR97Xt",
+      "title": "תודה - Live",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T22:21:57.515Z"
+    },
     {
       "id": "3gri1yv6Nk9WzRcKGaSGtq",
       "title": "חלקת אלוהים - השיר של אופיר",
