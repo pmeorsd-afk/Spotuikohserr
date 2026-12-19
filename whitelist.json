@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12254,
-  "last_updated": "2026-12-19T16:50:10.406Z",
+  "version": 12256,
+  "last_updated": "2026-12-19T16:50:14.872Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5veJDT0MLsLbhYsx42GXUD",
+      "title": "Don't Stand So Close To Me",
+      "artist": "The Police",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:14.872Z"
+    },
+    {
+      "id": "4IPvLJHeW1wwPDz0mYvxzZ",
+      "title": "Genova e Napoli",
+      "artist": "Alfa, Gigi D'Alessio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:14.872Z"
+    },
     {
       "id": "25Ygri0Sw9xWDudEOsQkQp",
       "title": "טוק טוק בדלת",
