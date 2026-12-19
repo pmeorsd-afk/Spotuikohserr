@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12184,
-  "last_updated": "2026-12-19T16:12:09.859Z",
+  "version": 12186,
+  "last_updated": "2026-12-19T16:12:14.790Z",
   "artists": [
+    {
+      "id": "3s8Ou1RLDhRxT7EAc0vNRC",
+      "canonical_name": "אלעד אלדד",
+      "aliases": [
+        "אלעד אלדד"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:14.790Z"
+    },
     {
       "id": "6XSgz5msm281cksbIUBCd6",
       "canonical_name": "אורו של משיח",
@@ -5864,6 +5875,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zBbx9AxNOL2s2f19UN2g0",
+      "title": "תגיד תודה",
+      "artist": "אלעד אלדד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:14.790Z"
+    },
     {
       "id": "7Byh1pi5vZWH9nPrqpzW61",
       "title": "לכל אחד יש - לייב האנגר 11",
