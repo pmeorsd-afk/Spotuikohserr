@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12285,
-  "last_updated": "2026-12-19T17:27:12.420Z",
+  "version": 12287,
+  "last_updated": "2026-12-19T17:27:17.612Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3f8Gue0j9rUVz0wLhiXd4l",
+      "title": "מחרוזת: מברוק",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:17.612Z"
+    },
+    {
+      "id": "3UzXiSe7zHh56siXO1fS93",
+      "title": "SADDAM",
+      "artist": "Erkkani, Bigg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:17.612Z"
+    },
     {
       "id": "2yrqTBUp6xQEOZ3IgBlqSN",
       "title": "RRUGAQÉ",
