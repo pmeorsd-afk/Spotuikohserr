@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12168,
-  "last_updated": "2026-12-19T16:10:29.027Z",
+  "version": 12170,
+  "last_updated": "2026-12-19T16:10:33.705Z",
   "artists": [
     {
       "id": "4ek9l9z6hogK9BxqEdVq1Y",
@@ -5798,6 +5798,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0lSVILoCOs2SgMECQ6jmhK",
+      "title": "להיות רק בשמחה - Live",
+      "artist": "ליאם גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:33.705Z"
+    },
+    {
+      "id": "2DH2Q6ovM3buOIIrsOtvCf",
+      "title": "שחרר",
+      "artist": "אברהם יצחק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:33.705Z"
+    },
     {
       "id": "4V8gWHn9fu1NXXZKcQ0gnp",
       "title": "Wana",
