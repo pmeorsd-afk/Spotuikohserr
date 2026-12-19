@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12157,
-  "last_updated": "2026-12-19T16:09:28.592Z",
+  "version": 12158,
+  "last_updated": "2026-12-19T16:09:40.157Z",
   "artists": [
+    {
+      "id": "39AUjPTrwh74OwJkF6Z1D8",
+      "canonical_name": "שראל סופר",
+      "aliases": [
+        "שראל סופר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:40.157Z"
+    },
     {
       "id": "37KKhxZfEBAQ4rre3WKzmB",
       "canonical_name": "Eli Levin",
