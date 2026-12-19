@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12114,
-  "last_updated": "2026-12-19T16:05:09.200Z",
+  "version": 12116,
+  "last_updated": "2026-12-19T16:05:13.545Z",
   "artists": [
     {
       "id": "502WjOFNxyyNUr58y2yOSQ",
@@ -5699,6 +5699,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2pgyA8aemxgbI8uo43bWJJ",
+      "title": "בואי רכות",
+      "artist": "Elisha Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:13.545Z"
+    },
+    {
+      "id": "29A0vBPv4RoxlQvGBruX2g",
+      "title": "Fake Fine",
+      "artist": "Robert Grace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:13.545Z"
+    },
     {
       "id": "6B5zTPV2Qo52JnswmoLp8W",
       "title": "יפה ותמה",
