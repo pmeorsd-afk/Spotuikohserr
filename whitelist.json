@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12137,
-  "last_updated": "2026-12-19T16:07:47.441Z",
+  "version": 12138,
+  "last_updated": "2026-12-19T16:07:52.644Z",
   "artists": [
     {
       "id": "5B80knf0dBQXRfwDWbV5Hg",
@@ -5721,6 +5721,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0QzHit4gSQJSQllPPKWxaI",
+      "title": "Don't Know Why (Piano Instrumental)",
+      "artist": "Cover Notes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:07:52.644Z"
+    },
     {
       "id": "6fVjLHQxOeFeYfuNwJikTP",
       "title": "Shake It Off (Instrumental Piano Cover)",
