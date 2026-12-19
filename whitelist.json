@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12262,
-  "last_updated": "2026-12-19T17:03:05.128Z",
+  "version": 12264,
+  "last_updated": "2026-12-19T17:03:09.057Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2xnJ1OX5LeA0jagoFS5zal",
+      "title": "Boys",
+      "artist": "Keni, Mapno, Slicy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:03:09.057Z"
+    },
+    {
+      "id": "1VQKKey9XgeYOm6rd1Aje8",
+      "title": "Bad Guy (feat. Loski)",
+      "artist": "Morrisson, Loski",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:03:09.057Z"
+    },
     {
       "id": "6lGTCt8i8RNufgWG3d3rga",
       "title": "PROBLEM",
