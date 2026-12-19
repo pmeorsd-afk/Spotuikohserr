@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12375,
-  "last_updated": "2026-12-19T22:21:57.515Z",
+  "version": 12377,
+  "last_updated": "2026-12-19T22:22:02.409Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5UOYjDTrdETsNPMsKxX7qi",
+      "title": "פתיחה",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T22:22:02.409Z"
+    },
+    {
+      "id": "0Rb1vFdnRiFzmGEG8GCIRt",
+      "title": "פגזים",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T22:22:02.409Z"
+    },
     {
       "id": "1t4ExIDSG7PkeqR6sR97Xt",
       "title": "תודה - Live",
