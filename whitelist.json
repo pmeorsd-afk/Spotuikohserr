@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12238,
-  "last_updated": "2026-12-19T16:16:28.242Z",
+  "version": 12240,
+  "last_updated": "2026-12-19T16:16:32.572Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qgLQhqGMxdZ9ZaiFqMpEZ",
+      "title": "ידיד נפש",
+      "artist": "Daniel Ahaviel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:16:32.572Z"
+    },
+    {
+      "id": "5XcOo6jsyWvY5oI6CKEYzO",
+      "title": "It's Called a Heart",
+      "artist": "Depeche Mode",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:16:32.572Z"
+    },
     {
       "id": "3hzI79PO8aUBkAU0lGYvgY",
       "title": "500K",
