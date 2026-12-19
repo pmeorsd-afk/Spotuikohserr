@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12222,
-  "last_updated": "2026-12-19T16:14:03.645Z",
+  "version": 12223,
+  "last_updated": "2026-12-19T16:14:54.976Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3WRsvI1mucxfmJiS7tvqNZ",
+      "title": "וביחד נזדקן",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:54.976Z"
+    },
     {
       "id": "6M8thXrWRFHud6AxVH2tvq",
       "title": "צוותא",
