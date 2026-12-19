@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12334,
-  "last_updated": "2026-12-19T19:06:02.273Z",
+  "version": 12335,
+  "last_updated": "2026-12-19T21:52:17.673Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1iQ0KzBbzROygStCUzQcoT",
+      "title": "הפרח שנבל",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:17.673Z"
+    },
     {
       "id": "6SWUKPc4RrqiaDYXP9tiUH",
       "title": "יאללה שך (סקיט)",
