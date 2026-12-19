@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12279,
-  "last_updated": "2026-12-19T17:26:57.493Z",
+  "version": 12281,
+  "last_updated": "2026-12-19T17:27:02.339Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4w7oa57xcNnrTizwI15WyQ",
+      "title": "Raneni - רננו",
+      "artist": "Shaya Lebron, Mendy Hershkowitz Band, The Shira Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:02.339Z"
+    },
+    {
+      "id": "3dAECAFWRuWRTABq9HjG1a",
+      "title": "AK47",
+      "artist": "Capital Bra, Pano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:02.339Z"
+    },
     {
       "id": "7Hob5MTPzSkBpMJ28BR8fd",
       "title": "Piva Ven Piva Raki",
