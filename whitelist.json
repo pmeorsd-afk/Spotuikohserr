@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12373,
-  "last_updated": "2026-12-19T21:54:06.211Z",
+  "version": 12374,
+  "last_updated": "2026-12-19T21:54:12.391Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gri1yv6Nk9WzRcKGaSGtq",
+      "title": "חלקת אלוהים - השיר של אופיר",
+      "artist": "ליאור נרקיס, Offir Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:54:12.391Z"
+    },
     {
       "id": "70SvfhmzwdAduhUyDhv4DJ",
       "title": "Bagdad",
