@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12341,
-  "last_updated": "2026-12-19T21:52:32.002Z",
+  "version": 12343,
+  "last_updated": "2026-12-19T21:52:36.236Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2V65y3PX4DkRhy1djlxd9p",
+      "title": "Don't You Worry Child - Radio Edit",
+      "artist": "Swedish House Mafia, John Martin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:36.236Z"
+    },
+    {
+      "id": "0cJlTOg3ElKdbLqa6guK5q",
+      "title": "טוב לי ורע לי",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:36.236Z"
+    },
     {
       "id": "14gsfpTRN1VSBZS3wEqJlb",
       "title": "ממריא איתי",
