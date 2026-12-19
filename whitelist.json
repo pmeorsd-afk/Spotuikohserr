@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12207,
-  "last_updated": "2026-12-19T16:13:23.086Z",
+  "version": 12210,
+  "last_updated": "2026-12-19T16:13:27.842Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1DPM79i5IGe7dxImolNby4",
+      "title": "היא לא יודעת מה עובר עליי",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:27.842Z"
+    },
+    {
+      "id": "3N3eb1edTQLeiGl1SFqZjk",
+      "title": "Shade",
+      "artist": "Shtuby, Dekel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:27.842Z"
+    },
+    {
+      "id": "1aIKC1wIxfeLDXTIEL1eSP",
+      "title": "הרדיו הישן",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:27.842Z"
+    },
     {
       "id": "1kDdCjrG83mE2n9ek19ZNc",
       "title": "220 VOLT",
