@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12163,
-  "last_updated": "2026-12-19T16:09:54.363Z",
+  "version": 12164,
+  "last_updated": "2026-12-19T16:09:59.458Z",
   "artists": [
     {
       "id": "4v5ke4Mhrs34fvVB8hwjGI",
@@ -5787,6 +5787,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6mQLN3zRtAp6ovjusyYKrV",
+      "title": "Rewrite The Stars (with James Arthur & Anne-Marie)",
+      "artist": "James Arthur, Anne-Marie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:59.458Z"
+    },
     {
       "id": "196bjfNXvEDkODWVjq2RRN",
       "title": "Rastaman Chant",
