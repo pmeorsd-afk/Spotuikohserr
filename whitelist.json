@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12204,
-  "last_updated": "2026-12-19T16:13:18.212Z",
+  "version": 12207,
+  "last_updated": "2026-12-19T16:13:23.086Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kDdCjrG83mE2n9ek19ZNc",
+      "title": "220 VOLT",
+      "artist": "RANYO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:23.086Z"
+    },
+    {
+      "id": "6dVtpUoj8vXgqkRJ2jTuHL",
+      "title": "The God Molecule",
+      "artist": "Tristan, Avalon, Burn In Noise, Altruism",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:23.086Z"
+    },
+    {
+      "id": "0hu3MwJCRGsqAcKr3hbKSB",
+      "title": "כל מבט",
+      "artist": "Didi Erez, Sivan Shavit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:23.086Z"
+    },
     {
       "id": "34AGc00rRwxzsEaOgsHxf2",
       "title": "כביש הערבה",
