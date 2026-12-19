@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12216,
-  "last_updated": "2026-12-19T16:13:50.387Z",
+  "version": 12218,
+  "last_updated": "2026-12-19T16:13:54.485Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ObehkdFI6TeQ4GFRGMAj4",
+      "title": "אחים",
+      "artist": "Shlomo Artzi, Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:54.485Z"
+    },
+    {
+      "id": "7v2fdgYP43S0D3jRGAXtno",
+      "title": "זה לא בא בקלות",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:54.485Z"
+    },
     {
       "id": "55p79PKMeBYLglDxeU11eu",
       "title": "רוקר חיי",
