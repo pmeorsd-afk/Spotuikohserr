@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12289,
-  "last_updated": "2026-12-19T17:30:43.028Z",
+  "version": 12290,
+  "last_updated": "2026-12-19T17:36:45.755Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6T8fD74nSQQ8265c4ic98q",
+      "title": "Chanukah Medley",
+      "artist": "MRM All Stars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:36:45.755Z"
+    },
     {
       "id": "2FNmPIm1DxKgnqqfomGkLv",
       "title": "LAGJA",
