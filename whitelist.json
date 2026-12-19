@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12379,
-  "last_updated": "2026-12-19T23:11:38.309Z",
+  "version": 12381,
+  "last_updated": "2026-12-19T23:11:42.961Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02aAQ0gOibWqyeMYFLWolm",
+      "title": "מי מדבר אליי",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T23:11:42.961Z"
+    },
+    {
+      "id": "0RU6swwdfEZoMcbNuOTfxP",
+      "title": "מאז שזה קרה",
+      "artist": "Jimbo J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T23:11:42.961Z"
+    },
     {
       "id": "2emQNVlVn3iK4W83AtQWw4",
       "title": "אצבעות דקות",
