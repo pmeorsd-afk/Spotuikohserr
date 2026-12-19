@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12117,
-  "last_updated": "2026-12-19T16:05:20.925Z",
+  "version": 12118,
+  "last_updated": "2026-12-19T16:05:25.094Z",
   "artists": [
     {
       "id": "502WjOFNxyyNUr58y2yOSQ",
@@ -5699,6 +5699,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6MDs258YyIhmvliuPIBRT8",
+      "title": "Hate Me",
+      "artist": "Robert Grace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:25.094Z"
+    },
     {
       "id": "5iDaEbPX8Lq2evx3ZpAgQU",
       "title": "A Little Messed Up",
