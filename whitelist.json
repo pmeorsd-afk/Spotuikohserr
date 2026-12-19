@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12317,
-  "last_updated": "2026-12-19T18:54:29.367Z",
+  "version": 12318,
+  "last_updated": "2026-12-19T18:54:33.596Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6QqD03fo0l7P9wwVYzUL2R",
+      "title": "BEEZ INDA TRAP",
+      "artist": "J€AN-MARC, YXNG D.I, Ali Fiero",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:33.596Z"
+    },
     {
       "id": "17TzeAyWk2LNYXtTvA66f8",
       "title": "ATLANTA",
