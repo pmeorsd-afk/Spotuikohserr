@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12218,
-  "last_updated": "2026-12-19T16:13:54.485Z",
+  "version": 12220,
+  "last_updated": "2026-12-19T16:13:58.673Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06b0nukyXNumnSkOesVxHF",
+      "title": "לילה לא שקט",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:58.673Z"
+    },
+    {
+      "id": "7y8Fuc3wFgZO57X2LsYIED",
+      "title": "אני בא",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:58.673Z"
+    },
     {
       "id": "0ObehkdFI6TeQ4GFRGMAj4",
       "title": "אחים",
