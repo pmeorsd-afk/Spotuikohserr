@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12362,
-  "last_updated": "2026-12-19T21:53:27.640Z",
+  "version": 12363,
+  "last_updated": "2026-12-19T21:53:31.709Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3caxjtz0BdQlol4CpL3kkJ",
+      "title": "לומד לדבר אהבה",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:31.709Z"
+    },
     {
       "id": "4rNpw9SXz3RtfNqErLV4I8",
       "title": "מיץ למקס",
