@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12331,
-  "last_updated": "2026-12-19T19:05:53.127Z",
+  "version": 12332,
+  "last_updated": "2026-12-19T19:05:57.603Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4b2tcjrG1qUkSdsqEFP2dB",
+      "title": "Sun Is Shining",
+      "artist": "Axwell /\\ Ingrosso, Axwell, Sebastian Ingrosso",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:05:57.603Z"
+    },
     {
       "id": "2uBd3nPFBiNcFTxsRQRcsv",
       "title": "אין תסביך-1800(סקיט)",
