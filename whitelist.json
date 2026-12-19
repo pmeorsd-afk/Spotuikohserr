@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12359,
-  "last_updated": "2026-12-19T21:53:22.938Z",
+  "version": 12362,
+  "last_updated": "2026-12-19T21:53:27.640Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4rNpw9SXz3RtfNqErLV4I8",
+      "title": "מיץ למקס",
+      "artist": "ג'יגה ג'וס, דודא, פייק אביב, Mish Bejerano, REGINI, ג'קסון, אריאל מדהלה, Nastia Rod, Lukach, Maor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:27.640Z"
+    },
+    {
+      "id": "3Oj9idQpYDp1fAWY4LOiNu",
+      "title": "אהבה בת 20",
+      "artist": "Yossi Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:27.640Z"
+    },
+    {
+      "id": "56zGfeFOW8fq707qx0Pyyi",
+      "title": "מחרוזת ריקודי שמחה",
+      "artist": "דרשו, אהרלע סמט, Motty Vizel, Zanvil Weinberger, נפתלי קמפה, Yonatan Razel, דודי קאליש, Motty Steinmetz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:27.640Z"
+    },
     {
       "id": "2qPQcfUgizNDOIv1orkTAd",
       "title": "Bloodline",
