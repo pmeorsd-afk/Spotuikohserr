@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12223,
-  "last_updated": "2026-12-19T16:14:54.976Z",
+  "version": 12226,
+  "last_updated": "2026-12-19T16:14:59.040Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6nVXt4m9hQiQKx6v2MSh3E",
+      "title": "כל מה שתרצה",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:59.040Z"
+    },
+    {
+      "id": "5W2M6Nr0gSdtyertpWlTFV",
+      "title": "לאן לאן לאן",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:59.040Z"
+    },
+    {
+      "id": "64JKDpds4YimCCqqI5kOXz",
+      "title": "אתמול חלפו הציפורים",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:59.040Z"
+    },
     {
       "id": "3WRsvI1mucxfmJiS7tvqNZ",
       "title": "וביחד נזדקן",
