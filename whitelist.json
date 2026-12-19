@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12368,
-  "last_updated": "2026-12-19T21:53:51.932Z",
+  "version": 12369,
+  "last_updated": "2026-12-19T21:53:57.130Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5UgyvUi1X78yV3rshrWSEN",
+      "title": "Iku Buza",
+      "artist": "Cllevio 44",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:57.130Z"
+    },
     {
       "id": "3vJ47XJTcrTMu8kLFZX0eE",
       "title": "ארץ (Eretz)",
