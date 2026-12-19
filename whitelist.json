@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12252,
-  "last_updated": "2026-12-19T16:50:05.423Z",
+  "version": 12254,
+  "last_updated": "2026-12-19T16:50:10.406Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "25Ygri0Sw9xWDudEOsQkQp",
+      "title": "טוק טוק בדלת",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:10.406Z"
+    },
+    {
+      "id": "7LKMkVC87iL6crvbAgYBaf",
+      "title": "גברת פלפלת",
+      "artist": "Shir Deutch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:50:10.406Z"
+    },
     {
       "id": "4uvNS69MczF6MZubRg7UWE",
       "title": "Don't Need",
