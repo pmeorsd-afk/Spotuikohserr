@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12231,
-  "last_updated": "2026-12-19T16:15:42.886Z",
+  "version": 12233,
+  "last_updated": "2026-12-19T16:15:47.315Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TPcFmlrotQ3sAPnyjBosD",
+      "title": "יוסי יוסי",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:47.315Z"
+    },
+    {
+      "id": "3dS84AHQP2rkZu2IHUkt6q",
+      "title": "הלו הלו",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:47.315Z"
+    },
     {
       "id": "5N7kXzsWMTcRT5yYIa7WYG",
       "title": "חום יולי אוגוסט",
