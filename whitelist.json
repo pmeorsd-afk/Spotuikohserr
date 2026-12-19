@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12318,
-  "last_updated": "2026-12-19T18:54:33.596Z",
+  "version": 12319,
+  "last_updated": "2026-12-19T18:54:38.047Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1rMPTFTnlpAGF6C70I15D6",
+      "title": "רולקס וקסקט - LIVE היכל מנורה",
+      "artist": "Eden Ben Zaken",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:38.047Z"
+    },
     {
       "id": "6QqD03fo0l7P9wwVYzUL2R",
       "title": "BEEZ INDA TRAP",
