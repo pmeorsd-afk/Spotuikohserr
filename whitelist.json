@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12191,
-  "last_updated": "2026-12-19T16:12:50.820Z",
+  "version": 12192,
+  "last_updated": "2026-12-19T16:12:54.948Z",
   "artists": [
+    {
+      "id": "2j2Pqn7mf78DL4RRUwmcNI",
+      "canonical_name": "Simcha Jacoby",
+      "aliases": [
+        "Simcha Jacoby"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:54.948Z"
+    },
     {
       "id": "3s8Ou1RLDhRxT7EAc0vNRC",
       "canonical_name": "אלעד אלדד",
