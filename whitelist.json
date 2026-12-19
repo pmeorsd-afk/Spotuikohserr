@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12230,
-  "last_updated": "2026-12-19T16:15:30.355Z",
+  "version": 12231,
+  "last_updated": "2026-12-19T16:15:42.886Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5N7kXzsWMTcRT5yYIa7WYG",
+      "title": "חום יולי אוגוסט",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:42.886Z"
+    },
     {
       "id": "4s146ieVGRV2txyG74L36h",
       "title": "ממי ממי",
