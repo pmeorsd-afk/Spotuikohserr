@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12135,
-  "last_updated": "2026-12-19T16:07:37.448Z",
+  "version": 12136,
+  "last_updated": "2026-12-19T16:07:42.250Z",
   "artists": [
     {
       "id": "5B80knf0dBQXRfwDWbV5Hg",
@@ -5721,6 +5721,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:C_uRJlHdcaM",
+      "title": "La'asok",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:07:42.250Z"
+    },
     {
       "id": "2PAy4ttILnoBp2LK6RSl1l",
       "title": "Kiss Me (Piano Version)",
