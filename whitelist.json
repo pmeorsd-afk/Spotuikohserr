@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12260,
-  "last_updated": "2026-12-19T17:02:55.996Z",
+  "version": 12261,
+  "last_updated": "2026-12-19T17:03:00.353Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:09v_fdNDCQo",
+      "title": "אייל גולן - דמעות (בלומפילד 2022)",
+      "artist": "Y.M.R.2004",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:03:00.353Z"
+    },
     {
       "id": "1Vi0BNMggGp6afwzbGy22p",
       "title": "מנעי קולך מבכי - בונוס",
