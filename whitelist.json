@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 12192,
-  "last_updated": "2026-12-19T16:12:54.948Z",
+  "version": 12196,
+  "last_updated": "2026-12-19T16:12:59.414Z",
   "artists": [
+    {
+      "id": "5tNwmY6AGmcCigaWZ01jQL",
+      "canonical_name": "מנדי סופר",
+      "aliases": [
+        "מנדי סופר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:59.414Z"
+    },
+    {
+      "id": "1DPwhljsWSLGaxKJarkbF6",
+      "canonical_name": "מענדי וייס",
+      "aliases": [
+        "מענדי וייס"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:59.414Z"
+    },
     {
       "id": "2j2Pqn7mf78DL4RRUwmcNI",
       "canonical_name": "Simcha Jacoby",
@@ -5886,6 +5908,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7jhIYyS3nqtn6P8V2IlToC",
+      "title": "באנדא דרייב",
+      "artist": "מענדי וייס, יואלי דוידוביץ, יואלי סמואל, מוישי באנדא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:59.414Z"
+    },
+    {
+      "id": "5ItEH2XcM7vTxgrnqfdhrO",
+      "title": "מחרוזת דאנס 2",
+      "artist": "שמוליק קליין, מנדי סופר, מקהלת נשמה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:59.414Z"
+    },
     {
       "id": "5V80BBk7R7IB3Tkm24qG00",
       "title": "Haotzar Shebalev - האוצר שבלב",
