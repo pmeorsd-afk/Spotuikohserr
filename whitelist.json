@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12243,
-  "last_updated": "2026-12-19T16:26:11.534Z",
+  "version": 12244,
+  "last_updated": "2026-12-19T16:26:16.002Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3bAMemiIbsB8IqsITxh1dp",
+      "title": "Qysh Ma Ke Bo",
+      "artist": "Blleki",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:26:16.002Z"
+    },
     {
       "id": "2DN7WMiOcIQz0HWFcY4kth",
       "title": "Dove vai?",
