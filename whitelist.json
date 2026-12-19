@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12147,
-  "last_updated": "2026-12-19T16:08:33.011Z",
+  "version": 12148,
+  "last_updated": "2026-12-19T16:08:45.921Z",
   "artists": [
+    {
+      "id": "6fDrvKs8ub6Bv0pwYW2INW",
+      "canonical_name": "יאיר שובל",
+      "aliases": [
+        "יאיר שובל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:45.921Z"
+    },
     {
       "id": "555F2SGAx0hiPKasmBPjrR",
       "canonical_name": "Cover Notes",
