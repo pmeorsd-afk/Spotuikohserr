@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12200,
-  "last_updated": "2026-12-19T16:13:09.243Z",
+  "version": 12202,
+  "last_updated": "2026-12-19T16:13:13.817Z",
   "artists": [
+    {
+      "id": "5CYtbuMt5d7n6cyTv1G8P7",
+      "canonical_name": "מוישי דוידוביץ'",
+      "aliases": [
+        "מוישי דוידוביץ'"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:13.817Z"
+    },
     {
       "id": "3v8ZmC9rvQnQOBYPv1Lhvd",
       "canonical_name": "עוזיאל דייטש",
@@ -5941,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3PrRGPQKaZpLHISDRmTQu2",
+      "title": "מוישי'ס אושפיזין",
+      "artist": "מקהלת קאפלה, מוישי דוידוביץ', מנדי גולדברג, אבי לרנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:13.817Z"
+    },
     {
       "id": "1t7nsHq6wiIFt4vVUTIYpj",
       "title": "סדר חנוכה ליכט",
