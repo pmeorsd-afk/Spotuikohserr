@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12172,
-  "last_updated": "2026-12-19T16:10:38.475Z",
+  "version": 12173,
+  "last_updated": "2026-12-19T16:10:42.284Z",
   "artists": [
     {
       "id": "1ub1KuYQAPDsOkitFFZpRh",
@@ -5809,6 +5809,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "445ryR7OeEhxAPGGbC888t",
+      "title": "המנון הקהל",
+      "artist": "מקהלת צבאות השם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:42.284Z"
+    },
     {
       "id": "5ducVr990xcaS3oPVLzvlE",
       "title": "נלך ביחד",
