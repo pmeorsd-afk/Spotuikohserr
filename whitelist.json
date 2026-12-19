@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12112,
-  "last_updated": "2026-12-19T16:04:52.737Z",
+  "version": 12113,
+  "last_updated": "2026-12-19T16:05:04.475Z",
   "artists": [
+    {
+      "id": "502WjOFNxyyNUr58y2yOSQ",
+      "canonical_name": "מקהלות עם",
+      "aliases": [
+        "מקהלות עם"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:04.475Z"
+    },
     {
       "id": "1VNMvWnfYYj2CqWBHZE4kL",
       "canonical_name": "Danny Palgon",
