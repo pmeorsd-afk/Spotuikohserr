@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12268,
-  "last_updated": "2026-12-19T17:26:33.165Z",
+  "version": 12271,
+  "last_updated": "2026-12-19T17:26:37.594Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5PMyIYClneAHL2JNwvCg5g",
+      "title": "מחרוזת: הלו הלו",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:37.594Z"
+    },
+    {
+      "id": "44J5zJw8V4u62GHwXj6P0Q",
+      "title": "V'yaazor",
+      "artist": "Baruch Levine, Moshe Mendlowitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:37.594Z"
+    },
+    {
+      "id": "5WVZSy7QHR5B5LQx75ArGl",
+      "title": "Tití Me Preguntó - Live",
+      "artist": "Bad Bunny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:37.594Z"
+    },
     {
       "id": "4B18SphCkLCGy8WqIufNw6",
       "title": "Smoking Cubana",
