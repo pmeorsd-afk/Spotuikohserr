@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 12196,
-  "last_updated": "2026-12-19T16:12:59.414Z",
+  "version": 12198,
+  "last_updated": "2026-12-19T16:13:04.260Z",
   "artists": [
+    {
+      "id": "1n4lqx03Y0neFy3ZbMeNhN",
+      "canonical_name": "יואלי סמואל",
+      "aliases": [
+        "יואלי סמואל"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:04.260Z"
+    },
+    {
+      "id": "6gEkvE6fLw3gd04rKTjxcj",
+      "canonical_name": "מוישי באנדא",
+      "aliases": [
+        "מוישי באנדא"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:04.260Z"
+    },
     {
       "id": "5tNwmY6AGmcCigaWZ01jQL",
       "canonical_name": "מנדי סופר",
