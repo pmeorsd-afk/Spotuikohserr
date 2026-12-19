@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12179,
-  "last_updated": "2026-12-19T16:11:23.242Z",
+  "version": 12180,
+  "last_updated": "2026-12-19T16:11:27.410Z",
   "artists": [
     {
       "id": "4Tk1aS21lipIcgpMnKzVXX",
@@ -5853,6 +5853,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76op5PUDRyzbsnOudz7kSK",
+      "title": "מחרוזת חיוך של אושר",
+      "artist": "Haim Ifargan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:11:27.410Z"
+    },
     {
       "id": "0jJMSZwDJ0Cl4RZQ76DlmE",
       "title": "אתה קדוש",
