@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12189,
-  "last_updated": "2026-12-19T16:12:31.306Z",
+  "version": 12190,
+  "last_updated": "2026-12-19T16:12:35.932Z",
   "artists": [
     {
       "id": "3s8Ou1RLDhRxT7EAc0vNRC",
@@ -5875,6 +5875,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "22SlZzKjUJQX43EGdlMSvy",
+      "title": "אהבה",
+      "artist": "הזמר במסכה, עוף מוזר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:35.932Z"
+    },
     {
       "id": "1A7S5Sr7MS3ne0CsbMby6E",
       "title": "משתוללת בחוץ + אם את רחוקה - Live",
