@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12377,
-  "last_updated": "2026-12-19T22:22:02.409Z",
+  "version": 12378,
+  "last_updated": "2026-12-19T22:22:07.004Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Zlp6ciNGc4OQp10XN1Mgv",
+      "title": "בליבי כואב",
+      "artist": "Peled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T22:22:07.004Z"
+    },
     {
       "id": "5UOYjDTrdETsNPMsKxX7qi",
       "title": "פתיחה",
