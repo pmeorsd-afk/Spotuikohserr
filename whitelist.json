@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12187,
-  "last_updated": "2026-12-19T16:12:19.624Z",
+  "version": 12188,
+  "last_updated": "2026-12-19T16:12:25.442Z",
   "artists": [
     {
       "id": "3s8Ou1RLDhRxT7EAc0vNRC",
@@ -5875,6 +5875,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0cz1dRB1UBQQQGg8uGu32H",
+      "title": "Nagilah Hallelukah",
+      "artist": "Yaakov Shwekey, The Music of Shabbos, Yehezkel Zion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:25.442Z"
+    },
     {
       "id": "0rm41xJUkarufMG5gCPfXt",
       "title": "ברוך קל עליון",
