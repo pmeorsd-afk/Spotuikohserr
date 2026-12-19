@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12220,
-  "last_updated": "2026-12-19T16:13:58.673Z",
+  "version": 12222,
+  "last_updated": "2026-12-19T16:14:03.645Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6M8thXrWRFHud6AxVH2tvq",
+      "title": "צוותא",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:03.645Z"
+    },
+    {
+      "id": "3SZJsmdax781Z06E2p9PQ3",
+      "title": "גבר הולך לאיבוד",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:14:03.645Z"
+    },
     {
       "id": "06b0nukyXNumnSkOesVxHF",
       "title": "לילה לא שקט",
