@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12183,
-  "last_updated": "2026-12-19T16:12:04.856Z",
+  "version": 12184,
+  "last_updated": "2026-12-19T16:12:09.859Z",
   "artists": [
     {
       "id": "6XSgz5msm281cksbIUBCd6",
@@ -5864,6 +5864,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Byh1pi5vZWH9nPrqpzW61",
+      "title": "לכל אחד יש - לייב האנגר 11",
+      "artist": "היוצרים, Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:09.859Z"
+    },
     {
       "id": "7zWSxTFsGLV0lnlAd0uUge",
       "title": "המנון הקעמפ",
