@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12167,
-  "last_updated": "2026-12-19T16:10:23.946Z",
+  "version": 12168,
+  "last_updated": "2026-12-19T16:10:29.027Z",
   "artists": [
     {
       "id": "4ek9l9z6hogK9BxqEdVq1Y",
@@ -5798,6 +5798,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4V8gWHn9fu1NXXZKcQ0gnp",
+      "title": "Wana",
+      "artist": "Omiki, Vegas (Brazil)",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:29.027Z"
+    },
     {
       "id": "3BcZPF1q3d5ihAhgGgXaTZ",
       "title": "שמיים פתוחים",
