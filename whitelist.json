@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12295,
-  "last_updated": "2026-12-19T17:40:07.752Z",
+  "version": 12297,
+  "last_updated": "2026-12-19T17:40:12.149Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LkVqbdABuYqiN1Ob0A12d",
+      "title": "אלזני",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:40:12.149Z"
+    },
+    {
+      "id": "60HKaGFrulfHvFNgVchx0D",
+      "title": "איזה יום - בארבי Live",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:40:12.149Z"
+    },
     {
       "id": "55VvJHiPwwAsShOVGuYQt9",
       "title": "רוחי רוחי",
