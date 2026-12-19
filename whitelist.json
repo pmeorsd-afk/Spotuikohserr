@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12348,
-  "last_updated": "2026-12-19T21:52:44.921Z",
+  "version": 12349,
+  "last_updated": "2026-12-19T21:52:49.265Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "46ZB7Ol3XhQdXKCgr4XyQo",
+      "title": "הייתי בורח",
+      "artist": "אבישי רוזן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:49.265Z"
+    },
     {
       "id": "7K4tDCQIsZgOaM8Tu1zZxN",
       "title": "הולך להתהפך",
