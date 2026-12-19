@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12355,
-  "last_updated": "2026-12-19T21:53:10.141Z",
+  "version": 12356,
+  "last_updated": "2026-12-19T21:53:14.302Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18MC2Nqn1zJ7gvXPFzPLyZ",
+      "title": "שדות של אירוסים",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:14.302Z"
+    },
     {
       "id": "2QfiRTz5Yc8DdShCxG1tB2",
       "title": "Johnny B. Goode",
