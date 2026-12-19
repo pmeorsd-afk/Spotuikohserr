@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12371,
-  "last_updated": "2026-12-19T21:54:01.786Z",
+  "version": 12373,
+  "last_updated": "2026-12-19T21:54:06.211Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70SvfhmzwdAduhUyDhv4DJ",
+      "title": "Bagdad",
+      "artist": "Adam Maniac",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:54:06.211Z"
+    },
+    {
+      "id": "2uLangSOoEZTJCBjnCIe6M",
+      "title": "Designer",
+      "artist": "NICHE, KIDDMARIOO, DRACO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:54:06.211Z"
+    },
     {
       "id": "2rwlccwISlpzV42drQpAMP",
       "title": "חוזר אלי",
