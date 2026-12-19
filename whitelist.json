@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12182,
-  "last_updated": "2026-12-19T16:11:59.732Z",
+  "version": 12183,
+  "last_updated": "2026-12-19T16:12:04.856Z",
   "artists": [
+    {
+      "id": "6XSgz5msm281cksbIUBCd6",
+      "canonical_name": "אורו של משיח",
+      "aliases": [
+        "אורו של משיח"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:04.856Z"
+    },
     {
       "id": "4Tk1aS21lipIcgpMnKzVXX",
       "canonical_name": "אריאל עדן",
