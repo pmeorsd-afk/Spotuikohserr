@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12111,
-  "last_updated": "2026-12-19T16:04:45.697Z",
+  "version": 12112,
+  "last_updated": "2026-12-19T16:04:52.737Z",
   "artists": [
     {
       "id": "1VNMvWnfYYj2CqWBHZE4kL",
@@ -5688,6 +5688,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jLrNBZ93HqvyIbkRIJDnZ",
+      "title": "שבחו גאולים",
+      "artist": "מקהלות עם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:04:52.737Z"
+    },
     {
       "id": "1FzNdOQU9o8tDFAzf9Wwn5",
       "title": "Kol Halayla",
