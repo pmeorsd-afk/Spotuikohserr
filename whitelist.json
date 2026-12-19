@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12177,
-  "last_updated": "2026-12-19T16:11:07.842Z",
+  "version": 12178,
+  "last_updated": "2026-12-19T16:11:13.748Z",
   "artists": [
     {
       "id": "2WFX4EBw5r1LI8myKD06E5",
@@ -5842,6 +5842,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jJMSZwDJ0Cl4RZQ76DlmE",
+      "title": "אתה קדוש",
+      "artist": "אריאל עדן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:11:13.748Z"
+    },
     {
       "id": "0dleyoRHR5ipmR79cHtjHD",
       "title": "Mul Keli V'gadlo",
