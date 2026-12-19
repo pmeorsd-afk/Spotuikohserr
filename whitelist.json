@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12244,
-  "last_updated": "2026-12-19T16:26:16.002Z",
+  "version": 12246,
+  "last_updated": "2026-12-19T16:26:20.501Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XT4b2VqsW6pUgfNuQVRdB",
+      "title": "בומפם",
+      "artist": "Aris San",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:26:20.501Z"
+    },
+    {
+      "id": "5IaJ6YghsvtGBDyF7H6vkU",
+      "title": "You're Gorgeous",
+      "artist": "Babybird",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:26:20.501Z"
+    },
     {
       "id": "3bAMemiIbsB8IqsITxh1dp",
       "title": "Qysh Ma Ke Bo",
