@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12173,
-  "last_updated": "2026-12-19T16:10:42.284Z",
+  "version": 12174,
+  "last_updated": "2026-12-19T16:10:46.731Z",
   "artists": [
+    {
+      "id": "30eher8DHFCSCouCu62CQX",
+      "canonical_name": "מקהלת צבאות השם",
+      "aliases": [
+        "מקהלת צבאות השם"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:46.731Z"
+    },
     {
       "id": "1ub1KuYQAPDsOkitFFZpRh",
       "canonical_name": "אברהם יצחק",
