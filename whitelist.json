@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12154,
-  "last_updated": "2026-12-19T16:09:05.739Z",
+  "version": 12155,
+  "last_updated": "2026-12-19T16:09:23.406Z",
   "artists": [
+    {
+      "id": "37KKhxZfEBAQ4rre3WKzmB",
+      "canonical_name": "Eli Levin",
+      "aliases": [
+        "Eli Levin"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:23.406Z"
+    },
     {
       "id": "6fDrvKs8ub6Bv0pwYW2INW",
       "canonical_name": "יאיר שובל",
