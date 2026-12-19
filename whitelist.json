@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12343,
-  "last_updated": "2026-12-19T21:52:36.236Z",
+  "version": 12345,
+  "last_updated": "2026-12-19T21:52:40.580Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50cZJ9FB4U0qDHd4hywCG0",
+      "title": "You Are the Love of My Life",
+      "artist": "George Benson, Roberta Flack",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:40.580Z"
+    },
+    {
+      "id": "5u8bqfaYSh0qVTsgslPknf",
+      "title": "Never Gonna Let You Go",
+      "artist": "Sérgio Mendes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:40.580Z"
+    },
     {
       "id": "2V65y3PX4DkRhy1djlxd9p",
       "title": "Don't You Worry Child - Radio Edit",
