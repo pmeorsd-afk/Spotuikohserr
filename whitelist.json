@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12297,
-  "last_updated": "2026-12-19T17:40:12.149Z",
+  "version": 12298,
+  "last_updated": "2026-12-19T18:53:35.161Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39W5kcgri0jYfq7zUotHDj",
+      "title": "לולה - בארבי Live",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:53:35.161Z"
+    },
     {
       "id": "6LkVqbdABuYqiN1Ob0A12d",
       "title": "אלזני",
