@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12327,
-  "last_updated": "2026-12-19T18:55:00.383Z",
+  "version": 12328,
+  "last_updated": "2026-12-19T19:05:44.410Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "22biliUhzR1OumLA1PriDh",
+      "title": "מחרוזת שירי זהר ארגוב - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:05:44.410Z"
+    },
     {
       "id": "5QSUFcDUhKukTaC2ychL5J",
       "title": "בת 28",
