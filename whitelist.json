@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12266,
-  "last_updated": "2026-12-19T17:26:27.789Z",
+  "version": 12268,
+  "last_updated": "2026-12-19T17:26:33.165Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4B18SphCkLCGy8WqIufNw6",
+      "title": "Smoking Cubana",
+      "artist": "Çartani, Don Phenom",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:33.165Z"
+    },
+    {
+      "id": "2OUEjp0m2JwbyCG75X4JjG",
+      "title": "Paranoia",
+      "artist": "Niku Bossi, Stresi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:33.165Z"
+    },
     {
       "id": "6CqUWHUTDmmJ9tXRtTVCnL",
       "title": "Shalom Aleichem",
