@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12198,
-  "last_updated": "2026-12-19T16:13:04.260Z",
+  "version": 12200,
+  "last_updated": "2026-12-19T16:13:09.243Z",
   "artists": [
+    {
+      "id": "3v8ZmC9rvQnQOBYPv1Lhvd",
+      "canonical_name": "עוזיאל דייטש",
+      "aliases": [
+        "עוזיאל דייטש"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:09.243Z"
+    },
     {
       "id": "1n4lqx03Y0neFy3ZbMeNhN",
       "canonical_name": "יואלי סמואל",
@@ -5930,6 +5941,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1t7nsHq6wiIFt4vVUTIYpj",
+      "title": "סדר חנוכה ליכט",
+      "artist": "מקהלת קאפלה, Mendy Weiss, Gershi Uri, עוזיאל דייטש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:09.243Z"
+    },
     {
       "id": "7jhIYyS3nqtn6P8V2IlToC",
       "title": "באנדא דרייב",
