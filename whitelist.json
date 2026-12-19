@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12233,
-  "last_updated": "2026-12-19T16:15:47.315Z",
+  "version": 12236,
+  "last_updated": "2026-12-19T16:15:52.381Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ZxuhxJ05U6myVYDWJeaH4",
+      "title": "חפלה והילולה",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:52.381Z"
+    },
+    {
+      "id": "6Ts2YLjhUpcMuI4Z9Xsrxp",
+      "title": "מחרוזת ערבית 2",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:52.381Z"
+    },
+    {
+      "id": "4z4hV1AxwBNNmWLqVpRI9e",
+      "title": "בית חרושת \"קופי\" בית חרושת לחוטים",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:52.381Z"
+    },
     {
       "id": "6TPcFmlrotQ3sAPnyjBosD",
       "title": "יוסי יוסי",
