@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12366,
-  "last_updated": "2026-12-19T21:53:43.789Z",
+  "version": 12367,
+  "last_updated": "2026-12-19T21:53:47.746Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vuWlF2OWLtBqPNz0aoatB",
+      "title": "Against The Tide (The Captain's Tarantella)",
+      "artist": "Sail North",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:47.746Z"
+    },
     {
       "id": "3mTdxx7upiElRvWLXqlxNA",
       "title": "אחרי הכל את שיר - Remastered",
