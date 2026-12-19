@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12152,
-  "last_updated": "2026-12-19T16:09:01.296Z",
+  "version": 12154,
+  "last_updated": "2026-12-19T16:09:05.739Z",
   "artists": [
     {
       "id": "6fDrvKs8ub6Bv0pwYW2INW",
@@ -5743,6 +5743,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ycvowWt7okIFzm2Q3EZAY",
+      "title": "Melech Rachaman",
+      "artist": "Yosef Gestetner, Eli Levin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:05.739Z"
+    },
+    {
+      "id": "2uBMpqX35X8gf6YGveBscM",
+      "title": "יוסף מוקיר שבת",
+      "artist": "אברהם פריד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:05.739Z"
+    },
     {
       "id": "6MmhHHqGrzl0KnysmXL6GG",
       "title": "77777",
