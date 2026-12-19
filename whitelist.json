@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12328,
-  "last_updated": "2026-12-19T19:05:44.410Z",
+  "version": 12330,
+  "last_updated": "2026-12-19T19:05:48.885Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7b6htbJnRzDhQL0RyptHvU",
+      "title": "חורף באילת",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:05:48.885Z"
+    },
+    {
+      "id": "0B7wvvmu9EISAwZnOpjhNI",
+      "title": "When I Was Your Man",
+      "artist": "Bruno Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:05:48.885Z"
+    },
     {
       "id": "22biliUhzR1OumLA1PriDh",
       "title": "מחרוזת שירי זהר ארגוב - Live",
