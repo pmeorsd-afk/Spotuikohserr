@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12326,
-  "last_updated": "2026-12-19T18:54:56.593Z",
+  "version": 12327,
+  "last_updated": "2026-12-19T18:55:00.383Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5QSUFcDUhKukTaC2ychL5J",
+      "title": "בת 28",
+      "artist": "Eliad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:55:00.383Z"
+    },
     {
       "id": "7LIQNY8P7ZGxilKVX88MF1",
       "title": "Clocks - Live",
