@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12212,
-  "last_updated": "2026-12-19T16:13:31.887Z",
+  "version": 12214,
+  "last_updated": "2026-12-19T16:13:36.182Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gZ4XepIV5eg9FRWdJjf8F",
+      "title": "שיר בבוקר בוקר",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:36.182Z"
+    },
+    {
+      "id": "3KB44TckU5dcDM1KKBbVeg",
+      "title": "אלוהי - Live",
+      "artist": "Shlomo Artzi, Ben Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:36.182Z"
+    },
     {
       "id": "628xspBSaOByihZOVqqKj7",
       "title": "אחרי הכל את שיר",
