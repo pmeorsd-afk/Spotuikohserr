@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12281,
-  "last_updated": "2026-12-19T17:27:02.339Z",
+  "version": 12283,
+  "last_updated": "2026-12-19T17:27:07.351Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HogU8NCSVflFB6sPs6SRp",
+      "title": "Albanais",
+      "artist": "Albi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:07.351Z"
+    },
+    {
+      "id": "69aRkI2BqQoi7We5yMicOa",
+      "title": "Godzilla",
+      "artist": "ELnikko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:27:07.351Z"
+    },
     {
       "id": "4w7oa57xcNnrTizwI15WyQ",
       "title": "Raneni - רננו",
