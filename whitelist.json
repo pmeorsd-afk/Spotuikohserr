@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12291,
-  "last_updated": "2026-12-19T17:36:49.998Z",
+  "version": 12294,
+  "last_updated": "2026-12-19T17:36:54.214Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2aLQeOFCOm0PBJxbcWvfnr",
+      "title": "מוואל צ'אן צ'אן",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:36:54.214Z"
+    },
+    {
+      "id": "0Psa3St1taHYTMsDDIccun",
+      "title": "חרמת אחיבק",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:36:54.214Z"
+    },
+    {
+      "id": "1L1e58iXJ2CzYvuhSMniYN",
+      "title": "סיטי אל סיטאת",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:36:54.214Z"
+    },
     {
       "id": "6UIXMJDZdKvJypGvhQeg3H",
       "title": "גורל - בארבי Live",
