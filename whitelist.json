@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12170,
-  "last_updated": "2026-12-19T16:10:33.705Z",
+  "version": 12172,
+  "last_updated": "2026-12-19T16:10:38.475Z",
   "artists": [
+    {
+      "id": "1ub1KuYQAPDsOkitFFZpRh",
+      "canonical_name": "אברהם יצחק",
+      "aliases": [
+        "אברהם יצחק"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:38.475Z"
+    },
     {
       "id": "4ek9l9z6hogK9BxqEdVq1Y",
       "canonical_name": "ליאור כהן",
@@ -5798,6 +5809,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ducVr990xcaS3oPVLzvlE",
+      "title": "נלך ביחד",
+      "artist": "Shelo Mizrahi, Iaacob Levy, Netanel Sedani DJ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:38.475Z"
+    },
     {
       "id": "0lSVILoCOs2SgMECQ6jmhK",
       "title": "להיות רק בשמחה - Live",
