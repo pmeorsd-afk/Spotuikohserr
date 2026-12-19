@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12337,
-  "last_updated": "2026-12-19T21:52:22.858Z",
+  "version": 12340,
+  "last_updated": "2026-12-19T21:52:27.769Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "186hH3PSyUzA7mbbllugpB",
+      "title": "כל מה שביקשתי",
+      "artist": "Harel Moyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:27.769Z"
+    },
+    {
+      "id": "1orjWwbgCtTTtqcPk8N7Fu",
+      "title": "מחרוזת: עת יעלה ירח",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:27.769Z"
+    },
+    {
+      "id": "0SqqqZpZ6lZrVzMyZrN5u4",
+      "title": "Rapunzel Theme (from 'Barbie as Rapunzel')",
+      "artist": "Minnz Piano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:52:27.769Z"
+    },
     {
       "id": "7jSQaXLzpLHjSQTev2krvT",
       "title": "Nemo Egg (Main Title)",
