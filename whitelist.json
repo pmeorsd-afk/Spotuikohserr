@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12134,
-  "last_updated": "2026-12-19T16:07:16.804Z",
+  "version": 12135,
+  "last_updated": "2026-12-19T16:07:37.448Z",
   "artists": [
+    {
+      "id": "5B80knf0dBQXRfwDWbV5Hg",
+      "canonical_name": "Silvertown Keys",
+      "aliases": [
+        "Silvertown Keys"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:07:37.448Z"
+    },
     {
       "id": "6W8rk6H6C3Mcj0lALuLVg1",
       "canonical_name": "Robert Grace",
