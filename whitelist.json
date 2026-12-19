@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12158,
-  "last_updated": "2026-12-19T16:09:40.157Z",
+  "version": 12160,
+  "last_updated": "2026-12-19T16:09:45.596Z",
   "artists": [
+    {
+      "id": "3PG6AnqywUw9eKWxdRmVwu",
+      "canonical_name": "Shmulik Frank",
+      "aliases": [
+        "Shmulik Frank"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:45.596Z"
+    },
     {
       "id": "39AUjPTrwh74OwJkF6Z1D8",
       "canonical_name": "שראל סופר",
@@ -5765,6 +5776,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "721ECyHdRnk7FQ8L4bIwB6",
+      "title": "ועמך כולם צדיקים",
+      "artist": "Dudi Feldman, Shmulik Frank, Yanki hil",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:45.596Z"
+    },
     {
       "id": "05DzM5b4m8xrZpRNwKtufr",
       "title": "אני לא לבד",
