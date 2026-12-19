@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12319,
-  "last_updated": "2026-12-19T18:54:38.047Z",
+  "version": 12321,
+  "last_updated": "2026-12-19T18:54:42.651Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2okXNKtTJwBdYyrKcbjmfw",
+      "title": "Take On Me - Live at Oslo Spektrum, Oslo, Norway, 12/4/2010",
+      "artist": "a-ha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:42.651Z"
+    },
+    {
+      "id": "4056Th9NXJaEFQ3GmbJSuf",
+      "title": "Somewhere Only We Know - Live at Live 8, Hyde Park, London, 2nd July 2005",
+      "artist": "Keane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:54:42.651Z"
+    },
     {
       "id": "1rMPTFTnlpAGF6C70I15D6",
       "title": "רולקס וקסקט - LIVE היכל מנורה",
