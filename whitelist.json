@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12175,
-  "last_updated": "2026-12-19T16:10:56.442Z",
+  "version": 12177,
+  "last_updated": "2026-12-19T16:11:07.842Z",
   "artists": [
+    {
+      "id": "2WFX4EBw5r1LI8myKD06E5",
+      "canonical_name": "Yehezkel Zion",
+      "aliases": [
+        "Yehezkel Zion"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:11:07.842Z"
+    },
     {
       "id": "0DEHEMnRH1RuqFFnmmRrKu",
       "canonical_name": "Moshe Habusha",
@@ -5831,6 +5842,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0dleyoRHR5ipmR79cHtjHD",
+      "title": "Mul Keli V'gadlo",
+      "artist": "Yaakov Shwekey, The Music of Shabbos, Moshe Habusha, Yehezkel Zion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:11:07.842Z"
+    },
     {
       "id": "445ryR7OeEhxAPGGbC888t",
       "title": "המנון הקהל",
