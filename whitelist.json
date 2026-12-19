@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12138,
-  "last_updated": "2026-12-19T16:07:52.644Z",
+  "version": 12139,
+  "last_updated": "2026-12-19T16:08:06.631Z",
   "artists": [
+    {
+      "id": "555F2SGAx0hiPKasmBPjrR",
+      "canonical_name": "Cover Notes",
+      "aliases": [
+        "Cover Notes"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:06.631Z"
+    },
     {
       "id": "5B80knf0dBQXRfwDWbV5Hg",
       "canonical_name": "Silvertown Keys",
