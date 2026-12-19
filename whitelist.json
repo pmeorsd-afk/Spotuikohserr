@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12356,
-  "last_updated": "2026-12-19T21:53:14.302Z",
+  "version": 12357,
+  "last_updated": "2026-12-19T21:53:18.378Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "697dLIxlHULKBbiOnvLbcj",
+      "title": "כנפי רוח",
+      "artist": "Udi Damari, עמירם בן לולו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:18.378Z"
+    },
     {
       "id": "18MC2Nqn1zJ7gvXPFzPLyZ",
       "title": "שדות של אירוסים",
