@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12202,
-  "last_updated": "2026-12-19T16:13:13.817Z",
+  "version": 12204,
+  "last_updated": "2026-12-19T16:13:18.212Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34AGc00rRwxzsEaOgsHxf2",
+      "title": "כביש הערבה",
+      "artist": "Tomer Yeshayahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:18.212Z"
+    },
+    {
+      "id": "0GRj6FvKdaMTNqxStUGHHM",
+      "title": "היא תמשיך גם בלעדיך",
+      "artist": "Alon Oleartchik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:13:18.212Z"
+    },
     {
       "id": "3PrRGPQKaZpLHISDRmTQu2",
       "title": "מוישי'ס אושפיזין",
