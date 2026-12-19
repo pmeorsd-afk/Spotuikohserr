@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12381,
-  "last_updated": "2026-12-19T23:11:42.961Z",
+  "version": 12383,
+  "last_updated": "2026-12-19T23:11:47.260Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5FnqG7WLNW4ztmNdNuV6xj",
+      "title": "אני והחבר'ה שלי",
+      "artist": "Jimbo J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T23:11:47.260Z"
+    },
+    {
+      "id": "5VxV33GHJPuLksGESoQFH3",
+      "title": "מפתחות ברזל",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T23:11:47.260Z"
+    },
     {
       "id": "02aAQ0gOibWqyeMYFLWolm",
       "title": "מי מדבר אליי",
