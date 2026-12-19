@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12113,
-  "last_updated": "2026-12-19T16:05:04.475Z",
+  "version": 12114,
+  "last_updated": "2026-12-19T16:05:09.200Z",
   "artists": [
     {
       "id": "502WjOFNxyyNUr58y2yOSQ",
@@ -5699,6 +5699,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6B5zTPV2Qo52JnswmoLp8W",
+      "title": "יפה ותמה",
+      "artist": "אליסף פיניש, נחלא, Aviel Sultan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:09.200Z"
+    },
     {
       "id": "3jLrNBZ93HqvyIbkRIJDnZ",
       "title": "שבחו גאולים",
