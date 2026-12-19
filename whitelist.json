@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12364,
-  "last_updated": "2026-12-19T21:53:38.810Z",
+  "version": 12366,
+  "last_updated": "2026-12-19T21:53:43.789Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3mTdxx7upiElRvWLXqlxNA",
+      "title": "אחרי הכל את שיר - Remastered",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:43.789Z"
+    },
+    {
+      "id": "3AMx2zkY2DJVhYuZwofZyM",
+      "title": "שעור מולדת",
+      "artist": "Kaveret",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T21:53:43.789Z"
+    },
     {
       "id": "6l8oZGCND6gPP1WuJctXo2",
       "title": "God's Timing",
