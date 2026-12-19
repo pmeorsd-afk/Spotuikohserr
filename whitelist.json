@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12259,
-  "last_updated": "2026-12-19T17:02:51.183Z",
+  "version": 12260,
+  "last_updated": "2026-12-19T17:02:55.996Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Vi0BNMggGp6afwzbGy22p",
+      "title": "מנעי קולך מבכי - בונוס",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:02:55.996Z"
+    },
     {
       "id": "72fkDQ85fm0dMFAnPWaGN2",
       "title": "PR-TR",
