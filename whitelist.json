@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12277,
-  "last_updated": "2026-12-19T17:26:52.301Z",
+  "version": 12279,
+  "last_updated": "2026-12-19T17:26:57.493Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Hob5MTPzSkBpMJ28BR8fd",
+      "title": "Piva Ven Piva Raki",
+      "artist": "Readi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:57.493Z"
+    },
+    {
+      "id": "1FLDpCgmnXatJ3na8ZMDu0",
+      "title": "Pare Si Arab",
+      "artist": "Ever B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:57.493Z"
+    },
     {
       "id": "7eLg4q5BYvBv5yBw6X7Czc",
       "title": "PATROLLA",
