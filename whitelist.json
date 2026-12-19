@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12256,
-  "last_updated": "2026-12-19T16:50:14.872Z",
+  "version": 12257,
+  "last_updated": "2026-12-19T17:02:46.598Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4s2bMJ9r4QsWDa0Z8Qu6XO",
+      "title": "מחרוזת עראקית סיגה",
+      "artist": "רוני שלום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:02:46.598Z"
+    },
     {
       "id": "5veJDT0MLsLbhYsx42GXUD",
       "title": "Don't Stand So Close To Me",
