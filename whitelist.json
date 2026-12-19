@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12155,
-  "last_updated": "2026-12-19T16:09:23.406Z",
+  "version": 12157,
+  "last_updated": "2026-12-19T16:09:28.592Z",
   "artists": [
     {
       "id": "37KKhxZfEBAQ4rre3WKzmB",
@@ -5754,6 +5754,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "05DzM5b4m8xrZpRNwKtufr",
+      "title": "אני לא לבד",
+      "artist": "שראל סופר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:28.592Z"
+    },
+    {
+      "id": "3tZMmYc76IUOWUppeJ95K7",
+      "title": "מה נותר",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:09:28.592Z"
+    },
     {
       "id": "1ycvowWt7okIFzm2Q3EZAY",
       "title": "Melech Rachaman",
