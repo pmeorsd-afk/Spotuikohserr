@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12118,
-  "last_updated": "2026-12-19T16:05:25.094Z",
+  "version": 12119,
+  "last_updated": "2026-12-19T16:05:52.385Z",
   "artists": [
+    {
+      "id": "6W8rk6H6C3Mcj0lALuLVg1",
+      "canonical_name": "Robert Grace",
+      "aliases": [
+        "Robert Grace"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:05:52.385Z"
+    },
     {
       "id": "502WjOFNxyyNUr58y2yOSQ",
       "canonical_name": "מקהלות עם",
