@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12131,
-  "last_updated": "2026-12-19T16:07:06.887Z",
+  "version": 12133,
+  "last_updated": "2026-12-19T16:07:11.724Z",
   "artists": [
     {
       "id": "6W8rk6H6C3Mcj0lALuLVg1",
@@ -5710,6 +5710,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5r4G5w8ujwefEnrCT5uzoX",
+      "title": "bright side of the moon",
+      "artist": "Christian French",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:07:11.724Z"
+    },
+    {
+      "id": "4Agtk2MrapdZAVN7v6PuFO",
+      "title": "Roadtrip",
+      "artist": "Dream, PmBata",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:07:11.724Z"
+    },
     {
       "id": "4JUD1t9uQAtNJSWpNvA7Zg",
       "title": "מחרוזת אדון עולם",
