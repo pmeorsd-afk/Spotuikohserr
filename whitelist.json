@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12186,
-  "last_updated": "2026-12-19T16:12:14.790Z",
+  "version": 12187,
+  "last_updated": "2026-12-19T16:12:19.624Z",
   "artists": [
     {
       "id": "3s8Ou1RLDhRxT7EAc0vNRC",
@@ -5875,6 +5875,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rm41xJUkarufMG5gCPfXt",
+      "title": "ברוך קל עליון",
+      "artist": "Eli Friedman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:12:19.624Z"
+    },
     {
       "id": "5zBbx9AxNOL2s2f19UN2g0",
       "title": "תגיד תודה",
