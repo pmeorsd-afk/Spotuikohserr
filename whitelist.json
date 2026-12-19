@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12141,
-  "last_updated": "2026-12-19T16:08:14.823Z",
+  "version": 12143,
+  "last_updated": "2026-12-19T16:08:19.896Z",
   "artists": [
     {
       "id": "555F2SGAx0hiPKasmBPjrR",
@@ -5732,6 +5732,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ktxXsACTciz3gAtuzd1uV",
+      "title": "Cherish",
+      "artist": "Kool & The Gang",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:19.896Z"
+    },
+    {
+      "id": "48kNzn1iCqMr0C3Jk1Q6Ft",
+      "title": "We Are The World (Piano Version)",
+      "artist": "Trinity Keys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:08:19.896Z"
+    },
     {
       "id": "0DAR7MhdACHyP9QpxcH9Fb",
       "title": "A Million Dreams (Piano Instrumental)",
