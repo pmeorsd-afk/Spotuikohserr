@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12226,
-  "last_updated": "2026-12-19T16:14:59.040Z",
+  "version": 12229,
+  "last_updated": "2026-12-19T16:15:03.973Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3qlJNCRVWb3JQ9AYEG1Teu",
+      "title": "במטוס סילון",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:03.973Z"
+    },
+    {
+      "id": "3YZU6NyaYjpMxZ7zdigdEA",
+      "title": "יופיה אינו ידוע",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:03.973Z"
+    },
+    {
+      "id": "499fG9l5eWSZWepM7Wa2Dj",
+      "title": "א-ל מסתתר",
+      "artist": "Noam Banai, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:15:03.973Z"
+    },
     {
       "id": "6nVXt4m9hQiQKx6v2MSh3E",
       "title": "כל מה שתרצה",
