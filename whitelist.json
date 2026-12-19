@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12274,
-  "last_updated": "2026-12-19T17:26:47.776Z",
+  "version": 12277,
+  "last_updated": "2026-12-19T17:26:52.301Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7eLg4q5BYvBv5yBw6X7Czc",
+      "title": "PATROLLA",
+      "artist": "Mozzik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:52.301Z"
+    },
+    {
+      "id": "3LgYVbt6vFTsLRVF1vjbTO",
+      "title": "SAVAGE",
+      "artist": "Stresi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:52.301Z"
+    },
+    {
+      "id": "0yIJe2SCTZisHa6BpmySQe",
+      "title": "LOCO",
+      "artist": "Cigga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T17:26:52.301Z"
+    },
     {
       "id": "0YVMfOEyfYlFqTt5HB7vkY",
       "title": "Busy",
