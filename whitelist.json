@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12332,
-  "last_updated": "2026-12-19T19:05:57.603Z",
+  "version": 12334,
+  "last_updated": "2026-12-19T19:06:02.273Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6SWUKPc4RrqiaDYXP9tiUH",
+      "title": "יאללה שך (סקיט)",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:06:02.273Z"
+    },
+    {
+      "id": "6mqWHGBgPhIwk4krlvYdzh",
+      "title": "אמא שלך",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T19:06:02.273Z"
+    },
     {
       "id": "4b2tcjrG1qUkSdsqEFP2dB",
       "title": "Sun Is Shining",
