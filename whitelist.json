@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12165,
-  "last_updated": "2026-12-19T16:10:04.144Z",
+  "version": 12166,
+  "last_updated": "2026-12-19T16:10:09.748Z",
   "artists": [
     {
       "id": "4v5ke4Mhrs34fvVB8hwjGI",
@@ -5787,6 +5787,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3BcZPF1q3d5ihAhgGgXaTZ",
+      "title": "שמיים פתוחים",
+      "artist": "ליאור כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T16:10:09.748Z"
+    },
     {
       "id": "0Grpt3Up0Kaj7PljmT7inL",
       "title": "Waving Through A Window - From The “Dear Evan Hansen” Original Motion Picture Soundtrack",
