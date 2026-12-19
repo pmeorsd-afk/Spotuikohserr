@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12299,
-  "last_updated": "2026-12-19T18:53:39.523Z",
+  "version": 12301,
+  "last_updated": "2026-12-19T18:53:43.884Z",
   "artists": [
     {
       "id": "5CYtbuMt5d7n6cyTv1G8P7",
@@ -5952,6 +5952,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3X1KhC6ygB8vb66ewgUq3t",
+      "title": "Stargazing - Live at Eventim Apollo",
+      "artist": "Myles Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:53:43.884Z"
+    },
+    {
+      "id": "7gmZ71wyKKXPsF7uqn14yj",
+      "title": "בסוף מתרגלים להכל - בארבי Live",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-19T18:53:43.884Z"
+    },
     {
       "id": "40XvzTYxDF0aK8uXEaJ9IL",
       "title": "I Want It That Way - Live at the Conseco Fieldhouse - Indianapolis, Indiana",
