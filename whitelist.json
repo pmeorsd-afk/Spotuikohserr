@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12469,
-  "last_updated": "2026-12-20T10:03:14.005Z",
+  "version": 12473,
+  "last_updated": "2026-12-20T10:03:18.426Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70i25WJ6qiis8NE5E7Pl6A",
+      "title": "שינהו יסמאר",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:18.426Z"
+    },
+    {
+      "id": "1TOVFgdWw6d8v2L3mc6EmF",
+      "title": "מוהייא לבניה",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:18.426Z"
+    },
+    {
+      "id": "3KogOIqs8h5OVqit9XLXPK",
+      "title": "אל דוניה",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:18.426Z"
+    },
+    {
+      "id": "363x50vX8A5pwuBcGZ9qsv",
+      "title": "זוכרת",
+      "artist": "Eden Meiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:18.426Z"
+    },
     {
       "id": "17PFc8P2qH9BubDVLK3ba0",
       "title": "בדידות",
