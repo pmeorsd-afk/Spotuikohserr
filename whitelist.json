@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12512,
-  "last_updated": "2026-12-20T13:03:01.409Z",
+  "version": 12513,
+  "last_updated": "2026-12-20T13:03:05.981Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6MkjjJieoUJdGDwRu24LOe",
+      "title": "מפת העולם",
+      "artist": "הכוכב הבא, בתאל לדאני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T13:03:05.981Z"
+    },
     {
       "id": "6Qi1TUbAOjsnhq9PMh9zeF",
       "title": "הניסיון הזה",
