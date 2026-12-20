@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12504,
-  "last_updated": "2026-12-20T12:16:14.521Z",
+  "version": 12505,
+  "last_updated": "2026-12-20T12:16:20.945Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xtiXNDbSKxy20I7D6vFUg",
+      "title": "Soldier, Poet, King",
+      "artist": "The Oh Hellos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:16:20.945Z"
+    },
     {
       "id": "3wizOBhrpky5mxoSoMpTa1",
       "title": "לילה טוב לכוכבים",
