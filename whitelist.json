@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12503,
-  "last_updated": "2026-12-20T12:15:56.523Z",
+  "version": 12504,
+  "last_updated": "2026-12-20T12:16:14.521Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wizOBhrpky5mxoSoMpTa1",
+      "title": "לילה טוב לכוכבים",
+      "artist": "Tfilayla, Ester Rada",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:16:14.521Z"
+    },
     {
       "id": "52IZK2QdSxUf7O5gdwhail",
       "title": "The Line - from the series Arcane League of Legends",
