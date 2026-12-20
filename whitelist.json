@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12451,
-  "last_updated": "2026-12-20T08:26:41.116Z",
+  "version": 12452,
+  "last_updated": "2026-12-20T09:10:08.162Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tGpdDzi65HMq3VqNK7Ebq",
+      "title": "מישהו חיכה לך בחוץ",
+      "artist": "Avner Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:08.162Z"
+    },
     {
       "id": "3i2xJ1JblCwv6CBLlS6dWe",
       "title": "זוהי יפו (גרסה חדשה)",
