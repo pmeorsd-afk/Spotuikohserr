@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12492,
-  "last_updated": "2026-12-20T10:48:48.439Z",
+  "version": 12493,
+  "last_updated": "2026-12-20T11:02:37.317Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Vcwr9tb3ZLO63F8DL8cqu",
+      "title": "Tangled up in Blue",
+      "artist": "Bob Dylan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T11:02:37.317Z"
+    },
     {
       "id": "78L9qBgzdwf6tON31L5Nvn",
       "title": "וואטדהפאק",
