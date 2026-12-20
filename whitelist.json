@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12498,
-  "last_updated": "2026-12-20T11:30:09.163Z",
+  "version": 12499,
+  "last_updated": "2026-12-20T12:15:41.163Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4WUnM4KNZ0kjp0CUeoyOnS",
+      "title": "I Swear",
+      "artist": "All-4-One",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:15:41.163Z"
+    },
     {
       "id": "1B62o4CbdL9ckGvwsz2cgn",
       "title": "Where's My Love",
