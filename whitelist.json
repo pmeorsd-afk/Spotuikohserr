@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12484,
-  "last_updated": "2026-12-20T10:03:45.514Z",
+  "version": 12485,
+  "last_updated": "2026-12-20T10:16:01.952Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2x0RZdkZcD8QRI53XT4GI5",
+      "title": "SOS (feat. Aloe Blacc)",
+      "artist": "Avicii, Aloe Blacc",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:16:01.952Z"
+    },
     {
       "id": "6WLMQE5qSTcLCCaAQAbW7M",
       "title": "God, Are You Still There?",
