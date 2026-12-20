@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12392,
-  "last_updated": "2026-12-20T08:03:25.344Z",
+  "version": 12395,
+  "last_updated": "2026-12-20T08:03:30.493Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0zvUj6T1Aqas8EHwJqb1oL",
+      "title": "whispers",
+      "artist": "Jewish Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:30.493Z"
+    },
+    {
+      "id": "1A5WQgtXGyh5OtQGxfqiTi",
+      "title": "The Garden Of Eden - Original Mix",
+      "artist": "Yahel, Jewish Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:30.493Z"
+    },
+    {
+      "id": "4Od2pzQuJXMpaClr2IwxjR",
+      "title": "עובד בכפר",
+      "artist": "אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:30.493Z"
+    },
     {
       "id": "3CT8mBCmy5OurDRC8gV5Mq",
       "title": "Baziman - Radio Mix",
