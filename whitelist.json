@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12570,
-  "last_updated": "2026-12-20T16:40:28.282Z",
+  "version": 12573,
+  "last_updated": "2026-12-20T16:40:33.237Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pOGTs866pkbcqlTCGIEus",
+      "title": "Lekker Ding - Alioxess Dance Edit",
+      "artist": "Alioxess Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:33.237Z"
+    },
+    {
+      "id": "3ikscFZIXHzdILyoHVNQ3S",
+      "title": "YOU BETTER PUMP YOUR BRAKES",
+      "artist": "Dust Revenant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:33.237Z"
+    },
+    {
+      "id": "6I86RF3odBlcuZA9Vfjzeq",
+      "title": "Eres Mía",
+      "artist": "Romeo Santos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:33.237Z"
+    },
     {
       "id": "30LBoQSk8gjcN0hWCWtdbF",
       "title": "Dembow",
