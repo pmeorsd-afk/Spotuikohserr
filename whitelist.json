@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12674,
-  "last_updated": "2026-12-20T20:13:37.648Z",
+  "version": 12675,
+  "last_updated": "2026-12-20T20:13:42.243Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6OnfBiiSc9RGKiBKKtZXgQ",
+      "title": "We Built This City",
+      "artist": "Starship",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:42.243Z"
+    },
     {
       "id": "4JCdoCCpl46OJKy1xI08JP",
       "title": "שמע קולנו",
