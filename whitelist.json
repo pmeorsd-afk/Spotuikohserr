@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12544,
-  "last_updated": "2026-12-20T16:37:50.754Z",
+  "version": 12545,
+  "last_updated": "2026-12-20T16:37:56.615Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:7igp63Tu04g",
+      "title": "מחפש את אבא",
+      "artist": "Moti Taka",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:56.615Z"
+    },
     {
       "id": "1nsDtisZ3BXIkiFCXXjQxq",
       "title": "המדומיין",
