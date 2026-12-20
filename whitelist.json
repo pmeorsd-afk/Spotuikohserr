@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12442,
-  "last_updated": "2026-12-20T08:13:12.900Z",
+  "version": 12444,
+  "last_updated": "2026-12-20T08:13:17.463Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qO1625XUIKIPvEkP5F8DK",
+      "title": "Same To You",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:13:17.463Z"
+    },
+    {
+      "id": "6K6ZiypujTJ2ANSM1o4WAH",
+      "title": "קרן שמש",
+      "artist": "רביב כנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:13:17.463Z"
+    },
     {
       "id": "0LGCloCfw3fk1XQh0zbrs1",
       "title": "Hands",
