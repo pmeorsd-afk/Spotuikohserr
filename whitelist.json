@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12425,
-  "last_updated": "2026-12-20T08:05:04.992Z",
+  "version": 12427,
+  "last_updated": "2026-12-20T08:05:09.450Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CtHgHtMwDaye5vcIvhRTn",
+      "title": "הרחמן",
+      "artist": "מרדכי יצהר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:09.450Z"
+    },
+    {
+      "id": "4F4WrXERkWet6p0oCoHkdR",
+      "title": "חורף בחלון",
+      "artist": "הכוכב הבא, אורגד שלום לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:09.450Z"
+    },
     {
       "id": "03cba9CT4wrhNVytktp32b",
       "title": "אן-דן-די-נו",
