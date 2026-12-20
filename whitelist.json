@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12445,
-  "last_updated": "2026-12-20T08:15:16.379Z",
+  "version": 12446,
+  "last_updated": "2026-12-20T08:26:28.777Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1C7RRsoz7EfqOK13hx8lqa",
+      "title": "It's A Lie",
+      "artist": "The Vamps, TINI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:28.777Z"
+    },
     {
       "id": "6PO0Csgktefy7BDb0zq8xU",
       "title": "Paper Hearts",
