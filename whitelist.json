@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12640,
-  "last_updated": "2026-12-20T19:14:36.258Z",
+  "version": 12643,
+  "last_updated": "2026-12-20T19:14:40.711Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uy7ZDVB2E66cXEQJsC6Bz",
+      "title": "lowercase",
+      "artist": "Landon Conrath",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:40.711Z"
+    },
+    {
+      "id": "3HVYRgtYAwg6vh70VTOBSc",
+      "title": "לתת לקחת",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:40.711Z"
+    },
+    {
+      "id": "3MlBBfXYuPNhEwZg8GBlUb",
+      "title": "מחרוזת יוסף",
+      "artist": "Aviad Sahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:40.711Z"
+    },
     {
       "id": "3iw3SrwcKgcX2kM2pYG6qE",
       "title": "נדיה",
