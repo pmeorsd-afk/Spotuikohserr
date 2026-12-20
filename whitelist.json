@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12428,
-  "last_updated": "2026-12-20T08:05:13.971Z",
+  "version": 12431,
+  "last_updated": "2026-12-20T08:05:18.155Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7A4lFr2AhFy0JvpiIlzNff",
+      "title": "I'm Gonna Stand by You",
+      "artist": "Irum Jaan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:18.155Z"
+    },
+    {
+      "id": "4E6mFaduTIJ6B5nJsURJs9",
+      "title": "Lions Den",
+      "artist": "Levi Robin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:18.155Z"
+    },
+    {
+      "id": "2kesR5vKeFZ2zi6orZpAFJ",
+      "title": "מחרוזת מי משוגע",
+      "artist": "Aviad Sahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:18.155Z"
+    },
     {
       "id": "7cNvhhvTYcQuLiZDv7SpRJ",
       "title": "אל תגיד אוף תגיד פרק ק'",
