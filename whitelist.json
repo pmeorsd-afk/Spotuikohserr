@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12578,
-  "last_updated": "2026-12-20T16:40:48.203Z",
+  "version": 12580,
+  "last_updated": "2026-12-20T16:40:53.773Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Raenmb8eJTlXWnRtrHaFk",
+      "title": "ללב נכנסת - Sharon Yosefov Remix",
+      "artist": "דודו אהרון, NOROZ, Sharon Yosefov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:53.773Z"
+    },
+    {
+      "id": "1jLsirPDkUS2g4gnkYua58",
+      "title": "Ignite",
+      "artist": "Alan Walker, Julie Bergan, K-391, SEUNGRI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:53.773Z"
+    },
     {
       "id": "7DtuM612SHHt0Zy6aeahl8",
       "title": "Eicha",
