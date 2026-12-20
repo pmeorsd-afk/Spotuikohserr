@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12539,
-  "last_updated": "2026-12-20T16:37:37.104Z",
+  "version": 12540,
+  "last_updated": "2026-12-20T16:37:41.487Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3n5iUh2Z6P7cnWins22W0F",
+      "title": "And It Stoned Me - 2013 Remaster",
+      "artist": "Van Morrison",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:41.487Z"
+    },
     {
       "id": "youtube:WA0cOwRmbtQ",
       "title": "יונתן ברק - נסענו לצימר",
