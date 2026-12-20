@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 12609,
-  "last_updated": "2026-12-20T17:54:42.583Z",
+  "version": 12611,
+  "last_updated": "2026-12-20T17:54:47.652Z",
   "artists": [
+    {
+      "id": "57VXvFg4SbD0MOy7fljlaF",
+      "canonical_name": "Avrumi Schwebel",
+      "aliases": [
+        "Avrumi Schwebel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:47.652Z"
+    },
+    {
+      "id": "4ru3Km0okhsf07ghm3FHtU",
+      "canonical_name": "Eli Schwebel",
+      "aliases": [
+        "Eli Schwebel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:47.652Z"
+    },
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
       "canonical_name": "Aaron Razel",
