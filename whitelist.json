@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12458,
-  "last_updated": "2026-12-20T09:10:36.991Z",
+  "version": 12460,
+  "last_updated": "2026-12-20T09:10:41.394Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5yfIvhu9GV8MRsvnZ8FPBy",
+      "title": "One Last Time",
+      "artist": "The Voice Israel, Emma Ziza Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:41.394Z"
+    },
+    {
+      "id": "2XmU6CMghsqUhyxnlHh9Ot",
+      "title": "ארבעת הפיינליסטים",
+      "artist": "The Voice Israel, Emma Ziza Cohen, אושר כהן הבת, תמיר סרי, רננה חובב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:41.394Z"
+    },
     {
       "id": "5zHU4WKcjo2itscVjoNq1h",
       "title": "מחרוזת שירי שבת קודש | מדרשת תכלית עכו- מחזור ג’",
