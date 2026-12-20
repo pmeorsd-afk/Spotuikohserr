@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12436,
-  "last_updated": "2026-12-20T08:05:42.283Z",
+  "version": 12437,
+  "last_updated": "2026-12-20T08:05:46.564Z",
   "artists": [
     {
       "id": "2ucqm7vbybHNNlBx3Qi2Ze",
@@ -5985,6 +5985,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tJQ4Ekp2vN3NlI3vJJW3v",
+      "title": "I Want You",
+      "artist": "Bob Dylan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:46.564Z"
+    },
     {
       "id": "0TMVJ8sJItb3sAbo7Fu4KJ",
       "title": "לסדר את הגן",
