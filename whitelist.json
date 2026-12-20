@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12435,
-  "last_updated": "2026-12-20T08:05:32.088Z",
+  "version": 12436,
+  "last_updated": "2026-12-20T08:05:42.283Z",
   "artists": [
+    {
+      "id": "2ucqm7vbybHNNlBx3Qi2Ze",
+      "canonical_name": "שחף שר ומספר",
+      "aliases": [
+        "שחף שר ומספר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:42.283Z"
+    },
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
       "canonical_name": "Hershy Rottenberg",
