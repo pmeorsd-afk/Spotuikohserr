@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12479,
-  "last_updated": "2026-12-20T10:03:31.394Z",
+  "version": 12481,
+  "last_updated": "2026-12-20T10:03:35.323Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Kx5wS3iFI9gy2ZsZaxO8Y",
+      "title": "לא יכול בלעדיה",
+      "artist": "Ofer Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:35.323Z"
+    },
+    {
+      "id": "4WflG8fbwSTqlij14z6jfn",
+      "title": "מחרוזת עירקית",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:35.323Z"
+    },
     {
       "id": "3G8KRGZMV86JALCBpaoqam",
       "title": "מרלן",
