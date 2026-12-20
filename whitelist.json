@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12486,
-  "last_updated": "2026-12-20T10:48:28.376Z",
+  "version": 12488,
+  "last_updated": "2026-12-20T10:48:33.163Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Wu62DoQg1ECGlDKDfo30R",
+      "title": "Hero",
+      "artist": "Martin Garrix, JVKE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:48:33.163Z"
+    },
+    {
+      "id": "2SNNaaYyR08Lgijsxcrs7O",
+      "title": "עושה קסמים ורוקנרול",
+      "artist": "Guy Mazig",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:48:33.163Z"
+    },
     {
       "id": "6dyhBEzWGXXakT1FS4rs9y",
       "title": "סדנה להעצמה עצמית",
