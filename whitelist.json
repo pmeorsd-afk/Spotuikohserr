@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12600,
-  "last_updated": "2026-12-20T17:16:08.374Z",
+  "version": 12603,
+  "last_updated": "2026-12-20T17:16:12.762Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:maTcKfZ4eqo",
+      "title": "ימים יגידו",
+      "artist": "אייל גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:16:12.762Z"
+    },
+    {
+      "id": "youtube:ATqYoHOIG_0",
+      "title": "יונתן ברק בסטנדאפ נגד ערוץ 22",
+      "artist": "Comedy Zone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:16:12.762Z"
+    },
+    {
+      "id": "youtube:ae9iTsQy4oA",
+      "title": "רון ביטון - אל תדאגי לגורלנו - זגורי אימפריה",
+      "artist": "HOT",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:16:12.762Z"
+    },
     {
       "id": "youtube:sxFHDH34_Tc",
       "title": "הסטנד אפ של יונתן ברק \"אשכנזי יפה תואר\"",
