@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12654,
-  "last_updated": "2026-12-20T19:14:58.507Z",
+  "version": 12655,
+  "last_updated": "2026-12-20T19:51:55.282Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34RmzDXMv0ELSQTK4pNvX3",
+      "title": "Sunkissed",
+      "artist": "khai dreams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:51:55.282Z"
+    },
     {
       "id": "2Nrt4xpUZ3BLVB6fl4gJd3",
       "title": "פעם",
