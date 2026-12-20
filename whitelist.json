@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12510,
-  "last_updated": "2026-12-20T12:47:26.112Z",
+  "version": 12511,
+  "last_updated": "2026-12-20T12:47:30.808Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cpJFiNwYyWwFLH0V6B3N8",
+      "title": "Del Mar",
+      "artist": "Ozuna, Doja Cat, Sia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:47:30.808Z"
+    },
     {
       "id": "6LWNUwlLDedcK3uWTkYAMX",
       "title": "נגד העולם",
