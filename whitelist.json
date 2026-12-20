@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12675,
-  "last_updated": "2026-12-20T20:13:42.243Z",
+  "version": 12680,
+  "last_updated": "2026-12-20T20:13:49.705Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4dkkvK7TRTMLOsczX3C3CK",
+      "title": "Black (With Gavirovka)",
+      "artist": "All In One",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:49.705Z"
+    },
+    {
+      "id": "6qysZmY1QOUGTkplT961nm",
+      "title": "fukumean (chopped 'n screwed)",
+      "artist": "Gunna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:49.705Z"
+    },
+    {
+      "id": "3m5f57WJXJV4JM9vX9chV5",
+      "title": "Pleasure & Pain",
+      "artist": "Lil GG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:49.705Z"
+    },
+    {
+      "id": "0iCTx0WhD63yzoDFreU3Uc",
+      "title": "Want Me! (Slowed & Chopped Up)",
+      "artist": "Cl4pers, DJ Bubba",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:49.705Z"
+    },
+    {
+      "id": "36H8muwrPoTf0Fivww2qQq",
+      "title": "Sequence - Vegas (Brazil) Remix",
+      "artist": "Major7, Vegas (Brazil)",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:49.705Z"
+    },
     {
       "id": "6OnfBiiSc9RGKiBKKtZXgQ",
       "title": "We Built This City",
