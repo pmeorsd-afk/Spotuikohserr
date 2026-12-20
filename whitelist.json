@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12625,
-  "last_updated": "2026-12-20T19:07:01.685Z",
+  "version": 12626,
+  "last_updated": "2026-12-20T19:07:06.606Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5bYxifDPAAHVKS5IUEoVaf",
+      "title": "Love Me Less (feat. Kim Petras)",
+      "artist": "MAX, Kim Petras",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:06.606Z"
+    },
     {
       "id": "5xgVdDmrGl76NL98OVLktc",
       "title": "A.S.A.G.",
