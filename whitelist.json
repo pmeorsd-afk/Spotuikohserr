@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12462,
-  "last_updated": "2026-12-20T09:10:46.309Z",
+  "version": 12463,
+  "last_updated": "2026-12-20T09:10:50.861Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6CLx4X6ovfxFwcBbr5vv59",
+      "title": "Wait On Me",
+      "artist": "Rixton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:50.861Z"
+    },
     {
       "id": "58kZ9spgxmlEznXGu6FPdQ",
       "title": "Sick Boy",
