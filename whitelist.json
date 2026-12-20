@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12626,
-  "last_updated": "2026-12-20T19:07:06.606Z",
+  "version": 12628,
+  "last_updated": "2026-12-20T19:07:11.300Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6wFqLYmiXyGvprbWa4ogm8",
+      "title": "i think too much",
+      "artist": "Christian French",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:11.300Z"
+    },
+    {
+      "id": "6IZcstDyHttGulqxPpY7xe",
+      "title": "we made it.",
+      "artist": "david hugo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:11.300Z"
+    },
     {
       "id": "5bYxifDPAAHVKS5IUEoVaf",
       "title": "Love Me Less (feat. Kim Petras)",
