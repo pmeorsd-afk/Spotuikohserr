@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12439,
-  "last_updated": "2026-12-20T08:07:20.345Z",
+  "version": 12440,
+  "last_updated": "2026-12-20T08:07:25.168Z",
   "artists": [
+    {
+      "id": "0FlFcRWhNWxshh3czJXTg1",
+      "canonical_name": "Yonatan Stern",
+      "aliases": [
+        "Yonatan Stern"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:07:25.168Z"
+    },
     {
       "id": "2ucqm7vbybHNNlBx3Qi2Ze",
       "canonical_name": "שחף שר ומספר",
