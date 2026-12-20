@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12566,
-  "last_updated": "2026-12-20T16:40:19.003Z",
+  "version": 12568,
+  "last_updated": "2026-12-20T16:40:23.386Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ZqCONxAqDBie8FosJtMVx",
+      "title": "האור בחיי",
+      "artist": "Omer Yefet, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:23.386Z"
+    },
+    {
+      "id": "57H3tmyLRx5jIp6iyO8Nzh",
+      "title": "איסלנד",
+      "artist": "הכוכב הבא, שירה זלוף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:23.386Z"
+    },
     {
       "id": "3QwBODjSEzelZyVjxPOHdq",
       "title": "Otra Vez (feat. J Balvin)",
