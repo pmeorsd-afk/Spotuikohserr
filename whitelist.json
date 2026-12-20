@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12427,
-  "last_updated": "2026-12-20T08:05:09.450Z",
+  "version": 12428,
+  "last_updated": "2026-12-20T08:05:13.971Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7cNvhhvTYcQuLiZDv7SpRJ",
+      "title": "אל תגיד אוף תגיד פרק ק'",
+      "artist": "היוצרים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:13.971Z"
+    },
     {
       "id": "0CtHgHtMwDaye5vcIvhRTn",
       "title": "הרחמן",
