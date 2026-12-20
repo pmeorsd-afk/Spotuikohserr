@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12574,
-  "last_updated": "2026-12-20T16:40:38.174Z",
+  "version": 12576,
+  "last_updated": "2026-12-20T16:40:43.229Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Fbm020zFBCX1RKtoYn6rf",
+      "title": "Majestic",
+      "artist": "TNT Records",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:43.229Z"
+    },
+    {
+      "id": "2Wl8uoQTI2QVMwsWTu3XHW",
+      "title": "עומד מול ראי",
+      "artist": "Beit Habubot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:43.229Z"
+    },
     {
       "id": "0L9gc9noXH6fdkUUC6DvY1",
       "title": "עולם שקט",
