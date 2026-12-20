@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12630,
-  "last_updated": "2026-12-20T19:07:20.093Z",
+  "version": 12631,
+  "last_updated": "2026-12-20T19:07:24.184Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4uxOyY466qNnPAfJf5MdXt",
+      "title": "Thinkin Bout You",
+      "artist": "Anthony Russo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:24.184Z"
+    },
     {
       "id": "3WbFTARO7w1XyOhTIe1srw",
       "title": "MODO",
