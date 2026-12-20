@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12500,
-  "last_updated": "2026-12-20T12:15:47.581Z",
+  "version": 12502,
+  "last_updated": "2026-12-20T12:15:52.249Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78CbLSkkCbtFsI5MTVrJ1d",
+      "title": "מחרוזת: שקלים, לב חולה, בחוף של פורטוגל - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:15:52.249Z"
+    },
+    {
+      "id": "4Ld4kbKo1eOzToQ0P8JA0V",
+      "title": "Arcade (feat. FLETCHER)",
+      "artist": "Duncan Laurence, FLETCHER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:15:52.249Z"
+    },
     {
       "id": "7HhKuJbtiNbZsEDLNQvOnH",
       "title": "If You're Not The One",
