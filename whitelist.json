@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12529,
-  "last_updated": "2026-12-20T16:34:01.917Z",
+  "version": 12530,
+  "last_updated": "2026-12-20T16:34:06.218Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oIuzVjiOVlznI3hzIBIq8",
+      "title": "Vazgeçtim",
+      "artist": "Serkan Çağrı",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:34:06.218Z"
+    },
     {
       "id": "4d6eqRtpDX7tydHJGDZUBQ",
       "title": "She Drives Me Crazy",
