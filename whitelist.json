@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12515,
-  "last_updated": "2026-12-20T13:14:34.444Z",
+  "version": 12516,
+  "last_updated": "2026-12-20T13:14:38.826Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:j29LL78u8q0",
+      "title": "אתה הילד",
+      "artist": "חיים ישראל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T13:14:38.826Z"
+    },
     {
       "id": "6fTkZ3XnoK8A3NODWQaYVj",
       "title": "כוכב בכיר",
