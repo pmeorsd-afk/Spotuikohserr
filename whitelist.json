@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12603,
-  "last_updated": "2026-12-20T17:16:12.762Z",
+  "version": 12605,
+  "last_updated": "2026-12-20T17:16:16.634Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0F8BW6fePNgzGXJz7fK608",
+      "title": "Ottoman Empire Imperial anthem Mecidiye Marşı",
+      "artist": "Cotanjant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:16:16.634Z"
+    },
+    {
+      "id": "3tcJwVhYeUqOfbbJKkliUi",
+      "title": "Ottoman (The Atomic Era)",
+      "artist": "Geoff Knorr, Phill Boucher, Sid Meier's Civilization",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:16:16.634Z"
+    },
     {
       "id": "youtube:maTcKfZ4eqo",
       "title": "ימים יגידו",
