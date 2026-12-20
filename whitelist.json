@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12506,
-  "last_updated": "2026-12-20T12:16:24.948Z",
+  "version": 12508,
+  "last_updated": "2026-12-20T12:16:29.086Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4w5VGTCUxIXVTn16yyhYdk",
+      "title": "Voodoo",
+      "artist": "VOILÀ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:16:29.086Z"
+    },
+    {
+      "id": "6nozDLxeL0TE4MS9GqYU1v",
+      "title": "I Knew I Loved You",
+      "artist": "Savage Garden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:16:29.086Z"
+    },
     {
       "id": "3LjT8SQ05iatGXYIfcrMld",
       "title": "בשנה הבאה",
