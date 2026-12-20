@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12536,
-  "last_updated": "2026-12-20T16:37:31.794Z",
+  "version": 12539,
+  "last_updated": "2026-12-20T16:37:37.104Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:WA0cOwRmbtQ",
+      "title": "יונתן ברק - נסענו לצימר",
+      "artist": "דוגו אומנים ומופעים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:37.104Z"
+    },
+    {
+      "id": "3f093e8H0NwP7qZB4iCoO7",
+      "title": "וייטנאם",
+      "artist": "Gil Bar Hadas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:37.104Z"
+    },
+    {
+      "id": "6LvqQU0cU9kIo0qUhE9pjK",
+      "title": "Barbaryanis",
+      "artist": "Trifonas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:37.104Z"
+    },
     {
       "id": "05wIrZSwuaVWhcv5FfqeH0",
       "title": "Walking On Sunshine",
