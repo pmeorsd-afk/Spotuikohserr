@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12516,
-  "last_updated": "2026-12-20T13:14:38.826Z",
+  "version": 12517,
+  "last_updated": "2026-12-20T13:32:11.794Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0s63sHvXRhinFTd723BKdb",
+      "title": "עדיין ריק",
+      "artist": "הכוכב הבא, יהלי מוזר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T13:32:11.794Z"
+    },
     {
       "id": "youtube:j29LL78u8q0",
       "title": "אתה הילד",
