@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12519,
-  "last_updated": "2026-12-20T13:47:49.166Z",
+  "version": 12520,
+  "last_updated": "2026-12-20T16:33:34.800Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5QeR7Haj3GHuX8IWZ47cwC",
+      "title": "Fikrimin İnce Gülü",
+      "artist": "Hüseyin Bitmez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:34.800Z"
+    },
     {
       "id": "youtube:1toEvzzGnxM",
       "title": "ג׳מייקה",
