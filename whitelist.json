@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12563,
-  "last_updated": "2026-12-20T16:40:10.523Z",
+  "version": 12564,
+  "last_updated": "2026-12-20T16:40:14.925Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2enEKmMrQ96fJX4kq79ERB",
+      "title": "שושנים עצובות",
+      "artist": "Eden Alene, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:14.925Z"
+    },
     {
       "id": "46TCCfYTWJvxtQ7EqSV390",
       "title": "Vayimaen",
