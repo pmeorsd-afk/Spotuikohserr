@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12638,
-  "last_updated": "2026-12-20T19:14:32.134Z",
+  "version": 12640,
+  "last_updated": "2026-12-20T19:14:36.258Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iw3SrwcKgcX2kM2pYG6qE",
+      "title": "נדיה",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:36.258Z"
+    },
+    {
+      "id": "2fFENmOF2bGCnG5jWUNZxx",
+      "title": "Universal Pulse",
+      "artist": "Copy & Paste",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:36.258Z"
+    },
     {
       "id": "73IB7JmHgf6sijuc04ZEvA",
       "title": "summer again",
