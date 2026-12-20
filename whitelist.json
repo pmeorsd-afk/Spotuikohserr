@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12419,
-  "last_updated": "2026-12-20T08:04:46.871Z",
+  "version": 12421,
+  "last_updated": "2026-12-20T08:04:51.334Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1RWuBpz8G6SpqClfU4eP4W",
+      "title": "מועדון הלבבות השבורים",
+      "artist": "Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:51.334Z"
+    },
+    {
+      "id": "48qaQk75LoWs5qgsZgbkA5",
+      "title": "sHe",
+      "artist": "ZAYN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:51.334Z"
+    },
     {
       "id": "61rt0gWLt9plP4SHZ99Ywf",
       "title": "All Along the Watchtower (feat. Tom Ellis)",
