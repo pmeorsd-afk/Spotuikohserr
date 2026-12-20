@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12643,
-  "last_updated": "2026-12-20T19:14:40.711Z",
+  "version": 12645,
+  "last_updated": "2026-12-20T19:14:44.649Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65g4LOQMkY9w0MXMIJBxIK",
+      "title": "עולם הפשע",
+      "artist": "Balishag, Dani Bendito",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:44.649Z"
+    },
+    {
+      "id": "6sqEOs1r597DU2YcHc9R44",
+      "title": "Wake Up",
+      "artist": "DOUBLECAMP",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:44.649Z"
+    },
     {
       "id": "7uy7ZDVB2E66cXEQJsC6Bz",
       "title": "lowercase",
