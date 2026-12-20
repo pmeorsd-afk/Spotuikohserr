@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12560,
-  "last_updated": "2026-12-20T16:39:30.148Z",
+  "version": 12561,
+  "last_updated": "2026-12-20T16:39:45.726Z",
   "artists": [
+    {
+      "id": "1LygFqdT5CW80YzEo0vNa8",
+      "canonical_name": "Avraham Israel",
+      "aliases": [
+        "Avraham Israel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:45.726Z"
+    },
     {
       "id": "2Te6mp0olumTb9ikIXWMou",
       "canonical_name": "Yumi Lowy",
