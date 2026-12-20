@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12403,
-  "last_updated": "2026-12-20T08:03:49.211Z",
+  "version": 12405,
+  "last_updated": "2026-12-20T08:03:53.433Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rUvqWSGnkDZThpnoN0YPy",
+      "title": "Shnosh",
+      "artist": "Rays",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:53.433Z"
+    },
+    {
+      "id": "2cXqpE9qFUdxnMsAbrwVeo",
+      "title": "Euforia",
+      "artist": "Denzoman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:53.433Z"
+    },
     {
       "id": "3mLo47JJPULzb8v98o5GQX",
       "title": "KUSH",
