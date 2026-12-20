@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12553,
-  "last_updated": "2026-12-20T16:39:15.953Z",
+  "version": 12555,
+  "last_updated": "2026-12-20T16:39:20.016Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fZE5udiMUuEGejibebaxw",
+      "title": "Hashivainu",
+      "artist": "Yerachmiel Begun & The Miami Boys Choir, Miami Choir Experience",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:20.016Z"
+    },
+    {
+      "id": "3cJzGd3wprYTjUClgOE0wv",
+      "title": "מה שלא הספקתי לומר",
+      "artist": "Ran Danker, אלי דנקר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:20.016Z"
+    },
     {
       "id": "7bywjHOc0wSjGGbj04XbVi",
       "title": "LUNA",
