@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12518,
-  "last_updated": "2026-12-20T13:40:55.077Z",
+  "version": 12519,
+  "last_updated": "2026-12-20T13:47:49.166Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:1toEvzzGnxM",
+      "title": "ג׳מייקה",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T13:47:49.166Z"
+    },
     {
       "id": "7o9e7vJW6iv7XpcGKBa83v",
       "title": "באםבאםבאם",
