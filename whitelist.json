@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12418,
-  "last_updated": "2026-12-20T08:04:42.736Z",
+  "version": 12419,
+  "last_updated": "2026-12-20T08:04:46.871Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "61rt0gWLt9plP4SHZ99Ywf",
+      "title": "All Along the Watchtower (feat. Tom Ellis)",
+      "artist": "Lucifer Cast, Tom Ellis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:46.871Z"
+    },
     {
       "id": "54KFQB6N4pn926IUUYZGzK",
       "title": "To Build A Home",
