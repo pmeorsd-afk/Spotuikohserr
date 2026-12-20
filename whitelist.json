@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12525,
-  "last_updated": "2026-12-20T16:33:44.873Z",
+  "version": 12528,
+  "last_updated": "2026-12-20T16:33:49.445Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dpFhBVS4NorUYEC0lj6PZ",
+      "title": "יפה באמת",
+      "artist": "Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:49.445Z"
+    },
+    {
+      "id": "3HwYrALPlZllGODax3EAFs",
+      "title": "Kum Gibi - Live",
+      "artist": "Aytac Dogan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:49.445Z"
+    },
+    {
+      "id": "4TDtqTM705JW1Oi9fX7Njy",
+      "title": "כמה נורמלי",
+      "artist": "Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:49.445Z"
+    },
     {
       "id": "2ysJkjURvObFaGAuurSRiv",
       "title": "Burning in the dark",
