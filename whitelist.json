@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12528,
-  "last_updated": "2026-12-20T16:33:49.445Z",
+  "version": 12529,
+  "last_updated": "2026-12-20T16:34:01.917Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4d6eqRtpDX7tydHJGDZUBQ",
+      "title": "She Drives Me Crazy",
+      "artist": "Fine Young Cannibals",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:34:01.917Z"
+    },
     {
       "id": "7dpFhBVS4NorUYEC0lj6PZ",
       "title": "יפה באמת",
