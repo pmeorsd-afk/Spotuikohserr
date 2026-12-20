@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12624,
-  "last_updated": "2026-12-20T19:06:57.000Z",
+  "version": 12625,
+  "last_updated": "2026-12-20T19:07:01.685Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xgVdDmrGl76NL98OVLktc",
+      "title": "A.S.A.G.",
+      "artist": "Ori Rose",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:01.685Z"
+    },
     {
       "id": "611YfaO9iUILOPghQSVJEB",
       "title": "נגעה בשמיים",
