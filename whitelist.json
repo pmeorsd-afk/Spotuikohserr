@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12564,
-  "last_updated": "2026-12-20T16:40:14.925Z",
+  "version": 12566,
+  "last_updated": "2026-12-20T16:40:19.003Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QwBODjSEzelZyVjxPOHdq",
+      "title": "Otra Vez (feat. J Balvin)",
+      "artist": "Zion & Lennox, J Balvin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:19.003Z"
+    },
+    {
+      "id": "3iwZVJVXC3GaIjZQgPeWmq",
+      "title": "Lilmod La'uf | ללמוד לעוף",
+      "artist": "Ari Goldwag, Refael Klein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:19.003Z"
+    },
     {
       "id": "2enEKmMrQ96fJX4kq79ERB",
       "title": "שושנים עצובות",
