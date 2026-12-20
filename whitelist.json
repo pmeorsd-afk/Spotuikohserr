@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12407,
-  "last_updated": "2026-12-20T08:03:57.564Z",
+  "version": 12409,
+  "last_updated": "2026-12-20T08:04:01.732Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "11fSKV7pwYMZbWph0jmLi2",
+      "title": "Kol Zman - כל זמן שהנשמה",
+      "artist": "Shulem, Hershy Rottenberg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:01.732Z"
+    },
+    {
+      "id": "37jiGymtOJAcL5E1IcTQFx",
+      "title": "ניתן את הכל",
+      "artist": "Amit Sagie, אדם בן לאווי, Soul J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:01.732Z"
+    },
     {
       "id": "4ih4oGbMt9b6PbKhTPbAmw",
       "title": "Watergun",
