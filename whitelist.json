@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12505,
-  "last_updated": "2026-12-20T12:16:20.945Z",
+  "version": 12506,
+  "last_updated": "2026-12-20T12:16:24.948Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3LjT8SQ05iatGXYIfcrMld",
+      "title": "בשנה הבאה",
+      "artist": "כאן - תאגיד השידור הישראלי, Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:16:24.948Z"
+    },
     {
       "id": "3xtiXNDbSKxy20I7D6vFUg",
       "title": "Soldier, Poet, King",
