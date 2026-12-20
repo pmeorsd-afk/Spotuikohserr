@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12573,
-  "last_updated": "2026-12-20T16:40:33.237Z",
+  "version": 12574,
+  "last_updated": "2026-12-20T16:40:38.174Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0L9gc9noXH6fdkUUC6DvY1",
+      "title": "עולם שקט",
+      "artist": "Mofa Haarnavot Shel Dr. Kasper",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:38.174Z"
+    },
     {
       "id": "4pOGTs866pkbcqlTCGIEus",
       "title": "Lekker Ding - Alioxess Dance Edit",
