@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12662,
-  "last_updated": "2026-12-20T20:13:12.299Z",
+  "version": 12665,
+  "last_updated": "2026-12-20T20:13:16.868Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "077b8DKBNDuapnZhR2Uaro",
+      "title": "i just want someone to love me",
+      "artist": "sundial",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:16.868Z"
+    },
+    {
+      "id": "3rN4uWkEiRCGPJOzSsgCsS",
+      "title": "Let Me Down Slow",
+      "artist": "Max Drazen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:16.868Z"
+    },
+    {
+      "id": "24Wigq4dBMeNwG4283AUBD",
+      "title": "Bad Days (feat. david hugo)",
+      "artist": "Jordie Ireland, david hugo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:16.868Z"
+    },
     {
       "id": "0ASp7xN8GypQxGJqwwZ4Id",
       "title": "LOVERBOY",
