@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12460,
-  "last_updated": "2026-12-20T09:10:41.394Z",
+  "version": 12462,
+  "last_updated": "2026-12-20T09:10:46.309Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58kZ9spgxmlEznXGu6FPdQ",
+      "title": "Sick Boy",
+      "artist": "The Chainsmokers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:46.309Z"
+    },
+    {
+      "id": "54j7EaJPDmSZYcNYvLSJ78",
+      "title": "Trust Fund Baby",
+      "artist": "Why Don't We",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:46.309Z"
+    },
     {
       "id": "5yfIvhu9GV8MRsvnZ8FPBy",
       "title": "One Last Time",
