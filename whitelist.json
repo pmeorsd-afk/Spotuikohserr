@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12530,
-  "last_updated": "2026-12-20T16:34:06.218Z",
+  "version": 12531,
+  "last_updated": "2026-12-20T16:34:18.765Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ezwtw3kSJ5r1fbSYcRvfN",
+      "title": "Seninle Olmak Var Ya - Live",
+      "artist": "Aytac Dogan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:34:18.765Z"
+    },
     {
       "id": "4oIuzVjiOVlznI3hzIBIq8",
       "title": "Vazgeçtim",
