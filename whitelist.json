@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12555,
-  "last_updated": "2026-12-20T16:39:20.016Z",
+  "version": 12558,
+  "last_updated": "2026-12-20T16:39:24.692Z",
   "artists": [
+    {
+      "id": "2Te6mp0olumTb9ikIXWMou",
+      "canonical_name": "Yumi Lowy",
+      "aliases": [
+        "Yumi Lowy"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:24.692Z"
+    },
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
       "canonical_name": "מוטי כהן",
@@ -6029,6 +6040,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Bhmj4XK33InfhqKPxcJ1v",
+      "title": "Dile al Amor",
+      "artist": "Aventura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:24.692Z"
+    },
+    {
+      "id": "7E6xQfG8g0srWtR1tmUzha",
+      "title": "Ki Lo Ezovcho",
+      "artist": "Yumi Lowy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:24.692Z"
+    },
     {
       "id": "6fZE5udiMUuEGejibebaxw",
       "title": "Hashivainu",
