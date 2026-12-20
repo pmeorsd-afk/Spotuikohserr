@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12562,
-  "last_updated": "2026-12-20T16:39:51.070Z",
+  "version": 12563,
+  "last_updated": "2026-12-20T16:40:10.523Z",
   "artists": [
+    {
+      "id": "0JZ2sS9yQ37uGp5ayIlOWm",
+      "canonical_name": "Moshe Auslander",
+      "aliases": [
+        "Moshe Auslander"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:10.523Z"
+    },
     {
       "id": "1LygFqdT5CW80YzEo0vNa8",
       "canonical_name": "Avraham Israel",
