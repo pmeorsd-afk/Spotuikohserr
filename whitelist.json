@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12434,
-  "last_updated": "2026-12-20T08:05:27.517Z",
+  "version": 12435,
+  "last_updated": "2026-12-20T08:05:32.088Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0TMVJ8sJItb3sAbo7Fu4KJ",
+      "title": "לסדר את הגן",
+      "artist": "שחף שר ומספר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:32.088Z"
+    },
     {
       "id": "2egcpoPtJZX27jKPqJmaYd",
       "title": "דובשנית",
