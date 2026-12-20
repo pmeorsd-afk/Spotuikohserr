@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12483,
-  "last_updated": "2026-12-20T10:03:39.948Z",
+  "version": 12484,
+  "last_updated": "2026-12-20T10:03:45.514Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6WLMQE5qSTcLCCaAQAbW7M",
+      "title": "God, Are You Still There?",
+      "artist": "Auvin Virel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:45.514Z"
+    },
     {
       "id": "2EqjhLApN0uh9muDYtEAPj",
       "title": "נגנב ממנה",
