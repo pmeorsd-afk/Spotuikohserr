@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12591,
-  "last_updated": "2026-12-20T16:41:25.800Z",
+  "version": 12592,
+  "last_updated": "2026-12-20T16:41:29.980Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ri2o6dhSXQZ2IM5p5wj0w",
+      "title": "Tükeneceğiz",
+      "artist": "Cafer Nazlıbaş",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:29.980Z"
+    },
     {
       "id": "4Fq9yXFRDjQbSy921muUcm",
       "title": "Leave Before You Love Me",
