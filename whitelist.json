@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12437,
-  "last_updated": "2026-12-20T08:05:46.564Z",
+  "version": 12438,
+  "last_updated": "2026-12-20T08:05:52.434Z",
   "artists": [
     {
       "id": "2ucqm7vbybHNNlBx3Qi2Ze",
@@ -5985,6 +5985,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00Ep6nU3G3jYAs9yEZvw71",
+      "title": "אורפאוס",
+      "artist": "Eli Luzon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:52.434Z"
+    },
     {
       "id": "7tJQ4Ekp2vN3NlI3vJJW3v",
       "title": "I Want You",
