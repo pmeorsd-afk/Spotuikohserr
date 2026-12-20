@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12390,
-  "last_updated": "2026-12-20T08:03:19.693Z",
+  "version": 12392,
+  "last_updated": "2026-12-20T08:03:25.344Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CT8mBCmy5OurDRC8gV5Mq",
+      "title": "Baziman - Radio Mix",
+      "artist": "Darco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:25.344Z"
+    },
+    {
+      "id": "2rfHuw7fMHH2BioEMl5NHT",
+      "title": "Happiness",
+      "artist": "Menumas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:25.344Z"
+    },
     {
       "id": "5DRGuHS0xJ3X3OZjCrglTI",
       "title": "Universo",
