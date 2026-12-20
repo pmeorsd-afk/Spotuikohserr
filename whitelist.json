@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12605,
-  "last_updated": "2026-12-20T17:16:16.634Z",
+  "version": 12606,
+  "last_updated": "2026-12-20T17:54:27.764Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:16H12jNP3x0",
+      "title": "זיקוקים",
+      "artist": "משה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:27.764Z"
+    },
     {
       "id": "0F8BW6fePNgzGXJz7fK608",
       "title": "Ottoman Empire Imperial anthem Mecidiye Marşı",
