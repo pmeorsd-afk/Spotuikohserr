@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12441,
-  "last_updated": "2026-12-20T08:07:29.953Z",
+  "version": 12442,
+  "last_updated": "2026-12-20T08:13:12.900Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LGCloCfw3fk1XQh0zbrs1",
+      "title": "Hands",
+      "artist": "Mike Perry, The Vamps, Sabrina Carpenter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:13:12.900Z"
+    },
     {
       "id": "0SiWluVw23X3neTuJuo4tl",
       "title": "עשרה בני אדם",
