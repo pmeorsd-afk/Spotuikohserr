@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12478,
-  "last_updated": "2026-12-20T10:03:26.908Z",
+  "version": 12479,
+  "last_updated": "2026-12-20T10:03:31.394Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3G8KRGZMV86JALCBpaoqam",
+      "title": "מרלן",
+      "artist": "Rubi Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:31.394Z"
+    },
     {
       "id": "3U15eyeq9ONzCP8IGCkj46",
       "title": "סמרה ערבית",
