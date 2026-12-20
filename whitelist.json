@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12481,
-  "last_updated": "2026-12-20T10:03:35.323Z",
+  "version": 12483,
+  "last_updated": "2026-12-20T10:03:39.948Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EqjhLApN0uh9muDYtEAPj",
+      "title": "נגנב ממנה",
+      "artist": "Ofer Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:39.948Z"
+    },
+    {
+      "id": "6i45MDJVyY5yYrbHJw4hLD",
+      "title": "מסתובבת ברחובות",
+      "artist": "Moshe Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:39.948Z"
+    },
     {
       "id": "4Kx5wS3iFI9gy2ZsZaxO8Y",
       "title": "לא יכול בלעדיה",
