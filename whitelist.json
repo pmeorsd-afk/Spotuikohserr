@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12590,
-  "last_updated": "2026-12-20T16:41:21.128Z",
+  "version": 12591,
+  "last_updated": "2026-12-20T16:41:25.800Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Fq9yXFRDjQbSy921muUcm",
+      "title": "Leave Before You Love Me",
+      "artist": "Marshmello, Jonas Brothers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:25.800Z"
+    },
     {
       "id": "4C7cg72gU51s1IT4wh7Vp9",
       "title": "קומה 58",
