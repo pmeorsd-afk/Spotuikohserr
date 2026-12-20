@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12494,
-  "last_updated": "2026-12-20T11:15:20.730Z",
+  "version": 12495,
+  "last_updated": "2026-12-20T11:15:25.406Z",
   "artists": [
+    {
+      "id": "0GeVhVNMaRtzEhTM3dkGsb",
+      "canonical_name": "מוטי כהן",
+      "aliases": [
+        "מוטי כהן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T11:15:25.406Z"
+    },
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
       "canonical_name": "מדרשת תכלית",
