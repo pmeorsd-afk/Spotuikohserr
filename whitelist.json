@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12411,
-  "last_updated": "2026-12-20T08:04:09.086Z",
+  "version": 12412,
+  "last_updated": "2026-12-20T08:04:27.006Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1LZ4k59HHZX6qSnis1g81B",
+      "title": "Winner",
+      "artist": "Soul J, Amit Sagie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:27.006Z"
+    },
     {
       "id": "7zAdkrdqm0hB6hM7pcooww",
       "title": "תעביר את זה הלאה",
