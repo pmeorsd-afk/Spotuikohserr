@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12465,
-  "last_updated": "2026-12-20T10:03:05.684Z",
+  "version": 12466,
+  "last_updated": "2026-12-20T10:03:10.074Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dOeiXeTSfA1ixaYmQcWu7",
+      "title": "Rich Love (with Seeb)",
+      "artist": "OneRepublic, Seeb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:10.074Z"
+    },
     {
       "id": "2Hu9ECpRJywYsS5qvr1EGB",
       "title": "מחרוזת עיראקית: שלון",
