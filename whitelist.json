@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12691,
-  "last_updated": "2026-12-20T20:47:57.636Z",
+  "version": 12692,
+  "last_updated": "2026-12-20T20:48:02.593Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:CBMano1_KDQ",
+      "title": "Ana Lak Ala Toul   Abdel Halim Hafez انا لك على طول   عبد الحليم حافظ",
+      "artist": "Arab Music Studio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:48:02.593Z"
+    },
     {
       "id": "youtube:HmWtNxNtVac",
       "title": "Ala Hesb Wedad    Abdel Halim Hafez على حسب وداد قلبى   عبد الحليم حافظ",
