@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12645,
-  "last_updated": "2026-12-20T19:14:44.649Z",
+  "version": 12648,
+  "last_updated": "2026-12-20T19:14:49.691Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Qqu7kSTQwrCzcsrDCPaCn",
+      "title": "Runaway",
+      "artist": "MyKey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:49.691Z"
+    },
+    {
+      "id": "youtube:J6h9DwOl7Ag",
+      "title": "אביצ'י",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:49.691Z"
+    },
+    {
+      "id": "youtube:KLRmG-l5dj8",
+      "title": "ידידי רועי",
+      "artist": "ידידי רועי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:49.691Z"
+    },
     {
       "id": "65g4LOQMkY9w0MXMIJBxIK",
       "title": "עולם הפשע",
