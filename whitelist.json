@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12614,
-  "last_updated": "2026-12-20T17:54:56.346Z",
+  "version": 12616,
+  "last_updated": "2026-12-20T17:55:00.851Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2cVLrct9KyPtMuXhrtaxmG",
+      "title": "Classical KGB Waltz",
+      "artist": "Serenity's Shelter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:55:00.851Z"
+    },
+    {
+      "id": "6QUSfzLPpRwWnSXO3tBGeX",
+      "title": "Farewell of Slavianka March",
+      "artist": "Vasily Agapkin, The Admiralty Band of Leningrad Naval Base, Valentin Lyashchenko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:55:00.851Z"
+    },
     {
       "id": "2ocBXUWpU6jW07XK1MADu5",
       "title": "Battoutai",
