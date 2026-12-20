@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12665,
-  "last_updated": "2026-12-20T20:13:16.868Z",
+  "version": 12667,
+  "last_updated": "2026-12-20T20:13:21.915Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1pTw2cNrp9L3esxLAvWnN2",
+      "title": "Separate Ways (Worlds Apart) [2023 Remaster]",
+      "artist": "Journey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:21.915Z"
+    },
+    {
+      "id": "33TJMVW7BMDOW7l0Xv0eqO",
+      "title": "DGAF BOY",
+      "artist": "Ori Rose",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:21.915Z"
+    },
     {
       "id": "077b8DKBNDuapnZhR2Uaro",
       "title": "i just want someone to love me",
