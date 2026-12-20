@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12652,
-  "last_updated": "2026-12-20T19:14:53.877Z",
+  "version": 12654,
+  "last_updated": "2026-12-20T19:14:58.507Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Nrt4xpUZ3BLVB6fl4gJd3",
+      "title": "פעם",
+      "artist": "Daniel Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:58.507Z"
+    },
+    {
+      "id": "3g4o4r0eC0aySaIRNCheL2",
+      "title": "parking lot view",
+      "artist": "almost monday",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:58.507Z"
+    },
     {
       "id": "76h8bwq5WuPl7lLoLVFqJq",
       "title": "Lovers On The Moon",
