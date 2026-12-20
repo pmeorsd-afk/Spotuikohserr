@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12509,
-  "last_updated": "2026-12-20T12:20:35.275Z",
+  "version": 12510,
+  "last_updated": "2026-12-20T12:47:26.112Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LWNUwlLDedcK3uWTkYAMX",
+      "title": "נגד העולם",
+      "artist": "חובי, כליפי, אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:47:26.112Z"
+    },
     {
       "id": "1H4T1EcJ5e4lguTvJtJRAT",
       "title": "ילד גדול",
