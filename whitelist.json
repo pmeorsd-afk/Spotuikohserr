@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12473,
-  "last_updated": "2026-12-20T10:03:18.426Z",
+  "version": 12475,
+  "last_updated": "2026-12-20T10:03:22.550Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56WeqL5N6LvA4hOorifUXy",
+      "title": "יעזיז אל רוח",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:22.550Z"
+    },
+    {
+      "id": "6nBj43Mdx99Zh94EmfJHQ3",
+      "title": "מוואל לומאל",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:22.550Z"
+    },
     {
       "id": "70i25WJ6qiis8NE5E7Pl6A",
       "title": "שינהו יסמאר",
