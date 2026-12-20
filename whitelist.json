@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12582,
-  "last_updated": "2026-12-20T16:40:58.498Z",
+  "version": 12584,
+  "last_updated": "2026-12-20T16:41:03.357Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dgzEVAHLUAnnRjxwHgD2I",
+      "title": "מאוהב בך מחדר לידה - גרסת האוהדים",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:03.357Z"
+    },
+    {
+      "id": "4feh4Ak3ZJfC6ibxkNzlkE",
+      "title": "orióN",
+      "artist": "Boza, ELENA ROSE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:03.357Z"
+    },
     {
       "id": "6X3USrc1Ob1WFKv9ZsPkst",
       "title": "Speechless (Full) - From \"Aladdin\"/Soundtrack Version/Mixed",
