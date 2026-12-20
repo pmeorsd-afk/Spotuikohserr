@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12522,
-  "last_updated": "2026-12-20T16:33:40.003Z",
+  "version": 12525,
+  "last_updated": "2026-12-20T16:33:44.873Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ysJkjURvObFaGAuurSRiv",
+      "title": "Burning in the dark",
+      "artist": "Inoysmsl Music, Anastasia Candy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:44.873Z"
+    },
+    {
+      "id": "4wMej5zvoXD2VMxf9wmZS3",
+      "title": "Firuze",
+      "artist": "M.C.Y, Mehmet Yesilcay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:44.873Z"
+    },
+    {
+      "id": "216BfnPTsK0g41N5OqermI",
+      "title": "ความงดงามของโลก",
+      "artist": "Bit tas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:44.873Z"
+    },
     {
       "id": "1GD35dowb9oPMzYzBs37Xd",
       "title": "Güz Gülleri",
