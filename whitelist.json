@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12568,
-  "last_updated": "2026-12-20T16:40:23.386Z",
+  "version": 12570,
+  "last_updated": "2026-12-20T16:40:28.282Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "30LBoQSk8gjcN0hWCWtdbF",
+      "title": "Dembow",
+      "artist": "Danny Ocean",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:28.282Z"
+    },
+    {
+      "id": "0JVZAEqNjtaqyiMvtIvTzc",
+      "title": "A Million Dreams",
+      "artist": "Simcha Leiner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:28.282Z"
+    },
     {
       "id": "4ZqCONxAqDBie8FosJtMVx",
       "title": "האור בחיי",
