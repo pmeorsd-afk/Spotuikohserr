@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12412,
-  "last_updated": "2026-12-20T08:04:27.006Z",
+  "version": 12413,
+  "last_updated": "2026-12-20T08:04:31.542Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zkwLUqnqKzjfuewuKcXA1",
+      "title": "זה לא בא בקלות",
+      "artist": "Aviv Bahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:31.542Z"
+    },
     {
       "id": "1LZ4k59HHZX6qSnis1g81B",
       "title": "Winner",
