@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12520,
-  "last_updated": "2026-12-20T16:33:34.800Z",
+  "version": 12522,
+  "last_updated": "2026-12-20T16:33:40.003Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1GD35dowb9oPMzYzBs37Xd",
+      "title": "Güz Gülleri",
+      "artist": "Tolga Sunter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:40.003Z"
+    },
+    {
+      "id": "7n3UaXumakbMCM9j18KPfs",
+      "title": "Seek Till I Find",
+      "artist": "Sevendays",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:33:40.003Z"
+    },
     {
       "id": "5QeR7Haj3GHuX8IWZ47cwC",
       "title": "Fikrimin İnce Gülü",
