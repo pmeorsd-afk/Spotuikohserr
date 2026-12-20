@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12552,
-  "last_updated": "2026-12-20T16:38:27.829Z",
+  "version": 12553,
+  "last_updated": "2026-12-20T16:39:15.953Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7bywjHOc0wSjGGbj04XbVi",
+      "title": "LUNA",
+      "artist": "Feid, ATL Jacob",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:15.953Z"
+    },
     {
       "id": "67pcVRspkquntVYQpuTU8u",
       "title": "נסדר מעגל גדול",
