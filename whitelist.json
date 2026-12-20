@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12667,
-  "last_updated": "2026-12-20T20:13:21.915Z",
+  "version": 12669,
+  "last_updated": "2026-12-20T20:13:27.184Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sjuD0VlTbfU9x0PIqYLIC",
+      "title": "עכביש קטן",
+      "artist": "Hop! Channel, Sharonit Children Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:27.184Z"
+    },
+    {
+      "id": "4Io9Ve0537CoMexdsM8rJM",
+      "title": "Hot Mess",
+      "artist": "david hugo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:27.184Z"
+    },
     {
       "id": "1pTw2cNrp9L3esxLAvWnN2",
       "title": "Separate Ways (Worlds Apart) [2023 Remaster]",
