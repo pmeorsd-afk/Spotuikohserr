@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12636,
-  "last_updated": "2026-12-20T19:14:26.995Z",
+  "version": 12638,
+  "last_updated": "2026-12-20T19:14:32.134Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "73IB7JmHgf6sijuc04ZEvA",
+      "title": "summer again",
+      "artist": "Free Arlo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:32.134Z"
+    },
+    {
+      "id": "3rUvHgb9Pg8wLkscfKofLy",
+      "title": "עדים לנו",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:32.134Z"
+    },
     {
       "id": "6fKpX8Zm3BR8SaZ4p20TA6",
       "title": "Smoke and Mirrors",
