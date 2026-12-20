@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12655,
-  "last_updated": "2026-12-20T19:51:55.282Z",
+  "version": 12657,
+  "last_updated": "2026-12-20T19:51:59.390Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15OhSQtB3otStLxmfV90qp",
+      "title": "9teen (feat. Slush Puppy)",
+      "artist": "david hugo, Slush Puppy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:51:59.390Z"
+    },
+    {
+      "id": "6zkJ80Oz8U89S3lkl6B5Xu",
+      "title": "אוהב אותך",
+      "artist": "Daniel Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:51:59.390Z"
+    },
     {
       "id": "34RmzDXMv0ELSQTK4pNvX3",
       "title": "Sunkissed",
