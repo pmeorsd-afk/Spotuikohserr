@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12617,
-  "last_updated": "2026-12-20T17:55:05.566Z",
+  "version": 12618,
+  "last_updated": "2026-12-20T17:55:10.140Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06gpZtgeFQEcmr5TVwfkbS",
+      "title": "Todo és la musica",
+      "artist": "Omer Adam, Chico Castillo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:55:10.140Z"
+    },
     {
       "id": "4Dqoi7qU3Vb68XK6J4E4Wj",
       "title": "Mecidiye Marşı",
