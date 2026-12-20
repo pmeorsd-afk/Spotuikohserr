@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12576,
-  "last_updated": "2026-12-20T16:40:43.229Z",
+  "version": 12578,
+  "last_updated": "2026-12-20T16:40:48.203Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7DtuM612SHHt0Zy6aeahl8",
+      "title": "Eicha",
+      "artist": "Chayala Neuhaus, Gavriel Pelcovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:48.203Z"
+    },
+    {
+      "id": "2n9j7ZAqjCje1qLQmjJd2W",
+      "title": "ללב נכנסת - EDM 2026 Remix",
+      "artist": "Richard Ohayon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:48.203Z"
+    },
     {
       "id": "4Fbm020zFBCX1RKtoYn6rf",
       "title": "Majestic",
