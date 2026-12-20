@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12540,
-  "last_updated": "2026-12-20T16:37:41.487Z",
+  "version": 12542,
+  "last_updated": "2026-12-20T16:37:46.600Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4st7SY4GgUjwTz0KQmHpwt",
+      "title": "מישהו הולך תמיד איתי",
+      "artist": "Ofra Haza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:46.600Z"
+    },
+    {
+      "id": "2L7SmbZJrJCHq6tKBCyxlJ",
+      "title": "Shine On",
+      "artist": "Gad Elbaz, The Holocaust Survivor Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:37:46.600Z"
+    },
     {
       "id": "3n5iUh2Z6P7cnWins22W0F",
       "title": "And It Stoned Me - 2013 Remaster",
