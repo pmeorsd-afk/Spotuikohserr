@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12648,
-  "last_updated": "2026-12-20T19:14:49.691Z",
+  "version": 12652,
+  "last_updated": "2026-12-20T19:14:53.877Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "76h8bwq5WuPl7lLoLVFqJq",
+      "title": "Lovers On The Moon",
+      "artist": "AJ Mitchell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:53.877Z"
+    },
+    {
+      "id": "7hMUIwPmSkuGMHli2ZV1qQ",
+      "title": "Track Shoes",
+      "artist": "Rence",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:53.877Z"
+    },
+    {
+      "id": "2xj2rNLHeyuUmQkYHeWDlK",
+      "title": "אין כמו האהבה שלך",
+      "artist": "Daniel Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:53.877Z"
+    },
+    {
+      "id": "6dtrEby7gWHJoEwZJgG2bo",
+      "title": "מיתר קרוע",
+      "artist": "Daniel Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:14:53.877Z"
+    },
     {
       "id": "6Qqu7kSTQwrCzcsrDCPaCn",
       "title": "Runaway",
