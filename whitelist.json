@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12395,
-  "last_updated": "2026-12-20T08:03:30.493Z",
+  "version": 12396,
+  "last_updated": "2026-12-20T08:03:35.090Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HrV6zuamSa4hP3Mom11rv",
+      "title": "Aqwa",
+      "artist": "Jewish Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:35.090Z"
+    },
     {
       "id": "0zvUj6T1Aqas8EHwJqb1oL",
       "title": "whispers",
