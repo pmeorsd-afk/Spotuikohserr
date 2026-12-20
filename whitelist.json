@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12545,
-  "last_updated": "2026-12-20T16:37:56.615Z",
+  "version": 12546,
+  "last_updated": "2026-12-20T16:38:01.752Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7d7mipn8mSVvv1YCrBcMcU",
+      "title": "אנשים אנשים",
+      "artist": "Idan Yaniv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:38:01.752Z"
+    },
     {
       "id": "youtube:7igp63Tu04g",
       "title": "מחפש את אבא",
