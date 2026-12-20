@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12440,
-  "last_updated": "2026-12-20T08:07:25.168Z",
+  "version": 12441,
+  "last_updated": "2026-12-20T08:07:29.953Z",
   "artists": [
+    {
+      "id": "2sf6XmQFLIWyHj8BUntgkH",
+      "canonical_name": "Sahar Haluzy",
+      "aliases": [
+        "Sahar Haluzy"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:07:29.953Z"
+    },
     {
       "id": "0FlFcRWhNWxshh3czJXTg1",
       "canonical_name": "Yonatan Stern",
