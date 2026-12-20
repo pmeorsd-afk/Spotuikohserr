@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12405,
-  "last_updated": "2026-12-20T08:03:53.433Z",
+  "version": 12407,
+  "last_updated": "2026-12-20T08:03:57.564Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ih4oGbMt9b6PbKhTPbAmw",
+      "title": "Watergun",
+      "artist": "Remo Forrer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:57.564Z"
+    },
+    {
+      "id": "6f8Kb2g1y1jIbXo07nLOql",
+      "title": "Hit 'N' Run",
+      "artist": "Skazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:57.564Z"
+    },
     {
       "id": "2rUvqWSGnkDZThpnoN0YPy",
       "title": "Shnosh",
