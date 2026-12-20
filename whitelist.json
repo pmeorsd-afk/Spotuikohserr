@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12491,
-  "last_updated": "2026-12-20T10:48:43.641Z",
+  "version": 12492,
+  "last_updated": "2026-12-20T10:48:48.439Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78L9qBgzdwf6tON31L5Nvn",
+      "title": "וואטדהפאק",
+      "artist": "דניאל קיי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:48:48.439Z"
+    },
     {
       "id": "0z2deS6KOYeBAOs6OTOvyw",
       "title": "Fairy",
