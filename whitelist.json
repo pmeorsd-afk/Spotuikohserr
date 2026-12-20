@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12584,
-  "last_updated": "2026-12-20T16:41:03.357Z",
+  "version": 12585,
+  "last_updated": "2026-12-20T16:41:07.785Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3dZQ8c9Pftm92S1Mq9EQD9",
+      "title": "לה לה גם בתקופות הכי קשות",
+      "artist": "Tal Vaknin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:07.785Z"
+    },
     {
       "id": "7dgzEVAHLUAnnRjxwHgD2I",
       "title": "מאוהב בך מחדר לידה - גרסת האוהדים",
