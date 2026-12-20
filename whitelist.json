@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12399,
-  "last_updated": "2026-12-20T08:03:40.016Z",
+  "version": 12401,
+  "last_updated": "2026-12-20T08:03:44.775Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JulKpk6yh0iekw7qkjv30",
+      "title": "לך אשקר",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:44.775Z"
+    },
+    {
+      "id": "69YTuACgrMGedLai9jPI9N",
+      "title": "Wicked Game (feat. Tom Ellis)",
+      "artist": "Lucifer Cast, Tom Ellis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:44.775Z"
+    },
     {
       "id": "6Ck9THD8AaqwNW5RYQd0RY",
       "title": "PSYCHO",
