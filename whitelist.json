@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12669,
-  "last_updated": "2026-12-20T20:13:27.184Z",
+  "version": 12671,
+  "last_updated": "2026-12-20T20:13:32.448Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7FwBtcecmlpc1sLySPXeGE",
+      "title": "Dancing In the Dark",
+      "artist": "Bruce Springsteen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:32.448Z"
+    },
+    {
+      "id": "0x5e6PQEBn9LCRnwXNHO24",
+      "title": "Somewhere We Can Be Alone",
+      "artist": "Lil GG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:32.448Z"
+    },
     {
       "id": "3sjuD0VlTbfU9x0PIqYLIC",
       "title": "עכביש קטן",
