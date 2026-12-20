@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12485,
-  "last_updated": "2026-12-20T10:16:01.952Z",
+  "version": 12486,
+  "last_updated": "2026-12-20T10:48:28.376Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dyhBEzWGXXakT1FS4rs9y",
+      "title": "סדנה להעצמה עצמית",
+      "artist": "Avihu Pinhasov Rhythm Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:48:28.376Z"
+    },
     {
       "id": "2x0RZdkZcD8QRI53XT4GI5",
       "title": "SOS (feat. Aloe Blacc)",
