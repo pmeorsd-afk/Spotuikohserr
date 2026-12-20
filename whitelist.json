@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12466,
-  "last_updated": "2026-12-20T10:03:10.074Z",
+  "version": 12469,
+  "last_updated": "2026-12-20T10:03:14.005Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "17PFc8P2qH9BubDVLK3ba0",
+      "title": "בדידות",
+      "artist": "דודו אהרון, Eden Meiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:14.005Z"
+    },
+    {
+      "id": "5dNl93MnFWteFi2xBMwXy2",
+      "title": "למה זה נגמר",
+      "artist": "דודו אהרון, Eden Meiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:14.005Z"
+    },
+    {
+      "id": "5iSPEcD4NhE10lfKTJ8HMG",
+      "title": "בדרך אלייך",
+      "artist": "דודו אהרון, Eden Meiri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:14.005Z"
+    },
     {
       "id": "7dOeiXeTSfA1ixaYmQcWu7",
       "title": "Rich Love (with Seeb)",
