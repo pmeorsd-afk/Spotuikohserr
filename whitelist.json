@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12446,
-  "last_updated": "2026-12-20T08:26:28.777Z",
+  "version": 12448,
+  "last_updated": "2026-12-20T08:26:32.743Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HrQkip2U3KW9hn8U5mUfb",
+      "title": "Stay",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:32.743Z"
+    },
+    {
+      "id": "3nJSydoaBqypzBtRcPcEWX",
+      "title": "Suzanne",
+      "artist": "Leonard Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:32.743Z"
+    },
     {
       "id": "1C7RRsoz7EfqOK13hx8lqa",
       "title": "It's A Lie",
