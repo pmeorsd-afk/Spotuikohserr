@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12561,
-  "last_updated": "2026-12-20T16:39:45.726Z",
+  "version": 12562,
+  "last_updated": "2026-12-20T16:39:51.070Z",
   "artists": [
     {
       "id": "1LygFqdT5CW80YzEo0vNa8",
@@ -6051,6 +6051,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "46TCCfYTWJvxtQ7EqSV390",
+      "title": "Vayimaen",
+      "artist": "Thank You Hashem, Moshe Auslander",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:51.070Z"
+    },
     {
       "id": "2XOYYAb5Dhx0g8I6Ew6enP",
       "title": "A Miracle In Our Day",
