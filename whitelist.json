@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12611,
-  "last_updated": "2026-12-20T17:54:47.652Z",
+  "version": 12613,
+  "last_updated": "2026-12-20T17:54:51.964Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0toF6vZjONW8ge8c4qPCZg",
+      "title": "Prussia’s Glory - The Glory Of Prussia - Preussens Gloria",
+      "artist": "Mountain Division Light Infantry",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:51.964Z"
+    },
+    {
+      "id": "3DNepvFxgu9hiMXZgchX9l",
+      "title": "Teufelslied",
+      "artist": "Cybern",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:51.964Z"
+    },
     {
       "id": "4Ega3qqs4iO9GR7EshhlWi",
       "title": "Ani Maamin - Live",
