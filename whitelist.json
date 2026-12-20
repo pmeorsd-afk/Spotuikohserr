@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12558,
-  "last_updated": "2026-12-20T16:39:24.692Z",
+  "version": 12560,
+  "last_updated": "2026-12-20T16:39:30.148Z",
   "artists": [
     {
       "id": "2Te6mp0olumTb9ikIXWMou",
@@ -6040,6 +6040,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XOYYAb5Dhx0g8I6Ew6enP",
+      "title": "A Miracle In Our Day",
+      "artist": "Yerachmiel Begun & The Miami Boys Choir, Uri Davidi, Ari Goldwag, Nachas, Avraham Israel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:30.148Z"
+    },
+    {
+      "id": "4HYDUMY0xSpeBr0AMY9cUz",
+      "title": "La Curiosidad",
+      "artist": "Jay Wheeler, DJ Nelson, Myke Towers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:39:30.148Z"
+    },
     {
       "id": "2Bhmj4XK33InfhqKPxcJ1v",
       "title": "Dile al Amor",
