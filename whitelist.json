@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12548,
-  "last_updated": "2026-12-20T16:38:06.799Z",
+  "version": 12549,
+  "last_updated": "2026-12-20T16:38:12.194Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4s29aGXywkHtRIIc8yMsvy",
+      "title": "אצא לי אל היער",
+      "artist": "Chavura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:38:12.194Z"
+    },
     {
       "id": "4yfvhQ7QFJCgFiCwilqZoa",
       "title": "לך שלום",
