@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12396,
-  "last_updated": "2026-12-20T08:03:35.090Z",
+  "version": 12399,
+  "last_updated": "2026-12-20T08:03:40.016Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Ck9THD8AaqwNW5RYQd0RY",
+      "title": "PSYCHO",
+      "artist": "HARDY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:40.016Z"
+    },
+    {
+      "id": "3ZhfnuuL8xOMqCzzVAM5qc",
+      "title": "Jewish Hits Medley",
+      "artist": "Tal Vaknin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:40.016Z"
+    },
+    {
+      "id": "63v5reQlqMeKF3GS3IQmzc",
+      "title": "Ride Until I Die",
+      "artist": "Shubhdeep",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:40.016Z"
+    },
     {
       "id": "7HrV6zuamSa4hP3Mom11rv",
       "title": "Aqwa",
