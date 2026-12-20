@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12496,
-  "last_updated": "2026-12-20T11:30:04.764Z",
+  "version": 12498,
+  "last_updated": "2026-12-20T11:30:09.163Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1B62o4CbdL9ckGvwsz2cgn",
+      "title": "Where's My Love",
+      "artist": "SYML",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T11:30:09.163Z"
+    },
+    {
+      "id": "09yjA6TefFIy8QWzzgYtHt",
+      "title": "Dreamer",
+      "artist": "Axwell /\\ Ingrosso, Axwell, Sebastian Ingrosso",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T11:30:09.163Z"
+    },
     {
       "id": "65gLJGey4u4KFFqoC5fzFJ",
       "title": "Brother",
