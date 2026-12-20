@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12387,
-  "last_updated": "2026-12-20T08:03:09.038Z",
+  "version": 12389,
+  "last_updated": "2026-12-20T08:03:14.319Z",
   "artists": [
     {
       "id": "16MkPn5NwSOt7xc4OqjOHp",
@@ -5963,6 +5963,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XLI9yo3FexVEd6xLFIheH",
+      "title": "Our Future",
+      "artist": "Peder B. Helland",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:03:14.319Z"
+    },
     {
       "id": "0Xlg6Mk5lRiTnQxCJZaHBt",
       "title": "Mars",
@@ -98722,6 +98731,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-18T08:00:41.208Z"
+    },
+    {
+      "id": "0c3f043665bedea21ce3c813930cf15166091d211beee251",
+      "url": "https://i.scdn.co/image/ab67616d00001e02200ac77b779f6a6aebf5f5e6",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-20T08:03:14.319Z"
     }
   ],
   "search_images": [
