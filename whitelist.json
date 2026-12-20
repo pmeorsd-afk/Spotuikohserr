@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12681,
-  "last_updated": "2026-12-20T20:13:54.554Z",
+  "version": 12684,
+  "last_updated": "2026-12-20T20:13:59.401Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1TnnEEqHYmQsVc8cemlxyl",
+      "title": "Horizons - Interstellar",
+      "artist": "Aura Vortex, Blazy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:59.401Z"
+    },
+    {
+      "id": "1KCM8WyGVYsphCoOBQC1kU",
+      "title": "She's In My Head",
+      "artist": "Lil GG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:59.401Z"
+    },
+    {
+      "id": "6Ozh9Ok6h4Oi1wUSLtBseN",
+      "title": "BOP",
+      "artist": "DaBaby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:59.401Z"
+    },
     {
       "id": "1hDLr986V1uGZwx52YBQyK",
       "title": "More (Like That)",
