@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12431,
-  "last_updated": "2026-12-20T08:05:18.155Z",
+  "version": 12433,
+  "last_updated": "2026-12-20T08:05:22.604Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XawpWjC532LGPWs2Bf3u9",
+      "title": "הילדה בת שבע",
+      "artist": "Shimi Tavori",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:22.604Z"
+    },
+    {
+      "id": "59qJwaVms8KA0dOc3C4KQK",
+      "title": "פנים אל מול פנים",
+      "artist": "Eitan Masuri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:05:22.604Z"
+    },
     {
       "id": "7A4lFr2AhFy0JvpiIlzNff",
       "title": "I'm Gonna Stand by You",
