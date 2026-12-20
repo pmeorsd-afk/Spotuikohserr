@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12613,
-  "last_updated": "2026-12-20T17:54:51.964Z",
+  "version": 12614,
+  "last_updated": "2026-12-20T17:54:56.346Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ocBXUWpU6jW07XK1MADu5",
+      "title": "Battoutai",
+      "artist": "Martial Sound Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:56.346Z"
+    },
     {
       "id": "0toF6vZjONW8ge8c4qPCZg",
       "title": "Prussia’s Glory - The Glory Of Prussia - Preussens Gloria",
