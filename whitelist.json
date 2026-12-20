@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12671,
-  "last_updated": "2026-12-20T20:13:32.448Z",
+  "version": 12674,
+  "last_updated": "2026-12-20T20:13:37.648Z",
   "artists": [
+    {
+      "id": "1O45WmkxwC79CxTcnR7N6X",
+      "canonical_name": "שמואל גלבר",
+      "aliases": [
+        "שמואל גלבר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:37.648Z"
+    },
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
       "canonical_name": "Avrumi Schwebel",
@@ -6106,6 +6117,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4JCdoCCpl46OJKy1xI08JP",
+      "title": "שמע קולנו",
+      "artist": "Avi Ilson, שמואל גלבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:37.648Z"
+    },
+    {
+      "id": "71SvEDmsOwIWw1IozsZoMA",
+      "title": "Any Way You Want It",
+      "artist": "Journey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:37.648Z"
+    },
     {
       "id": "7FwBtcecmlpc1sLySPXeGE",
       "title": "Dancing In the Dark",
