@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12628,
-  "last_updated": "2026-12-20T19:07:11.300Z",
+  "version": 12629,
+  "last_updated": "2026-12-20T19:07:15.846Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dFE5SfIx3bOwtbdZAI6Wt",
+      "title": "Running In The Dark",
+      "artist": "MONIKO, Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:15.846Z"
+    },
     {
       "id": "6wFqLYmiXyGvprbWa4ogm8",
       "title": "i think too much",
