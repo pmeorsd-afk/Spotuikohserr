@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12632,
-  "last_updated": "2026-12-20T19:07:29.344Z",
+  "version": 12634,
+  "last_updated": "2026-12-20T19:07:33.722Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02f52Cg3PopaJKoO831uZN",
+      "title": "בית ספר עממי",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:33.722Z"
+    },
+    {
+      "id": "7weOIPnpiP8brxBxmAKFrL",
+      "title": "אילנית",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T19:07:33.722Z"
+    },
     {
       "id": "2g4OxIeqvnbwwo6bboU0Gw",
       "title": "אין פה מקום - מתוך הופעה חיה בבארבי",
