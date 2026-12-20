@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12658,
-  "last_updated": "2026-12-20T20:13:07.180Z",
+  "version": 12662,
+  "last_updated": "2026-12-20T20:13:12.299Z",
   "artists": [
     {
       "id": "57VXvFg4SbD0MOy7fljlaF",
@@ -6106,6 +6106,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ASp7xN8GypQxGJqwwZ4Id",
+      "title": "LOVERBOY",
+      "artist": "young friend",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:12.299Z"
+    },
+    {
+      "id": "6O1eT3qcgTNf2Js9fOgD33",
+      "title": "לא אוהב אף אחד",
+      "artist": "Boaz Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:12.299Z"
+    },
+    {
+      "id": "3uxf9sf6roOSXhWsaYGu1G",
+      "title": "תנופה",
+      "artist": "Boaz Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:12.299Z"
+    },
+    {
+      "id": "3mDUDyXasFPbtRtsKoFzfu",
+      "title": "poison",
+      "artist": "CODY JON",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:12.299Z"
+    },
     {
       "id": "3gXS1kwhHCpIm6KjpoXWSr",
       "title": "Daydreaming",
