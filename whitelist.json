@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12580,
-  "last_updated": "2026-12-20T16:40:53.773Z",
+  "version": 12582,
+  "last_updated": "2026-12-20T16:40:58.498Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6X3USrc1Ob1WFKv9ZsPkst",
+      "title": "Speechless (Full) - From \"Aladdin\"/Soundtrack Version/Mixed",
+      "artist": "Naomi Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:58.498Z"
+    },
+    {
+      "id": "3k3NWokhRRkEPhCzPmV8TW",
+      "title": "Ojitos Lindos",
+      "artist": "Bad Bunny, Bomba Estéreo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:40:58.498Z"
+    },
     {
       "id": "0Raenmb8eJTlXWnRtrHaFk",
       "title": "ללב נכנסת - Sharon Yosefov Remix",
