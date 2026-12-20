@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12450,
-  "last_updated": "2026-12-20T08:26:36.421Z",
+  "version": 12451,
+  "last_updated": "2026-12-20T08:26:41.116Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3i2xJ1JblCwv6CBLlS6dWe",
+      "title": "זוהי יפו (גרסה חדשה)",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:41.116Z"
+    },
     {
       "id": "3wUowtsYrOpJlDP3lQBnH9",
       "title": "Sad Song",
