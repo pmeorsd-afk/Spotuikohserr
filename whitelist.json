@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12475,
-  "last_updated": "2026-12-20T10:03:22.550Z",
+  "version": 12478,
+  "last_updated": "2026-12-20T10:03:26.908Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3U15eyeq9ONzCP8IGCkj46",
+      "title": "סמרה ערבית",
+      "artist": "Rubi Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:26.908Z"
+    },
+    {
+      "id": "1lW8yv4BfEvYkSh5K9MEit",
+      "title": "מחרוזת עיראקית לדילומוני",
+      "artist": "Yaron Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:26.908Z"
+    },
+    {
+      "id": "3uM7M0N2SPaWP3jGLBFW02",
+      "title": "צ'אן צ'אן",
+      "artist": "Yossi Shua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:03:26.908Z"
+    },
     {
       "id": "56WeqL5N6LvA4hOorifUXy",
       "title": "יעזיז אל רוח",
