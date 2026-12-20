@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12606,
-  "last_updated": "2026-12-20T17:54:27.764Z",
+  "version": 12607,
+  "last_updated": "2026-12-20T17:54:32.461Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:u4Y3U-D0vmQ",
+      "title": "יונתן ברק - \"טעים ומתוק\" 2018 - ספיישל באורך מלא",
+      "artist": "יונתן ברק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:32.461Z"
+    },
     {
       "id": "youtube:16H12jNP3x0",
       "title": "זיקוקים",
