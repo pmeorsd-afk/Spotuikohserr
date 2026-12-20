@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12444,
-  "last_updated": "2026-12-20T08:13:17.463Z",
+  "version": 12445,
+  "last_updated": "2026-12-20T08:15:16.379Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6PO0Csgktefy7BDb0zq8xU",
+      "title": "Paper Hearts",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:15:16.379Z"
+    },
     {
       "id": "7qO1625XUIKIPvEkP5F8DK",
       "title": "Same To You",
