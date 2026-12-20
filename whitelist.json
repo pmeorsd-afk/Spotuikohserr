@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12454,
-  "last_updated": "2026-12-20T09:10:17.496Z",
+  "version": 12456,
+  "last_updated": "2026-12-20T09:10:22.180Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18ZScFhFloaJJxJcnrLezb",
+      "title": "Fireflies",
+      "artist": "John Legend, Pharrell Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:22.180Z"
+    },
+    {
+      "id": "0BPVbke2Six5Xf4YcJVMR8",
+      "title": "Die On This Hill",
+      "artist": "The Voice Israel, Emma Ziza Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:22.180Z"
+    },
     {
       "id": "6qNALlmZa1ESnCxJmXE1K9",
       "title": "The Way I Am",
