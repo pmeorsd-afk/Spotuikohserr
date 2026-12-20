@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12680,
-  "last_updated": "2026-12-20T20:13:49.705Z",
+  "version": 12681,
+  "last_updated": "2026-12-20T20:13:54.554Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1hDLr986V1uGZwx52YBQyK",
+      "title": "More (Like That)",
+      "artist": "Max Drazen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T20:13:54.554Z"
+    },
     {
       "id": "4dkkvK7TRTMLOsczX3C3CK",
       "title": "Black (With Gavirovka)",
