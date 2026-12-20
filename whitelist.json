@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12488,
-  "last_updated": "2026-12-20T10:48:33.163Z",
+  "version": 12489,
+  "last_updated": "2026-12-20T10:48:38.618Z",
   "artists": [
     {
       "id": "0Zonf5jbDVcCtAemr0hXOM",
@@ -6018,6 +6018,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7F1CiKqrY44kh5cDqwHOnx",
+      "title": "Love Is Gone - Acoustic",
+      "artist": "SLANDER, Dylan Matthew",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T10:48:38.618Z"
+    },
     {
       "id": "4Wu62DoQg1ECGlDKDfo30R",
       "title": "Hero",
