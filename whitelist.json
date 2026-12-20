@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12608,
-  "last_updated": "2026-12-20T17:54:37.558Z",
+  "version": 12609,
+  "last_updated": "2026-12-20T17:54:42.583Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Ega3qqs4iO9GR7EshhlWi",
+      "title": "Ani Maamin - Live",
+      "artist": "Eli Schwebel, Avrumi Schwebel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:54:42.583Z"
+    },
     {
       "id": "youtube:u4Y3U-D0vmQ",
       "title": "יונתן ברק - \"טעים ומתוק\" 2018 - ספיישל באורך מלא",
