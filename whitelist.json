@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 12586,
-  "last_updated": "2026-12-20T16:41:12.501Z",
+  "version": 12588,
+  "last_updated": "2026-12-20T16:41:16.959Z",
   "artists": [
+    {
+      "id": "2bLZfqZowomtlad7cPYWM3",
+      "canonical_name": "Aaron Razel",
+      "aliases": [
+        "Aaron Razel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:16.959Z"
+    },
+    {
+      "id": "3kOWXJcBKaWPlWeQBTsVHS",
+      "canonical_name": "ישי ריבו",
+      "aliases": [
+        "ישי ריבו"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:16.959Z"
+    },
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
       "canonical_name": "Moshe Auslander",
