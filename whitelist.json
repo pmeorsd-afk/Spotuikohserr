@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12453,
-  "last_updated": "2026-12-20T09:10:12.625Z",
+  "version": 12454,
+  "last_updated": "2026-12-20T09:10:17.496Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6qNALlmZa1ESnCxJmXE1K9",
+      "title": "The Way I Am",
+      "artist": "Charlie Puth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:17.496Z"
+    },
     {
       "id": "4sDwqZyHFRXwQJPTfckVhd",
       "title": "כל העולם שלי אתה",
