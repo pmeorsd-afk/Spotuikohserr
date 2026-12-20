@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12448,
-  "last_updated": "2026-12-20T08:26:32.743Z",
+  "version": 12450,
+  "last_updated": "2026-12-20T08:26:36.421Z",
   "artists": [
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
@@ -6007,6 +6007,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wUowtsYrOpJlDP3lQBnH9",
+      "title": "Sad Song",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:36.421Z"
+    },
+    {
+      "id": "0d71gHRgToVTGMFQ0RKt1Q",
+      "title": "Deep The Slow Fade Hypnosis",
+      "artist": "Blake Briarstone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:26:36.421Z"
+    },
     {
       "id": "7HrQkip2U3KW9hn8U5mUfb",
       "title": "Stay",
