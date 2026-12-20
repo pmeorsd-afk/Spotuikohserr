@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12457,
-  "last_updated": "2026-12-20T09:10:26.057Z",
+  "version": 12458,
+  "last_updated": "2026-12-20T09:10:36.991Z",
   "artists": [
+    {
+      "id": "0Zonf5jbDVcCtAemr0hXOM",
+      "canonical_name": "מדרשת תכלית",
+      "aliases": [
+        "מדרשת תכלית"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T09:10:36.991Z"
+    },
     {
       "id": "2sf6XmQFLIWyHj8BUntgkH",
       "canonical_name": "Sahar Haluzy",
