@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12413,
-  "last_updated": "2026-12-20T08:04:31.542Z",
+  "version": 12416,
+  "last_updated": "2026-12-20T08:04:37.419Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Et6tUEO7biKxZEfJXpNj1",
+      "title": "Another Love - Tiësto Remix",
+      "artist": "Tiësto, Tom Odell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:37.419Z"
+    },
+    {
+      "id": "2wqB9l07hjkM1Vc0dXIVQD",
+      "title": "SAME PLACE",
+      "artist": "PRETTYMUCH",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:37.419Z"
+    },
+    {
+      "id": "2OFDIi7DbwwDVZiSL2hWXe",
+      "title": "אלוהים שומע",
+      "artist": "BAZZI B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:37.419Z"
+    },
     {
       "id": "5zkwLUqnqKzjfuewuKcXA1",
       "title": "זה לא בא בקלות",
