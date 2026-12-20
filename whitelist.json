@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12421,
-  "last_updated": "2026-12-20T08:04:51.334Z",
+  "version": 12423,
+  "last_updated": "2026-12-20T08:04:55.591Z",
   "artists": [
     {
       "id": "6tBHrfX04dlH27l8rbYui5",
@@ -5974,6 +5974,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6cC2iKDo304b0biT7600al",
+      "title": "לילות וקללות",
+      "artist": "הכוכב הבא, May Sfadia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:55.591Z"
+    },
+    {
+      "id": "2cEmWBBlCfR9wWrY9JmTyt",
+      "title": "Let Me",
+      "artist": "ZAYN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T08:04:55.591Z"
+    },
     {
       "id": "1RWuBpz8G6SpqClfU4eP4W",
       "title": "מועדון הלבבות השבורים",
