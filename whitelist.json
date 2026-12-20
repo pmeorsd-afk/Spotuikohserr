@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12502,
-  "last_updated": "2026-12-20T12:15:52.249Z",
+  "version": 12503,
+  "last_updated": "2026-12-20T12:15:56.523Z",
   "artists": [
     {
       "id": "0GeVhVNMaRtzEhTM3dkGsb",
@@ -6029,6 +6029,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "52IZK2QdSxUf7O5gdwhail",
+      "title": "The Line - from the series Arcane League of Legends",
+      "artist": "Arcane, Twenty One Pilots",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T12:15:56.523Z"
+    },
     {
       "id": "78CbLSkkCbtFsI5MTVrJ1d",
       "title": "מחרוזת: שקלים, לב חולה, בחוף של פורטוגל - Live",
