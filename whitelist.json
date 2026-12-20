@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12585,
-  "last_updated": "2026-12-20T16:41:07.785Z",
+  "version": 12586,
+  "last_updated": "2026-12-20T16:41:12.501Z",
   "artists": [
     {
       "id": "0JZ2sS9yQ37uGp5ayIlOWm",
@@ -6062,6 +6062,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HA7rYrVJycGJIoZCVuLHi",
+      "title": "Ono Melech - אנא מלך",
+      "artist": "Hamenagnim, Mordechai Ben David, Shmueli Ungar, ישי ריבו, Yeedle, Aaron Razel, נפתלי קמפה, Beri Weber, Shloime Gertner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:12.501Z"
+    },
     {
       "id": "3dZQ8c9Pftm92S1Mq9EQD9",
       "title": "לה לה גם בתקופות הכי קשות",
