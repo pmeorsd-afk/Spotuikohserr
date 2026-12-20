@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12588,
-  "last_updated": "2026-12-20T16:41:16.959Z",
+  "version": 12590,
+  "last_updated": "2026-12-20T16:41:21.128Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4C7cg72gU51s1IT4wh7Vp9",
+      "title": "קומה 58",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:21.128Z"
+    },
+    {
+      "id": "6Tfl8NsXQSMRsTBjgdWtHs",
+      "title": "סהרה + לבדי",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T16:41:21.128Z"
+    },
     {
       "id": "7HA7rYrVJycGJIoZCVuLHi",
       "title": "Ono Melech - אנא מלך",
