@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12593,
-  "last_updated": "2026-12-20T16:41:34.595Z",
+  "version": 12594,
+  "last_updated": "2026-12-20T17:15:58.373Z",
   "artists": [
     {
       "id": "2bLZfqZowomtlad7cPYWM3",
@@ -6084,6 +6084,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6BeOb7wvuMugzPi853W3HU",
+      "title": "The Power Of Love - From “Back To The Future” Soundtrack",
+      "artist": "Huey Lewis & The News",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-20T17:15:58.373Z"
+    },
     {
       "id": "3ri2o6dhSXQZ2IM5p5wj0w",
       "title": "Tükeneceğiz",
