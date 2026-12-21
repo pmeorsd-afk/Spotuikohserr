@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12797,
-  "last_updated": "2026-12-21T20:21:57.618Z",
+  "version": 12799,
+  "last_updated": "2026-12-21T20:22:01.910Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0lUdYoSr8Hm3GL0HZld4ac",
+      "title": "Beautiful In White",
+      "artist": "Shane Filan, Paul Meehan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:01.910Z"
+    },
+    {
+      "id": "3Lid22SsoQ6XWis2QLnrDk",
+      "title": "אני לא אני",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:01.910Z"
+    },
     {
       "id": "2SycPOJfYsXXOH77EIn4Nc",
       "title": "War With Us",
