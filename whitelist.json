@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12863,
-  "last_updated": "2026-12-21T20:24:33.697Z",
+  "version": 12865,
+  "last_updated": "2026-12-21T20:24:38.881Z",
   "artists": [
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
@@ -6172,6 +6172,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5EphWkRuqee9EE3Ubm1XCy",
+      "title": "Puppet",
+      "artist": "John Michael Howell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:38.881Z"
+    },
+    {
+      "id": "4dovP2m7qhz1FupKbJe4kI",
+      "title": "ALRIGHT",
+      "artist": "Tuvok12",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:38.881Z"
+    },
     {
       "id": "4kdfjhj9xNkYU0R8xlDy8k",
       "title": "6 Man",
