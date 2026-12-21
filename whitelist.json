@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12942,
-  "last_updated": "2026-12-21T20:29:20.032Z",
+  "version": 12945,
+  "last_updated": "2026-12-21T20:29:24.666Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mPLXPwKhQ6MrJKUMplKwq",
+      "title": "ניגון השתטחות",
+      "artist": "Oren Tsor, Nadav Bachar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:24.666Z"
+    },
+    {
+      "id": "0KUV8qoDl97EacKWly3N81",
+      "title": "הפרוייקט של הדיכאון של ניב 2",
+      "artist": "ניב אבוטבול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:24.666Z"
+    },
+    {
+      "id": "27u7t9d7ZQoyjsCROHuZJ3",
+      "title": "Tick Tock (feat. 24kGoldn)",
+      "artist": "Clean Bandit, Mabel, 24kGoldn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:24.666Z"
+    },
     {
       "id": "1hhJjnKDqpPPFj21qUIEjD",
       "title": "נדקלתי על שוטרת",
