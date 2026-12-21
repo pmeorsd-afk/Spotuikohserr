@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12926,
-  "last_updated": "2026-12-21T20:28:08.618Z",
+  "version": 12930,
+  "last_updated": "2026-12-21T20:28:14.040Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78hehy2259cD713OPE9zD0",
+      "title": "כסף שחור",
+      "artist": "יובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:14.040Z"
+    },
+    {
+      "id": "51ztAFK8P1bjhPm1gF8FXU",
+      "title": "La Femme de mon ami",
+      "artist": "Enrico Macias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:14.040Z"
+    },
+    {
+      "id": "01Df4E80GhwuMCEYQ9xY4P",
+      "title": "לופ",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:14.040Z"
+    },
+    {
+      "id": "3yfXhVUqaITS8azqXyzPWQ",
+      "title": "Adieu mon pays",
+      "artist": "Enrico Macias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:14.040Z"
+    },
     {
       "id": "4wZiMDGM6zmcYZblGstJog",
       "title": "סליים ( אינטרו)",
