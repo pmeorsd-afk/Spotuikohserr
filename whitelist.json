@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12857,
-  "last_updated": "2026-12-21T20:24:20.436Z",
+  "version": 12859,
+  "last_updated": "2026-12-21T20:24:24.882Z",
   "artists": [
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
@@ -6172,6 +6172,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "27GmP9AWRs744SzKcpJsTZ",
+      "title": "Jumpman",
+      "artist": "Drake, Future",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:24.882Z"
+    },
+    {
+      "id": "0OL7DSjlGv17x2VvCeZYve",
+      "title": "לילה טוב אהובה",
+      "artist": "Ravid Plotnik, Z.K",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:24.882Z"
+    },
     {
       "id": "0HGItm7Ox9AnHZbx26nkE4",
       "title": "HEAT STICK",
