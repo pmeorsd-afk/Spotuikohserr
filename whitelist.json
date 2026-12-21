@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12821,
-  "last_updated": "2026-12-21T20:23:26.973Z",
+  "version": 12824,
+  "last_updated": "2026-12-21T20:23:32.166Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wNlveNudtk1T0bczWBRcH",
+      "title": "bad feeling (oompa loompa)",
+      "artist": "Jagwar Twin, sir lucius",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:32.166Z"
+    },
+    {
+      "id": "18OXm8xAxwMv0XxadfeqmF",
+      "title": "Loser",
+      "artist": "Jagwar Twin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:32.166Z"
+    },
+    {
+      "id": "72aGCwuSwD5Qb3tHvXBoX3",
+      "title": "Shiny",
+      "artist": "Easykid, Dysbit",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:32.166Z"
+    },
     {
       "id": "1HvCFAUIWQsWV9zud3UhDl",
       "title": "All Falls Down (feat. Juliander)",
