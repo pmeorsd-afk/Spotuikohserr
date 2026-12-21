@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13007,
-  "last_updated": "2026-12-21T21:28:43.127Z",
+  "version": 13008,
+  "last_updated": "2026-12-21T21:28:48.471Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JjecOzaIzBTfIY35QGmgw",
+      "title": "Wait For You",
+      "artist": "Myles Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:28:48.471Z"
+    },
     {
       "id": "19GSsQZNfHz0T8jKhnWt8z",
       "title": "הכל בשביל הסמל הכל בשביל המנורה - פרוייקט שירי היציע ביתר ירושלים",
