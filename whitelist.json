@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12998,
-  "last_updated": "2026-12-21T20:32:42.726Z",
+  "version": 12999,
+  "last_updated": "2026-12-21T20:32:47.894Z",
   "artists": [
     {
       "id": "7v2MrwExGP0Nu6lMuFx6Xi",
@@ -6293,6 +6293,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7130eqeOoCa4SukVXJQG1O",
+      "title": "ATH PA'NE",
+      "artist": "Amitai Aricha & D-ONE Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:47.894Z"
+    },
     {
       "id": "4vvnuJlgBeNVwq3TNmLMNX",
       "title": "Jackie Chan",
