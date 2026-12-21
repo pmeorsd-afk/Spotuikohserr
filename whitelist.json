@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12758,
-  "last_updated": "2026-12-21T20:14:56.048Z",
+  "version": 12762,
+  "last_updated": "2026-12-21T20:15:00.684Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7mPwkbaoiQ5bf8FPbRJzUr",
+      "title": "6 AM",
+      "artist": "J Balvin, Farruko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:15:00.684Z"
+    },
+    {
+      "id": "5uvucCRBTkxv7VxIDLOqe7",
+      "title": "Devuelveme",
+      "artist": "Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:15:00.684Z"
+    },
+    {
+      "id": "1ZBU5DSoYQwaZVgep6pfn2",
+      "title": "Supuestamente",
+      "artist": "Ozuna, Anuel AA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:15:00.684Z"
+    },
+    {
+      "id": "3m4TjMu1erj6umGFn8njcg",
+      "title": "בשבילך",
+      "artist": "Doli & Penn, Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:15:00.684Z"
+    },
     {
       "id": "3IAmbUs1NB8XwfhNYUXuLA",
       "title": "Fuera Del Planeta (Remix)",
