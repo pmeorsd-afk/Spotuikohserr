@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12882,
-  "last_updated": "2026-12-21T20:25:42.641Z",
+  "version": 12883,
+  "last_updated": "2026-12-21T20:25:48.289Z",
   "artists": [
     {
       "id": "3PyMHX1BUg3RiUVnfcXDgp",
@@ -6216,6 +6216,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Q7Bn9gAtcKDeZ0EYsHsCs",
+      "title": "How Could You (Be OK)",
+      "artist": "Alex Warren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:48.289Z"
+    },
     {
       "id": "3QEn9aC0zFc6Zt668MUcRC",
       "title": "WILD",
