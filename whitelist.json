@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12878,
-  "last_updated": "2026-12-21T20:25:29.151Z",
+  "version": 12881,
+  "last_updated": "2026-12-21T20:25:34.975Z",
   "artists": [
     {
       "id": "3PyMHX1BUg3RiUVnfcXDgp",
@@ -6216,6 +6216,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3QEn9aC0zFc6Zt668MUcRC",
+      "title": "WILD",
+      "artist": "Adrien Nunez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:34.975Z"
+    },
+    {
+      "id": "7rEQgWbJ5J8IYKnhIqP0C3",
+      "title": "רחמנא",
+      "artist": "Shlomo Yehuda Rechnitz, Mordechai Ben David, Motty Shteinmetz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:34.975Z"
+    },
+    {
+      "id": "2OLijDZ4Oiwdah4zd9AGym",
+      "title": "מוזיקה מרגיעה לטיפולים וריפוי",
+      "artist": "Aviel Hakmon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:34.975Z"
+    },
     {
       "id": "7o5iWrQP6xWjt59Jcs5fb4",
       "title": "אתה תקום",
