@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12999,
-  "last_updated": "2026-12-21T20:32:47.894Z",
+  "version": 13002,
+  "last_updated": "2026-12-21T20:32:52.186Z",
   "artists": [
+    {
+      "id": "11yKMAaRDwhQYO2WhZAlTt",
+      "canonical_name": "חיים חג'בי",
+      "aliases": [
+        "חיים חג'בי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:52.186Z"
+    },
     {
       "id": "7v2MrwExGP0Nu6lMuFx6Xi",
       "canonical_name": "דניאל זנדאני",
@@ -6293,6 +6304,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6HyTNPoRRHWkNVnZ2UrAvs",
+      "title": "מחרוזת תימנית סבתא ברכה כהן",
+      "artist": "מאיר חג'בי, חיים חג'בי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:52.186Z"
+    },
+    {
+      "id": "7x2F2MOEloNRsaTh6NY0C0",
+      "title": "ASH'ALO",
+      "artist": "Amitai Aricha & D-ONE Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:52.186Z"
+    },
     {
       "id": "7130eqeOoCa4SukVXJQG1O",
       "title": "ATH PA'NE",
