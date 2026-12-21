@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12990,
-  "last_updated": "2026-12-21T20:31:58.252Z",
+  "version": 12992,
+  "last_updated": "2026-12-21T20:32:02.694Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7h6M6ExT7fMnXkFd52hGFr",
+      "title": "הולך אני ברחוב",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:02.694Z"
+    },
+    {
+      "id": "4eg03xVcrv7wYjojgl0eDh",
+      "title": "First World",
+      "artist": "Ryan Mack",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:02.694Z"
+    },
     {
       "id": "2wUlmCGHfkPO1HuwIvVmpW",
       "title": "My Name Is..",
