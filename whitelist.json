@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12753,
-  "last_updated": "2026-12-21T20:14:42.354Z",
+  "version": 12755,
+  "last_updated": "2026-12-21T20:14:46.933Z",
   "artists": [
+    {
+      "id": "5eyMzR1hYiEZtN2c9ly2kw",
+      "canonical_name": "Matisyahu",
+      "aliases": [
+        "Matisyahu"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:46.933Z"
+    },
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
       "canonical_name": "יענקי לנדאו",
@@ -6128,6 +6139,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0u06YF4jUgdV2WmWW04NHx",
+      "title": "Time Of Your Song",
+      "artist": "Matisyahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:46.933Z"
+    },
     {
       "id": "0nCZDQrlWA149QdGTdlsFU",
       "title": "One Day",
