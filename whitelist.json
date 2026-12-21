@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12734,
-  "last_updated": "2026-12-21T20:14:09.295Z",
+  "version": 12737,
+  "last_updated": "2026-12-21T20:14:13.728Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4G7Ifizlv0qgzWMdXOQ2N5",
+      "title": "Nobody Goes Home",
+      "artist": "Elias Kane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:13.728Z"
+    },
+    {
+      "id": "6gZQklwIW66DIgyvIRWJaD",
+      "title": "חוף",
+      "artist": "Eli Perez, Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:13.728Z"
+    },
+    {
+      "id": "2dIV8GXICg2zZYACVu0HR9",
+      "title": "CLEAN BREAK (85 in the chevy)",
+      "artist": "Nico Fade",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:13.728Z"
+    },
     {
       "id": "3gbXkhJf3QqtWg7zaHbLLQ",
       "title": "Better Built Than You",
