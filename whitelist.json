@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12695,
-  "last_updated": "2026-12-21T19:37:48.182Z",
+  "version": 12697,
+  "last_updated": "2026-12-21T19:37:53.405Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:QRHb-ec_57E",
+      "title": "El Helwa   Abdel Halim Hafez الحلوه   عبد الحليم حافظ",
+      "artist": "Arab Music Studio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:37:53.405Z"
+    },
+    {
+      "id": "youtube:25ntPFTVJsQ",
+      "title": "Fok El Shook   Abdel Halim Hafez فوق الشوك   عبد الحليم حافظ",
+      "artist": "Arab Music Studio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:37:53.405Z"
+    },
     {
       "id": "youtube:4RA5AIZzRjQ",
       "title": "Betlomouny Leih   Abdel Halim Hafez بتلومونى ليه   عبد الحليم حافظ",
