@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12706,
-  "last_updated": "2026-12-21T19:45:20.158Z",
+  "version": 12707,
+  "last_updated": "2026-12-21T20:12:56.253Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "44jQ7CA1A5eCq5SIxY1M3H",
+      "title": "Higher",
+      "artist": "Rammor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:12:56.253Z"
+    },
     {
       "id": "759ozHxSjssInMpUCuLyBG",
       "title": "פרח בשממה",
