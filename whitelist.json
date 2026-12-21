@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12825,
-  "last_updated": "2026-12-21T20:23:36.521Z",
+  "version": 12827,
+  "last_updated": "2026-12-21T20:23:41.329Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WX65W8QMZBZULLiJJc6ZQ",
+      "title": "Traphouse (feat. Nyce)",
+      "artist": "Tory Lanez, Nyce",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:41.329Z"
+    },
+    {
+      "id": "529nTtC6P1h93H02FmYfFW",
+      "title": "Drown",
+      "artist": "Unroyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:41.329Z"
+    },
     {
       "id": "0v8YZMnPRYQrPgBOBRayg3",
       "title": "Who I Am",
