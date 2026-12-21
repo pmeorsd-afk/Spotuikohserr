@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12888,
-  "last_updated": "2026-12-21T20:26:14.852Z",
+  "version": 12889,
+  "last_updated": "2026-12-21T20:26:20.483Z",
   "artists": [
+    {
+      "id": "15TtTzFS8IzpTCiiKDlTgv",
+      "canonical_name": "Asaph Neve Shalom",
+      "aliases": [
+        "Asaph Neve Shalom"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:20.483Z"
+    },
     {
       "id": "6DT1XI8ii0zK9NNAKnsmNW",
       "canonical_name": "Leiby Wieder",
