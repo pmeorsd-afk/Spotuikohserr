@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12859,
-  "last_updated": "2026-12-21T20:24:24.882Z",
+  "version": 12861,
+  "last_updated": "2026-12-21T20:24:29.373Z",
   "artists": [
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
@@ -6172,6 +6172,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00hTz6g3nX3fK2AzmuNWbP",
+      "title": "ניגון לשבת ויום טוב (חב\"ד)",
+      "artist": "Hanan Bar Sela",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:29.373Z"
+    },
+    {
+      "id": "5MhsZlmKJG6X5kTHkdwC4B",
+      "title": "I'm an Albatraoz",
+      "artist": "AronChupa, Little Sis Nora",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:29.373Z"
+    },
     {
       "id": "27GmP9AWRs744SzKcpJsTZ",
       "title": "Jumpman",
