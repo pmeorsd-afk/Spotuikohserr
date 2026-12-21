@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12725,
-  "last_updated": "2026-12-21T20:13:49.636Z",
+  "version": 12726,
+  "last_updated": "2026-12-21T20:13:54.194Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6tsJDWLfK9wag6diYEYGHx",
+      "title": "GO F*CK YOURSELF",
+      "artist": "Southern Dark Country",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:54.194Z"
+    },
     {
       "id": "6OUap0zlbbB84Nbs4dfqWh",
       "title": "I Ain't the One",
