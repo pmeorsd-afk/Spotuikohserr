@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12840,
-  "last_updated": "2026-12-21T20:24:05.838Z",
+  "version": 12854,
+  "last_updated": "2026-12-21T20:24:10.852Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,132 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1rn298flKdEPc0Hj1SY7EN",
+      "title": "שתיים בלילה",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "2p0EL0aR3FOIwKJ3Evlfzx",
+      "title": "אליייך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "3GMDmSFVvncOAkOJ7ZA1xb",
+      "title": "אלף פעמים",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "1R9hYCShu10VsmPxVVKloU",
+      "title": "אמא",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "3eJiYLWQm9S4kUQdSHrifb",
+      "title": "אני שלך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "6cuWMXVTiZWdts5hhMgmTf",
+      "title": "ארוץ עד אלייך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "4Z6cUG0zRF86C2vKGL0dwQ",
+      "title": "רחוק ממך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "5GCqfKCIEaLELVzERNI3Q6",
+      "title": "זיקוקים",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "2uqXjmWZAzPsHCL2ZZRKlS",
+      "title": "נשבע לך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "0PRkJcZIHVXoPbEmIXT16d",
+      "title": "מה קורה איתך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "5RQkmU3Z5XTg0NQeaXuehJ",
+      "title": "יותר מדי",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "0kdIR5JlCV5EdxgTMPgBMJ",
+      "title": "אין כמוך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "218DXkzTsV48W6K7iFvTJz",
+      "title": "קחי אותי אלייך",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
+    {
+      "id": "2llsXXoZce4ikzbjBIUW8o",
+      "title": "אם את הולכת",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:10.852Z"
+    },
     {
       "id": "0t3ZvGKlmYmVsDzBJAXK8C",
       "title": "Goodbyes (feat. Young Thug)",
