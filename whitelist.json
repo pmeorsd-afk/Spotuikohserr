@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12993,
-  "last_updated": "2026-12-21T20:32:07.309Z",
+  "version": 12996,
+  "last_updated": "2026-12-21T20:32:12.580Z",
   "artists": [
+    {
+      "id": "7v2MrwExGP0Nu6lMuFx6Xi",
+      "canonical_name": "דניאל זנדאני",
+      "aliases": [
+        "דניאל זנדאני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:12.580Z"
+    },
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
       "canonical_name": "Hanan Bar Sela",
@@ -6282,6 +6293,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DVMLac3dl4l4uTegVSLOh",
+      "title": "Showq Qalbi lIlyemen",
+      "artist": "דניאל זנדאני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:12.580Z"
+    },
+    {
+      "id": "06EHpiYxUi7JTQOgfbObrE",
+      "title": "יא יומה",
+      "artist": "דניאל זנדאני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:12.580Z"
+    },
     {
       "id": "1S9dbNs4ccptxILfgQXk7t",
       "title": "Im Sorry Mom - Remix",
