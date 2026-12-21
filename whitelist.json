@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12854,
-  "last_updated": "2026-12-21T20:24:10.852Z",
+  "version": 12855,
+  "last_updated": "2026-12-21T20:24:15.229Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2MPXQacV77GP18PntxiNpK",
+      "title": "ניגון ירידת הנשמה לגוף | The Soul's Descent into the Body",
+      "artist": "מרדכי ברוצקי | Mordechai Brodsky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:15.229Z"
+    },
     {
       "id": "1rn298flKdEPc0Hj1SY7EN",
       "title": "שתיים בלילה",
