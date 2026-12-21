@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12976,
-  "last_updated": "2026-12-21T20:30:58.109Z",
+  "version": 12979,
+  "last_updated": "2026-12-21T20:31:02.643Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ULa3GfdMKs0MfRpm6xVlu",
+      "title": "We Dem Boyz",
+      "artist": "Wiz Khalifa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:31:02.643Z"
+    },
+    {
+      "id": "1515xJeYlwE5pISTeDJXfa",
+      "title": "סך הכל נשיקה",
+      "artist": "Moshik Afia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:31:02.643Z"
+    },
+    {
+      "id": "5fN38y23zx4yIA8m2Ki1hR",
+      "title": "Tug of War",
+      "artist": "Davide Dalmonte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:31:02.643Z"
+    },
     {
       "id": "0ofUYM6AshKmjcv5NLWdVr",
       "title": "Medusa",
