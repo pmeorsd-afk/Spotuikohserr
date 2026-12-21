@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12774,
-  "last_updated": "2026-12-21T20:20:52.908Z",
+  "version": 12776,
+  "last_updated": "2026-12-21T20:20:57.531Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6X4DPzUjHU8KjAsOktOxRf",
+      "title": "Wait for You",
+      "artist": "AMÉMÉ, Franc Fala",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:20:57.531Z"
+    },
+    {
+      "id": "4PjAtEHN8MXgXFQwTxIWva",
+      "title": "Contesto",
+      "artist": "Massuma, DOSAMIS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:20:57.531Z"
+    },
     {
       "id": "5idDuk7CwCxD5mJYKxgC5U",
       "title": "לב שלם",
