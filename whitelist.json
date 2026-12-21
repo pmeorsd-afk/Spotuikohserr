@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12865,
-  "last_updated": "2026-12-21T20:24:38.881Z",
+  "version": 12867,
+  "last_updated": "2026-12-21T20:24:43.915Z",
   "artists": [
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
@@ -6172,6 +6172,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J9ylhm2o9zOtdrgGjLACN",
+      "title": "Painted Red",
+      "artist": "ill Nicky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:43.915Z"
+    },
+    {
+      "id": "4hhfT3A2wRMy3xurgqIfra",
+      "title": "Взять взять",
+      "artist": "Cali",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:43.915Z"
+    },
     {
       "id": "5EphWkRuqee9EE3Ubm1XCy",
       "title": "Puppet",
