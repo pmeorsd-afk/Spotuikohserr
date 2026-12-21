@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12983,
-  "last_updated": "2026-12-21T20:31:10.881Z",
+  "version": 12984,
+  "last_updated": "2026-12-21T20:31:15.400Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6paIeNFQ0dYUT97eYI6nEm",
+      "title": "כמו שאני",
+      "artist": "ליעד מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:31:15.400Z"
+    },
     {
       "id": "0FlDXblb4uSXEWg5XWnBTy",
       "title": "Raging on a Sunday",
