@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12755,
-  "last_updated": "2026-12-21T20:14:46.933Z",
+  "version": 12757,
+  "last_updated": "2026-12-21T20:14:51.563Z",
   "artists": [
+    {
+      "id": "57Sap1lfyusmwejEy4Dw04",
+      "canonical_name": "אבי פודולינסקי",
+      "aliases": [
+        "אבי פודולינסקי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:51.563Z"
+    },
     {
       "id": "5eyMzR1hYiEZtN2c9ly2kw",
       "canonical_name": "Matisyahu",
@@ -6139,6 +6150,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eiP29XjzcmOEFQTZhyDM2",
+      "title": "מודה אני - אקוסטי",
+      "artist": "נהוראי אריאלי, אבי פודולינסקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:51.563Z"
+    },
     {
       "id": "0u06YF4jUgdV2WmWW04NHx",
       "title": "Time Of Your Song",
