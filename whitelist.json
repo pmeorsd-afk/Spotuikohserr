@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12697,
-  "last_updated": "2026-12-21T19:37:53.405Z",
+  "version": 12698,
+  "last_updated": "2026-12-21T19:37:58.133Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6JF2HfdDzz5aw4k8C9KApB",
+      "title": "Stand When I'm Afraid",
+      "artist": "Afro Ecstas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:37:58.133Z"
+    },
     {
       "id": "youtube:QRHb-ec_57E",
       "title": "El Helwa   Abdel Halim Hafez الحلوه   عبد الحليم حافظ",
