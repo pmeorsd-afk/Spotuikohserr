@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12961,
-  "last_updated": "2026-12-21T20:30:25.782Z",
+  "version": 12963,
+  "last_updated": "2026-12-21T20:30:30.455Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1avl1PWgzYTGShQXTaTmir",
+      "title": "Don't Play Nice",
+      "artist": "Unroyal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:30.455Z"
+    },
+    {
+      "id": "1fLibtVj3MrNTwRZq5yUOs",
+      "title": "Let's Go (feat. Twista & Lil' Jon)",
+      "artist": "Trick Daddy, Lil Jon, Twista",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:30.455Z"
+    },
     {
       "id": "0mHUiuxcmwq8FViVtAQzaz",
       "title": "am i just high?",
