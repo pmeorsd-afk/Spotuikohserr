@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12748,
-  "last_updated": "2026-12-21T20:14:34.031Z",
+  "version": 12750,
+  "last_updated": "2026-12-21T20:14:38.476Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Y9fnynLlIvqtM710MHzfz",
+      "title": "Síguelo Bailando",
+      "artist": "Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:38.476Z"
+    },
+    {
+      "id": "5zSOVwaY3sVjnmLhuEfsuf",
+      "title": "Tú Foto",
+      "artist": "Ozuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:38.476Z"
+    },
     {
       "id": "4ShJjknXnQULnapMr7hTDP",
       "title": "Samai Bayati (Taksim Oud, Samai Thaqil 10/8, Samai Darij 6/8)",
