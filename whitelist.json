@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12827,
-  "last_updated": "2026-12-21T20:23:41.329Z",
+  "version": 12829,
+  "last_updated": "2026-12-21T20:23:46.587Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2P36ZY98b6H9LcCZzynnuj",
+      "title": "Off The Edge (with LUNA AURA)",
+      "artist": "VOILÀ, LUNA AURA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:46.587Z"
+    },
+    {
+      "id": "6piAUJJQFD8oHDUr0b7l7q",
+      "title": "VALENTINO",
+      "artist": "24kGoldn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:46.587Z"
+    },
     {
       "id": "5WX65W8QMZBZULLiJJc6ZQ",
       "title": "Traphouse (feat. Nyce)",
