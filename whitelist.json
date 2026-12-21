@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12870,
-  "last_updated": "2026-12-21T20:24:49.634Z",
+  "version": 12872,
+  "last_updated": "2026-12-21T20:24:54.105Z",
   "artists": [
+    {
+      "id": "4xqAXe5B68ae7WkqXKw86W",
+      "canonical_name": "Uri Altboum",
+      "aliases": [
+        "Uri Altboum"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:54.105Z"
+    },
     {
       "id": "1sdwkdUyeaRlC7OQWPWgsO",
       "canonical_name": "Motty Shteinmetz",
@@ -6183,6 +6194,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0XgjqjSPQ0iNJIYciqDjFN",
+      "title": "להיות איתה",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:54.105Z"
+    },
     {
       "id": "5sMqlXR79oeebbwFKrpF3R",
       "title": "שאי סביב",
