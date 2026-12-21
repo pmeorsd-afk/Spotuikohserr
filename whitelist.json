@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12757,
-  "last_updated": "2026-12-21T20:14:51.563Z",
+  "version": 12758,
+  "last_updated": "2026-12-21T20:14:56.048Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3IAmbUs1NB8XwfhNYUXuLA",
+      "title": "Fuera Del Planeta (Remix)",
+      "artist": "Eloy, Randy Nota Loca, Zion, Jowell & Randy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:56.048Z"
+    },
     {
       "id": "6eiP29XjzcmOEFQTZhyDM2",
       "title": "מודה אני - אקוסטי",
