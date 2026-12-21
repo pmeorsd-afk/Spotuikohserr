@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12894,
-  "last_updated": "2026-12-21T20:26:30.119Z",
+  "version": 12897,
+  "last_updated": "2026-12-21T20:26:34.859Z",
   "artists": [
     {
       "id": "3d9J8uGmtTCXyu6wmJ6wiM",
@@ -6249,6 +6249,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cfTdWClVSSP1RjQeMF7yB",
+      "title": "חלום כחול",
+      "artist": "Fortisakharof, Rami Fortis, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:34.859Z"
+    },
+    {
+      "id": "3XoxOg3PasTT0m067gtaP1",
+      "title": "In Doubt",
+      "artist": "Peter Gabriel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:34.859Z"
+    },
+    {
+      "id": "31T4fGwUSnDvZzhZeFLAaD",
+      "title": "The Day The Niggaz Took Over",
+      "artist": "Dr. Dre, Daz, Snoop Dogg, RBX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:34.859Z"
+    },
     {
       "id": "0Evqy980QhUbzmjxYwMlpJ",
       "title": "אור חדש",
