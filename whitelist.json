@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12987,
-  "last_updated": "2026-12-21T20:31:24.922Z",
+  "version": 12988,
+  "last_updated": "2026-12-21T20:31:29.236Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0O8bZ9ZsZcPYi4tfPmI33z",
+      "title": "לוק של מיליון",
+      "artist": "יוסף חיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:31:29.236Z"
+    },
     {
       "id": "2ihWvpISU33SJOLrFO5zOP",
       "title": "Ma Shover Alyi (What Happens To Me)",
