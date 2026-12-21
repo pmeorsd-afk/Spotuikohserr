@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12891,
-  "last_updated": "2026-12-21T20:26:24.973Z",
+  "version": 12894,
+  "last_updated": "2026-12-21T20:26:30.119Z",
   "artists": [
+    {
+      "id": "3d9J8uGmtTCXyu6wmJ6wiM",
+      "canonical_name": "מאיר קליינר",
+      "aliases": [
+        "מאיר קליינר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:30.119Z"
+    },
     {
       "id": "15TtTzFS8IzpTCiiKDlTgv",
       "canonical_name": "Asaph Neve Shalom",
@@ -6238,6 +6249,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Evqy980QhUbzmjxYwMlpJ",
+      "title": "אור חדש",
+      "artist": "מאיר קליינר, ישיבת אורות שאול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:30.119Z"
+    },
+    {
+      "id": "1qXNF6oNu9x2chWkTge0uB",
+      "title": "If You Were The Woman And I Was The Man",
+      "artist": "Cowboy Junkies, John Prine",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:30.119Z"
+    },
     {
       "id": "7pMdUc0uSjCgG4dprOFjuB",
       "title": "Marcas del Pasado",
