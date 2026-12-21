@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12833,
-  "last_updated": "2026-12-21T20:23:51.594Z",
+  "version": 12835,
+  "last_updated": "2026-12-21T20:23:55.887Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Ka2JmshwcdQNUPFQqej1c",
+      "title": "Seven Nation Army",
+      "artist": "Stevie Howie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:55.887Z"
+    },
+    {
+      "id": "5481KTfiIDDOvTqgtevdIj",
+      "title": "Legends Never Die - Remix",
+      "artist": "League of Legends, Alan Walker, Against The Current, Mako",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:55.887Z"
+    },
     {
       "id": "6lbhkPbkKj6jnPTt1FelVo",
       "title": "Bullet Train (feat. Joni Fatora)",
