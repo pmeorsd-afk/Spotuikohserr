@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12867,
-  "last_updated": "2026-12-21T20:24:43.915Z",
+  "version": 12870,
+  "last_updated": "2026-12-21T20:24:49.634Z",
   "artists": [
+    {
+      "id": "1sdwkdUyeaRlC7OQWPWgsO",
+      "canonical_name": "Motty Shteinmetz",
+      "aliases": [
+        "Motty Shteinmetz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:49.634Z"
+    },
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
       "canonical_name": "מרדכי ברוצקי | Mordechai Brodsky",
@@ -6172,6 +6183,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sMqlXR79oeebbwFKrpF3R",
+      "title": "שאי סביב",
+      "artist": "Shlomo Yehuda Rechnitz, Mordechai Ben David, Motty Shteinmetz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:49.634Z"
+    },
+    {
+      "id": "1kqALW18MLD02SQQTcrGfK",
+      "title": "ניגון הבינוני",
+      "artist": "Uri Altboum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:49.634Z"
+    },
     {
       "id": "7J9ylhm2o9zOtdrgGjLACN",
       "title": "Painted Red",
