@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12746,
-  "last_updated": "2026-12-21T20:14:29.057Z",
+  "version": 12748,
+  "last_updated": "2026-12-21T20:14:34.031Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ShJjknXnQULnapMr7hTDP",
+      "title": "Samai Bayati (Taksim Oud, Samai Thaqil 10/8, Samai Darij 6/8)",
+      "artist": "Classical Arabic Orchestra of Aleppo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:34.031Z"
+    },
+    {
+      "id": "0Q81rz73XvBBKJtFqtJLCY",
+      "title": "עכשיו אתה חוזר בחזרה",
+      "artist": "הכוכב הבא, רון קטן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:34.031Z"
+    },
     {
       "id": "",
       "title": "בלי מילה על חרדים, טיפים להרזיה ולא מרביצים לערבים | צמד רעים פרק 35",
