@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12887,
-  "last_updated": "2026-12-21T20:26:03.761Z",
+  "version": 12888,
+  "last_updated": "2026-12-21T20:26:14.852Z",
   "artists": [
     {
       "id": "6DT1XI8ii0zK9NNAKnsmNW",
@@ -6227,6 +6227,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0I7lXYdniNoKzJEKy1v3ZX",
+      "title": "הַנֵּרוֹת הַלָּלוּ",
+      "artist": "Asaph Neve Shalom",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:14.852Z"
+    },
     {
       "id": "71oTStlLb8D8zvIfaSLSyU",
       "title": "Ani Maamin",
