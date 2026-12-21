@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12802,
-  "last_updated": "2026-12-21T20:22:06.263Z",
+  "version": 12803,
+  "last_updated": "2026-12-21T20:22:11.177Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Wj2bla9BKs0tcbmpq1p71",
+      "title": "Fire Wire",
+      "artist": "Cosmic Gate",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:11.177Z"
+    },
     {
       "id": "1di1BEgJYzPvXUuinsYJGP",
       "title": "Everybody (Backstreet's Back) - Radio Edit",
