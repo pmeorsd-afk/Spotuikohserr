@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12975,
-  "last_updated": "2026-12-21T20:30:53.134Z",
+  "version": 12976,
+  "last_updated": "2026-12-21T20:30:58.109Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ofUYM6AshKmjcv5NLWdVr",
+      "title": "Medusa",
+      "artist": "John Michael Howell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:58.109Z"
+    },
     {
       "id": "2zxW4VbMmOWIE1cQIfoJ5M",
       "title": "Wish You the Worst",
