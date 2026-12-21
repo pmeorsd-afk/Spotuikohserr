@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12701,
-  "last_updated": "2026-12-21T19:38:08.314Z",
+  "version": 12703,
+  "last_updated": "2026-12-21T19:38:13.768Z",
   "artists": [
+    {
+      "id": "3GjHZci0ygJCXXsegk0zx2",
+      "canonical_name": "יענקי לנדאו",
+      "aliases": [
+        "יענקי לנדאו"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:38:13.768Z"
+    },
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
       "canonical_name": "שמואל גלבר",
@@ -6117,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IbUWRNMvG47a24ABlkSsR",
+      "title": "מחרוזת ריקודים",
+      "artist": "משה דוד וייסמאנדל, מקהלת נשמה, יענקי לנדאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:38:13.768Z"
+    },
     {
       "id": "3OEoVUgxp9DMvse8ItTjYz",
       "title": "VALHALLA IN YOUR EYES",
