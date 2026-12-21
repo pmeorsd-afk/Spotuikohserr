@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12726,
-  "last_updated": "2026-12-21T20:13:54.194Z",
+  "version": 12728,
+  "last_updated": "2026-12-21T20:13:59.901Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XD2CdzWMMAfYLfHfBQtwG",
+      "title": "F*CK IT, TRY ME",
+      "artist": "Dust Revenant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:59.901Z"
+    },
+    {
+      "id": "6MXUZ4VRQ41qTPWKgvHMCK",
+      "title": "Love Hurts - Single Edit",
+      "artist": "Nazareth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:59.901Z"
+    },
     {
       "id": "6tsJDWLfK9wag6diYEYGHx",
       "title": "GO F*CK YOURSELF",
