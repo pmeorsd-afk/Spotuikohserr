@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12787,
-  "last_updated": "2026-12-21T20:21:22.322Z",
+  "version": 12788,
+  "last_updated": "2026-12-21T20:21:26.796Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "35o9a4iAfLl5jRmqMX9c1D",
+      "title": "Shape of My Heart",
+      "artist": "Backstreet Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:26.796Z"
+    },
     {
       "id": "60M7mbaOxwWrIOQNsNaBJH",
       "title": "Amana",
