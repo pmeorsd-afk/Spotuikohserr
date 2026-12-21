@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12829,
-  "last_updated": "2026-12-21T20:23:46.587Z",
+  "version": 12833,
+  "last_updated": "2026-12-21T20:23:51.594Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lbhkPbkKj6jnPTt1FelVo",
+      "title": "Bullet Train (feat. Joni Fatora)",
+      "artist": "Stephen Swartz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:51.594Z"
+    },
+    {
+      "id": "23hO2EtguGGA4yDqmYbcs6",
+      "title": "בגילגול הזה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:51.594Z"
+    },
+    {
+      "id": "1ANHFjW6Z4akC9aDlBC4zY",
+      "title": "Me, Myself and The Night",
+      "artist": "Alan Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:51.594Z"
+    },
+    {
+      "id": "6OsljnYxDG9nAOMFw96zQq",
+      "title": "Cardiac Arrest",
+      "artist": "Alfie Castley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:51.594Z"
+    },
     {
       "id": "2P36ZY98b6H9LcCZzynnuj",
       "title": "Off The Edge (with LUNA AURA)",
