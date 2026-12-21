@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13004,
-  "last_updated": "2026-12-21T21:11:20.656Z",
+  "version": 13005,
+  "last_updated": "2026-12-21T21:11:26.193Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1N4JEGSukk7ewGNbgmYAVQ",
+      "title": "אל הגן",
+      "artist": "Ariela Savir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:11:26.193Z"
+    },
     {
       "id": "52okn5MNA47tk87PeZJLEL",
       "title": "Let You Down",
