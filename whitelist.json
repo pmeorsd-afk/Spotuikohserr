@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12953,
-  "last_updated": "2026-12-21T20:30:11.734Z",
+  "version": 12956,
+  "last_updated": "2026-12-21T20:30:17.847Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OW4d2mqIDxm6bYtDAMA7s",
+      "title": "BONNIE AND CLYDE",
+      "artist": "Red Leather",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:17.847Z"
+    },
+    {
+      "id": "0NxZlecjrU1PL6NTMzBbUR",
+      "title": "Love Me No More",
+      "artist": "Stellar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:17.847Z"
+    },
+    {
+      "id": "1JvXvfgaEkDNIO0TPYHb1n",
+      "title": "walking dead",
+      "artist": "angelbaby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:17.847Z"
+    },
     {
       "id": "youtube:EGKdJjupo6M",
       "title": "אברהם פריד - ברכה והצלחה - חביבי - avraham fried - bracha & hatzlacha  - habibi",
