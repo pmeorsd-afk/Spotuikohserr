@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12901,
-  "last_updated": "2026-12-21T20:26:45.300Z",
+  "version": 12902,
+  "last_updated": "2026-12-21T20:26:50.568Z",
   "artists": [
     {
       "id": "3d9J8uGmtTCXyu6wmJ6wiM",
@@ -6249,6 +6249,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mpH19j4OI5IxXufPE82hF",
+      "title": "Fire Is Hot",
+      "artist": "Rebbe Alter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:50.568Z"
+    },
     {
       "id": "6rVuwfysYo1Bp4Hoc4YuE0",
       "title": "Bulletproof",
