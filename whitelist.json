@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12966,
-  "last_updated": "2026-12-21T20:30:34.828Z",
+  "version": 12968,
+  "last_updated": "2026-12-21T20:30:39.656Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0MyJmBZMupq7HMrkWRVmHr",
+      "title": "Death Of Me",
+      "artist": "Connor Kauffman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:39.656Z"
+    },
+    {
+      "id": "6A2f2zK7E808HMHbygl9gD",
+      "title": "Dark Room",
+      "artist": "Foreign Figures, Jonny T",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:39.656Z"
+    },
     {
       "id": "36evXa8bNvfBYNzePEWhG1",
       "title": "New Level REMIX (feat. Future, A$AP Rocky & Lil Uzi Vert)",
