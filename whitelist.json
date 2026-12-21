@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12945,
-  "last_updated": "2026-12-21T20:29:24.666Z",
+  "version": 12948,
+  "last_updated": "2026-12-21T20:29:30.977Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cKM7UXBZmgjEgEBTkaIlU",
+      "title": "Strong",
+      "artist": "One Direction",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:30.977Z"
+    },
+    {
+      "id": "4SJjMPowhsrYSWgxM61yxm",
+      "title": "Çıkmaz Bir Sokakta",
+      "artist": "Semicenk, Büken",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:30.977Z"
+    },
+    {
+      "id": "2Ohp8LRG3gpPqCqQumdNPh",
+      "title": "שומר עליי",
+      "artist": "זיו שביט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:30.977Z"
+    },
     {
       "id": "0mPLXPwKhQ6MrJKUMplKwq",
       "title": "ניגון השתטחות",
