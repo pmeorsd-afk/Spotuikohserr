@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12818,
-  "last_updated": "2026-12-21T20:23:22.405Z",
+  "version": 12821,
+  "last_updated": "2026-12-21T20:23:26.973Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6162,18 +6162,27 @@
   ],
   "tracks": [
     {
-      "id": "6qZd4quYDINYvFc7uCYZ1v",
-      "title": "PTSD",
-      "artist": "G Herbo, Juice WRLD, Lil Uzi Vert, Chance the Rapper",
+      "id": "1HvCFAUIWQsWV9zud3UhDl",
+      "title": "All Falls Down (feat. Juliander)",
+      "artist": "Alan Walker, Noah Cyrus, Digital Farm Animals, Juliander",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
-      "updated_at": "2026-12-21T20:23:22.405Z"
+      "updated_at": "2026-12-21T20:23:26.973Z"
     },
     {
-      "id": "3dh0ehwGAONsJu64cFfYxq",
-      "title": "Vicious",
-      "artist": "Bohnes",
+      "id": "572PPqti4bqGpqEnsWFlIu",
+      "title": "Lifeline",
+      "artist": "Alan Walker, LOVA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:26.973Z"
+    },
+    {
+      "id": "6qZd4quYDINYvFc7uCYZ1v",
+      "title": "PTSD",
+      "artist": "G Herbo, Juice WRLD, Lil Uzi Vert, Chance the Rapper",
       "status": "approved",
       "prev_status": "none",
       "notes": "approved via telegram",
