@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12925,
-  "last_updated": "2026-12-21T20:28:02.626Z",
+  "version": 12926,
+  "last_updated": "2026-12-21T20:28:08.618Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4wZiMDGM6zmcYZblGstJog",
+      "title": "סליים ( אינטרו)",
+      "artist": "יובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:08.618Z"
+    },
     {
       "id": "4Ktdg0Kh2wpBC7PjqlQNf7",
       "title": "Hicaz Makamında Saz Semaisi / Erguvanlar Açarken",
