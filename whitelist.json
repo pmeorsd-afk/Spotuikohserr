@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12778,
-  "last_updated": "2026-12-21T20:21:02.481Z",
+  "version": 12782,
+  "last_updated": "2026-12-21T20:21:07.921Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0P2sfcfRD0lWw4b8eXegmR",
+      "title": "Exploration of Space",
+      "artist": "Cosmic Gate",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:07.921Z"
+    },
+    {
+      "id": "3TmnUIbelFiDzrhZqavHU0",
+      "title": "Speedy Gonzales",
+      "artist": "Pat Boone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:07.921Z"
+    },
+    {
+      "id": "4gphxUgq0JSFv2BCLhNDiE",
+      "title": "Jailhouse Rock",
+      "artist": "Elvis Presley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:07.921Z"
+    },
+    {
+      "id": "7oOFEl6kaVUZ4p03CMKMnj",
+      "title": "Another Way - Radio Mix",
+      "artist": "Paul van Dyk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:07.921Z"
+    },
     {
       "id": "7FlaAFKCmBkTAXZpqpkAC0",
       "title": "מסע - Sharon Yosefov Official Remix",
