@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12699,
-  "last_updated": "2026-12-21T19:38:02.910Z",
+  "version": 12701,
+  "last_updated": "2026-12-21T19:38:08.314Z",
   "artists": [
     {
       "id": "1O45WmkxwC79CxTcnR7N6X",
@@ -6117,6 +6117,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3OEoVUgxp9DMvse8ItTjYz",
+      "title": "VALHALLA IN YOUR EYES",
+      "artist": "Zac P",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:38:08.314Z"
+    },
+    {
+      "id": "22pNMaOWbIdunjfH4BFWPx",
+      "title": "We Come in Peace - Agmon Remix",
+      "artist": "Rising Dust, Coexist, Agmon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:38:08.314Z"
+    },
     {
       "id": "7lMNJqdSVnmae2Dj5BTbQc",
       "title": "I DON’T OWE YOU SH*T",
