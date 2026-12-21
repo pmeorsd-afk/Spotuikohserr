@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13005,
-  "last_updated": "2026-12-21T21:11:26.193Z",
+  "version": 13006,
+  "last_updated": "2026-12-21T21:12:37.000Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cFil77O0GMFHKCU5Pou57",
+      "title": "VATOS LOCOS (ידיים באוויר)",
+      "artist": "Subliminal, The Shadow, אלמוג קפח, Moran Mazor, חננאל אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:12:37.000Z"
+    },
     {
       "id": "1N4JEGSukk7ewGNbgmYAVQ",
       "title": "אל הגן",
