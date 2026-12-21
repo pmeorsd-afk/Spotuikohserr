@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12728,
-  "last_updated": "2026-12-21T20:13:59.901Z",
+  "version": 12732,
+  "last_updated": "2026-12-21T20:14:04.308Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5UAauuscSQYkOHSycH65q7",
+      "title": "NO FILTER (MOTHER F*CK)",
+      "artist": "Dust Revenant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:04.308Z"
+    },
+    {
+      "id": "7wjaQx0Al6sZdOazLa3a3i",
+      "title": "Sticky Icky Cowboy",
+      "artist": "Trish Baylor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:04.308Z"
+    },
+    {
+      "id": "3j4TMkdTXOmb7uWHKSuNVp",
+      "title": "מחרוזת שקטים 2024",
+      "artist": "ניסים סבג, ניר בנילוש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:04.308Z"
+    },
+    {
+      "id": "74D8Z8W3LR8z3HRvL25nrh",
+      "title": "Heaven (Classic Version)",
+      "artist": "Bryan Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:04.308Z"
+    },
     {
       "id": "5XD2CdzWMMAfYLfHfBQtwG",
       "title": "F*CK IT, TRY ME",
