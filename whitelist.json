@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12714,
-  "last_updated": "2026-12-21T20:13:11.526Z",
+  "version": 12715,
+  "last_updated": "2026-12-21T20:13:29.663Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6wBFOuEQGf5PTIy4DEWeSO",
+      "title": "חולם אותך",
+      "artist": "Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:29.663Z"
+    },
     {
       "id": "4vQY6DxLfMJSGmVYBTJryy",
       "title": "לו הייתי יכול",
