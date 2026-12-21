@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12704,
-  "last_updated": "2026-12-21T19:45:09.371Z",
+  "version": 12705,
+  "last_updated": "2026-12-21T19:45:13.852Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7iUtQNMRB8ZkKC4AmEuCJC",
+      "title": "LA FALDA",
+      "artist": "Myke Towers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T19:45:13.852Z"
+    },
     {
       "id": "3umS4y3uQDkqekNjVpiRUs",
       "title": "El Amante",
