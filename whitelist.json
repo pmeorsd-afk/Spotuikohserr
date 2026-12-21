@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12872,
-  "last_updated": "2026-12-21T20:24:54.105Z",
+  "version": 12873,
+  "last_updated": "2026-12-21T20:24:59.044Z",
   "artists": [
     {
       "id": "4xqAXe5B68ae7WkqXKw86W",
@@ -6194,6 +6194,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3h5z78Jy40lsm3195k0PjC",
+      "title": "אך לאלהים",
+      "artist": "David Frankel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:59.044Z"
+    },
     {
       "id": "0XgjqjSPQ0iNJIYciqDjFN",
       "title": "להיות איתה",
