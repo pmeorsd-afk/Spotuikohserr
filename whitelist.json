@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12804,
-  "last_updated": "2026-12-21T20:22:15.564Z",
+  "version": 12806,
+  "last_updated": "2026-12-21T20:22:20.075Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "593f1ZdqVCthuTGs5UaBeA",
+      "title": "כמו חייל",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:20.075Z"
+    },
+    {
+      "id": "5lATIQR6orGKskraK7hSX3",
+      "title": "מחשבות כאלה",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:20.075Z"
+    },
     {
       "id": "1LUkGUcfT8aP6OQWzZsl51",
       "title": "אשמור עלייך",
