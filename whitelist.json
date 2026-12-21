@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12737,
-  "last_updated": "2026-12-21T20:14:13.728Z",
+  "version": 12741,
+  "last_updated": "2026-12-21T20:14:19.548Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6QrVLwrDzkFmY4zyHTvUby",
+      "title": "Just Give Me A Name",
+      "artist": "Cassius Vane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:19.548Z"
+    },
+    {
+      "id": "0MaUkkAY8As9h2yHHrXmSu",
+      "title": "Misunderstood",
+      "artist": "Bon Jovi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:19.548Z"
+    },
+    {
+      "id": "0dhBGTBPq5jiEhtTVdmu2T",
+      "title": "Hoe Down",
+      "artist": "Kentucky Music Mafia, DJ Cliffy D",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:19.548Z"
+    },
+    {
+      "id": "6iMTPoRfsG220hNQyat20p",
+      "title": "רציתי שתבואי",
+      "artist": "Adir Getz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:19.548Z"
+    },
     {
       "id": "4G7Ifizlv0qgzWMdXOQ2N5",
       "title": "Nobody Goes Home",
