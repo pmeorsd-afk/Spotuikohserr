@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12788,
-  "last_updated": "2026-12-21T20:21:26.796Z",
+  "version": 12790,
+  "last_updated": "2026-12-21T20:21:31.520Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4u3XiAwJ2U9Kxgy57gcAPB",
+      "title": "Sete",
+      "artist": "BLOND:ISH, Francis Mercier, Amadou & Mariam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:31.520Z"
+    },
+    {
+      "id": "1tzkJMX3gNjnpcHdLD0pM3",
+      "title": "Overboard",
+      "artist": "Justin Bieber, Jessica Jarrell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:31.520Z"
+    },
     {
       "id": "35o9a4iAfLl5jRmqMX9c1D",
       "title": "Shape of My Heart",
