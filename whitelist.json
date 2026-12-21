@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12968,
-  "last_updated": "2026-12-21T20:30:39.656Z",
+  "version": 12970,
+  "last_updated": "2026-12-21T20:30:43.982Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3yOtmz5wDuF2UVBK2191Nv",
+      "title": "five4three2one",
+      "artist": "Layto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:43.982Z"
+    },
+    {
+      "id": "6gsWzPFl5z1mphQGBN1ji5",
+      "title": "ראש בלטה",
+      "artist": "Dudu Yasmin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:43.982Z"
+    },
     {
       "id": "0MyJmBZMupq7HMrkWRVmHr",
       "title": "Death Of Me",
