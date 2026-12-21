@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12835,
-  "last_updated": "2026-12-21T20:23:55.887Z",
+  "version": 12838,
+  "last_updated": "2026-12-21T20:24:00.802Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1lUTmmPMAsxZBR2iK9CKDF",
+      "title": "Me Vs Me",
+      "artist": "Moneybagg Yo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:00.802Z"
+    },
+    {
+      "id": "3VZlCJimDGY0D7YEC7S351",
+      "title": "Save That Shit",
+      "artist": "Lil Peep",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:00.802Z"
+    },
+    {
+      "id": "3LCCTAOyf9TagSYvQcIhza",
+      "title": "פתיחה",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:00.802Z"
+    },
     {
       "id": "5Ka2JmshwcdQNUPFQqej1c",
       "title": "Seven Nation Army",
