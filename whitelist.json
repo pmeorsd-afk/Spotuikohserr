@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12722,
-  "last_updated": "2026-12-21T20:13:44.752Z",
+  "version": 12725,
+  "last_updated": "2026-12-21T20:13:49.636Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6OUap0zlbbB84Nbs4dfqWh",
+      "title": "I Ain't the One",
+      "artist": "Jessta James",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:49.636Z"
+    },
+    {
+      "id": "1R1BRxSkrb2SlOsJDWDlRL",
+      "title": "Unbranded (Loud & Wild)",
+      "artist": "Elias Kane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:49.636Z"
+    },
+    {
+      "id": "0V7e0mofHiytSLkr4Qqi04",
+      "title": "THE F*CK DO YOU KNOW ABOUT ME",
+      "artist": "Crowbone Country",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:49.636Z"
+    },
     {
       "id": "6sgLx1B3DQ3YjavQthQOjZ",
       "title": "SHE GOT A COWBOY ON A LASSO",
