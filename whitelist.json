@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12959,
-  "last_updated": "2026-12-21T20:30:22.316Z",
+  "version": 12961,
+  "last_updated": "2026-12-21T20:30:25.782Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mHUiuxcmwq8FViVtAQzaz",
+      "title": "am i just high?",
+      "artist": "angelbaby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:25.782Z"
+    },
+    {
+      "id": "5eOaqTMQo7YQIyCu9Bb46w",
+      "title": "humming thing",
+      "artist": "Stevie Howie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:25.782Z"
+    },
     {
       "id": "6crUSV0ctxvwNuq6IoiZoC",
       "title": "Villain",
