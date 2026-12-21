@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12809,
-  "last_updated": "2026-12-21T20:23:00.934Z",
+  "version": 12810,
+  "last_updated": "2026-12-21T20:23:05.693Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "35dt2bP4CcBzepyufQbvYZ",
+      "title": "Fire Fire",
+      "artist": "Shimza, AR/CO, Kasango",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:23:05.693Z"
+    },
     {
       "id": "4zRZAmBQP8vhNPf9i9opXt",
       "title": "8 Letters",
