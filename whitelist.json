@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12903,
-  "last_updated": "2026-12-21T20:26:58.914Z",
+  "version": 12904,
+  "last_updated": "2026-12-21T20:27:04.309Z",
   "artists": [
     {
       "id": "6L310bNXttyWdOdNTzdTlg",
@@ -6260,6 +6260,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2cZjmCYzsdqr5D7vHSIpI5",
+      "title": "Sevivon Sov Sov",
+      "artist": "Matan Ariel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:04.309Z"
+    },
     {
       "id": "0mpH19j4OI5IxXufPE82hF",
       "title": "Fire Is Hot",
