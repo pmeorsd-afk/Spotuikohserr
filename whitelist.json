@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12838,
-  "last_updated": "2026-12-21T20:24:00.802Z",
+  "version": 12840,
+  "last_updated": "2026-12-21T20:24:05.838Z",
   "artists": [
     {
       "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
@@ -6161,6 +6161,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0t3ZvGKlmYmVsDzBJAXK8C",
+      "title": "Goodbyes (feat. Young Thug)",
+      "artist": "Post Malone, Young Thug",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:05.838Z"
+    },
+    {
+      "id": "6HDcPMoKeQXe5VmsFuEWvj",
+      "title": "No Pain, No Gain",
+      "artist": "Sandro Rodrigues Braga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:05.838Z"
+    },
     {
       "id": "1lUTmmPMAsxZBR2iK9CKDF",
       "title": "Me Vs Me",
