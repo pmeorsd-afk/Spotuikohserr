@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12807,
-  "last_updated": "2026-12-21T20:22:24.749Z",
+  "version": 12808,
+  "last_updated": "2026-12-21T20:22:50.713Z",
   "artists": [
+    {
+      "id": "0hmTkcFPlSZMQ0Qqp3RZMt",
+      "canonical_name": "שניאור לרר",
+      "aliases": [
+        "שניאור לרר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:50.713Z"
+    },
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
       "canonical_name": "אבי פודולינסקי",
