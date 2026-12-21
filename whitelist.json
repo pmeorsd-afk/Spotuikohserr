@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12915,
-  "last_updated": "2026-12-21T20:27:32.968Z",
+  "version": 12918,
+  "last_updated": "2026-12-21T20:27:38.414Z",
   "artists": [
     {
       "id": "5aWzXpvMnYhpSxKZg6c577",
@@ -6271,6 +6271,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "19SsXIilezD9gzeWgjq6J3",
+      "title": "שלם",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:38.414Z"
+    },
+    {
+      "id": "5keXeMrCGBYXpJYQ0FFqjK",
+      "title": "Forever and Ever and Always",
+      "artist": "Ryan Mack",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:38.414Z"
+    },
+    {
+      "id": "0UklAyrkoJx6Ri0nGcGc8n",
+      "title": "ראפרים",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:38.414Z"
+    },
     {
       "id": "7sRjDSJ5Vp3xC669buQVGi",
       "title": "Why Do I Call",
