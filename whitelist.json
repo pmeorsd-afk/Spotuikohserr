@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12732,
-  "last_updated": "2026-12-21T20:14:04.308Z",
+  "version": 12734,
+  "last_updated": "2026-12-21T20:14:09.295Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3gbXkhJf3QqtWg7zaHbLLQ",
+      "title": "Better Built Than You",
+      "artist": "Kentucky Music Mafia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:09.295Z"
+    },
+    {
+      "id": "05rWggLwQ2weA4D2cRAt55",
+      "title": "Far Away - 2020 Remaster",
+      "artist": "Nickelback",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:09.295Z"
+    },
     {
       "id": "5UAauuscSQYkOHSycH65q7",
       "title": "NO FILTER (MOTHER F*CK)",
