@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12713,
-  "last_updated": "2026-12-21T20:13:06.816Z",
+  "version": 12714,
+  "last_updated": "2026-12-21T20:13:11.526Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4vQY6DxLfMJSGmVYBTJryy",
+      "title": "לו הייתי יכול",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:11.526Z"
+    },
     {
       "id": "3ryUWm0tnjwMOoaKxe2jDu",
       "title": "שאמיל - Shamil Nigun",
