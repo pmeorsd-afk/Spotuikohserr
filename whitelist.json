@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12875,
-  "last_updated": "2026-12-21T20:25:18.941Z",
+  "version": 12876,
+  "last_updated": "2026-12-21T20:25:23.891Z",
   "artists": [
     {
       "id": "7sIjQ1uQbYf7YUg0wlj1dk",
@@ -6205,6 +6205,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zcaINuFPP6dtEBgbMS1gN",
+      "title": "Malachim",
+      "artist": "Moshav",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:23.891Z"
+    },
     {
       "id": "278rNHSN06rRCDUY6kIEwA",
       "title": "כי הנה כחומר - Ki Hinei Kachomer",
