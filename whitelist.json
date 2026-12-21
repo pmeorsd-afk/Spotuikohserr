@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12948,
-  "last_updated": "2026-12-21T20:29:30.977Z",
+  "version": 12950,
+  "last_updated": "2026-12-21T20:29:35.679Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gtWCo4rYgY9RUqm85nSNv",
+      "title": "The Swamp Man",
+      "artist": "CROODEK FOLK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:35.679Z"
+    },
+    {
+      "id": "4f15d7Qc81qw4LKMAQhfYz",
+      "title": "יצאה שבת",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:29:35.679Z"
+    },
     {
       "id": "3cKM7UXBZmgjEgEBTkaIlU",
       "title": "Strong",
