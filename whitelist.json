@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12795,
-  "last_updated": "2026-12-21T20:21:53.203Z",
+  "version": 12797,
+  "last_updated": "2026-12-21T20:21:57.618Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2SycPOJfYsXXOH77EIn4Nc",
+      "title": "War With Us",
+      "artist": "King Von",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:57.618Z"
+    },
+    {
+      "id": "1TeGuZ0EluWJ4DpxR3L2oJ",
+      "title": "How You Every O Shot?",
+      "artist": "Cj Goon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:57.618Z"
+    },
     {
       "id": "0V82wcNlunw76nvvmPL9tk",
       "title": "I Lay My Love on You - Remix",
