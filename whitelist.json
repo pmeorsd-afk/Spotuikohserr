@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12876,
-  "last_updated": "2026-12-21T20:25:23.891Z",
+  "version": 12878,
+  "last_updated": "2026-12-21T20:25:29.151Z",
   "artists": [
+    {
+      "id": "3PyMHX1BUg3RiUVnfcXDgp",
+      "canonical_name": "הרב יצחק גינזבורג",
+      "aliases": [
+        "הרב יצחק גינזבורג"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:29.151Z"
+    },
     {
       "id": "7sIjQ1uQbYf7YUg0wlj1dk",
       "canonical_name": "David Frankel",
@@ -6205,6 +6216,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7o5iWrQP6xWjt59Jcs5fb4",
+      "title": "אתה תקום",
+      "artist": "הרב יצחק גינזבורג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:25:29.151Z"
+    },
     {
       "id": "2zcaINuFPP6dtEBgbMS1gN",
       "title": "Malachim",
