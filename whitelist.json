@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12963,
-  "last_updated": "2026-12-21T20:30:30.455Z",
+  "version": 12966,
+  "last_updated": "2026-12-21T20:30:34.828Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "36evXa8bNvfBYNzePEWhG1",
+      "title": "New Level REMIX (feat. Future, A$AP Rocky & Lil Uzi Vert)",
+      "artist": "A$AP Ferg, Future, A$AP Rocky, Lil Uzi Vert",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:34.828Z"
+    },
+    {
+      "id": "5qcI2l4NGw9tCYQv7AM9aE",
+      "title": "new location",
+      "artist": "angelbaby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:34.828Z"
+    },
+    {
+      "id": "youtube:9Q634rbsypE",
+      "title": "Always: Soft, Beautiful & Relaxing Piano Music by Peder B. Helland with Nature Photos",
+      "artist": "Soothing Relaxation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:34.828Z"
+    },
     {
       "id": "1avl1PWgzYTGShQXTaTmir",
       "title": "Don't Play Nice",
