@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13012,
-  "last_updated": "2026-12-21T21:29:05.556Z",
+  "version": 13013,
+  "last_updated": "2026-12-21T21:29:12.384Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hPvw6uj5b7t2NDP2UEdtE",
+      "title": "ברצלונה",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:29:12.384Z"
+    },
     {
       "id": "0iDwSxD67CJAfVDMQIVKhA",
       "title": "שישרף לכם הכפר",
