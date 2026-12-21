@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13002,
-  "last_updated": "2026-12-21T20:32:52.186Z",
+  "version": 13003,
+  "last_updated": "2026-12-21T21:11:15.044Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3mFsLgK43s0UeFjIU1ImVW",
+      "title": "אלוף האלופים",
+      "artist": "Shaked Komemy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:11:15.044Z"
+    },
     {
       "id": "6HyTNPoRRHWkNVnZ2UrAvs",
       "title": "מחרוזת תימנית סבתא ברכה כהן",
