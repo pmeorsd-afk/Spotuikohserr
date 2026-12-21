@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12897,
-  "last_updated": "2026-12-21T20:26:34.859Z",
+  "version": 12899,
+  "last_updated": "2026-12-21T20:26:39.753Z",
   "artists": [
     {
       "id": "3d9J8uGmtTCXyu6wmJ6wiM",
@@ -6249,6 +6249,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zRCdrc6eeEQSzBaqwDXfb",
+      "title": "GET DOWN!",
+      "artist": "III-SCAR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:39.753Z"
+    },
+    {
+      "id": "3tTL7jlSkowXidYeafFtwG",
+      "title": "Take the Power Back",
+      "artist": "Rage Against The Machine",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:39.753Z"
+    },
     {
       "id": "3cfTdWClVSSP1RjQeMF7yB",
       "title": "חלום כחול",
