@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12785,
-  "last_updated": "2026-12-21T20:21:17.464Z",
+  "version": 12787,
+  "last_updated": "2026-12-21T20:21:22.322Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60M7mbaOxwWrIOQNsNaBJH",
+      "title": "Amana",
+      "artist": "Maz, VXSION",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:22.322Z"
+    },
+    {
+      "id": "5xcVHY338RAaiYdOXarBuM",
+      "title": "Lucid Dreams",
+      "artist": "THEMBA, Khenya, Abel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:21:22.322Z"
+    },
     {
       "id": "5z8030iCtSazToqvV37klG",
       "title": "False God",
