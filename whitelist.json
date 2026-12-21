@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12970,
-  "last_updated": "2026-12-21T20:30:43.982Z",
+  "version": 12973,
+  "last_updated": "2026-12-21T20:30:48.734Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6LqFAJPpz0pwBl4UrwZKzj",
+      "title": "עוד לילה בסדום",
+      "artist": "E-Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:48.734Z"
+    },
+    {
+      "id": "3AL1yz38o9m4Bnwi047Tkh",
+      "title": "ירושלים",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:48.734Z"
+    },
+    {
+      "id": "5mfEcAbAcufmTpMQJrq6K5",
+      "title": "hideaway",
+      "artist": "Marino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:48.734Z"
+    },
     {
       "id": "3yOtmz5wDuF2UVBK2191Nv",
       "title": "five4three2one",
