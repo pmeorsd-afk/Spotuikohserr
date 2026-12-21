@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12933,
-  "last_updated": "2026-12-21T20:28:24.386Z",
+  "version": 12936,
+  "last_updated": "2026-12-21T20:28:30.172Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "24wZCLWfmewDemLCBJrPCU",
+      "title": "Sans toi je suis seul",
+      "artist": "Christian Delagrange",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:30.172Z"
+    },
+    {
+      "id": "513GKLB4VttEUviEeUToeS",
+      "title": "Nihavend Saz Semaisi",
+      "artist": "Cüneyd Orhon, Nevzat Sümer, Hüsnü Özenen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:30.172Z"
+    },
+    {
+      "id": "2JCr0Xu8TDvRJLC6mYgly0",
+      "title": "איילת השחר",
+      "artist": "רוחמה בן יוסף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:30.172Z"
+    },
     {
       "id": "1AI7UPw3fgwAFkvAlZWhE0",
       "title": "Take Me Back to London (feat. Stormzy)",
