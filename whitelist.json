@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12772,
-  "last_updated": "2026-12-21T20:20:48.137Z",
+  "version": 12774,
+  "last_updated": "2026-12-21T20:20:52.908Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5idDuk7CwCxD5mJYKxgC5U",
+      "title": "לב שלם",
+      "artist": "ליעם חכמון, Maor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:20:52.908Z"
+    },
+    {
+      "id": "1wisB4DtmmPiuLrA188XmR",
+      "title": "111",
+      "artist": "Ape Drums, JAMIIE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:20:52.908Z"
+    },
     {
       "id": "3B16FHKVkW9A7axdeJRDIa",
       "title": "Monotonia",
