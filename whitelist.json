@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12951,
-  "last_updated": "2026-12-21T20:29:59.874Z",
+  "version": 12952,
+  "last_updated": "2026-12-21T20:30:07.052Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:-B08aj6imtc",
+      "title": "אברהם פריד - ברכה והצלחה - כשם שאני רוקד -  avraham fried - bracha & hatzlacha  -keshem sheani roked",
+      "artist": "גל פז - gal paz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:07.052Z"
+    },
     {
       "id": "5BeKM4H0wrskmWoO4BmhSQ",
       "title": "Muhayyerkürdi Taksim",
