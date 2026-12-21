@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12996,
-  "last_updated": "2026-12-21T20:32:12.580Z",
+  "version": 12997,
+  "last_updated": "2026-12-21T20:32:37.962Z",
   "artists": [
     {
       "id": "7v2MrwExGP0Nu6lMuFx6Xi",
@@ -6293,6 +6293,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7rhGkvzu5sjEuqLYwVP9sW",
+      "title": "אדון הכל",
+      "artist": "דניאל זנדאני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:32:37.962Z"
+    },
     {
       "id": "2DVMLac3dl4l4uTegVSLOh",
       "title": "Showq Qalbi lIlyemen",
