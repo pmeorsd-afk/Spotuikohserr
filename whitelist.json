@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12806,
-  "last_updated": "2026-12-21T20:22:20.075Z",
+  "version": 12807,
+  "last_updated": "2026-12-21T20:22:24.749Z",
   "artists": [
     {
       "id": "57Sap1lfyusmwejEy4Dw04",
@@ -6150,6 +6150,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XvlR2WxFObumQ1qXrO70B",
+      "title": "ניגון יעלה תחנוננו - Yaale Tachanuneinu",
+      "artist": "שניאור לרר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:22:24.749Z"
+    },
     {
       "id": "593f1ZdqVCthuTGs5UaBeA",
       "title": "כמו חייל",
