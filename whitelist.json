@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12710,
-  "last_updated": "2026-12-21T20:13:02.023Z",
+  "version": 12713,
+  "last_updated": "2026-12-21T20:13:06.816Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ryUWm0tnjwMOoaKxe2jDu",
+      "title": "שאמיל - Shamil Nigun",
+      "artist": "שניאור לרר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:06.816Z"
+    },
+    {
+      "id": "6TBpIFpCm0EK2NQA9BLvVW",
+      "title": "מוויסקי לקפה",
+      "artist": "אנדרדוג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:06.816Z"
+    },
+    {
+      "id": "4cHhUWXkEtSj7kdue9SO5u",
+      "title": "לשטוף את העצב",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:06.816Z"
+    },
     {
       "id": "0zySqK8dJnDFYXR7m1Dea3",
       "title": "Tik Tok",
