@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13010,
-  "last_updated": "2026-12-21T21:28:59.922Z",
+  "version": 13012,
+  "last_updated": "2026-12-21T21:29:05.556Z",
   "artists": [
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
@@ -6304,6 +6304,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0iDwSxD67CJAfVDMQIVKhA",
+      "title": "שישרף לכם הכפר",
+      "artist": "יהודה מור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:29:05.556Z"
+    },
+    {
+      "id": "2tQSuufhS5XHz0E8EBi55M",
+      "title": "Nice To Meet You (feat. Lainey Wilson)",
+      "artist": "Myles Smith, Lainey Wilson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T21:29:05.556Z"
+    },
     {
       "id": "6Pi0FmxCglJkqGnptcBEpB",
       "title": "בשלג וגם בחלל",
