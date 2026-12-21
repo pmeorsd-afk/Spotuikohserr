@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12899,
-  "last_updated": "2026-12-21T20:26:39.753Z",
+  "version": 12901,
+  "last_updated": "2026-12-21T20:26:45.300Z",
   "artists": [
     {
       "id": "3d9J8uGmtTCXyu6wmJ6wiM",
@@ -6249,6 +6249,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rVuwfysYo1Bp4Hoc4YuE0",
+      "title": "Bulletproof",
+      "artist": "Nate Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:45.300Z"
+    },
+    {
+      "id": "1kMWJ16W3Yk3hyNmaM7jfQ",
+      "title": "Holy Smokes",
+      "artist": "Bailey Zimmerman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:26:45.300Z"
+    },
     {
       "id": "2zRCdrc6eeEQSzBaqwDXfb",
       "title": "GET DOWN!",
