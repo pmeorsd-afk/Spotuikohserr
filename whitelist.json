@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12715,
-  "last_updated": "2026-12-21T20:13:29.663Z",
+  "version": 12717,
+  "last_updated": "2026-12-21T20:13:34.027Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4x6zARb5y5leKlxTVTYC9x",
+      "title": "מקווה שטוב לך",
+      "artist": "Shaked Komemy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:34.027Z"
+    },
+    {
+      "id": "14zxDqrvD6sS0SUft0Fqyi",
+      "title": "משאירים לאחרים",
+      "artist": "Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:13:34.027Z"
+    },
     {
       "id": "6wBFOuEQGf5PTIy4DEWeSO",
       "title": "חולם אותך",
