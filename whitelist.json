@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12930,
-  "last_updated": "2026-12-21T20:28:14.040Z",
+  "version": 12931,
+  "last_updated": "2026-12-21T20:28:20.011Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3x590cmDlYh4wBFX3xQF5E",
+      "title": "מכור לדיכאון",
+      "artist": "ניר בנילוש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:28:20.011Z"
+    },
     {
       "id": "78hehy2259cD713OPE9zD0",
       "title": "כסף שחור",
