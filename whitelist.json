@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12918,
-  "last_updated": "2026-12-21T20:27:38.414Z",
+  "version": 12920,
+  "last_updated": "2026-12-21T20:27:44.032Z",
   "artists": [
     {
       "id": "5aWzXpvMnYhpSxKZg6c577",
@@ -6271,6 +6271,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39aja04o9eMO7wdkKjwb5A",
+      "title": "כל הטוב בדרך",
+      "artist": "דודא, Moran Mazor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:44.032Z"
+    },
+    {
+      "id": "75bRrFMW5I6hgIzegoAYzY",
+      "title": "ניגון מרוסטוב (ניגון חב\"ד)",
+      "artist": "Hanan Bar Sela",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:44.032Z"
+    },
     {
       "id": "19SsXIilezD9gzeWgjq6J3",
       "title": "שלם",
