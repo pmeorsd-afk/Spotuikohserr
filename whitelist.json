@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 12904,
-  "last_updated": "2026-12-21T20:27:04.309Z",
+  "version": 12905,
+  "last_updated": "2026-12-21T20:27:09.389Z",
   "artists": [
+    {
+      "id": "5aWzXpvMnYhpSxKZg6c577",
+      "canonical_name": "Matan Ariel",
+      "aliases": [
+        "Matan Ariel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:27:09.389Z"
+    },
     {
       "id": "6L310bNXttyWdOdNTzdTlg",
       "canonical_name": "Rebbe Alter",
