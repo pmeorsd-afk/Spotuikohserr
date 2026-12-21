@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12952,
-  "last_updated": "2026-12-21T20:30:07.052Z",
+  "version": 12953,
+  "last_updated": "2026-12-21T20:30:11.734Z",
   "artists": [
     {
       "id": "3cf7dqqn4W4omVXgFI2YdL",
@@ -6282,6 +6282,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:EGKdJjupo6M",
+      "title": "אברהם פריד - ברכה והצלחה - חביבי - avraham fried - bracha & hatzlacha  - habibi",
+      "artist": "גל פז - gal paz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:30:11.734Z"
+    },
     {
       "id": "youtube:-B08aj6imtc",
       "title": "אברהם פריד - ברכה והצלחה - כשם שאני רוקד -  avraham fried - bracha & hatzlacha  -keshem sheani roked",
