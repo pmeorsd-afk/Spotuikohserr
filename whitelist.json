@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12741,
-  "last_updated": "2026-12-21T20:14:19.548Z",
+  "version": 12744,
+  "last_updated": "2026-12-21T20:14:24.098Z",
   "artists": [
     {
       "id": "3GjHZci0ygJCXXsegk0zx2",
@@ -6128,6 +6128,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xcxyYlURBSY7Ssb8x0NTY",
+      "title": "STAY OUT OF MY F*CKING WAY",
+      "artist": "Dust Revenant",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:24.098Z"
+    },
+    {
+      "id": "07TnWCHrFkvF61GzJuLVt0",
+      "title": "Hard to Say I'm Sorry / Get Away - 2006 Remaster",
+      "artist": "Chicago",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:24.098Z"
+    },
+    {
+      "id": "5072hCBK3Z15qRnTEzd8fy",
+      "title": "Titanium (feat. Sia) - David Guetta & MORTEN Future Rave Remix",
+      "artist": "David Guetta, Sia, MORTEN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:14:24.098Z"
+    },
     {
       "id": "6QrVLwrDzkFmY4zyHTvUby",
       "title": "Just Give Me A Name",
