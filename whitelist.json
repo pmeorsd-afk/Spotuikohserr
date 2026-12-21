@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 12861,
-  "last_updated": "2026-12-21T20:24:29.373Z",
+  "version": 12863,
+  "last_updated": "2026-12-21T20:24:33.697Z",
   "artists": [
     {
       "id": "1jNtlypNXTcOYYsfwwiNAB",
@@ -6172,6 +6172,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kdfjhj9xNkYU0R8xlDy8k",
+      "title": "6 Man",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:33.697Z"
+    },
+    {
+      "id": "2u9S9JJ6hTZS3Vf22HOZKg",
+      "title": "NOKIA",
+      "artist": "Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-21T20:24:33.697Z"
+    },
     {
       "id": "00hTz6g3nX3fK2AzmuNWbP",
       "title": "ניגון לשבת ויום טוב (חב\"ד)",
