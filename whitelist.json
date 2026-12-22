@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13052,
-  "last_updated": "2026-12-22T19:13:10.004Z",
+  "version": 13054,
+  "last_updated": "2026-12-22T19:13:15.697Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:uQQqRejAONA",
+      "title": "נגיל ונשיש בזאת התורה, הקפות שניות הר המור התש''פ",
+      "artist": "אושרית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:15.697Z"
+    },
+    {
+      "id": "youtube:CewnA-mxhT0",
+      "title": "פיקודי ה' ישרים, הקפות שניות הר המור התש''פ",
+      "artist": "אושרית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:15.697Z"
+    },
     {
       "id": "2qo7N1eoLnFW4Fvc4OWioz",
       "title": "Queen Almighty",
