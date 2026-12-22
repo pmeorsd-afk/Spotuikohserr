@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13300,
-  "last_updated": "2026-12-22T21:06:23.335Z",
+  "version": 13302,
+  "last_updated": "2026-12-22T21:06:27.980Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2oKOGvdJ5BQEiguaSQJJpc",
+      "title": "Your Latest Trick - Remastered 1996",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:27.980Z"
+    },
+    {
+      "id": "6pXGY771MAKunmqHUCe71F",
+      "title": "Our Story",
+      "artist": "Shaindy Plotzker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:27.980Z"
+    },
     {
       "id": "7EMQ9Na2fDz8qAEYW5ZZAc",
       "title": "Eitz Chaim",
