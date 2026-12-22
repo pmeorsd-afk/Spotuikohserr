@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13157,
-  "last_updated": "2026-12-22T19:27:16.362Z",
+  "version": 13158,
+  "last_updated": "2026-12-22T19:27:21.098Z",
   "artists": [
     {
       "id": "4GaOINvoMK171TVa141Zct",
@@ -6370,6 +6370,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4BdHd0nsQPorYhevVV6Hiu",
+      "title": "Ba'Layla (At Night)",
+      "artist": "Idan Raichel, Idan Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:27:21.098Z"
+    },
     {
       "id": "1zu2GKHPJIsUu80SUJX4H4",
       "title": "Devil Doesn’t Bargain",
