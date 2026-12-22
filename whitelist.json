@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13064,
-  "last_updated": "2026-12-22T19:13:45.161Z",
+  "version": 13067,
+  "last_updated": "2026-12-22T19:13:50.605Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hEl2wrneFEJbJ6SDYWd2f",
+      "title": "Not Afraid",
+      "artist": "Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:50.605Z"
+    },
+    {
+      "id": "6H0gZ1R4W9tIbb6HVvjNEe",
+      "title": "Acapulco",
+      "artist": "Jason Derulo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:50.605Z"
+    },
+    {
+      "id": "6Dy1jexKYriXAVG6evyUTJ",
+      "title": "OUT OUT (feat. Charli XCX & Saweetie)",
+      "artist": "Joel Corry, Jax Jones, Charli xcx, Saweetie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:50.605Z"
+    },
     {
       "id": "2ye824NM1m7Nc2UPXtwZjL",
       "title": "When I'm Gone",
