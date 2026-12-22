@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13287,
-  "last_updated": "2026-12-22T20:27:16.797Z",
+  "version": 13289,
+  "last_updated": "2026-12-22T20:27:21.680Z",
   "artists": [
+    {
+      "id": "484M5h2pbg6VLCFKSc23QS",
+      "canonical_name": "Zalman Goldstein",
+      "aliases": [
+        "Zalman Goldstein"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T20:27:21.680Z"
+    },
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
       "canonical_name": "Daniel Zamir",
@@ -6403,6 +6414,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6UZ7uN0Pl0pbC6tPZEiWil",
+      "title": "L’chatchila Ariber",
+      "artist": "Zalman Goldstein, Yaron Gershovsky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T20:27:21.680Z"
+    },
     {
       "id": "02oX1ZLZK8jqbGYKOI92CX",
       "title": "עושה רק מה שבא לך",
