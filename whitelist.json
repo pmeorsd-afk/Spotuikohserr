@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13315,
-  "last_updated": "2026-12-22T21:31:03.528Z",
+  "version": 13316,
+  "last_updated": "2026-12-22T21:31:08.526Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xUidcp85I1M43cdp1Vyhv",
+      "title": "לב ליבי",
+      "artist": "Sarit Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:31:08.526Z"
+    },
     {
       "id": "3elV4E1GOKfF0MVRgdp6eU",
       "title": "Brothers In Arms - Remastered 1996",
