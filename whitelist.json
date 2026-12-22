@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13097,
-  "last_updated": "2026-12-22T19:15:08.867Z",
+  "version": 13100,
+  "last_updated": "2026-12-22T19:15:13.602Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wpeJlEIXa6gn7RFFrnmWq",
+      "title": "Adeies Fevgoune Oi Nychtes",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:13.602Z"
+    },
+    {
+      "id": "114y6mYBzuec5xUBUZ56lg",
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "artist": "Le Pedre",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:13.602Z"
+    },
+    {
+      "id": "00TRzeGUPn4q0LEHkN6VOb",
+      "title": "Odos Anapafseos Kleisti",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:13.602Z"
+    },
     {
       "id": "3378ECXVAbsjTMKiimsZp1",
       "title": "The Riddle - Steve Modana Radio Edit",
