@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13106,
-  "last_updated": "2026-12-22T19:15:24.547Z",
+  "version": 13108,
+  "last_updated": "2026-12-22T19:15:29.882Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5uIc2G8taAHgjpXKoEnYrk",
+      "title": "פרח שלי",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:29.882Z"
+    },
+    {
+      "id": "1eGlStOBtFJ6Oc4hhN5tUR",
+      "title": "Shivers - Ofenbach Remix",
+      "artist": "Ed Sheeran, Ofenbach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:29.882Z"
+    },
     {
       "id": "3HBhfGriMSanRs1t2rAwm5",
       "title": "Tis Gerakinas Gios",
