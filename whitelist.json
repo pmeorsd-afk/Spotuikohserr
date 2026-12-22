@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13303,
-  "last_updated": "2026-12-22T21:06:37.335Z",
+  "version": 13305,
+  "last_updated": "2026-12-22T21:06:42.815Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1l3r8CW2E6GvzF6a0HY34X",
+      "title": "One More Miracle",
+      "artist": "Chayala Neuhaus, Gavriel Pelcovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:42.815Z"
+    },
+    {
+      "id": "1Bc6OLlcZTvGU9frgyNAQQ",
+      "title": "НА ВОКАЛ",
+      "artist": "Yofu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:42.815Z"
+    },
     {
       "id": "5aS1IQpcM71wagQObbEYny",
       "title": "Konichiwa (feat. Boulevard Depo)",
