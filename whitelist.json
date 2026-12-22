@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13325,
-  "last_updated": "2026-12-22T22:02:18.240Z",
+  "version": 13326,
+  "last_updated": "2026-12-22T22:02:23.467Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CQQBWqFfROA5RWyY04ifv",
+      "title": "Diamond Girl",
+      "artist": "Seals and Crofts",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T22:02:23.467Z"
+    },
     {
       "id": "1bloF1LHgUVvPJLxrzxgu7",
       "title": "Automobile",
