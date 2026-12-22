@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13146,
-  "last_updated": "2026-12-22T19:17:14.145Z",
+  "version": 13147,
+  "last_updated": "2026-12-22T19:17:18.255Z",
   "artists": [
     {
       "id": "0tvzwuFOQdJ1aiNDo7FuTn",
@@ -6359,6 +6359,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:qgIJw51dcmY",
+      "title": "פאפית",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:17:18.255Z"
+    },
     {
       "id": "6z22k6NHF9ZdoN6IVWFbe1",
       "title": "ALL WE GOT",
