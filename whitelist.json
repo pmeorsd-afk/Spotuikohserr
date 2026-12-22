@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13151,
-  "last_updated": "2026-12-22T19:17:23.681Z",
+  "version": 13152,
+  "last_updated": "2026-12-22T19:17:28.530Z",
   "artists": [
     {
       "id": "0tvzwuFOQdJ1aiNDo7FuTn",
@@ -6359,6 +6359,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zSS3lkVdUjkeJzZWN2zcG",
+      "title": "ידיים למעלה על הראש שירים לתינוקות לשינה",
+      "artist": "kfir kaikov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:17:28.530Z"
+    },
     {
       "id": "2wnjSnOqw4sr3xANphyNVH",
       "title": "באביב",
