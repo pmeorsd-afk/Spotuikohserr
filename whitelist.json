@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13108,
-  "last_updated": "2026-12-22T19:15:29.882Z",
+  "version": 13110,
+  "last_updated": "2026-12-22T19:15:34.891Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63bWXWGcWnRQvdS8bJWdkB",
+      "title": "Love Again (feat. Alida)",
+      "artist": "Alok, Alida",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:34.891Z"
+    },
+    {
+      "id": "3vrm4dNThrhQ0BArrLIUOV",
+      "title": "Somebody's Watching Me",
+      "artist": "Chico Rose, 71 Digits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:34.891Z"
+    },
     {
       "id": "5uIc2G8taAHgjpXKoEnYrk",
       "title": "פרח שלי",
