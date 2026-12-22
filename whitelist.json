@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13186,
-  "last_updated": "2026-12-22T19:35:37.599Z",
+  "version": 13187,
+  "last_updated": "2026-12-22T19:35:49.040Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0P7DoyGrr4Wp9w5TotEtUC",
+      "title": "The Weight - Remastered 2000",
+      "artist": "The Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:35:49.040Z"
+    },
     {
       "id": "11lckgA0yqpqFxM3ZqY592",
       "title": "Unstoppable",
