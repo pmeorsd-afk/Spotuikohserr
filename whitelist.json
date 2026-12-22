@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13196,
-  "last_updated": "2026-12-22T19:37:02.296Z",
+  "version": 13198,
+  "last_updated": "2026-12-22T19:37:06.753Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2E3WHJXbZw6cAIK7Z1zDef",
+      "title": "Astronomy Domine - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:06.753Z"
+    },
+    {
+      "id": "1dBubDq1rKvxmPAWN2dXmC",
+      "title": "Shine On You Crazy Diamond (Pts. 1-5, 7) - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:06.753Z"
+    },
     {
       "id": "2NbQjXSAG9LsCpRiiI0tqx",
       "title": "אני כאן לשבור",
