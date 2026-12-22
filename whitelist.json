@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13033,
-  "last_updated": "2026-12-22T19:11:33.734Z",
+  "version": 13034,
+  "last_updated": "2026-12-22T19:11:38.501Z",
   "artists": [
     {
       "id": "4l7K2cpStEPDZ1nFKMvczg",
@@ -6337,6 +6337,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:JV_rI42qM0g",
+      "title": "אייל גולן ומשה פרץ  - הולכים להשתגע",
+      "artist": "אייל גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:11:38.501Z"
+    },
     {
       "id": "youtube:rukP-7E7AuU",
       "title": "אייל גולן וזוהר ארגוב  - אל נבקש",
