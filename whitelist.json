@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13167,
-  "last_updated": "2026-12-22T19:28:21.741Z",
+  "version": 13170,
+  "last_updated": "2026-12-22T19:28:26.129Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XJFGomU9kUYgYACakY0DJ",
+      "title": "I'm Alive",
+      "artist": "Jerome, HUTS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:28:26.129Z"
+    },
+    {
+      "id": "1wEftV88LMYYqsA3Jx9aNN",
+      "title": "Infinity",
+      "artist": "Niels Van Gogh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:28:26.129Z"
+    },
+    {
+      "id": "5wcCJMy11lL5bRFfOZIs7P",
+      "title": "Lama Ze Magi'a Lanu (Why Do We Deserve It)",
+      "artist": "Idan Raichel, Berry Sakharof",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:28:26.129Z"
+    },
     {
       "id": "2975TmMyIryVKoDqSVHY6E",
       "title": "שיר געגוע לכאן",
