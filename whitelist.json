@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13318,
-  "last_updated": "2026-12-22T22:01:37.632Z",
+  "version": 13319,
+  "last_updated": "2026-12-22T22:01:43.245Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HtCaD8SkNbjy3TrEcS4Km",
+      "title": "Glass House",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T22:01:43.245Z"
+    },
     {
       "id": "0lwUIYJfWGB8qUEAJtYfb6",
       "title": "Broken Bones",
