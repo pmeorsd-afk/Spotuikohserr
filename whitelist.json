@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13326,
-  "last_updated": "2026-12-22T22:02:23.467Z",
+  "version": 13327,
+  "last_updated": "2026-12-22T22:02:28.798Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OdpZeTpnbqPqBrclk2pib",
+      "title": "Vor í Vaglaskógi",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T22:02:28.798Z"
+    },
     {
       "id": "7CQQBWqFfROA5RWyY04ifv",
       "title": "Diamond Girl",
