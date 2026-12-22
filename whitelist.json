@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13268,
-  "last_updated": "2026-12-22T19:40:15.665Z",
+  "version": 13271,
+  "last_updated": "2026-12-22T19:40:20.540Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2l4NJvFLVVNVTCro5gzAGW",
+      "title": "Tov Lehodos",
+      "artist": "Aressi Pro, Shalheves Boys Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:40:20.540Z"
+    },
+    {
+      "id": "65PYwyPsEkS95gybKFdfnd",
+      "title": "Adelante - Cosmic Gate Remix",
+      "artist": "Sash!, Cosmic Gate",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:40:20.540Z"
+    },
+    {
+      "id": "1xWsg53VIHw0iTTDAGHJ4Q",
+      "title": "For An Angel - Radio Edit",
+      "artist": "Paul van Dyk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:40:20.540Z"
+    },
     {
       "id": "6Mk1QJDRrKniBUQjMraulM",
       "title": "פתאום מצאתי בך",
