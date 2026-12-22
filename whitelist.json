@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13242,
-  "last_updated": "2026-12-22T19:39:00.191Z",
+  "version": 13245,
+  "last_updated": "2026-12-22T19:39:05.601Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5gflgO9EPbIBf16n5TKnQS",
+      "title": "Yo Voy (feat. Daddy Yankee)",
+      "artist": "Zion & Lennox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:05.601Z"
+    },
+    {
+      "id": "0YHqmcZ2NmFhdzzovp0NEc",
+      "title": "Time - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:05.601Z"
+    },
+    {
+      "id": "3ElGRG3DqSzzkh1b2wnbzf",
+      "title": "We Could Be Together (feat. Daddy DJ)",
+      "artist": "Gabry Ponte, LUM!X, Daddy DJ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:05.601Z"
+    },
     {
       "id": "0qGpyOnQH0u1gr4UqLeBcP",
       "title": "On the Run - Live",
