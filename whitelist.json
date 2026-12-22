@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13182,
-  "last_updated": "2026-12-22T19:35:21.728Z",
+  "version": 13184,
+  "last_updated": "2026-12-22T19:35:26.686Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5k2N7717y8t6PnCIL0rvpT",
+      "title": "I Want You To Stay",
+      "artist": "Steve Lima, BIG TIM, HEART FX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:35:26.686Z"
+    },
+    {
+      "id": "3OgblJIfPnkkJnMZgg2jIi",
+      "title": "Ze Tsedal",
+      "artist": "Teddy Afro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:35:26.686Z"
+    },
     {
       "id": "6jexgSaPUkh6tbZLg5b9V9",
       "title": "Join Me",
