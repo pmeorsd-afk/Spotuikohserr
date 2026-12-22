@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13209,
-  "last_updated": "2026-12-22T19:37:30.977Z",
+  "version": 13212,
+  "last_updated": "2026-12-22T19:37:36.397Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WbdgsuGoayz7cF9Sle6hG",
+      "title": "דמייני - לייב קיסריה",
+      "artist": "Tamir Gal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:36.397Z"
+    },
+    {
+      "id": "0Uy1VmHJOqQlEkSyYfs5mO",
+      "title": "Hey You - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:36.397Z"
+    },
+    {
+      "id": "623ksTnhULpynmoBs58Zig",
+      "title": "massacre",
+      "artist": "juno",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:36.397Z"
+    },
     {
       "id": "6JTYg0H6jvDMtpnP11NpE0",
       "title": "Coming Back to Life - Live",
