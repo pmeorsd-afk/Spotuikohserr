@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13308,
-  "last_updated": "2026-12-22T21:06:53.317Z",
+  "version": 13310,
+  "last_updated": "2026-12-22T21:06:57.764Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43rov86Q6tMa2EwbYGdTv3",
+      "title": "Only Love",
+      "artist": "Waterbury Mesivta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:57.764Z"
+    },
+    {
+      "id": "1Q3MNBT2ASTkAg45bXMEZs",
+      "title": "Nike Air Max",
+      "artist": "Kabe, Opiat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:57.764Z"
+    },
     {
       "id": "4dHOgrFlbfekCozBNwy9li",
       "title": "Why Worry - Remastered 1996",
