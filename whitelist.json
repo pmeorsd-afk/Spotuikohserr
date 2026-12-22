@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13240,
-  "last_updated": "2026-12-22T19:38:54.931Z",
+  "version": 13242,
+  "last_updated": "2026-12-22T19:39:00.191Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0qGpyOnQH0u1gr4UqLeBcP",
+      "title": "On the Run - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:00.191Z"
+    },
+    {
+      "id": "34nGE6mZaLxyFaXKPpZiDC",
+      "title": "O Paliatzis",
+      "artist": "Stratos Dionisiou",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:00.191Z"
+    },
     {
       "id": "3imr3YB9LhT3W2BHsQ8hpK",
       "title": "Breathe (In the Air) - Live",
