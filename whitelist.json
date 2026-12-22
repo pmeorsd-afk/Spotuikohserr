@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 13017,
-  "last_updated": "2026-12-22T19:10:26.637Z",
+  "version": 13020,
+  "last_updated": "2026-12-22T19:10:31.845Z",
   "artists": [
+    {
+      "id": "4XdOpz6zuv1RVFz3qxiDQQ",
+      "canonical_name": "דור אסרף",
+      "aliases": [
+        "דור אסרף"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:10:31.845Z"
+    },
+    {
+      "id": "2xtaNSwxsq7J1poMUuiIvx",
+      "canonical_name": "שמוליק ברגר",
+      "aliases": [
+        "שמוליק ברגר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:10:31.845Z"
+    },
     {
       "id": "11yKMAaRDwhQYO2WhZAlTt",
       "canonical_name": "חיים חג'בי",
@@ -6304,6 +6326,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:agsMg0SOGqM",
+      "title": "Toba (Never Again)",
+      "artist": "Abdel Halim Hafez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:10:31.845Z"
+    },
     {
       "id": "2MKUbT69ADRKyHjL06fJrw",
       "title": "כאב של לוחמים",
