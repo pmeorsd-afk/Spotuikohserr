@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13324,
-  "last_updated": "2026-12-22T22:02:10.679Z",
+  "version": 13325,
+  "last_updated": "2026-12-22T22:02:18.240Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1bloF1LHgUVvPJLxrzxgu7",
+      "title": "Automobile",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T22:02:18.240Z"
+    },
     {
       "id": "7n7e1n88Af5ShpB31SgaOc",
       "title": "בא לי - Acapella",
