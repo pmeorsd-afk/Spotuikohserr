@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13128,
-  "last_updated": "2026-12-22T19:16:30.302Z",
+  "version": 13131,
+  "last_updated": "2026-12-22T19:16:35.580Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02KZGdpFh1DZbum1jF4LoA",
+      "title": "Dear God",
+      "artist": "Confetti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:16:35.580Z"
+    },
+    {
+      "id": "4lKPdXaFJsNYfPMxlEkvgh",
+      "title": "עד סוף העולם - Live",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:16:35.580Z"
+    },
+    {
+      "id": "3JhgPs7rbmzLBWRvHlel8U",
+      "title": "Bad Memories",
+      "artist": "MEDUZA, James Carter, Elley Duhé, FAST BOY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:16:35.580Z"
+    },
     {
       "id": "3AhXZa8sUQht0UEdBJgpGc",
       "title": "Like a Rolling Stone",
