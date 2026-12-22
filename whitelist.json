@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13161,
-  "last_updated": "2026-12-22T19:28:00.367Z",
+  "version": 13163,
+  "last_updated": "2026-12-22T19:28:04.827Z",
   "artists": [
     {
       "id": "7wCViOhA0Yp7lOwZUqEYJJ",
@@ -6381,6 +6381,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DDSybqFRqa8Gq9xVP0SlP",
+      "title": "Dancing with Tears in My Eyes",
+      "artist": "Beachbag",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:28:04.827Z"
+    },
+    {
+      "id": "5yEbjhnabq9cd4VUtPnlEk",
+      "title": "היום - הרמיקס הרשמי",
+      "artist": "משה קליין, יהודה מור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:28:04.827Z"
+    },
     {
       "id": "3w8hCGwjGB2S4J73p9YUQZ",
       "title": "המשורר",
