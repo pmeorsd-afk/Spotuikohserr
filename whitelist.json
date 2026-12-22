@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13250,
-  "last_updated": "2026-12-22T19:39:33.225Z",
+  "version": 13253,
+  "last_updated": "2026-12-22T19:39:38.149Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vWbaoRAG0INnakzFlHJb8",
+      "title": "Protect Your Mind (Braveheart) - Vocal Mix",
+      "artist": "DJ Sakin & Friends",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:38.149Z"
+    },
+    {
+      "id": "0itEjLbHTHnHnsZtENbaXa",
+      "title": "The Wave - 7” Mix",
+      "artist": "Cosmic Gate",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:38.149Z"
+    },
+    {
+      "id": "294bZQoJEueD2ys3wrNDmI",
+      "title": "Airwave - Radio Vocal Edit",
+      "artist": "Rank 1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:39:38.149Z"
+    },
     {
       "id": "5MV3NO1N756DFCoyjVWih6",
       "title": "I Was Made For Lovin' You",
