@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13155,
-  "last_updated": "2026-12-22T19:17:43.453Z",
+  "version": 13156,
+  "last_updated": "2026-12-22T19:17:49.058Z",
   "artists": [
     {
       "id": "4GaOINvoMK171TVa141Zct",
@@ -6370,6 +6370,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7feibiamGseDxfVb6B0KV0",
+      "title": "Shine Your Light",
+      "artist": "Moshe Zilberberg, BENI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:17:49.058Z"
+    },
     {
       "id": "5fdIJT3bfKXONAneIKxBYg",
       "title": "אצא לי השוקה שירים לילדים",
