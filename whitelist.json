@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13203,
-  "last_updated": "2026-12-22T19:37:16.786Z",
+  "version": 13205,
+  "last_updated": "2026-12-22T19:37:21.635Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5IqDjOmhJFoLiO7IxE7ryz",
+      "title": "שר אייל גולן",
+      "artist": "Haim Ifargan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:21.635Z"
+    },
+    {
+      "id": "7aJ5fdgwfzo0tyaOGtxf9Y",
+      "title": "Nihavend oriental",
+      "artist": "Gafarov Ensemble",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:21.635Z"
+    },
     {
       "id": "62a4P1ZKVOzOjrtBnIMVh8",
       "title": "Learning to Fly - Live",
