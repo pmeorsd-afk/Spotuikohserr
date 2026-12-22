@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13290,
-  "last_updated": "2026-12-22T21:01:27.433Z",
+  "version": 13291,
+  "last_updated": "2026-12-22T21:01:31.754Z",
   "artists": [
     {
       "id": "484M5h2pbg6VLCFKSc23QS",
@@ -6414,6 +6414,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xNpsWUHMrBvWNiQc3HAiK",
+      "title": "Change On The Rise",
+      "artist": "Avi Kaplan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:01:31.754Z"
+    },
     {
       "id": "7tySfDFfBiCjraLdoy6In5",
       "title": "Put It on Me",
