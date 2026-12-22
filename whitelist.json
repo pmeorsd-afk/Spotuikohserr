@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13188,
-  "last_updated": "2026-12-22T19:36:01.045Z",
+  "version": 13189,
+  "last_updated": "2026-12-22T19:36:05.785Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6P6QEqvpJveXaxVHWIhctz",
+      "title": "Love",
+      "artist": "Kouz1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:36:05.785Z"
+    },
     {
       "id": "3noTJr7Y1fYqCCn59GTzbA",
       "title": "Geschwindigkeitsrausch (Refueld)",
