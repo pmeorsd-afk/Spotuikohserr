@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13051,
-  "last_updated": "2026-12-22T19:13:04.432Z",
+  "version": 13052,
+  "last_updated": "2026-12-22T19:13:10.004Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qo7N1eoLnFW4Fvc4OWioz",
+      "title": "Queen Almighty",
+      "artist": "LIMIC, Repulse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:10.004Z"
+    },
     {
       "id": "4KFApMwH7gJpwXWzfZEpy4",
       "title": "Without you",
