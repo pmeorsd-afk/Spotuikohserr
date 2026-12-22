@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13039,
-  "last_updated": "2026-12-22T19:12:40.012Z",
+  "version": 13040,
+  "last_updated": "2026-12-22T19:12:44.949Z",
   "artists": [
     {
       "id": "4l7K2cpStEPDZ1nFKMvczg",
@@ -6337,6 +6337,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2tvyQFhsMMCwqf8eiF9dvB",
+      "title": "מטוס כחול",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:44.949Z"
+    },
     {
       "id": "52c3bK5qkiF2n5fQiZZymr",
       "title": "Native Tribal Flute Backing Track In Am",
