@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13294,
-  "last_updated": "2026-12-22T21:06:07.096Z",
+  "version": 13295,
+  "last_updated": "2026-12-22T21:06:12.772Z",
   "artists": [
     {
       "id": "484M5h2pbg6VLCFKSc23QS",
@@ -6414,6 +6414,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Yj9Orcgt16yMgHs9rRg6s",
+      "title": "Beinuni",
+      "artist": "Zalman Goldstein, Yaron Gershovsky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:12.772Z"
+    },
     {
       "id": "2E6TygpuJoN2GbxxH9gGaF",
       "title": "Y'HEY (SILNT VIP)",
