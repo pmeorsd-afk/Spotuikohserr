@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13118,
-  "last_updated": "2026-12-22T19:16:08.384Z",
+  "version": 13120,
+  "last_updated": "2026-12-22T19:16:14.634Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NQ7JWnWyt8mcZ61FzjWRX",
+      "title": "מחרוזת תמיד אוהב אותי",
+      "artist": "ישראל אס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:16:14.634Z"
+    },
     {
       "id": "0yypWvv9Tpq68vh0AFMtc4",
       "title": "Filtertraces - Astral Projection Remix",
@@ -105263,6 +105272,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-22T19:11:22.908Z"
+    },
+    {
+      "id": "08dd3836d8b159d548e88b8c463ed5a6ff65b031ea9657a2",
+      "url": "https://i.scdn.co/image/ab67616d0000b273abb7ee819af2afacc7e5eece",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-22T19:16:14.634Z"
     }
   ],
   "search_images": [
