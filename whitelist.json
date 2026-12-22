@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13178,
-  "last_updated": "2026-12-22T19:34:37.268Z",
+  "version": 13179,
+  "last_updated": "2026-12-22T19:34:41.701Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XRU4KNFJdvxaatGOOCbCh",
+      "title": "עדיין ריק - מתוך מופע העשור של נתן גושן",
+      "artist": "Nathan Goshen, Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:34:41.701Z"
+    },
     {
       "id": "0kW7NQraFEyAhXqaE4cZG0",
       "title": "Flesh",
