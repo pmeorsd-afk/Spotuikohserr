@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13320,
-  "last_updated": "2026-12-22T22:01:47.752Z",
+  "version": 13321,
+  "last_updated": "2026-12-22T22:01:53.033Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7d9sZF7jmepe2EYdETlNWK",
+      "title": "Hot Blood",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T22:01:53.033Z"
+    },
     {
       "id": "7xQAfvXzm3AkraOtGPWIZg",
       "title": "Wow.",
