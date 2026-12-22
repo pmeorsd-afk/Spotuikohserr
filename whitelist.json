@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13041,
-  "last_updated": "2026-12-22T19:12:49.771Z",
+  "version": 13046,
+  "last_updated": "2026-12-22T19:12:55.206Z",
   "artists": [
     {
       "id": "4l7K2cpStEPDZ1nFKMvczg",
@@ -6337,6 +6337,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2yYTX1OB9yHTJzBPbPCRLy",
+      "title": "Belle âme-soeur",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:55.206Z"
+    },
+    {
+      "id": "1h56GTC2Cj5aMrPlhABXWT",
+      "title": "Shamil (Arr. for String Quartet)",
+      "artist": "Israel Edelson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:55.206Z"
+    },
+    {
+      "id": "4sDbTF1BfdDiuWVEMFbEm2",
+      "title": "One of Us Cannot Be Wrong",
+      "artist": "Leonard Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:55.206Z"
+    },
+    {
+      "id": "7t2W7yHX8T57aOIP7abBjB",
+      "title": "Master Song",
+      "artist": "Leonard Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:55.206Z"
+    },
+    {
+      "id": "7sVieGH7YDJXSYbiQZxQ4F",
+      "title": "בקטן",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:55.206Z"
+    },
     {
       "id": "4IK04AV30ANmC1wkw9ekv7",
       "title": "מחשבות על אהבה - Live",
