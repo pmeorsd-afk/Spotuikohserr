@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13158,
-  "last_updated": "2026-12-22T19:27:21.098Z",
+  "version": 13159,
+  "last_updated": "2026-12-22T19:27:51.261Z",
   "artists": [
     {
       "id": "4GaOINvoMK171TVa141Zct",
@@ -6370,6 +6370,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6z2XZJZgukDduBFE145bRN",
+      "title": "עלה קטן",
+      "artist": "אברהם פריד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:27:51.261Z"
+    },
     {
       "id": "4BdHd0nsQPorYhevVV6Hiu",
       "title": "Ba'Layla (At Night)",
