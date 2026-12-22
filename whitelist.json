@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13266,
-  "last_updated": "2026-12-22T19:40:10.420Z",
+  "version": 13268,
+  "last_updated": "2026-12-22T19:40:15.665Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Mk1QJDRrKniBUQjMraulM",
+      "title": "פתאום מצאתי בך",
+      "artist": "Nati Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:40:15.665Z"
+    },
+    {
+      "id": "1hChLdk0hBQbapbpVUVlNa",
+      "title": "Ayla Pt. 2",
+      "artist": "Ayla",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:40:15.665Z"
+    },
     {
       "id": "7drPJVS1muhACHNkmJ6eGR",
       "title": "Yaaleh",
