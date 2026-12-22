@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13115,
-  "last_updated": "2026-12-22T19:15:57.173Z",
+  "version": 13116,
+  "last_updated": "2026-12-22T19:16:03.142Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0SaBCn3aI5XDXxo80P3gj4",
+      "title": "Love Again - GARABATTO Remix",
+      "artist": "Dua Lipa, GARABATTO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:16:03.142Z"
+    },
     {
       "id": "3P3i2ratUjex3HJEF8aAVi",
       "title": "Hurricane",
