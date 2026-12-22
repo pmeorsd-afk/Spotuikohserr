@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13142,
-  "last_updated": "2026-12-22T19:16:58.199Z",
+  "version": 13143,
+  "last_updated": "2026-12-22T19:17:03.744Z",
   "artists": [
     {
       "id": "0tvzwuFOQdJ1aiNDo7FuTn",
@@ -6359,6 +6359,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5irH5ULRE2oX1dxzbuYtcD",
+      "title": "עיניה קראו לי",
+      "artist": "Avner Gadasi, Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:17:03.744Z"
+    },
     {
       "id": "2HUMYTcDpRLFV5LyvXzpbC",
       "title": "The 13th Track",
