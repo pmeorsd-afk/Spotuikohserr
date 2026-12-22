@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13229,
-  "last_updated": "2026-12-22T19:38:17.148Z",
+  "version": 13232,
+  "last_updated": "2026-12-22T19:38:21.659Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xYfMvcW6mxovxA4o3dEu3",
+      "title": "Mind Games",
+      "artist": "Sickick",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:38:21.659Z"
+    },
+    {
+      "id": "2u6GbfSPVYUpvWGshUwLEA",
+      "title": "מתקרבת מתרחקת",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:38:21.659Z"
+    },
+    {
+      "id": "1Pt2STlAgfB1CiEV8mf3CN",
+      "title": "Prince Ali",
+      "artist": "Will Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:38:21.659Z"
+    },
     {
       "id": "2JJm74HbmtkhBPSqxWeq9T",
       "title": "void - slowed",
