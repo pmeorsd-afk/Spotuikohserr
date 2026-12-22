@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13152,
-  "last_updated": "2026-12-22T19:17:28.530Z",
+  "version": 13153,
+  "last_updated": "2026-12-22T19:17:38.977Z",
   "artists": [
+    {
+      "id": "4GaOINvoMK171TVa141Zct",
+      "canonical_name": "kfir kaikov",
+      "aliases": [
+        "kfir kaikov"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:17:38.977Z"
+    },
     {
       "id": "0tvzwuFOQdJ1aiNDo7FuTn",
       "canonical_name": "Meilech Halpern",
