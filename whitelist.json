@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13046,
-  "last_updated": "2026-12-22T19:12:55.206Z",
+  "version": 13048,
+  "last_updated": "2026-12-22T19:12:59.840Z",
   "artists": [
     {
       "id": "4l7K2cpStEPDZ1nFKMvczg",
@@ -6337,6 +6337,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5vdt51rPt4Zfuq7k9Ti2u6",
+      "title": "Nigun Hychono",
+      "artist": "Richard W Samuels",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:59.840Z"
+    },
+    {
+      "id": "4C1KNi6bvk41mKgiXmo4Vi",
+      "title": "Nigun L’shabbos V’yom Tov II",
+      "artist": "Shoshana Michel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:12:59.840Z"
+    },
     {
       "id": "2yYTX1OB9yHTJzBPbPCRLy",
       "title": "Belle âme-soeur",
