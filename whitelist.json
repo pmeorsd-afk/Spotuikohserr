@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13298,
-  "last_updated": "2026-12-22T21:06:18.233Z",
+  "version": 13300,
+  "last_updated": "2026-12-22T21:06:23.335Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7EMQ9Na2fDz8qAEYW5ZZAc",
+      "title": "Eitz Chaim",
+      "artist": "Simcha Leiner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:23.335Z"
+    },
+    {
+      "id": "0ZMwaO1oWBG9ZOip0iBp8h",
+      "title": "הדרך הביתה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:23.335Z"
+    },
     {
       "id": "4DDyybdhC9su038YIG6JDj",
       "title": "So Far Away - Remastered 1996",
