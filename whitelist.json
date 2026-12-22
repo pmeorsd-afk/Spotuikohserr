@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13295,
-  "last_updated": "2026-12-22T21:06:12.772Z",
+  "version": 13298,
+  "last_updated": "2026-12-22T21:06:18.233Z",
   "artists": [
+    {
+      "id": "35uVMdMrz6sBxOxuAVcYum",
+      "canonical_name": "Yaron Gershovsky",
+      "aliases": [
+        "Yaron Gershovsky"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:18.233Z"
+    },
     {
       "id": "484M5h2pbg6VLCFKSc23QS",
       "canonical_name": "Zalman Goldstein",
@@ -6414,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DDyybdhC9su038YIG6JDj",
+      "title": "So Far Away - Remastered 1996",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:18.233Z"
+    },
+    {
+      "id": "4nFNJmjfgBF7jwv2oBC45b",
+      "title": "Money For Nothing - Remastered 1996",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:18.233Z"
+    },
     {
       "id": "4Yj9Orcgt16yMgHs9rRg6s",
       "title": "Beinuni",
