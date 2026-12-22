@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13217,
-  "last_updated": "2026-12-22T19:37:52.454Z",
+  "version": 13219,
+  "last_updated": "2026-12-22T19:37:57.167Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3dYLy9OiHwB2eIxYAt6uu5",
+      "title": "את המחר שלי",
+      "artist": "יקיר לנקרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:57.167Z"
+    },
+    {
+      "id": "1qCceavpZoZQRqcdEqCoVS",
+      "title": "צא מן העיר",
+      "artist": "Amir Dadon, השירים של דניאלי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:57.167Z"
+    },
     {
       "id": "2StaHvXQpcMaJvC7OyS25X",
       "title": "Lo Que Tiene",
