@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13094,
-  "last_updated": "2026-12-22T19:15:02.856Z",
+  "version": 13097,
+  "last_updated": "2026-12-22T19:15:08.867Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3378ECXVAbsjTMKiimsZp1",
+      "title": "The Riddle - Steve Modana Radio Edit",
+      "artist": "Marc Korn, Jaycee Madoxx, Steve Modana",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:08.867Z"
+    },
+    {
+      "id": "079AKYKb22w9nw28YDzlIq",
+      "title": "Tragoudo",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:08.867Z"
+    },
+    {
+      "id": "4dq7XLDmFHNwc1yqL339qT",
+      "title": "Wake Me Up In Paris",
+      "artist": "Anthony Keyrouz, Paradigm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:15:08.867Z"
+    },
     {
       "id": "youtube:KzD8Pmrx948",
       "title": "No Estuviste En Lo Malo",
