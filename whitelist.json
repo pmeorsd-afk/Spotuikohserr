@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13314,
-  "last_updated": "2026-12-22T21:26:47.747Z",
+  "version": 13315,
+  "last_updated": "2026-12-22T21:31:03.528Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3elV4E1GOKfF0MVRgdp6eU",
+      "title": "Brothers In Arms - Remastered 1996",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:31:03.528Z"
+    },
     {
       "id": "0bhI3m82sAax3LVDpuqaWu",
       "title": "One World - Remastered 1996",
