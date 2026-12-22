@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13159,
-  "last_updated": "2026-12-22T19:27:51.261Z",
+  "version": 13160,
+  "last_updated": "2026-12-22T19:27:55.849Z",
   "artists": [
+    {
+      "id": "7wCViOhA0Yp7lOwZUqEYJJ",
+      "canonical_name": "אברהם פריד",
+      "aliases": [
+        "אברהם פריד"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:27:55.849Z"
+    },
     {
       "id": "4GaOINvoMK171TVa141Zct",
       "canonical_name": "kfir kaikov",
