@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13213,
-  "last_updated": "2026-12-22T19:37:41.844Z",
+  "version": 13216,
+  "last_updated": "2026-12-22T19:37:47.621Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3LqBeDGVNO750J421XVIcH",
+      "title": "Sorrow - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:47.621Z"
+    },
+    {
+      "id": "280guu3JtoUGcuRUMKv8g9",
+      "title": "A Great Day for Freedom - Live",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:47.621Z"
+    },
+    {
+      "id": "28vzyEPEBlN6HiJRUqWQzz",
+      "title": "לך איתה",
+      "artist": "Noar Shulaim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:47.621Z"
+    },
     {
       "id": "6dDyT7vB1eLGBEPkpf3gQF",
       "title": "ים של טעויות",
