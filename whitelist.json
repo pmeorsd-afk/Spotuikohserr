@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13030,
-  "last_updated": "2026-12-22T19:11:28.262Z",
+  "version": 13033,
+  "last_updated": "2026-12-22T19:11:33.734Z",
   "artists": [
     {
       "id": "4l7K2cpStEPDZ1nFKMvczg",
@@ -6337,6 +6337,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:rukP-7E7AuU",
+      "title": "אייל גולן וזוהר ארגוב  - אל נבקש",
+      "artist": "אייל גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:11:33.734Z"
+    },
+    {
+      "id": "4bDPr2VAjcfgUDmN9dGOC3",
+      "title": "Why I Love You",
+      "artist": "JAŸ-Z, Kanye West, Mr Hudson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:11:33.734Z"
+    },
+    {
+      "id": "youtube:IAmOFxPdG20",
+      "title": "אייל גולן וחיים ישראל - אתה המלך Eyal Golan and Haim Israel",
+      "artist": "אייל גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:11:33.734Z"
+    },
     {
       "id": "5rt9xtwbSiblssA0d6VfjK",
       "title": "מדיטציית הודיות- תדר 285 סולפג'יו",
