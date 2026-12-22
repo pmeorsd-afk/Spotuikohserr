@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13307,
-  "last_updated": "2026-12-22T21:06:48.617Z",
+  "version": 13308,
+  "last_updated": "2026-12-22T21:06:53.317Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4dHOgrFlbfekCozBNwy9li",
+      "title": "Why Worry - Remastered 1996",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T21:06:53.317Z"
+    },
     {
       "id": "5Cu0xeBCRCcK42uG6Gbx3N",
       "title": "Shema",
