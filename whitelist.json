@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13284,
-  "last_updated": "2026-12-22T20:27:00.416Z",
+  "version": 13285,
+  "last_updated": "2026-12-22T20:27:05.418Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0S6qkq3OK2hTH5MtaCX12V",
+      "title": "ואפילו בהסתרה - עמותת דרך עמ\"י מארחת את אמיר דדון",
+      "artist": "חיילי המילואים מעמותת דרך עמ\"י, Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T20:27:05.418Z"
+    },
     {
       "id": "4WMGGogQqwDer8QfoIfHJC",
       "title": "עיניים עצובות",
