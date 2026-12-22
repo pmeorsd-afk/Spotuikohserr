@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13212,
-  "last_updated": "2026-12-22T19:37:36.397Z",
+  "version": 13213,
+  "last_updated": "2026-12-22T19:37:41.844Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dDyT7vB1eLGBEPkpf3gQF",
+      "title": "ים של טעויות",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:37:41.844Z"
+    },
     {
       "id": "5WbdgsuGoayz7cF9Sle6hG",
       "title": "דמייני - לייב קיסריה",
