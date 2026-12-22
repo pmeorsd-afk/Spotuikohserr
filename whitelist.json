@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13180,
-  "last_updated": "2026-12-22T19:34:46.099Z",
+  "version": 13181,
+  "last_updated": "2026-12-22T19:34:51.400Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1UtV70tciiIMGk2b4l8TXv",
+      "title": "Das Tal (Ansaw)",
+      "artist": "Teddy Afro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:34:51.400Z"
+    },
     {
       "id": "youtube:dFqAtitDNvs",
       "title": "צמוד צמוד",
