@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13278,
-  "last_updated": "2026-12-22T19:53:24.751Z",
+  "version": 13281,
+  "last_updated": "2026-12-22T19:53:29.835Z",
   "artists": [
     {
       "id": "4obCauJEQSk4mBK0TQUybr",
@@ -6403,6 +6403,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67bqkuHwTvytOFMGcqWSl6",
+      "title": "Shema Israel",
+      "artist": "Eliel Mizrahi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:53:29.835Z"
+    },
+    {
+      "id": "3R9j8urSPiBbapNbyuSYkE",
+      "title": "Grinding All My Life",
+      "artist": "Nipsey Hussle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:53:29.835Z"
+    },
+    {
+      "id": "3neOwym9kfYsM1QWaR77C1",
+      "title": "The Largest",
+      "artist": "BigXthaPlug",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:53:29.835Z"
+    },
     {
       "id": "0SSpqvq0wYpDq711bjnr25",
       "title": "Let It Beat",
