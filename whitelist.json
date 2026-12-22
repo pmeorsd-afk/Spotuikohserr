@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13062,
-  "last_updated": "2026-12-22T19:13:38.867Z",
+  "version": 13064,
+  "last_updated": "2026-12-22T19:13:45.161Z",
   "artists": [
     {
       "id": "1IqRKodLWuQkcqUplVT7ZR",
@@ -6348,6 +6348,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ye824NM1m7Nc2UPXtwZjL",
+      "title": "When I'm Gone",
+      "artist": "Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:45.161Z"
+    },
+    {
+      "id": "7jLoUQCN6HeC4MNQxr0wcD",
+      "title": "Body Talk",
+      "artist": "Ofenbach, SVEA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-22T19:13:45.161Z"
+    },
     {
       "id": "6sDQ4uiWw9OdVrCXFLSlZt",
       "title": "Rap God",
