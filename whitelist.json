@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13552,
-  "last_updated": "2026-12-23T20:11:43.819Z",
+  "version": 13554,
+  "last_updated": "2026-12-23T20:11:49.784Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qiHtCftrO7oZANxwUzD8F",
+      "title": "When You Cry - ⁠ווען דו וויינסט",
+      "artist": "Duvid Feder, Zisha'la",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:49.784Z"
+    },
+    {
+      "id": "youtube:-iTKRUdw0KQ",
+      "title": "אמת בדם",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:49.784Z"
+    },
     {
       "id": "5OQkCJ8bwovqGddTM779iY",
       "title": "Spotlight",
