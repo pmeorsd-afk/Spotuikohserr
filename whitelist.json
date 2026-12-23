@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13349,
-  "last_updated": "2026-12-23T19:58:56.280Z",
+  "version": 13351,
+  "last_updated": "2026-12-23T19:59:01.334Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2N2s2s2w0jmSIPNZcm8Jnr",
+      "title": "Hooked",
+      "artist": "Why Don't We",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:01.334Z"
+    },
+    {
+      "id": "5TVirkSwFEXF1nLJEebe2I",
+      "title": "Beautiful",
+      "artist": "Bazzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:01.334Z"
+    },
     {
       "id": "5pvlSx0s2w3nKuyfrFnYBZ",
       "title": "To the Bone",
