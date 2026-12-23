@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13411,
-  "last_updated": "2026-12-23T20:02:49.811Z",
+  "version": 13412,
+  "last_updated": "2026-12-23T20:02:57.531Z",
   "artists": [
     {
       "id": "03xTWDHHlPphRbP1xjvrnE",
@@ -6469,6 +6469,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1HoZNOsUbMegbUy8Ckj85Y",
+      "title": "Stou Thoma",
+      "artist": "Stavros Xarhakos, Kostas Tsigos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:57.531Z"
+    },
     {
       "id": "1DrT1ZjW0F96OAr2l6mtw9",
       "title": "Fyseai O Batis",
