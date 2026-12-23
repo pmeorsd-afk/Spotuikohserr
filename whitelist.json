@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13341,
-  "last_updated": "2026-12-23T19:58:22.037Z",
+  "version": 13344,
+  "last_updated": "2026-12-23T19:58:27.218Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "656WRAAu34jEj7uFJ1t3nv",
+      "title": "ביום הזה",
+      "artist": "Tzaguy Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:58:27.218Z"
+    },
+    {
+      "id": "7hQQMETpvn8Grb7vnfzFgG",
+      "title": "קוזו - שברון לב & אלכוהול",
+      "artist": "Tzaguy Boy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:58:27.218Z"
+    },
+    {
+      "id": "26YhXFGhaqjpGhLZWA6nNV",
+      "title": "Rov Ha'Sha'ot (Most of the Hours)",
+      "artist": "Idan Raichel, Ilan Damti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:58:27.218Z"
+    },
     {
       "id": "0sCeNwt8xRCMR4NhKpMyBe",
       "title": "Cantaloupe Island - Remastered 1999/Rudy Van Gelder Edition",
