@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13499,
-  "last_updated": "2026-12-23T20:08:25.805Z",
+  "version": 13501,
+  "last_updated": "2026-12-23T20:08:30.700Z",
   "artists": [
+    {
+      "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
+      "canonical_name": "Mendy Worch",
+      "aliases": [
+        "Mendy Worch"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:30.700Z"
+    },
     {
       "id": "7B0gz8Uud9SHBJUpOePjcC",
       "canonical_name": "Elchonon Gartenhaus",
@@ -6502,6 +6513,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OitajS25S7xM89RwEefi0",
+      "title": "RELENTLESS - Super Slowed",
+      "artist": "TAS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:30.700Z"
+    },
     {
       "id": "66ku4Gq4k5xUqdVL4Oam2r",
       "title": "Poney",
