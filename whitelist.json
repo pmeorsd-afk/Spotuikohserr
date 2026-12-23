@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13352,
-  "last_updated": "2026-12-23T19:59:05.820Z",
+  "version": 13353,
+  "last_updated": "2026-12-23T19:59:10.366Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5g1BARk25uUJtEPSUwcjnU",
+      "title": "Hero (feat. Christina Perri)",
+      "artist": "Cash Cash, Christina Perri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:10.366Z"
+    },
     {
       "id": "5tlb0AxuzsMWL2GtEppXGX",
       "title": "Multo",
