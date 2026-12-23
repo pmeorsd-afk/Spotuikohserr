@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13472,
-  "last_updated": "2026-12-23T20:06:21.589Z",
+  "version": 13473,
+  "last_updated": "2026-12-23T20:06:26.162Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0pIYRQKS4yhobUaKdQYZyy",
+      "title": "כשנפוליאון יכבוש את עכו",
+      "artist": "Habiluim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:26.162Z"
+    },
     {
       "id": "0LDDluRE805Dvt7WA0tDvA",
       "title": "closure",
