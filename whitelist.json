@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13330,
-  "last_updated": "2026-12-23T19:56:02.464Z",
+  "version": 13331,
+  "last_updated": "2026-12-23T19:57:12.157Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2CioKOaM8dU2VvjYUCNRGx",
+      "title": "Fever",
+      "artist": "Kings of Convenience",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:57:12.157Z"
+    },
     {
       "id": "0DKzURtMMzk6N1O4X7utrb",
       "title": "תמיד רציתי עוד",
