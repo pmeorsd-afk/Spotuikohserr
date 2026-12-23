@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13448,
-  "last_updated": "2026-12-23T20:04:59.199Z",
+  "version": 13449,
+  "last_updated": "2026-12-23T20:05:03.414Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:f4TvxARFF68",
+      "title": "עטלף עיוור (Live)",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:03.414Z"
+    },
     {
       "id": "0ZPjwGPPFQOtYNlmQ5cTMe",
       "title": "חבלי משיח",
