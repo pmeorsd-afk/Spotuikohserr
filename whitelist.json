@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13527,
-  "last_updated": "2026-12-23T20:09:55.190Z",
+  "version": 13529,
+  "last_updated": "2026-12-23T20:10:00.589Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:n1zixYnTzAA",
+      "title": "אין נחמה",
+      "artist": "אלייצור - Elaytzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:00.589Z"
+    },
+    {
+      "id": "6TW4bM3L1tyiUlCnQUkS1U",
+      "title": "Kids",
+      "artist": "Young Gun Silver Fox",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:00.589Z"
+    },
     {
       "id": "youtube:MDjqaA0LUKw",
       "title": "מלך הדור",
