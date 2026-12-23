@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13367,
-  "last_updated": "2026-12-23T19:59:57.553Z",
+  "version": 13368,
+  "last_updated": "2026-12-23T20:00:02.560Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ZK62nSchTamBy8F6HIZov",
+      "title": "Sea Gets Hotter",
+      "artist": "Durand Jones & The Indications, Durand Jones, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:02.560Z"
+    },
     {
       "id": "3MBilTXRLzYt0z5vhGCLd4",
       "title": "I Won't Go",
