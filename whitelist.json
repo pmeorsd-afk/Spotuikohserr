@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13506,
-  "last_updated": "2026-12-23T20:08:45.483Z",
+  "version": 13508,
+  "last_updated": "2026-12-23T20:08:50.770Z",
   "artists": [
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
@@ -6513,6 +6513,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4WzJtJPoPEHpcMa0qeARWU",
+      "title": "קדיש ליום טוב",
+      "artist": "Oren Tsor, Nadav Bachar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:50.770Z"
+    },
+    {
+      "id": "5kfAx6phDHPpz5g8IAPyc2",
+      "title": "Chemin d'or",
+      "artist": "Werenoi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:50.770Z"
+    },
     {
       "id": "2dz74YcXPXQY5wvWIYac3U",
       "title": "כל הגברים אותו דבר",
