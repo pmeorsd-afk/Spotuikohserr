@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13557,
-  "last_updated": "2026-12-23T21:43:32.647Z",
+  "version": 13558,
+  "last_updated": "2026-12-23T21:43:37.823Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "13iLOY8ET2WFWo0JSmvXyD",
+      "title": "ידיעה",
+      "artist": "Shotei Hanevuah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T21:43:37.823Z"
+    },
     {
       "id": "3Rg16HykZBxYqy02Q3eKZg",
       "title": "Jah is One",
