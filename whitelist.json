@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13477,
-  "last_updated": "2026-12-23T20:06:46.660Z",
+  "version": 13478,
+  "last_updated": "2026-12-23T20:07:20.690Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4jZdQVvBXlNvyLy4eNb17M",
+      "title": "להתחבר לצדיקים - ווקאלי",
+      "artist": "ירון בר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:20.690Z"
+    },
     {
       "id": "1lbNgoJ5iMrMluCyhI4OQP",
       "title": "Victory Lap",
