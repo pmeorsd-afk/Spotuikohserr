@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13523,
-  "last_updated": "2026-12-23T20:09:50.050Z",
+  "version": 13527,
+  "last_updated": "2026-12-23T20:09:55.190Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:MDjqaA0LUKw",
+      "title": "מלך הדור",
+      "artist": "אלייצור - Yair Elitzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:55.190Z"
+    },
+    {
+      "id": "youtube:zsoltlKuqTk",
+      "title": "המלחמה האחרונה",
+      "artist": "יאיר אלייצור, בר קופרשטיין - Elaytzur, Bar Kuperstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:55.190Z"
+    },
+    {
+      "id": "youtube:JmShYtL_J7c",
+      "title": "רביד",
+      "artist": "יאיר אלייצור - Yair Elaytzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:55.190Z"
+    },
+    {
+      "id": "4ZJvNeYds0BwDrXWmcqKaS",
+      "title": "Evening Star",
+      "artist": "Cannons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:55.190Z"
+    },
     {
       "id": "65GbQI9VDTs7vo6MJL2iJA",
       "title": "Coming Home",
