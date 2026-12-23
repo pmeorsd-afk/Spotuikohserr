@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13508,
-  "last_updated": "2026-12-23T20:08:50.770Z",
+  "version": 13511,
+  "last_updated": "2026-12-23T20:08:55.261Z",
   "artists": [
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
@@ -6513,6 +6513,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "324csqueeFxtFGUAvWBoRO",
+      "title": "הנני כאן",
+      "artist": "Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:55.261Z"
+    },
+    {
+      "id": "10McVmCD0ebZJJcp8neccv",
+      "title": "אדון הסליחות",
+      "artist": "Idan Amedi, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:55.261Z"
+    },
+    {
+      "id": "5oRQZU8xiAeRx5biAKfnX6",
+      "title": "נזכר אני במבטך",
+      "artist": "שריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:55.261Z"
+    },
     {
       "id": "4WzJtJPoPEHpcMa0qeARWU",
       "title": "קדיש ליום טוב",
