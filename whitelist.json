@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13522,
-  "last_updated": "2026-12-23T20:09:45.280Z",
+  "version": 13523,
+  "last_updated": "2026-12-23T20:09:50.050Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65GbQI9VDTs7vo6MJL2iJA",
+      "title": "Coming Home",
+      "artist": "Leon Bridges",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:50.050Z"
+    },
     {
       "id": "1vefMDHg2LvfPxYg4fFL9X",
       "title": "מחרוזת: בום בום",
