@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13412,
-  "last_updated": "2026-12-23T20:02:57.531Z",
+  "version": 13414,
+  "last_updated": "2026-12-23T20:03:02.249Z",
   "artists": [
+    {
+      "id": "6VuO796L8lvtMrDhpnFZgY",
+      "canonical_name": "Nadav Bachar-Pshita",
+      "aliases": [
+        "Nadav Bachar-Pshita"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:02.249Z"
+    },
     {
       "id": "03xTWDHHlPphRbP1xjvrnE",
       "canonical_name": "Gershon Wachtel",
@@ -6469,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "54VDyVhYmwBTLsj6L6sH0r",
+      "title": "Poltava",
+      "artist": "Nadav Bachar-Pshita",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:02.249Z"
+    },
     {
       "id": "1HoZNOsUbMegbUy8Ckj85Y",
       "title": "Stou Thoma",
