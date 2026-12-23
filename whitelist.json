@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13403,
-  "last_updated": "2026-12-23T20:02:35.557Z",
+  "version": 13405,
+  "last_updated": "2026-12-23T20:02:41.013Z",
   "artists": [
     {
       "id": "6CMcc2djwtp3cIrpEHBxJ9",
@@ -6447,6 +6447,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2jK4Si96svdxVWhj90lJ7e",
+      "title": "Just Rely On Hashem",
+      "artist": "Joey Newcomb, Rabbi Jojo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:41.013Z"
+    },
+    {
+      "id": "7bYwFwer1xv24VfU86HFGZ",
+      "title": "Ligo Ligo Tha Me Sinithisis",
+      "artist": "Mihalis Menidiatis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:41.013Z"
+    },
     {
       "id": "youtube:5gJkRXxFkcM",
       "title": "עד שתבואי עד אליי",
