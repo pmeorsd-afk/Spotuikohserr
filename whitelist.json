@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13554,
-  "last_updated": "2026-12-23T20:11:49.784Z",
+  "version": 13555,
+  "last_updated": "2026-12-23T20:43:09.049Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YKl2En1d0riSuThG5ybe8",
+      "title": "את המזל שלי",
+      "artist": "Adir Getz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:43:09.049Z"
+    },
     {
       "id": "7qiHtCftrO7oZANxwUzD8F",
       "title": "When You Cry - ⁠ווען דו וויינסט",
