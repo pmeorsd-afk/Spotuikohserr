@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13438,
-  "last_updated": "2026-12-23T20:04:29.269Z",
+  "version": 13440,
+  "last_updated": "2026-12-23T20:04:33.642Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7hpn4l3uQ9VTcZ1KM5AjJz",
+      "title": "ברוך השם",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:33.642Z"
+    },
+    {
+      "id": "5y2ijHECwFYWqcAHKTZgzD",
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:33.642Z"
+    },
     {
       "id": "6RjQBuywNbpZFY6qosQGR7",
       "title": "הלילה שלך",
