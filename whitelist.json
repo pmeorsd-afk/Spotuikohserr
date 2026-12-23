@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13449,
-  "last_updated": "2026-12-23T20:05:03.414Z",
+  "version": 13451,
+  "last_updated": "2026-12-23T20:05:07.993Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1KK5hjbL4JWUrz7I35mNpT",
+      "title": "O Tragoudistis",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:07.993Z"
+    },
+    {
+      "id": "3QmLC9gCWbqvn7cUKWivq1",
+      "title": "Iparho - Remastered",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:07.993Z"
+    },
     {
       "id": "youtube:f4TvxARFF68",
       "title": "עטלף עיוור (Live)",
