@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13465,
-  "last_updated": "2026-12-23T20:06:02.160Z",
+  "version": 13466,
+  "last_updated": "2026-12-23T20:06:07.222Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lgTVjEyzoP9A5IptMxghg",
+      "title": "הילטון",
+      "artist": "Avihu Pinhasov Rhythm Club, Hasmachot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:07.222Z"
+    },
     {
       "id": "1XjvMrCxqvvgZPVh035Efs",
       "title": "Forever Broken",
