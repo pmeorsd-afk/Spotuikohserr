@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13329,
-  "last_updated": "2026-12-23T19:55:42.971Z",
+  "version": 13330,
+  "last_updated": "2026-12-23T19:56:02.464Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0DKzURtMMzk6N1O4X7utrb",
+      "title": "תמיד רציתי עוד",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:56:02.464Z"
+    },
     {
       "id": "2AwPXDmMeUJGt2Ro5Ea10G",
       "title": "Save Yourself",
