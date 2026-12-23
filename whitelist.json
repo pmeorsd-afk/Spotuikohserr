@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13420,
-  "last_updated": "2026-12-23T20:03:17.371Z",
+  "version": 13421,
+  "last_updated": "2026-12-23T20:03:22.940Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0RWuRjR0AI4TfTJBpNlQ0F",
+      "title": "forgive and forget",
+      "artist": "Jake Cornell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:22.940Z"
+    },
     {
       "id": "5yyLXe6hDeU42b0LMk5yg1",
       "title": "ביום ובלילה",
