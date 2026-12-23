@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13489,
-  "last_updated": "2026-12-23T20:07:57.731Z",
+  "version": 13491,
+  "last_updated": "2026-12-23T20:08:02.404Z",
   "artists": [
     {
       "id": "7B0gz8Uud9SHBJUpOePjcC",
@@ -6502,6 +6502,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4wJmwweRC9heU9gzBzBuhD",
+      "title": "בים של דמעות",
+      "artist": "Eilan Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:02.404Z"
+    },
+    {
+      "id": "4TCLHKNzZ4EM83Ofga7DOk",
+      "title": "Bamboleo x Narcos",
+      "artist": "undo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:02.404Z"
+    },
     {
       "id": "33wxC5Lxu8sVW5GPdOHJ2d",
       "title": "Alone",
