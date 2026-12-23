@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13503,
-  "last_updated": "2026-12-23T20:08:35.946Z",
+  "version": 13505,
+  "last_updated": "2026-12-23T20:08:40.373Z",
   "artists": [
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
@@ -6513,6 +6513,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QYeQ47YqwCfEW6NBRg1nL",
+      "title": "קומה 28",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:40.373Z"
+    },
+    {
+      "id": "33Plu4Rq3ZmOfLLNQcAGva",
+      "title": "Maladie",
+      "artist": "Mauvais djo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:40.373Z"
+    },
     {
       "id": "0UawmEzDkE7zISZkhOB678",
       "title": "Tek Tek (feat. MHD)",
