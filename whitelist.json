@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13487,
-  "last_updated": "2026-12-23T20:07:52.870Z",
+  "version": 13489,
+  "last_updated": "2026-12-23T20:07:57.731Z",
   "artists": [
+    {
+      "id": "7B0gz8Uud9SHBJUpOePjcC",
+      "canonical_name": "Elchonon Gartenhaus",
+      "aliases": [
+        "Elchonon Gartenhaus"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:57.731Z"
+    },
     {
       "id": "7x1iYhSKGerhfTWHQdcAoU",
       "canonical_name": "ירון בר",
@@ -6491,6 +6502,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33wxC5Lxu8sVW5GPdOHJ2d",
+      "title": "Alone",
+      "artist": "Furkan Sert, Elnur Mikayilov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:57.731Z"
+    },
     {
       "id": "6jHspLXmtq6WKW3v94DBRo",
       "title": "Shmuel Kunda Medley",
