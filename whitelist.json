@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13517,
-  "last_updated": "2026-12-23T20:09:30.392Z",
+  "version": 13519,
+  "last_updated": "2026-12-23T20:09:35.629Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "15zRDvHmCqiGm4fqC8eVt7",
+      "title": "Should I Let This Go?",
+      "artist": "54 Ultra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:35.629Z"
+    },
+    {
+      "id": "youtube:_QEqAxYh54M",
+      "title": "אבטיח",
+      "artist": "אלייצור - Elaytzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:35.629Z"
+    },
     {
       "id": "6iXIvHGsLMJ89TuW1S9E3C",
       "title": "Tell Me",
