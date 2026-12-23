@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13430,
-  "last_updated": "2026-12-23T20:03:54.193Z",
+  "version": 13431,
+  "last_updated": "2026-12-23T20:03:58.568Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2stNBW4EmQdufE9XDsLvT6",
+      "title": "נגד כל הסיכויים",
+      "artist": "Apocalipsa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:58.568Z"
+    },
     {
       "id": "3jTL4VCnHBceVzdOmB0lcp",
       "title": "החבר הכי טוב שלי",
