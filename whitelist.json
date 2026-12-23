@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13387,
-  "last_updated": "2026-12-23T20:00:52.215Z",
+  "version": 13389,
+  "last_updated": "2026-12-23T20:00:57.243Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2BtuJt5PPxKGlUV2F4iFOz",
+      "title": "With You",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:57.243Z"
+    },
+    {
+      "id": "7DxyfKbgqKfrGV58Kk3faV",
+      "title": "Fear",
+      "artist": "Bazanji",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:57.243Z"
+    },
     {
       "id": "2smpiAZfaN0GFi15MqAq6E",
       "title": "Stay Awake",
