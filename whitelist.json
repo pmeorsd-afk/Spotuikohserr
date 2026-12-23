@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13444,
-  "last_updated": "2026-12-23T20:04:43.743Z",
+  "version": 13446,
+  "last_updated": "2026-12-23T20:04:49.045Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7dxPxvMXcf0yAZcedtbx4R",
+      "title": "אל תחפשי",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:49.045Z"
+    },
+    {
+      "id": "5VL8t8VdRtaXKjcChprd5K",
+      "title": "Oniro Apatilo",
+      "artist": "Apostolos Kaldaras, Tzeni Vanou, Giannis Vogiatzis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:49.045Z"
+    },
     {
       "id": "3pR4dZTkTwqg4Y6m4CKwvO",
       "title": "Sakenas",
