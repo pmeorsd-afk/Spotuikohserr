@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 13547,
-  "last_updated": "2026-12-23T20:11:33.229Z",
+  "version": 13550,
+  "last_updated": "2026-12-23T20:11:38.609Z",
   "artists": [
+    {
+      "id": "5rTJHagWORLrP5X1FXlEqu",
+      "canonical_name": "איצ'ה גרובייס",
+      "aliases": [
+        "איצ'ה גרובייס"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:38.609Z"
+    },
+    {
+      "id": "1vMypGaCHuAEXjaQvy3PcJ",
+      "canonical_name": "אלי וייס",
+      "aliases": [
+        "אלי וייס"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:38.609Z"
+    },
     {
       "id": "50dZSeFJSD7p93SOvi1ckO",
       "canonical_name": "עקיבא גרומן",
@@ -6546,6 +6568,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2mmPtBNfTdvhWyyF23qArP",
+      "title": "יש בורא לעולם",
+      "artist": "איצ'ה גרובייס, יונתן בלוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:38.609Z"
+    },
     {
       "id": "7zF12TYk5Tlju91zFMBIJI",
       "title": "אין עוד מלבדו",
