@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13379,
-  "last_updated": "2026-12-23T20:00:32.525Z",
+  "version": 13381,
+  "last_updated": "2026-12-23T20:00:37.154Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JtwJTy1sntX7FO0iNgyaF",
+      "title": "Focus",
+      "artist": "Invent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:37.154Z"
+    },
+    {
+      "id": "5GWK59t66seg4LHfyOe46j",
+      "title": "Best You Had",
+      "artist": "Zach Diamond",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:37.154Z"
+    },
     {
       "id": "1oG9gyiYefU9MRAgTzQhTi",
       "title": "Go Off PT2",
