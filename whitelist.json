@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13385,
-  "last_updated": "2026-12-23T20:00:46.819Z",
+  "version": 13387,
+  "last_updated": "2026-12-23T20:00:52.215Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2smpiAZfaN0GFi15MqAq6E",
+      "title": "Stay Awake",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:52.215Z"
+    },
+    {
+      "id": "6IK9Qhi9gj7Vds6zMT66jT",
+      "title": "גיבור של אמא",
+      "artist": "הזמר במסכה, עוף מוזר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:52.215Z"
+    },
     {
       "id": "6dIZb64N6ICAWrf1RJrKfB",
       "title": "Hold Of Me",
