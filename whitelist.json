@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13441,
-  "last_updated": "2026-12-23T20:04:39.111Z",
+  "version": 13444,
+  "last_updated": "2026-12-23T20:04:43.743Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3pR4dZTkTwqg4Y6m4CKwvO",
+      "title": "Sakenas",
+      "artist": "Stavros Xarhakos, Athenians, The",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:43.743Z"
+    },
+    {
+      "id": "4x4bjweJ26TuxppvXrq6BL",
+      "title": "אוקיינוס",
+      "artist": "Ilay Elmakys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:43.743Z"
+    },
+    {
+      "id": "5UJTjylEbCeGBddR3xblPp",
+      "title": "הופה פה",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:43.743Z"
+    },
     {
       "id": "2BmjQwQklZywFZD6YbuZak",
       "title": "הלילה תרקדי",
