@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13423,
-  "last_updated": "2026-12-23T20:03:38.636Z",
+  "version": 13425,
+  "last_updated": "2026-12-23T20:03:43.384Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rsm9NTgl9kKPatf7S1yCS",
+      "title": "Talk",
+      "artist": "Why Don't We",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:43.384Z"
+    },
+    {
+      "id": "2II5VsP8rWaEHkG4HbcIqB",
+      "title": "Hathikes - Instrumental",
+      "artist": "Giorgos Zampetas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:43.384Z"
+    },
     {
       "id": "00yCFRFQLu3OAhGahgVimh",
       "title": "At My Worst",
