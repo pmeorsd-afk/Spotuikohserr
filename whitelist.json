@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13375,
-  "last_updated": "2026-12-23T20:00:22.274Z",
+  "version": 13377,
+  "last_updated": "2026-12-23T20:00:27.092Z",
   "artists": [
+    {
+      "id": "3BDfo85lNwa7cfWlL2RwGk",
+      "canonical_name": "Mendy Hershkowitz",
+      "aliases": [
+        "Mendy Hershkowitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:27.092Z"
+    },
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
       "canonical_name": "Yaron Gershovsky",
@@ -6425,6 +6436,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Guoz250n5gwPbDHTXVdhD",
+      "title": "Yomim Noraim Medley",
+      "artist": "Shulem, Mendy Hershkowitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:27.092Z"
+    },
     {
       "id": "2WVfj2NTjpE3M4p0c75069",
       "title": "I Love You for All Seasons - Single Version",
