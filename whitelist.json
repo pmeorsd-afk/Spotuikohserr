@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13531,
-  "last_updated": "2026-12-23T20:10:05.939Z",
+  "version": 13532,
+  "last_updated": "2026-12-23T20:10:11.448Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "52Do4VrXDPuXZ1KH2TZcqw",
+      "title": "להיט של שיר אחד",
+      "artist": "Static",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:11.448Z"
+    },
     {
       "id": "youtube:ps84bejrEKA",
       "title": "תמיד אוהב אותי",
