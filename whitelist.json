@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13451,
-  "last_updated": "2026-12-23T20:05:07.993Z",
+  "version": 13453,
+  "last_updated": "2026-12-23T20:05:13.686Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6zYttnguaU8WozuKuOha58",
+      "title": "Yparxo - Remastered 2011",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:13.686Z"
+    },
+    {
+      "id": "3h2aYVv7RHnOW0qGGYdYIT",
+      "title": "Close Your Eyes",
+      "artist": "KSHMR, Tungevaag",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:13.686Z"
+    },
     {
       "id": "1KK5hjbL4JWUrz7I35mNpT",
       "title": "O Tragoudistis",
