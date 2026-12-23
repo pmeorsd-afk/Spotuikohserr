@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13415,
-  "last_updated": "2026-12-23T20:03:06.598Z",
+  "version": 13418,
+  "last_updated": "2026-12-23T20:03:11.954Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mHjsFnMCiuYV2qMeMA9Mg",
+      "title": "Ta Pedia Tis Aminas",
+      "artist": "Stavros Xarhakos, Nikos Dimitratos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:11.954Z"
+    },
+    {
+      "id": "7bSwGrBrY8lC2yOwnjfGui",
+      "title": "To Kitrinismeno Gramma",
+      "artist": "Stratos Dionisiou",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:11.954Z"
+    },
+    {
+      "id": "2m6Ko3CY1qXNNja8AlugNc",
+      "title": "Angel Baby",
+      "artist": "Troye Sivan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:11.954Z"
+    },
     {
       "id": "50UV4C7PPsXGJT4PFIDDyc",
       "title": "Strawberries & Cigarettes",
