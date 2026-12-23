@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13425,
-  "last_updated": "2026-12-23T20:03:43.384Z",
+  "version": 13428,
+  "last_updated": "2026-12-23T20:03:48.805Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1teTTuHOqyVeyMjy9zuhhQ",
+      "title": "סוד",
+      "artist": "שחר סאול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:48.805Z"
+    },
+    {
+      "id": "1W9go3OxkLOUZ5YImKQjo5",
+      "title": "Charavgi",
+      "artist": "Giorgos Zampetas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:48.805Z"
+    },
+    {
+      "id": "0kRYF5Mbck79qBJbhAerOX",
+      "title": "לופה",
+      "artist": "Stephane Legar, שחר סאול",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:48.805Z"
+    },
     {
       "id": "6rsm9NTgl9kKPatf7S1yCS",
       "title": "Talk",
