@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13390,
-  "last_updated": "2026-12-23T20:01:02.169Z",
+  "version": 13391,
+  "last_updated": "2026-12-23T20:01:08.163Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2w4Sn9mLQwx3zwwOXZD3KN",
+      "title": "Ego Den Imouna Alitis",
+      "artist": "Dimitris Kontolazos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:01:08.163Z"
+    },
     {
       "id": "49fzePWV9caOMRWd1ueIxw",
       "title": "Stis Larisis To Potami",
