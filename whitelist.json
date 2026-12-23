@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13414,
-  "last_updated": "2026-12-23T20:03:02.249Z",
+  "version": 13415,
+  "last_updated": "2026-12-23T20:03:06.598Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50UV4C7PPsXGJT4PFIDDyc",
+      "title": "Strawberries & Cigarettes",
+      "artist": "Troye Sivan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:06.598Z"
+    },
     {
       "id": "54VDyVhYmwBTLsj6L6sH0r",
       "title": "Poltava",
