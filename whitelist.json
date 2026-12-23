@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13334,
-  "last_updated": "2026-12-23T19:57:42.394Z",
+  "version": 13335,
+  "last_updated": "2026-12-23T19:57:46.625Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4qzSuNN7gBDdsQRjrohKpE",
+      "title": "Talk Later",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:57:46.625Z"
+    },
     {
       "id": "2kqAtjOtQPAR0OiYUJR43k",
       "title": "Can We Dance",
