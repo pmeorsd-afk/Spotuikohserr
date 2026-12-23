@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13338,
-  "last_updated": "2026-12-23T19:58:00.265Z",
+  "version": 13339,
+  "last_updated": "2026-12-23T19:58:12.432Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -107253,6 +107253,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-22T21:06:48.617Z"
+    },
+    {
+      "id": "4c60939b46775b4db144898818b11c4f9fbfed250b56a213",
+      "url": "https://img.transistorcdn.com/V8cPAPkSngf9YDnRQwKY00AYtzNsyD_uPqBtVdVIRV0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82MTc2/N2U3MjZiNzEzMGJk/ODIwNzEzYTM1NDMx/YTUwYi5qcGc.jpg",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-23T19:58:12.432Z"
     }
   ],
   "search_images": [
