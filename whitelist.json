@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13469,
-  "last_updated": "2026-12-23T20:06:16.688Z",
+  "version": 13472,
+  "last_updated": "2026-12-23T20:06:21.589Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LDDluRE805Dvt7WA0tDvA",
+      "title": "closure",
+      "artist": "Henry Moodie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:21.589Z"
+    },
+    {
+      "id": "3TveM4gKI4GS6PkeDSn7wn",
+      "title": "בבון של יפו",
+      "artist": "Avihu Pinhasov Rhythm Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:21.589Z"
+    },
+    {
+      "id": "youtube:zQGQw6oLPcE",
+      "title": "וזכני לגדל בנים ובנים בנים - ביצוע מרגש!!!",
+      "artist": "Shuki Mann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:21.589Z"
+    },
     {
       "id": "32r7xn09FoylHoSOatv4dy",
       "title": "Maybe Next Time",
