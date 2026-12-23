@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13418,
-  "last_updated": "2026-12-23T20:03:11.954Z",
+  "version": 13420,
+  "last_updated": "2026-12-23T20:03:17.371Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5yyLXe6hDeU42b0LMk5yg1",
+      "title": "ביום ובלילה",
+      "artist": "Mercedes Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:17.371Z"
+    },
+    {
+      "id": "4CSpEM5uRuvOlmP2jJoTPq",
+      "title": "Siko Horepse Sirtaki - Instrumental",
+      "artist": "Giorgos Zampetas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:17.371Z"
+    },
     {
       "id": "0mHjsFnMCiuYV2qMeMA9Mg",
       "title": "Ta Pedia Tis Aminas",
