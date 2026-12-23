@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13529,
-  "last_updated": "2026-12-23T20:10:00.589Z",
+  "version": 13531,
+  "last_updated": "2026-12-23T20:10:05.939Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ps84bejrEKA",
+      "title": "תמיד אוהב אותי",
+      "artist": "אלייצור - Elaytzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:05.939Z"
+    },
+    {
+      "id": "2sIbHjfJ3nbMXNz4w03fWv",
+      "title": "Eye In The Sky",
+      "artist": "The Alan Parsons Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:05.939Z"
+    },
     {
       "id": "youtube:n1zixYnTzAA",
       "title": "אין נחמה",
