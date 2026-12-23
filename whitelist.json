@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13519,
-  "last_updated": "2026-12-23T20:09:35.629Z",
+  "version": 13520,
+  "last_updated": "2026-12-23T20:09:40.084Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:8aGhtMjeH3k",
+      "title": "טאטע תטהר",
+      "artist": "אלייצור - ElaytZur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:40.084Z"
+    },
     {
       "id": "15zRDvHmCqiGm4fqC8eVt7",
       "title": "Should I Let This Go?",
