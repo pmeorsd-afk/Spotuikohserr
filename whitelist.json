@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13520,
-  "last_updated": "2026-12-23T20:09:40.084Z",
+  "version": 13522,
+  "last_updated": "2026-12-23T20:09:45.280Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vefMDHg2LvfPxYg4fFL9X",
+      "title": "מחרוזת: בום בום",
+      "artist": "Koko from Eilat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:45.280Z"
+    },
+    {
+      "id": "youtube:awKTo72t7lg",
+      "title": "לדבקה בך",
+      "artist": "אלייצור, שיר דוד גדסי - Elitzur, Shir David Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:45.280Z"
+    },
     {
       "id": "youtube:8aGhtMjeH3k",
       "title": "טאטע תטהר",
