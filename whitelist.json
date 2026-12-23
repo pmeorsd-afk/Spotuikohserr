@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13513,
-  "last_updated": "2026-12-23T20:09:06.016Z",
+  "version": 13514,
+  "last_updated": "2026-12-23T20:09:11.812Z",
   "artists": [
+    {
+      "id": "5lrhwaOLa8p7R06K9fIBiK",
+      "canonical_name": "יצחק מאיר",
+      "aliases": [
+        "יצחק מאיר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:11.812Z"
+    },
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
       "canonical_name": "Mendy Worch",
