@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13532,
-  "last_updated": "2026-12-23T20:10:11.448Z",
+  "version": 13533,
+  "last_updated": "2026-12-23T20:10:16.194Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kYuUV04DktjDrY0k37DP7",
+      "title": "טיר טיר טיר",
+      "artist": "Vic Ohana Jan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:16.194Z"
+    },
     {
       "id": "52Do4VrXDPuXZ1KH2TZcqw",
       "title": "להיט של שיר אחד",
