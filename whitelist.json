@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 13537,
-  "last_updated": "2026-12-23T20:10:44.095Z",
+  "version": 13539,
+  "last_updated": "2026-12-23T20:10:48.670Z",
   "artists": [
+    {
+      "id": "50dZSeFJSD7p93SOvi1ckO",
+      "canonical_name": "עקיבא גרומן",
+      "aliases": [
+        "עקיבא גרומן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:48.670Z"
+    },
+    {
+      "id": "68kdENCjgugFKNm3qbqnqU",
+      "canonical_name": "אברהם בלטי",
+      "aliases": [
+        "אברהם בלטי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:48.670Z"
+    },
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
       "canonical_name": "יצחק מאיר",
