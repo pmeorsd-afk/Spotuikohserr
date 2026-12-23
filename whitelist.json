@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13400,
-  "last_updated": "2026-12-23T20:02:25.161Z",
+  "version": 13402,
+  "last_updated": "2026-12-23T20:02:30.144Z",
   "artists": [
     {
       "id": "6CMcc2djwtp3cIrpEHBxJ9",
@@ -6447,6 +6447,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "60hPhPDe6hOE5pDWtGxGsT",
+      "title": "אבא",
+      "artist": "היוצרים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:30.144Z"
+    },
+    {
+      "id": "2HtFhMMHqwdobOT1DQC0Iu",
+      "title": "Shoft Kalam",
+      "artist": "Marwan Pablo, Lege-Cy, HatemBas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:30.144Z"
+    },
     {
       "id": "3TTWpRI8TRybxDdFaznDKn",
       "title": "Habeit",
