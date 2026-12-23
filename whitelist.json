@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13514,
-  "last_updated": "2026-12-23T20:09:11.812Z",
+  "version": 13516,
+  "last_updated": "2026-12-23T20:09:16.559Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:GNrwN60eBZ8",
+      "title": "לא חוזר לרחובות",
+      "artist": "אלייצור - Elaytzur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:16.559Z"
+    },
+    {
+      "id": "6LYzSGhV3tFQJN4RG8lzCK",
+      "title": "Gülümcan - Turkish Music",
+      "artist": "Anthony Fanous",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:16.559Z"
+    },
     {
       "id": "67QLyLLEjf9qn6rnSKl9ZF",
       "title": "לפיכך",
