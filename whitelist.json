@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13446,
-  "last_updated": "2026-12-23T20:04:49.045Z",
+  "version": 13447,
+  "last_updated": "2026-12-23T20:04:53.464Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08y2eP902CvkVB7cVzItsm",
+      "title": "בשקט בשקט",
+      "artist": "מתן לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:53.464Z"
+    },
     {
       "id": "7dxPxvMXcf0yAZcedtbx4R",
       "title": "אל תחפשי",
