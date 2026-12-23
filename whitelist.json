@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13397,
-  "last_updated": "2026-12-23T20:02:04.434Z",
+  "version": 13398,
+  "last_updated": "2026-12-23T20:02:15.137Z",
   "artists": [
     {
       "id": "6CMcc2djwtp3cIrpEHBxJ9",
@@ -6447,6 +6447,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7Lrt689Ub2y4hsF6nARuia",
+      "title": "Pino Kai Metho",
+      "artist": "Babis Tsertos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:15.137Z"
+    },
     {
       "id": "5xgKVHLpp5Z3PeDM1lG45B",
       "title": "Brighter - MixerJr Remix",
