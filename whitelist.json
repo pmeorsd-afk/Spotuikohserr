@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13539,
-  "last_updated": "2026-12-23T20:10:48.670Z",
+  "version": 13540,
+  "last_updated": "2026-12-23T20:10:53.184Z",
   "artists": [
     {
       "id": "50dZSeFJSD7p93SOvi1ckO",
@@ -6546,6 +6546,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6sQma97yWUaVkSwsuZPJ3K",
+      "title": "בואי לא",
+      "artist": "Vibe Ish",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:53.184Z"
+    },
     {
       "id": "4iUKUz8KRffbBlHMbTzZvt",
       "title": "אין עוד מלבדו",
