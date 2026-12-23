@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13437,
-  "last_updated": "2026-12-23T20:04:22.180Z",
+  "version": 13438,
+  "last_updated": "2026-12-23T20:04:29.269Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6RjQBuywNbpZFY6qosQGR7",
+      "title": "הלילה שלך",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:29.269Z"
+    },
     {
       "id": "1REh5aFdSnrw06A67wpGk3",
       "title": "Wishes",
