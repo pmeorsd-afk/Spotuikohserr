@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13475,
-  "last_updated": "2026-12-23T20:06:40.804Z",
+  "version": 13477,
+  "last_updated": "2026-12-23T20:06:46.660Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1lbNgoJ5iMrMluCyhI4OQP",
+      "title": "Victory Lap",
+      "artist": "Fred again.., Skepta, PlaqueBoyMax",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:46.660Z"
+    },
+    {
+      "id": "5G2c6FsfTzgYUzageCmfXY",
+      "title": "One Thing",
+      "artist": "One Direction",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:46.660Z"
+    },
     {
       "id": "1UdSIG6D6hFyd7HpIskSOf",
       "title": "won't stop",
