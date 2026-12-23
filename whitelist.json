@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13536,
-  "last_updated": "2026-12-23T20:10:31.480Z",
+  "version": 13537,
+  "last_updated": "2026-12-23T20:10:44.095Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4iUKUz8KRffbBlHMbTzZvt",
+      "title": "אין עוד מלבדו",
+      "artist": "מוטי כהן, אהרל'ה סאמעט, עקיבא גרומן, יואלי קליין, שייע גרוס, אברהם בלטי, מקהלת קאפלה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:44.095Z"
+    },
     {
       "id": "3TiCuJiisBOB9HzKAM6FDG",
       "title": "Oh Honey",
