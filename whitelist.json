@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13505,
-  "last_updated": "2026-12-23T20:08:40.373Z",
+  "version": 13506,
+  "last_updated": "2026-12-23T20:08:45.483Z",
   "artists": [
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
@@ -6513,6 +6513,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2dz74YcXPXQY5wvWIYac3U",
+      "title": "כל הגברים אותו דבר",
+      "artist": "עידו מלכה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:08:45.483Z"
+    },
     {
       "id": "4QYeQ47YqwCfEW6NBRg1nL",
       "title": "קומה 28",
