@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13511,
-  "last_updated": "2026-12-23T20:08:55.261Z",
+  "version": 13512,
+  "last_updated": "2026-12-23T20:09:00.498Z",
   "artists": [
     {
       "id": "3aBWNNPTx7f8Fa28Ux4ZWo",
@@ -6513,6 +6513,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:NO4M5vDfvUA",
+      "title": "אלייצור - שמור עליי",
+      "artist": "y.e.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:09:00.498Z"
+    },
     {
       "id": "324csqueeFxtFGUAvWBoRO",
       "title": "הנני כאן",
