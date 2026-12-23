@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13540,
-  "last_updated": "2026-12-23T20:10:53.184Z",
+  "version": 13541,
+  "last_updated": "2026-12-23T20:11:17.416Z",
   "artists": [
     {
       "id": "50dZSeFJSD7p93SOvi1ckO",
@@ -6546,6 +6546,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2s1xvP4SMWOGPf4pOIlmSe",
+      "title": "Free",
+      "artist": "Tvilling, Jon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:17.416Z"
+    },
     {
       "id": "6sQma97yWUaVkSwsuZPJ3K",
       "title": "בואי לא",
