@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13383,
-  "last_updated": "2026-12-23T20:00:42.744Z",
+  "version": 13385,
+  "last_updated": "2026-12-23T20:00:46.819Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6dIZb64N6ICAWrf1RJrKfB",
+      "title": "Hold Of Me",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:46.819Z"
+    },
+    {
+      "id": "6FYbr9QzRoZPh0Re8lDO9z",
+      "title": "7 Minutes",
+      "artist": "Dean Lewis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:00:46.819Z"
+    },
     {
       "id": "6kfpEecI4IRJEoSWBq7WkK",
       "title": "מאמי זה נגמר - Live",
