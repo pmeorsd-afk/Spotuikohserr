@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13405,
-  "last_updated": "2026-12-23T20:02:41.013Z",
+  "version": 13409,
+  "last_updated": "2026-12-23T20:02:45.261Z",
   "artists": [
+    {
+      "id": "5xUnNfhv4fMDghaCnJV32t",
+      "canonical_name": "אוצר ניגוני חב״ד",
+      "aliases": [
+        "אוצר ניגוני חב״ד"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:45.261Z"
+    },
     {
       "id": "6CMcc2djwtp3cIrpEHBxJ9",
       "canonical_name": "MixerJr",
@@ -6447,6 +6458,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5flnADXjKQOja6KtmXFaWZ",
+      "title": "Lechatchilo Ariber",
+      "artist": "אוצר ניגוני חב״ד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:45.261Z"
+    },
+    {
+      "id": "0NeiobsWzNTTJiEQbi2gDs",
+      "title": "Malista Kyrie",
+      "artist": "Giorgos Zampetas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:45.261Z"
+    },
+    {
+      "id": "2TmRziwVGbSbKX7ChwS309",
+      "title": "Avinu Malkeinu",
+      "artist": "Gershon Wachtel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:45.261Z"
+    },
     {
       "id": "2jK4Si96svdxVWhj90lJ7e",
       "title": "Just Rely On Hashem",
