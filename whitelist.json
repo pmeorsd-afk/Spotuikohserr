@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13542,
-  "last_updated": "2026-12-23T20:11:22.368Z",
+  "version": 13544,
+  "last_updated": "2026-12-23T20:11:27.902Z",
   "artists": [
     {
       "id": "50dZSeFJSD7p93SOvi1ckO",
@@ -6546,6 +6546,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1D0rVVue3nwvDfcN1dnt7P",
+      "title": "Can't Get You out of My Head",
+      "artist": "Kylie Minogue",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:27.902Z"
+    },
+    {
+      "id": "5jAOnOBQl650uCTjUPOamQ",
+      "title": "אסור היה לך לעזוב",
+      "artist": "Doron Miran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:27.902Z"
+    },
     {
       "id": "5urybWZgIbZNq07agls2fp",
       "title": "כל יום שעובר",
