@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13466,
-  "last_updated": "2026-12-23T20:06:07.222Z",
+  "version": 13468,
+  "last_updated": "2026-12-23T20:06:11.955Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56OcHDP7SgOY8hf4glCEDH",
+      "title": "i wish u knew",
+      "artist": "vaultboy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:11.955Z"
+    },
+    {
+      "id": "600qi5BtEncK0omVZcGcBG",
+      "title": "כתבתי לך שיר חדש",
+      "artist": "Amir Benayoun",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:06:11.955Z"
+    },
     {
       "id": "6lgTVjEyzoP9A5IptMxghg",
       "title": "הילטון",
