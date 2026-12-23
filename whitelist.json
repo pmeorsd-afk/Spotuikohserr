@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13478,
-  "last_updated": "2026-12-23T20:07:20.690Z",
+  "version": 13479,
+  "last_updated": "2026-12-23T20:07:26.872Z",
   "artists": [
+    {
+      "id": "7x1iYhSKGerhfTWHQdcAoU",
+      "canonical_name": "ירון בר",
+      "aliases": [
+        "ירון בר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:26.872Z"
+    },
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
       "canonical_name": "Nadav Bachar-Pshita",
