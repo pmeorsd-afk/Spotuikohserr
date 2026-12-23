@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13432,
-  "last_updated": "2026-12-23T20:04:04.156Z",
+  "version": 13434,
+  "last_updated": "2026-12-23T20:04:08.690Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5S98JiMrKgxKPlF6cVpdJ5",
+      "title": "הרגלים רעים",
+      "artist": "רון עשהאל, Bubble Wrap Trap",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:08.690Z"
+    },
+    {
+      "id": "37fNf0UVAaDrtcJSqL5ZUu",
+      "title": "מחר נרים לחיים",
+      "artist": "סטילה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:08.690Z"
+    },
     {
       "id": "21eAhwiZrWXbdiOuc4NNVu",
       "title": "חלומות רעים",
