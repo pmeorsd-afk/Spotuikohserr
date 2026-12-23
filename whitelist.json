@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13347,
-  "last_updated": "2026-12-23T19:58:42.421Z",
+  "version": 13348,
+  "last_updated": "2026-12-23T19:58:51.357Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XUPMUQqqodfteQLgicAJr",
+      "title": "Two Tribes - Cowboys & Indians Original 7\"",
+      "artist": "Frankie Goes To Hollywood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:58:51.357Z"
+    },
     {
       "id": "7qSXkGJLKOUrZnHS3e4VP1",
       "title": "לראות טוב - חי סיישן",
