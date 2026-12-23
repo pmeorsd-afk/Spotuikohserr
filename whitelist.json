@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13422,
-  "last_updated": "2026-12-23T20:03:28.452Z",
+  "version": 13423,
+  "last_updated": "2026-12-23T20:03:38.636Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "00yCFRFQLu3OAhGahgVimh",
+      "title": "At My Worst",
+      "artist": "Pink Sweat$",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:38.636Z"
+    },
     {
       "id": "0wPKDeY4fZXT6k9bzV0kx0",
       "title": "That's Hilarious",
