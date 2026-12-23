@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13462,
-  "last_updated": "2026-12-23T20:05:46.577Z",
+  "version": 13464,
+  "last_updated": "2026-12-23T20:05:51.233Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rtTpb7jVNuXNMDdpWSAYC",
+      "title": "in desperation",
+      "artist": "Karina Guadalupe Guerrero Lopez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:51.233Z"
+    },
+    {
+      "id": "2bpvHZvL44MGWNEK2GPjEo",
+      "title": "ההיסטוריה חוזרת",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:51.233Z"
+    },
     {
       "id": "2Bf5IcieWIosYlhppOVQMH",
       "title": "ניגון אור",
