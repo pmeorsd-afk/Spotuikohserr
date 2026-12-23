@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13395,
-  "last_updated": "2026-12-23T20:01:29.548Z",
+  "version": 13396,
+  "last_updated": "2026-12-23T20:01:34.396Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5xgKVHLpp5Z3PeDM1lG45B",
+      "title": "Brighter - MixerJr Remix",
+      "artist": "MixerJr",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:01:34.396Z"
+    },
     {
       "id": "6bIZYCeCEixok9C8DtlI8P",
       "title": "Powerful",
