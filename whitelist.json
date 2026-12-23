@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13336,
-  "last_updated": "2026-12-23T19:57:51.197Z",
+  "version": 13337,
+  "last_updated": "2026-12-23T19:57:55.841Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78sKMsJXsXTEkRdyJbU6YB",
+      "title": "For You",
+      "artist": "The Vamps",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:57:55.841Z"
+    },
     {
       "id": "1ssM2mKBACJsa6IMGYOm4X",
       "title": "Too Good To Be True",
