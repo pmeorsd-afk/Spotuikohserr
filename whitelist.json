@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13354,
-  "last_updated": "2026-12-23T19:59:15.081Z",
+  "version": 13355,
+  "last_updated": "2026-12-23T19:59:19.636Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Y67sAjZpir4N0PTBsIogb",
+      "title": "You're the Love",
+      "artist": "Seals and Crofts",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:19.636Z"
+    },
     {
       "id": "7LpMG3AEaIJgs62HQhAa91",
       "title": "i'm so tired...",
