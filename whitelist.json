@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13365,
-  "last_updated": "2026-12-23T19:59:52.520Z",
+  "version": 13367,
+  "last_updated": "2026-12-23T19:59:57.553Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3MBilTXRLzYt0z5vhGCLd4",
+      "title": "I Won't Go",
+      "artist": "54 Ultra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:57.553Z"
+    },
+    {
+      "id": "3QtNPpwrajozNB5AORHYzP",
+      "title": "Take You Higher",
+      "artist": "LEISURE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:57.553Z"
+    },
     {
       "id": "3iQH0cryu5TRe2GMhF9ZFZ",
       "title": "Mrs. Cold",
