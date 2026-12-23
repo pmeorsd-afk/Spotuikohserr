@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13533,
-  "last_updated": "2026-12-23T20:10:16.194Z",
+  "version": 13534,
+  "last_updated": "2026-12-23T20:10:20.828Z",
   "artists": [
     {
       "id": "5lrhwaOLa8p7R06K9fIBiK",
@@ -6524,6 +6524,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0fYA4gKLk2RRpUVCQIU1LU",
+      "title": "אופס... ברח לי הפוררי",
+      "artist": "חן פורתי, Galdi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:10:20.828Z"
+    },
     {
       "id": "2kYuUV04DktjDrY0k37DP7",
       "title": "טיר טיר טיר",
