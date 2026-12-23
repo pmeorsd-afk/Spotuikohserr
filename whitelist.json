@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13485,
-  "last_updated": "2026-12-23T20:07:47.741Z",
+  "version": 13487,
+  "last_updated": "2026-12-23T20:07:52.870Z",
   "artists": [
     {
       "id": "7x1iYhSKGerhfTWHQdcAoU",
@@ -6491,6 +6491,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6jHspLXmtq6WKW3v94DBRo",
+      "title": "Shmuel Kunda Medley",
+      "artist": "Elchonon Gartenhaus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:52.870Z"
+    },
+    {
+      "id": "0KjvvXWkXE570sqEFCIdjy",
+      "title": "Bad To The Bone",
+      "artist": "Wacotron",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:52.870Z"
+    },
     {
       "id": "5PIfH6BzcmH04RDmtzF0BN",
       "title": "Outside Today",
