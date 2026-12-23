@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13482,
-  "last_updated": "2026-12-23T20:07:37.518Z",
+  "version": 13484,
+  "last_updated": "2026-12-23T20:07:42.551Z",
   "artists": [
     {
       "id": "7x1iYhSKGerhfTWHQdcAoU",
@@ -6491,6 +6491,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "35JZKlAIMuanLSyvZyzRHm",
+      "title": "CONFIDENTIAL",
+      "artist": "Signature illi, BigXthaPlug",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:42.551Z"
+    },
+    {
+      "id": "3YuEFlM0k3ZNpuTN1ROE4X",
+      "title": "על גבול הצפון",
+      "artist": "Shimi Ron",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:42.551Z"
+    },
     {
       "id": "3ScMs95OaNlkrZuRe7gyYa",
       "title": "PISTOL PACCIN",
