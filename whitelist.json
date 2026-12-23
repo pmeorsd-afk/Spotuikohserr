@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13434,
-  "last_updated": "2026-12-23T20:04:08.690Z",
+  "version": 13436,
+  "last_updated": "2026-12-23T20:04:13.210Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6OaGBRaZfMNxemjesgKSUq",
+      "title": "Nitro",
+      "artist": "MC Solaar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:13.210Z"
+    },
+    {
+      "id": "5v2UC9Oqr5RUahbxlwxxkd",
+      "title": "Zoom",
+      "artist": "MC Solaar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:04:13.210Z"
+    },
     {
       "id": "5S98JiMrKgxKPlF6cVpdJ5",
       "title": "הרגלים רעים",
