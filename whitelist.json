@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13392,
-  "last_updated": "2026-12-23T20:01:13.231Z",
+  "version": 13393,
+  "last_updated": "2026-12-23T20:01:18.140Z",
   "artists": [
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
@@ -6436,6 +6436,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4f0aNkzjEa9Y4rSrrh8mvb",
+      "title": "Vrehi Fotia Sti Strata Mou - From \"Oratotis Miden\"",
+      "artist": "Stratos Dionisiou",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:01:18.140Z"
+    },
     {
       "id": "1CQ2cMfrmFM1YdfmjENKVE",
       "title": "She Looks So Perfect",
