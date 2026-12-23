@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13550,
-  "last_updated": "2026-12-23T20:11:38.609Z",
+  "version": 13552,
+  "last_updated": "2026-12-23T20:11:43.819Z",
   "artists": [
+    {
+      "id": "3mEDR9Vbr9H4hAMr0QDloU",
+      "canonical_name": "יונתן בלוי",
+      "aliases": [
+        "יונתן בלוי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:43.819Z"
+    },
     {
       "id": "5rTJHagWORLrP5X1FXlEqu",
       "canonical_name": "איצ'ה גרובייס",
@@ -6568,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5OQkCJ8bwovqGddTM779iY",
+      "title": "Spotlight",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:43.819Z"
+    },
     {
       "id": "2mmPtBNfTdvhWyyF23qArP",
       "title": "יש בורא לעולם",
