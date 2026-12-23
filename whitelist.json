@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13555,
-  "last_updated": "2026-12-23T20:43:09.049Z",
+  "version": 13556,
+  "last_updated": "2026-12-23T21:04:05.805Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6uOY1zVU96Gx7DTJrhVgi0",
+      "title": "Kolot",
+      "artist": "Yaakov Shwekey, Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T21:04:05.805Z"
+    },
     {
       "id": "5YKl2En1d0riSuThG5ybe8",
       "title": "את המזל שלי",
