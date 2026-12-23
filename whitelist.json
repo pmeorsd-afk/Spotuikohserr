@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13453,
-  "last_updated": "2026-12-23T20:05:13.686Z",
+  "version": 13454,
+  "last_updated": "2026-12-23T20:05:18.877Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2qq3ftzKEv7CSDnsoDeSz2",
+      "title": "לבד בינתיים",
+      "artist": "Roee Sendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:18.877Z"
+    },
     {
       "id": "6zYttnguaU8WozuKuOha58",
       "title": "Yparxo - Remastered 2011",
