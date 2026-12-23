@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13544,
-  "last_updated": "2026-12-23T20:11:27.902Z",
+  "version": 13547,
+  "last_updated": "2026-12-23T20:11:33.229Z",
   "artists": [
     {
       "id": "50dZSeFJSD7p93SOvi1ckO",
@@ -6546,6 +6546,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zF12TYk5Tlju91zFMBIJI",
+      "title": "אין עוד מלבדו",
+      "artist": "מקהלת מלכות, אלי וייס, מנדי גולדברג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:33.229Z"
+    },
+    {
+      "id": "5RCbXVqeWGeAxEPd5p1jdZ",
+      "title": "אללה אללה יא בבא",
+      "artist": "George Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:33.229Z"
+    },
+    {
+      "id": "1vxw6aYJls2oq3gW0DujAo",
+      "title": "Crazy",
+      "artist": "Gnarls Barkley, CeeLo Green, Danger Mouse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:11:33.229Z"
+    },
     {
       "id": "1D0rVVue3nwvDfcN1dnt7P",
       "title": "Can't Get You out of My Head",
