@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13461,
-  "last_updated": "2026-12-23T20:05:42.180Z",
+  "version": 13462,
+  "last_updated": "2026-12-23T20:05:46.577Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Bf5IcieWIosYlhppOVQMH",
+      "title": "ניגון אור",
+      "artist": "Yitzchak Meir, יהונתן ניצן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:46.577Z"
+    },
     {
       "id": "7uoxJCPiqiEa3fvOQQQbyn",
       "title": "In My Mind",
