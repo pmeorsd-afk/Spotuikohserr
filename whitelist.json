@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13363,
-  "last_updated": "2026-12-23T19:59:47.559Z",
+  "version": 13365,
+  "last_updated": "2026-12-23T19:59:52.520Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iQH0cryu5TRe2GMhF9ZFZ",
+      "title": "Mrs. Cold",
+      "artist": "Kings of Convenience",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:52.520Z"
+    },
+    {
+      "id": "16fiL1QD7x9FeoGu8ktxrz",
+      "title": "Flower Moon",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:59:52.520Z"
+    },
     {
       "id": "5FFSlcb55C7pIFcOYapN1b",
       "title": "Come Around and Love Me",
