@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13454,
-  "last_updated": "2026-12-23T20:05:18.877Z",
+  "version": 13456,
+  "last_updated": "2026-12-23T20:05:23.456Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5QWksHunXBDHlMx8S0YpL9",
+      "title": "מרחב מוגן ללב",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:23.456Z"
+    },
+    {
+      "id": "3yKhf3NXPHOSRRKsRbkq5A",
+      "title": "Lumia",
+      "artist": "Lunaar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:05:23.456Z"
+    },
     {
       "id": "2qq3ftzKEv7CSDnsoDeSz2",
       "title": "לבד בינתיים",
