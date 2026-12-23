@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13479,
-  "last_updated": "2026-12-23T20:07:26.872Z",
+  "version": 13481,
+  "last_updated": "2026-12-23T20:07:32.577Z",
   "artists": [
     {
       "id": "7x1iYhSKGerhfTWHQdcAoU",
@@ -6491,6 +6491,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Nk1kQx3HmUaobcAu9S26f",
+      "title": "ACTIN UP",
+      "artist": "Tommy Richman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:32.577Z"
+    },
+    {
+      "id": "3ro8RkGccKpezRdfnsdTkw",
+      "title": "דופק",
+      "artist": "MOLA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:07:32.577Z"
+    },
     {
       "id": "4jZdQVvBXlNvyLy4eNb17M",
       "title": "להתחבר לצדיקים - ווקאלי",
