@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13396,
-  "last_updated": "2026-12-23T20:01:34.396Z",
+  "version": 13397,
+  "last_updated": "2026-12-23T20:02:04.434Z",
   "artists": [
+    {
+      "id": "6CMcc2djwtp3cIrpEHBxJ9",
+      "canonical_name": "MixerJr",
+      "aliases": [
+        "MixerJr"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:04.434Z"
+    },
     {
       "id": "3BDfo85lNwa7cfWlL2RwGk",
       "canonical_name": "Mendy Hershkowitz",
