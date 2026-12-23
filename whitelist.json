@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13421,
-  "last_updated": "2026-12-23T20:03:22.940Z",
+  "version": 13422,
+  "last_updated": "2026-12-23T20:03:28.452Z",
   "artists": [
     {
       "id": "6VuO796L8lvtMrDhpnFZgY",
@@ -6480,6 +6480,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0wPKDeY4fZXT6k9bzV0kx0",
+      "title": "That's Hilarious",
+      "artist": "Charlie Puth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:03:28.452Z"
+    },
     {
       "id": "0RWuRjR0AI4TfTJBpNlQ0F",
       "title": "forgive and forget",
