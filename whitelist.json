@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13409,
-  "last_updated": "2026-12-23T20:02:45.261Z",
+  "version": 13411,
+  "last_updated": "2026-12-23T20:02:49.811Z",
   "artists": [
+    {
+      "id": "03xTWDHHlPphRbP1xjvrnE",
+      "canonical_name": "Gershon Wachtel",
+      "aliases": [
+        "Gershon Wachtel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:49.811Z"
+    },
     {
       "id": "5xUnNfhv4fMDghaCnJV32t",
       "canonical_name": "אוצר ניגוני חב״ד",
@@ -6458,6 +6469,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1DrT1ZjW0F96OAr2l6mtw9",
+      "title": "Fyseai O Batis",
+      "artist": "Babis Tsertos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T20:02:49.811Z"
+    },
     {
       "id": "5flnADXjKQOja6KtmXFaWZ",
       "title": "Lechatchilo Ariber",
