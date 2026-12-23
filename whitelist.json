@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13345,
-  "last_updated": "2026-12-23T19:58:31.723Z",
+  "version": 13346,
+  "last_updated": "2026-12-23T19:58:37.759Z",
   "artists": [
     {
       "id": "35uVMdMrz6sBxOxuAVcYum",
@@ -6425,6 +6425,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ZYRtrrmVUjAOw9iRKfamE",
+      "title": "לראות טוב",
+      "artist": "Asaf Hertz, ליעם חכמון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-23T19:58:37.759Z"
+    },
     {
       "id": "7FXj7Qg3YorUxdrzvrcY25",
       "title": "Fly Me To The Moon - 2008 Remastered",
