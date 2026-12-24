@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13680,
-  "last_updated": "2026-12-24T19:21:40.854Z",
+  "version": 13681,
+  "last_updated": "2026-12-24T19:21:46.378Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:M4wXDdCzMD8",
+      "title": "אני ואת",
+      "artist": "Ofer Levi-עופר לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:46.378Z"
+    },
     {
       "id": "5ihq4qbjaO2r5Ga9aGlsMj",
       "title": "Yo No Lo Sé",
