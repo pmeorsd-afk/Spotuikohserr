@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13567,
-  "last_updated": "2026-12-24T19:14:35.623Z",
+  "version": 13568,
+  "last_updated": "2026-12-24T19:14:40.479Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7iSdViVTrvU0mlplpZhDDn",
+      "title": "שקט + היא רק רוצה לרקוד - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:40.479Z"
+    },
     {
       "id": "2KoMxyntKspF261LBdHwbW",
       "title": "שני משוגעים - Live",
