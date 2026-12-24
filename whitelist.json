@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13777,
-  "last_updated": "2026-12-24T19:28:30.030Z",
+  "version": 13779,
+  "last_updated": "2026-12-24T19:55:39.349Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3JwKSbvzso5MGgi9emzhVY",
+      "title": "גלו לו",
+      "artist": "Shlomi Saranga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:55:39.349Z"
+    },
+    {
+      "id": "5p3JunprHCxClJjOmcLV8G",
+      "title": "Walk On the Wild Side",
+      "artist": "Lou Reed",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:55:39.349Z"
+    },
     {
       "id": "5QMYMJtTxjk4MxM4P0Z2IK",
       "title": "Hammock Therapy",
