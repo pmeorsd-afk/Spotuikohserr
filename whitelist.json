@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13769,
-  "last_updated": "2026-12-24T19:28:11.783Z",
+  "version": 13772,
+  "last_updated": "2026-12-24T19:28:16.296Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4A48ckONJNoXU5smWT9CeG",
+      "title": "If You Don't Want My Love",
+      "artist": "Jalen Ngonda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:16.296Z"
+    },
+    {
+      "id": "2lwW7J0OWAl39KJAPlouzJ",
+      "title": "מחרוזת: למה לא",
+      "artist": "שריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:16.296Z"
+    },
+    {
+      "id": "17sBk2hsr2BnKjoh7gP2VY",
+      "title": "זיווג הגון",
+      "artist": "אלקנה מרציאנו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:16.296Z"
+    },
     {
       "id": "0iHcTDgUvIlIvOrlgslaNX",
       "title": "המוסך",
