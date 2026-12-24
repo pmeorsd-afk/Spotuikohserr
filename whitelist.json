@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13649,
-  "last_updated": "2026-12-24T19:19:09.827Z",
+  "version": 13651,
+  "last_updated": "2026-12-24T19:19:14.312Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zb7npjQqoJ7Kcpq4yD9qn",
+      "title": "You Want It Darker",
+      "artist": "Leonard Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:14.312Z"
+    },
+    {
+      "id": "1TPG2vR2CTGkjWdrTXqtcH",
+      "title": "Time",
+      "artist": "Alok, Massano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:14.312Z"
+    },
     {
       "id": "6wyFb6JlbuIHYPgY60PXYf",
       "title": "Who Are You Calling For?",
