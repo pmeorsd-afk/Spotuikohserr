@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13793,
-  "last_updated": "2026-12-24T21:35:50.296Z",
+  "version": 13794,
+  "last_updated": "2026-12-24T21:47:13.057Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Ip7WDoKDeVGnWsnOCzinV",
+      "title": "All Guns Blazing",
+      "artist": "Judas Priest",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:47:13.057Z"
+    },
     {
       "id": "0L7zm6afBEtrNKo6C6Gj08",
       "title": "Painkiller",
