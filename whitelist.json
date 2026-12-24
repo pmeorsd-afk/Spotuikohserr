@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13651,
-  "last_updated": "2026-12-24T19:19:14.312Z",
+  "version": 13653,
+  "last_updated": "2026-12-24T19:19:20.163Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:PklITglQYIY",
+      "title": "בך בטחתי - שיעור תורה מפי הרב יצחק כהן שליט\"א / Rabbi Yitzchak Cohen Shlita Torah lesson",
+      "artist": "מתוק מדבש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:20.163Z"
+    },
+    {
+      "id": "5LBMcvI50EzVlKCg1NwE1p",
+      "title": "DAY I DIE",
+      "artist": "KILL SCRIPT, Sam Martin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:20.163Z"
+    },
     {
       "id": "5zb7npjQqoJ7Kcpq4yD9qn",
       "title": "You Want It Darker",
