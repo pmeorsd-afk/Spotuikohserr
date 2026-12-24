@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13621,
-  "last_updated": "2026-12-24T19:17:48.100Z",
+  "version": 13623,
+  "last_updated": "2026-12-24T19:17:53.209Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "55lt0HqFFuBWlV6UhGDvxY",
+      "title": "Oso Axizis Esi",
+      "artist": "Manolis Aggelopoulos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:53.209Z"
+    },
+    {
+      "id": "2TM2ZOnIJqI4isvbqb8i3d",
+      "title": "Min Perimenis Pia",
+      "artist": "Mihalis Menidiatis, Voula Gika",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:53.209Z"
+    },
     {
       "id": "53XiyakMLDTrpJrHn17IEN",
       "title": "Paporaki Tou Bournova",
