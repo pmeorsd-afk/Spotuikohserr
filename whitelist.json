@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13630,
-  "last_updated": "2026-12-24T19:18:05.787Z",
+  "version": 13633,
+  "last_updated": "2026-12-24T19:18:11.121Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0mjpkPpb5HviKZhuaOCehM",
+      "title": "Na 'Ha Ta Hronia Sou",
+      "artist": "Stamatis Kokotas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:11.121Z"
+    },
+    {
+      "id": "0lECKjYdDpOrow38LPGzwY",
+      "title": "Den To Boris",
+      "artist": "Stamatis Kokotas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:11.121Z"
+    },
+    {
+      "id": "3SKm7FR7Ve6UtfvsGCeJeZ",
+      "title": "O Salonikios",
+      "artist": "Stratos Dionisiou",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:11.121Z"
+    },
     {
       "id": "68MXvCdNliW1R38sQAHbeE",
       "title": "כשנגמרת הסופה - Live",
