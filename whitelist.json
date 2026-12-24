@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13633,
-  "last_updated": "2026-12-24T19:18:11.121Z",
+  "version": 13636,
+  "last_updated": "2026-12-24T19:18:15.935Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50aIH68k9E62IiJ006bbne",
+      "title": "To Psomi Tis Xenitias",
+      "artist": "Stelios Kazantzidis, Litsa Diamanti",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:15.935Z"
+    },
+    {
+      "id": "5kMU8kitTR79hothLVY5RM",
+      "title": "Kato Ap' To Poukamiso Mou",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:15.935Z"
+    },
+    {
+      "id": "62REm3jvTbstTxJD0zzdep",
+      "title": "An Voulitho Na S' Arnitho",
+      "artist": "Mihalis Violaris",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:15.935Z"
+    },
     {
       "id": "0mjpkPpb5HviKZhuaOCehM",
       "title": "Na 'Ha Ta Hronia Sou",
