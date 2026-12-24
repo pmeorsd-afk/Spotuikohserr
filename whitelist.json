@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13810,
-  "last_updated": "2026-12-24T22:25:32.232Z",
+  "version": 13811,
+  "last_updated": "2026-12-24T22:25:36.751Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Efkz2fw4BgqFaWfLReqKN",
+      "title": "risk it all",
+      "artist": "kwn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T22:25:36.751Z"
+    },
     {
       "id": "0hewMMEisHcflfBLtYKOPf",
       "title": "תישארי את",
