@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13618,
-  "last_updated": "2026-12-24T19:17:42.892Z",
+  "version": 13621,
+  "last_updated": "2026-12-24T19:17:48.100Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53XiyakMLDTrpJrHn17IEN",
+      "title": "Paporaki Tou Bournova",
+      "artist": "Giannis Kalatzis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:48.100Z"
+    },
+    {
+      "id": "3MnNgmij5zkI1PzAX39DJI",
+      "title": "Kato Ap' To Poukamiso Mou - Remastered",
+      "artist": "Stelios Kazantzidis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:48.100Z"
+    },
+    {
+      "id": "5Hg1m5uhSPL75ejQgPOmyc",
+      "title": "Heaven Knows",
+      "artist": "54 Ultra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:48.100Z"
+    },
     {
       "id": "43ZyHQITOjhciSUUNPVRHc",
       "title": "Gucci Gang",
