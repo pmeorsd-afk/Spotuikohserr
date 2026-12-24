@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13568,
-  "last_updated": "2026-12-24T19:14:40.479Z",
+  "version": 13570,
+  "last_updated": "2026-12-24T19:14:44.972Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4JfgWU3hr1yshsX8F0jXTo",
+      "title": "Asgard",
+      "artist": "RoelBeat, Alessa Khin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:44.972Z"
+    },
+    {
+      "id": "5qcLe7ZExVxcvErpNKtQH2",
+      "title": "It's Fire",
+      "artist": "Coout",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:44.972Z"
+    },
     {
       "id": "7iSdViVTrvU0mlplpZhDDn",
       "title": "שקט + היא רק רוצה לרקוד - Live",
