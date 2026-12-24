@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13709,
-  "last_updated": "2026-12-24T19:23:55.445Z",
+  "version": 13710,
+  "last_updated": "2026-12-24T19:24:01.054Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1MbxgLFGMmHYWBtASsjeue",
+      "title": "Friska from Hungarian Rhapsody No. 2",
+      "artist": "Franz Liszt, Zubin Mehta, Israel Philharmonic Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:24:01.054Z"
+    },
     {
       "id": "4sK4tUkB2RQ7wJePV7dTCf",
       "title": "Can You Feel the Love Tonight",
