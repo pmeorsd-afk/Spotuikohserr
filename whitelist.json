@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13653,
-  "last_updated": "2026-12-24T19:19:20.163Z",
+  "version": 13655,
+  "last_updated": "2026-12-24T19:19:24.760Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4gWtx9QQlkt7x7dIohwoHE",
+      "title": "Out Of My Body (feat. EJAE)",
+      "artist": "Anyma, EJAE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:24.760Z"
+    },
+    {
+      "id": "1738B8DYoTTsckdzjfr6iJ",
+      "title": "The Middle",
+      "artist": "The Chainsmokers, Crankdat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:24.760Z"
+    },
     {
       "id": "youtube:PklITglQYIY",
       "title": "בך בטחתי - שיעור תורה מפי הרב יצחק כהן שליט\"א / Rabbi Yitzchak Cohen Shlita Torah lesson",
