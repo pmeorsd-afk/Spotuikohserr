@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13731,
-  "last_updated": "2026-12-24T19:26:14.918Z",
+  "version": 13733,
+  "last_updated": "2026-12-24T19:26:19.581Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1FCaZiPiujF05Ak8VKyGNa",
+      "title": "סלחי לי אמא",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:19.581Z"
+    },
+    {
+      "id": "0MCpt9JBfGm2jLuhtu4xZs",
+      "title": "Sorry Seems To Be The Hardest Word",
+      "artist": "Ray Charles, Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:19.581Z"
+    },
     {
       "id": "youtube:ZFCrH0iyU94",
       "title": "אני רוצה",
