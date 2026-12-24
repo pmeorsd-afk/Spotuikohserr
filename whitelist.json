@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13789,
-  "last_updated": "2026-12-24T21:08:13.891Z",
+  "version": 13790,
+  "last_updated": "2026-12-24T21:08:22.458Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6sX4oCrkS1o52ehjvqQHcj",
+      "title": "זה לא נגמר עד שזה לא נגמר",
+      "artist": "אושר ביטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:08:22.458Z"
+    },
     {
       "id": "4fyYGRyQl6lx5CkcxBXVGP",
       "title": "השיר הכי יפה שלךּ Live",
