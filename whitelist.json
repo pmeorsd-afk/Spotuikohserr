@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13586,
-  "last_updated": "2026-12-24T19:16:22.030Z",
+  "version": 13587,
+  "last_updated": "2026-12-24T19:16:26.971Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34C6n1yUpG5TE3fxhua2rL",
+      "title": "תפילה",
+      "artist": "ATAR MAYNER, Eden Derso, Teddy Neguse, Maayan Linik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:26.971Z"
+    },
     {
       "id": "6lm70q5HPQNcazvXQLpgT7",
       "title": "הדרך שלי",
