@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13800,
-  "last_updated": "2026-12-24T21:59:30.557Z",
+  "version": 13802,
+  "last_updated": "2026-12-24T21:59:35.210Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56oL4tuDsqP38UaizQacMy",
+      "title": "Pinball Wizard - Remastered / From \"Tommy\" Original Motion Picture Soundtrack",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:59:35.210Z"
+    },
+    {
+      "id": "2BCSpGQoy4VIBz9ESJcDAB",
+      "title": "עלה של זית",
+      "artist": "רננה חובב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:59:35.210Z"
+    },
     {
       "id": "3AyZZ5Q5T9L6LfaMF32azm",
       "title": "Honky Cat - Remastered",
