@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13710,
-  "last_updated": "2026-12-24T19:24:01.054Z",
+  "version": 13711,
+  "last_updated": "2026-12-24T19:24:06.462Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "16oO1wWH6s0vVf8VuJjpk2",
+      "title": "XV: Warrior's Song",
+      "artist": "Stephen Heller, Vincenzo Zoppi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:24:06.462Z"
+    },
     {
       "id": "1MbxgLFGMmHYWBtASsjeue",
       "title": "Friska from Hungarian Rhapsody No. 2",
