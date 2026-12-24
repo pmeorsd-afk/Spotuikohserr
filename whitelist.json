@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13772,
-  "last_updated": "2026-12-24T19:28:16.296Z",
+  "version": 13774,
+  "last_updated": "2026-12-24T19:28:21.077Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7FET9gtiECWn7llt0sfvtU",
+      "title": "CAREFUL",
+      "artist": "NF, Cordae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:21.077Z"
+    },
+    {
+      "id": "1PvhuffRIPgvOYsa6tPEkr",
+      "title": "MAMA",
+      "artist": "NF",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:21.077Z"
+    },
     {
       "id": "4A48ckONJNoXU5smWT9CeG",
       "title": "If You Don't Want My Love",
