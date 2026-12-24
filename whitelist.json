@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13677,
-  "last_updated": "2026-12-24T19:21:35.320Z",
+  "version": 13680,
+  "last_updated": "2026-12-24T19:21:40.854Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ihq4qbjaO2r5Ga9aGlsMj",
+      "title": "Yo No Lo Sé",
+      "artist": "ERIICE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:40.854Z"
+    },
+    {
+      "id": "youtube:g6x0ePaoqq0",
+      "title": "נורה נורה",
+      "artist": "Moshe Giat-משה גיאת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:40.854Z"
+    },
+    {
+      "id": "1JqK8MvYmYIyUvei0N161X",
+      "title": "האנשים החדשים",
+      "artist": "Ivri Lider",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:40.854Z"
+    },
     {
       "id": "6KoU7gBcCoa09VrU2l4Sda",
       "title": "ענוג",
