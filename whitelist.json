@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13626,
-  "last_updated": "2026-12-24T19:17:57.670Z",
+  "version": 13628,
+  "last_updated": "2026-12-24T19:18:01.462Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "66yPalPs9DrhbGb9gR3vD9",
+      "title": "Yale",
+      "artist": "Ken Carson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:01.462Z"
+    },
+    {
+      "id": "5SZWnYeWznRMLHpAUghvXr",
+      "title": "ילד רחוב",
+      "artist": "Subliminal, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:01.462Z"
+    },
     {
       "id": "4N9ihX17kpP7ahLF8JnAyI",
       "title": "Paporaki (Vaporaki)",
