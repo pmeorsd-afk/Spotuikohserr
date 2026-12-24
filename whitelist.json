@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13796,
-  "last_updated": "2026-12-24T21:59:16.545Z",
+  "version": 13798,
+  "last_updated": "2026-12-24T21:59:21.305Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5MJLI3NSyLtuGBoMwBKSyR",
+      "title": "Daniel",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:59:21.305Z"
+    },
+    {
+      "id": "12yHvSYFXI7PGzNecUvIDu",
+      "title": "Saturday Night’s Alright (For Fighting) - Remastered 2014",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:59:21.305Z"
+    },
     {
       "id": "12gONU39PWhSRKZnXjIpyn",
       "title": "שמש עצובה",
