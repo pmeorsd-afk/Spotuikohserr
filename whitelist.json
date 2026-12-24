@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13559,
-  "last_updated": "2026-12-24T19:14:12.321Z",
+  "version": 13560,
+  "last_updated": "2026-12-24T19:14:16.638Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4aw1tuId1O5iKvZRHvB3vg",
+      "title": "האסל",
+      "artist": "Ortega, Tuna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:16.638Z"
+    },
     {
       "id": "7Lf7oSEVdzZqTA0kEDSlS5",
       "title": "Cry Me a River",
