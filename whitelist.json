@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13809,
-  "last_updated": "2026-12-24T22:25:27.030Z",
+  "version": 13810,
+  "last_updated": "2026-12-24T22:25:32.232Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0hewMMEisHcflfBLtYKOPf",
+      "title": "תישארי את",
+      "artist": "Yuval Dayan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T22:25:32.232Z"
+    },
     {
       "id": "042yNOYu7UC1LZc3WY3ceL",
       "title": "1 Thing",
