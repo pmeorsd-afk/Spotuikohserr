@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13613,
-  "last_updated": "2026-12-24T19:17:33.993Z",
+  "version": 13615,
+  "last_updated": "2026-12-24T19:17:38.258Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gi6y1xwmVszDWkUqab1qw",
+      "title": "OUT WEST (feat. Young Thug)",
+      "artist": "JACKBOYS, Travis Scott, Young Thug",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:38.258Z"
+    },
+    {
+      "id": "0yFLCs151QFUOufMSti5Xo",
+      "title": "LEGACY (slowed down)",
+      "artist": "backfromparadise, PIXY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:38.258Z"
+    },
     {
       "id": "1jKXjxMWlq4BhH6f9GtZbu",
       "title": "TORE UP",
