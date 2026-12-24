@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13671,
-  "last_updated": "2026-12-24T19:20:51.218Z",
+  "version": 13672,
+  "last_updated": "2026-12-24T19:20:56.461Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Mlr2JIlM2eMPMyf89OBtk",
+      "title": "Here to Love You",
+      "artist": "GAMPER & DADONI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:56.461Z"
+    },
     {
       "id": "0LMw9F30LVY92eevnHIYFo",
       "title": "אזמר בשבחין",
