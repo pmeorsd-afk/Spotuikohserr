@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13745,
-  "last_updated": "2026-12-24T19:26:42.155Z",
+  "version": 13747,
+  "last_updated": "2026-12-24T19:26:46.459Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5cxcUxmkvIFdXpQ0erhdcw",
+      "title": "יא מאמא",
+      "artist": "Shimon Buskila, אקווריום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:46.459Z"
+    },
+    {
+      "id": "5eoDsEA1KjYZst1ZmNufkY",
+      "title": "אסתריקה",
+      "artist": "Lehakat Sfataim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:46.459Z"
+    },
     {
       "id": "5AiPnjHayxwx2a2XkyuvrO",
       "title": "Tombe la neige",
