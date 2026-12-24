@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13704,
-  "last_updated": "2026-12-24T19:23:38.578Z",
+  "version": 13705,
+  "last_updated": "2026-12-24T19:23:44.886Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qy8CMVp11nJi8k53nZxxI",
+      "title": "ITS MY FIGHT SONG",
+      "artist": "Daphine Heidi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:44.886Z"
+    },
     {
       "id": "1lwi5aj3yIHsGUAQuzMx8P",
       "title": "קבל",
