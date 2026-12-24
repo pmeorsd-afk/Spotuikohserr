@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13593,
-  "last_updated": "2026-12-24T19:16:51.220Z",
+  "version": 13594,
+  "last_updated": "2026-12-24T19:16:56.534Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5h71o3xQmgEQmmhgeecvPk",
+      "title": "אהבה של ילדים",
+      "artist": "רותם חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:56.534Z"
+    },
     {
       "id": "3Djrrm19MSgo324ouqFLOL",
       "title": "וזה עוד לילה",
