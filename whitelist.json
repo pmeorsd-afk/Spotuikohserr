@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13783,
-  "last_updated": "2026-12-24T20:02:48.309Z",
+  "version": 13784,
+  "last_updated": "2026-12-24T20:08:27.976Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jQEDVnCi9VrNzojGjvpw0",
+      "title": "להיות אני שוב",
+      "artist": "Amir Dadon, Raz Shmueli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T20:08:27.976Z"
+    },
     {
       "id": "5u0het6Zs19NYb0xK5QWl0",
       "title": "מבעד לדמעה",
