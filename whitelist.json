@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13647,
-  "last_updated": "2026-12-24T19:19:00.117Z",
+  "version": 13648,
+  "last_updated": "2026-12-24T19:19:05.654Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7edxooGWLOClaWhwvSLTsH",
+      "title": "Better Alone",
+      "artist": "VEMØ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:05.654Z"
+    },
     {
       "id": "0oTT6kA36aaTQPpMyUvTnA",
       "title": "The Unknown",
