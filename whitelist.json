@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13576,
-  "last_updated": "2026-12-24T19:15:08.611Z",
+  "version": 13577,
+  "last_updated": "2026-12-24T19:15:13.548Z",
   "artists": [
     {
       "id": "2LMqps6kodqvIQBe3iyitw",
@@ -6590,6 +6590,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3KWfUlMafeQGb9dxHAqawi",
+      "title": "פרה פרה",
+      "artist": "Apocalipsa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:13.548Z"
+    },
     {
       "id": "5pSL0VBJ1iicwZbYEeFU9Z",
       "title": "גב מהבורא",
