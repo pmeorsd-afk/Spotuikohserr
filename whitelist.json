@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13711,
-  "last_updated": "2026-12-24T19:24:06.462Z",
+  "version": 13712,
+  "last_updated": "2026-12-24T19:24:21.552Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:YYYQ_VmSSSo",
+      "title": "קונצרט לזכרו של יוסלה רוזנבלט  בהר הזיתים עם החזן העולמי יצחק מאיר הלפגוט והחזן דובלה הלר",
+      "artist": "קונצרט חזנות במרומי הר הזיתים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:24:21.552Z"
+    },
     {
       "id": "16oO1wWH6s0vVf8VuJjpk2",
       "title": "XV: Warrior's Song",
