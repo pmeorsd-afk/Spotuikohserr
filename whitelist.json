@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13664,
-  "last_updated": "2026-12-24T19:20:17.147Z",
+  "version": 13666,
+  "last_updated": "2026-12-24T19:20:22.436Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "31P3lzjtP65naJF9LLnY2n",
+      "title": "Who Knows",
+      "artist": "Mark Ambor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:22.436Z"
+    },
+    {
+      "id": "6Bd6dcMIg6EPfF7cYTWa36",
+      "title": "EMERALD EYES",
+      "artist": "Alex Warren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:22.436Z"
+    },
     {
       "id": "7aiJMqO8u6PipXYLi7MewD",
       "title": "Wrapped in Gold",
