@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13675,
-  "last_updated": "2026-12-24T19:21:26.053Z",
+  "version": 13676,
+  "last_updated": "2026-12-24T19:21:30.710Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kGvDdL30McCZ70A5TlMz0",
+      "title": "כל העולם",
+      "artist": "הזולה של חצרוני, הזולה של חצרוני צפת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:30.710Z"
+    },
     {
       "id": "0g998xGTsjf9uTVJ9SksS4",
       "title": "End Of Time (feat. Jordan Shaw)",
