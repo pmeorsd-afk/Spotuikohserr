@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13566,
-  "last_updated": "2026-12-24T19:14:30.969Z",
+  "version": 13567,
+  "last_updated": "2026-12-24T19:14:35.623Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KoMxyntKspF261LBdHwbW",
+      "title": "שני משוגעים - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:35.623Z"
+    },
     {
       "id": "7tTru1opK2MBWhWEqemYfu",
       "title": "לא מפחד לרקוד",
