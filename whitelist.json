@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13749,
-  "last_updated": "2026-12-24T19:26:51.144Z",
+  "version": 13750,
+  "last_updated": "2026-12-24T19:26:55.931Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "30VgDC0098bMZ8kPTf9XSS",
+      "title": "עלאש ירזלי",
+      "artist": "יוצאי שפתיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:55.931Z"
+    },
     {
       "id": "1RvSroHDlYaoGMHr3lFMlK",
       "title": "Millenia",
