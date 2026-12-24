@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13724,
-  "last_updated": "2026-12-24T19:25:46.725Z",
+  "version": 13725,
+  "last_updated": "2026-12-24T19:25:52.664Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:DbzInoRitQ0",
+      "title": "Cantor Yitzchak Meir Helfgot with Itzhak Perlman - A Yidishe Mame",
+      "artist": "JewishLife",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:52.664Z"
+    },
     {
       "id": "2KP6bTmxOSEVMXAnbapkpa",
       "title": "Crazy - 2022 Remaster",
