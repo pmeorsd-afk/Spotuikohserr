@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13658,
-  "last_updated": "2026-12-24T19:19:51.040Z",
+  "version": 13659,
+  "last_updated": "2026-12-24T19:19:55.432Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BQcJs11p9NKNmhZ7wthBG",
+      "title": "Everything is romantic (Reimagined)",
+      "artist": "Ozz Gold",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:55.432Z"
+    },
     {
       "id": "0ucfUk4WEPz456gjrkv3uo",
       "title": "Heartwaves (feat. Sam Gray)",
