@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13682,
-  "last_updated": "2026-12-24T19:22:07.927Z",
+  "version": 13683,
+  "last_updated": "2026-12-24T19:22:12.719Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:k0OaI5NT9sI",
+      "title": "ישי לוי - ריקדי",
+      "artist": "Shahar241",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:12.719Z"
+    },
     {
       "id": "3nnStd7PMGgrN0tfmdhv3j",
       "title": "Positions",
