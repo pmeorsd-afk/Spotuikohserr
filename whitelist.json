@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13807,
-  "last_updated": "2026-12-24T22:25:06.855Z",
+  "version": 13808,
+  "last_updated": "2026-12-24T22:25:16.847Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nAwKWDDURDEk79XRXAzt5",
+      "title": "האיש מן הבקעה",
+      "artist": "Lehakat Pikud Merkaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T22:25:16.847Z"
+    },
     {
       "id": "1M5ycYKPrFsFcD9o9yWHXX",
       "title": "זורק",
