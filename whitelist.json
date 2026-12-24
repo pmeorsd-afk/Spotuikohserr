@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13751,
-  "last_updated": "2026-12-24T19:27:00.544Z",
+  "version": 13752,
+  "last_updated": "2026-12-24T19:27:21.827Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5iqrbO0fhuLMiy9tYGanv6",
+      "title": "C'est La Vie",
+      "artist": "Khaled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:21.827Z"
+    },
     {
       "id": "6c1DXKD1JaGhCzpQsfLBrt",
       "title": "לבבוש",
