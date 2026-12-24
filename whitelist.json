@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13673,
-  "last_updated": "2026-12-24T19:21:20.549Z",
+  "version": 13675,
+  "last_updated": "2026-12-24T19:21:26.053Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0g998xGTsjf9uTVJ9SksS4",
+      "title": "End Of Time (feat. Jordan Shaw)",
+      "artist": "Lucas & Steve, LAWRENT, Jordan Shaw",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:26.053Z"
+    },
+    {
+      "id": "5p70Tdb9fxOEHAOsLu4GAF",
+      "title": "נסיכה",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:26.053Z"
+    },
     {
       "id": "4QCY0R48lmDlzWvUvbEp4c",
       "title": "ברא אותי",
