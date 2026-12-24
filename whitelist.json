@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13587,
-  "last_updated": "2026-12-24T19:16:26.971Z",
+  "version": 13589,
+  "last_updated": "2026-12-24T19:16:31.263Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "358J1iLXnVUZe6exr9IFbd",
+      "title": "שיר לקיקי",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:31.263Z"
+    },
+    {
+      "id": "0ayoyWDZj5AxGAqk3kOXe2",
+      "title": "נשמות",
+      "artist": "ATAR MAYNER, Eviatar Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:31.263Z"
+    },
     {
       "id": "34C6n1yUpG5TE3fxhua2rL",
       "title": "תפילה",
