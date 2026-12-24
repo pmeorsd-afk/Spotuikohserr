@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13607,
-  "last_updated": "2026-12-24T19:17:24.143Z",
+  "version": 13610,
+  "last_updated": "2026-12-24T19:17:28.503Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "11hqvWU4OoeIsulahpwvQL",
+      "title": "חולה אהבה",
+      "artist": "ירין פרחן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:28.503Z"
+    },
+    {
+      "id": "527k23H0A4Q0UJN3vGs0Da",
+      "title": "After Party",
+      "artist": "Don Toliver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:28.503Z"
+    },
+    {
+      "id": "4JNaKdyqyEjqevX4ShxuKC",
+      "title": "מיליון כוכבים",
+      "artist": "ירין פרחן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:28.503Z"
+    },
     {
       "id": "1fqVN6PBV3auNsYr4E9yvQ",
       "title": "אהובי",
