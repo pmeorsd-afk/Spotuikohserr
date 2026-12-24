@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13714,
-  "last_updated": "2026-12-24T19:24:33.791Z",
+  "version": 13715,
+  "last_updated": "2026-12-24T19:24:38.623Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:r6Z-OOCGJpQ",
+      "title": "Modzitz Rebbe At A Melave Malka With Bentzion Shenker, Abish Brodt And Yakov Motzen  - Adar I 5776",
+      "artist": "Rebbe Clips",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:24:38.623Z"
+    },
     {
       "id": "5oJmBs9L5xwDkUbDWqn6Wr",
       "title": "This City",
