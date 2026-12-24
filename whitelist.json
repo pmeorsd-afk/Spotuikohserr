@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13690,
-  "last_updated": "2026-12-24T19:22:31.542Z",
+  "version": 13691,
+  "last_updated": "2026-12-24T19:22:41.384Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EpdcPssADDCCMeOQ9GVtv",
+      "title": "לבחור נכון & פוליטיקה וסקס - מתוך חזרות לפסטיבל התמר 2022",
+      "artist": "Omer Adam, Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:41.384Z"
+    },
     {
       "id": "0xoYZ45fgTfyQYREZPN7Sa",
       "title": "You & Me - Rivo Remix",
