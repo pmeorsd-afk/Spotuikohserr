@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13584,
-  "last_updated": "2026-12-24T19:16:17.144Z",
+  "version": 13586,
+  "last_updated": "2026-12-24T19:16:22.030Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6lm70q5HPQNcazvXQLpgT7",
+      "title": "הדרך שלי",
+      "artist": "ATAR MAYNER, יובל המבולבל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:22.030Z"
+    },
+    {
+      "id": "3RzZLH6WzlSpzUxeJWNitQ",
+      "title": "מחרוזת מזרחית קצבית",
+      "artist": "Haim Tsadik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:22.030Z"
+    },
     {
       "id": "3ZQT8FYqafRDp0eZJzhBvr",
       "title": "עולה",
