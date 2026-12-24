@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13574,
-  "last_updated": "2026-12-24T19:15:03.771Z",
+  "version": 13576,
+  "last_updated": "2026-12-24T19:15:08.611Z",
   "artists": [
     {
       "id": "2LMqps6kodqvIQBe3iyitw",
@@ -6590,6 +6590,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pSL0VBJ1iicwZbYEeFU9Z",
+      "title": "גב מהבורא",
+      "artist": "אפוקליפסה, Hoodyman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:08.611Z"
+    },
+    {
+      "id": "5d30nVoFVXPpaAulWq0E6v",
+      "title": "תפילת המים",
+      "artist": "Mosh Ben Ari, Aviv Bahar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:08.611Z"
+    },
     {
       "id": "2kTjumLfmKu6mIeJgcJVqh",
       "title": "יודו לה' חסדו",
