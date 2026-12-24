@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13725,
-  "last_updated": "2026-12-24T19:25:52.664Z",
+  "version": 13727,
+  "last_updated": "2026-12-24T19:25:57.491Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "62gsoT0cFupyEqFcfWBlJY",
+      "title": "עד הסוף",
+      "artist": "Lior Farhi, שלומי שבת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:57.491Z"
+    },
+    {
+      "id": "2stzPKoUdtHcA4LlEu2ayw",
+      "title": "The One",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:57.491Z"
+    },
     {
       "id": "youtube:DbzInoRitQ0",
       "title": "Cantor Yitzchak Meir Helfgot with Itzhak Perlman - A Yidishe Mame",
