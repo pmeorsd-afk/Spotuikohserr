@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13720,
-  "last_updated": "2026-12-24T19:25:37.281Z",
+  "version": 13722,
+  "last_updated": "2026-12-24T19:25:41.877Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:LQy2W659fwQ",
+      "title": "The 4 Tenors/Cantors: Fried, Helfgot, Dudu & Ohad - Sheyiboneh ארבעת הטנורים: שיבנה",
+      "artist": "Yossi Nachman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:41.877Z"
+    },
+    {
+      "id": "5vmRQ3zELMLUQPo2FLQ76x",
+      "title": "Smalltown Boy",
+      "artist": "Bronski Beat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:41.877Z"
+    },
     {
       "id": "youtube:e5TZ0hiHEV8",
       "title": "Fried And Helfgot  \"Mimkomcha\"",
