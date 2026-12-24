@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13572,
-  "last_updated": "2026-12-24T19:14:53.779Z",
+  "version": 13573,
+  "last_updated": "2026-12-24T19:14:58.267Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kTjumLfmKu6mIeJgcJVqh",
+      "title": "יודו לה' חסדו",
+      "artist": "Yechiel Lichtiger",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:58.267Z"
+    },
     {
       "id": "6k4LSIYmo32wwb1y3tcyvd",
       "title": "Beautiful Things",
