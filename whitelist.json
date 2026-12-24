@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13578,
-  "last_updated": "2026-12-24T19:15:19.342Z",
+  "version": 13579,
+  "last_updated": "2026-12-24T19:15:37.336Z",
   "artists": [
+    {
+      "id": "4vP4untpBU0qwSXnYv11sS",
+      "canonical_name": "שמעיה פוראטי",
+      "aliases": [
+        "שמעיה פוראטי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:37.336Z"
+    },
     {
       "id": "2LMqps6kodqvIQBe3iyitw",
       "canonical_name": "Yechiel Lichtiger",
