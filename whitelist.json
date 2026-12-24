@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13691,
-  "last_updated": "2026-12-24T19:22:41.384Z",
+  "version": 13692,
+  "last_updated": "2026-12-24T19:22:47.062Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:T8BrQuCocfs",
+      "title": "OST Titanic (1997): 01. Main Title",
+      "artist": "Classic Soundtracks 📻",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:47.062Z"
+    },
     {
       "id": "2EpdcPssADDCCMeOQ9GVtv",
       "title": "לבחור נכון & פוליטיקה וסקס - מתוך חזרות לפסטיבל התמר 2022",
