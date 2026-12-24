@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13641,
-  "last_updated": "2026-12-24T19:18:30.018Z",
+  "version": 13643,
+  "last_updated": "2026-12-24T19:18:34.813Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zbyI9W41GvzlZV0wfCIc9",
+      "title": "מרי לנצח",
+      "artist": "Ivri Lider",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:34.813Z"
+    },
+    {
+      "id": "59F5qOMpqqclD21cIAxFEo",
+      "title": "All The Way (feat. Bailey Zimmerman)",
+      "artist": "BigXthaPlug, Bailey Zimmerman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:34.813Z"
+    },
     {
       "id": "0rCFRyEy4WXjRXNpO80Dzs",
       "title": "Fall In Love",
