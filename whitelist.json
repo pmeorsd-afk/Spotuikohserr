@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13757,
-  "last_updated": "2026-12-24T19:27:32.745Z",
+  "version": 13759,
+  "last_updated": "2026-12-24T19:27:37.094Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1IBUPdwV9TvaipSODdt8QY",
+      "title": "Maghreb Gang (feat. French Montana & Khaled)",
+      "artist": "Farid Bang, French Montana, Khaled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:37.094Z"
+    },
+    {
+      "id": "1N1TZcvHBt3NaNdPt9r6rJ",
+      "title": "Eser Masuos",
+      "artist": "Yisroel Bodansky, Beri Weber",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:37.094Z"
+    },
     {
       "id": "0xdbpG31q7qwAfItP3BX52",
       "title": "A Brief History Of Goa-Trance Astral Projection",
