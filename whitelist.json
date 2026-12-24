@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13803,
-  "last_updated": "2026-12-24T22:24:42.838Z",
+  "version": 13804,
+  "last_updated": "2026-12-24T22:24:47.699Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7vWx73TWJsQEEvyEClOEmK",
+      "title": "בדיוק כמו פעם",
+      "artist": "ישראל בר און, כוכב נולד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T22:24:47.699Z"
+    },
     {
       "id": "20Ny2jJVMG2OxeSUlMT1Ba",
       "title": "שטח אש",
