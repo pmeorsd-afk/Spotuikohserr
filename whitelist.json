@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13565,
-  "last_updated": "2026-12-24T19:14:25.917Z",
+  "version": 13566,
+  "last_updated": "2026-12-24T19:14:30.969Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7tTru1opK2MBWhWEqemYfu",
+      "title": "לא מפחד לרקוד",
+      "artist": "Avihu Pinhasov Rhythm Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:30.969Z"
+    },
     {
       "id": "0uCXSGPpHIO8u21jonCfL0",
       "title": "הולך לי מיואש",
