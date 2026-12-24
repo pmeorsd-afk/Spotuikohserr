@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13781,
-  "last_updated": "2026-12-24T19:58:47.547Z",
+  "version": 13782,
+  "last_updated": "2026-12-24T19:58:52.418Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eZA8B5NZP4gbYsYd7facZ",
+      "title": "My Heart Will Go On",
+      "artist": "הכוכב הבא, אנה טימופיי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:58:52.418Z"
+    },
     {
       "id": "4ZdpwYKeqMGaKwtSyS2Kos",
       "title": "Øfdream: Thelema (Slowed & Bass Boosted)",
