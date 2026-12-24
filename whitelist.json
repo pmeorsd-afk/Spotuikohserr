@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13604,
-  "last_updated": "2026-12-24T19:17:19.302Z",
+  "version": 13607,
+  "last_updated": "2026-12-24T19:17:24.143Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1fqVN6PBV3auNsYr4E9yvQ",
+      "title": "אהובי",
+      "artist": "Dudi Buzaglo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:24.143Z"
+    },
+    {
+      "id": "4q5E3ZK5uGqXubZjJZfp6b",
+      "title": "Eu Vou Orar - Instrumental Worship",
+      "artist": "ChillØut",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:24.143Z"
+    },
+    {
+      "id": "4EUHovocHLh1LuUMfmpybh",
+      "title": "חרדות",
+      "artist": "משה זאודה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:24.143Z"
+    },
     {
       "id": "2m8L8XoKPTJ6hOOUamaP4D",
       "title": "נשיקה על המסך",
