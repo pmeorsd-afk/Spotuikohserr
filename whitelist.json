@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13722,
-  "last_updated": "2026-12-24T19:25:41.877Z",
+  "version": 13724,
+  "last_updated": "2026-12-24T19:25:46.725Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KP6bTmxOSEVMXAnbapkpa",
+      "title": "Crazy - 2022 Remaster",
+      "artist": "Seal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:46.725Z"
+    },
+    {
+      "id": "1ntKYuqLlmV3sTZoNyeHhM",
+      "title": "Hazard",
+      "artist": "Richard Marx",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:46.725Z"
+    },
     {
       "id": "youtube:LQy2W659fwQ",
       "title": "The 4 Tenors/Cantors: Fried, Helfgot, Dudu & Ohad - Sheyiboneh ארבעת הטנורים: שיבנה",
