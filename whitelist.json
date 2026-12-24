@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13643,
-  "last_updated": "2026-12-24T19:18:34.813Z",
+  "version": 13644,
+  "last_updated": "2026-12-24T19:18:47.305Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5eXy6iQo5leVn4iiEUb4jk",
+      "title": "Oyf'n Pripetshok / Nacht Aktion - From \"Schindler's List\" Soundtrack",
+      "artist": "John Williams, Ronit Shapira, Giora Feidman, The Li-Ron Herzeliya Children's Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:47.305Z"
+    },
     {
       "id": "7zbyI9W41GvzlZV0wfCIc9",
       "title": "מרי לנצח",
