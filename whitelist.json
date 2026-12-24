@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13764,
-  "last_updated": "2026-12-24T19:27:51.978Z",
+  "version": 13767,
+  "last_updated": "2026-12-24T19:27:56.201Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2L7qzGqRIWrLw2YDdB6azz",
+      "title": "Divine Moments of Truth - Astrix, Loud & The Lost Secret Door Remix",
+      "artist": "Shpongle, The Lost Secret Door, Astrix, Loud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:56.201Z"
+    },
+    {
+      "id": "3exVyZhyc5x02Gitvv2hBT",
+      "title": "המכונית המגוייסת",
+      "artist": "HaGashash HaHiver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:56.201Z"
+    },
+    {
+      "id": "0kll34eaY29riHsbsBhPWP",
+      "title": "נשרפתי",
+      "artist": "Avi Biter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:56.201Z"
+    },
     {
       "id": "2zuQ1d0dFD6gsqnUXLG0wK",
       "title": "פריז",
