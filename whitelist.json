@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13702,
-  "last_updated": "2026-12-24T19:23:23.166Z",
+  "version": 13703,
+  "last_updated": "2026-12-24T19:23:34.002Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KBHAxIfoEkDK9eERyPvha",
+      "title": "תתנו לו צ'אנס",
+      "artist": "מה קשור, Zion Baruch, אסי ישראלוף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:34.002Z"
+    },
     {
       "id": "7rbgZkaMorKgQKNyNkrvjn",
       "title": "אלוהי",
