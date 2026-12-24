@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13597,
-  "last_updated": "2026-12-24T19:17:06.060Z",
+  "version": 13600,
+  "last_updated": "2026-12-24T19:17:10.593Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3pRaLNL3b8x5uBOcsgvdqM",
+      "title": "Hallelujah",
+      "artist": "Jeff Buckley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:10.593Z"
+    },
+    {
+      "id": "youtube:UuMvHwrfGbE",
+      "title": "כאבים של אהבה",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:10.593Z"
+    },
+    {
+      "id": "6jOX5EwGNinCOX6lI4CsYt",
+      "title": "לברוח מהשם שלך",
+      "artist": "Roee Sendler",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:10.593Z"
+    },
     {
       "id": "4Vi6zRqHq9z3a1qvcYbCEl",
       "title": "עוד ידברו עלינו",
