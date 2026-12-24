@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13703,
-  "last_updated": "2026-12-24T19:23:34.002Z",
+  "version": 13704,
+  "last_updated": "2026-12-24T19:23:38.578Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1lwi5aj3yIHsGUAQuzMx8P",
+      "title": "קבל",
+      "artist": "Shi 360, Guy Mazig, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:38.578Z"
+    },
     {
       "id": "7KBHAxIfoEkDK9eERyPvha",
       "title": "תתנו לו צ'אנס",
