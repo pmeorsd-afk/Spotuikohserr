@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13741,
-  "last_updated": "2026-12-24T19:26:33.177Z",
+  "version": 13744,
+  "last_updated": "2026-12-24T19:26:37.568Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2n5pxfXa9atiFBwsexG5sF",
+      "title": "Les filles de mon pays",
+      "artist": "Enrico Macias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:37.568Z"
+    },
+    {
+      "id": "6X0O26ivXpGhLJhjwOJPlD",
+      "title": "The Wolf Rose from Hel (Viking Calling)",
+      "artist": "Thorne Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:37.568Z"
+    },
+    {
+      "id": "3fms9lz8t0lBKXzunATNrD",
+      "title": "בזוכרי ימים ימימה",
+      "artist": "Lehakat Tzliley Haud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:37.568Z"
+    },
     {
       "id": "2BI5xFbgn1gQDkok98Y4Ok",
       "title": "Leap",
