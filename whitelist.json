@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13705,
-  "last_updated": "2026-12-24T19:23:44.886Z",
+  "version": 13707,
+  "last_updated": "2026-12-24T19:23:50.678Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Vn0PehpzuPUYh3ZrmXy9E",
+      "title": "A Love Song for the Muse",
+      "artist": "Danidin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:50.678Z"
+    },
+    {
+      "id": "0f3cKxB4avKAHNgucJ6S9O",
+      "title": "United (feat. Marky Mark) - Radio Edit",
+      "artist": "Prince Ital Joe, Marky Mark",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:50.678Z"
+    },
     {
       "id": "7qy8CMVp11nJi8k53nZxxI",
       "title": "ITS MY FIGHT SONG",
