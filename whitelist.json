@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13790,
-  "last_updated": "2026-12-24T21:08:22.458Z",
+  "version": 13791,
+  "last_updated": "2026-12-24T21:25:43.140Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6jF5ro5D10TCfdlxlM1OaH",
+      "title": "יכולה לבד",
+      "artist": "The Voice Israel, נופר שוקר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:25:43.140Z"
+    },
     {
       "id": "6sX4oCrkS1o52ehjvqQHcj",
       "title": "זה לא נגמר עד שזה לא נגמר",
