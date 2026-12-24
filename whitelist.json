@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13798,
-  "last_updated": "2026-12-24T21:59:21.305Z",
+  "version": 13799,
+  "last_updated": "2026-12-24T21:59:25.895Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4IRHwIZHzlHT1FQpRa5RdE",
+      "title": "Goodbye Yellow Brick Road - Remastered 2014",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:59:25.895Z"
+    },
     {
       "id": "5MJLI3NSyLtuGBoMwBKSyR",
       "title": "Daniel",
