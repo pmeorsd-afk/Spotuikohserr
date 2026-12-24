@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13727,
-  "last_updated": "2026-12-24T19:25:57.491Z",
+  "version": 13729,
+  "last_updated": "2026-12-24T19:26:02.286Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03dauMQfTrDPPZS0NBNdWB",
+      "title": "ללכת",
+      "artist": "NUMI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:02.286Z"
+    },
+    {
+      "id": "1vmOWok3n7VAWh08KpEB4y",
+      "title": "By My Side",
+      "artist": "INXS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:02.286Z"
+    },
     {
       "id": "62gsoT0cFupyEqFcfWBlJY",
       "title": "עד הסוף",
