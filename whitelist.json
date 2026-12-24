@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13628,
-  "last_updated": "2026-12-24T19:18:01.462Z",
+  "version": 13630,
+  "last_updated": "2026-12-24T19:18:05.787Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "68MXvCdNliW1R38sQAHbeE",
+      "title": "כשנגמרת הסופה - Live",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:05.787Z"
+    },
+    {
+      "id": "5Z8HZM6iQMhhqyPcCGY5g9",
+      "title": "Hot (feat. Gunna)",
+      "artist": "Young Thug, Gunna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:05.787Z"
+    },
     {
       "id": "66yPalPs9DrhbGb9gR3vD9",
       "title": "Yale",
