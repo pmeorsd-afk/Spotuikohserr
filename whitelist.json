@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13663,
-  "last_updated": "2026-12-24T19:20:12.226Z",
+  "version": 13664,
+  "last_updated": "2026-12-24T19:20:17.147Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7aiJMqO8u6PipXYLi7MewD",
+      "title": "Wrapped in Gold",
+      "artist": "Tom Grennan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:17.147Z"
+    },
     {
       "id": "2haRBhKu8xM9fpV9CboS0w",
       "title": "Everyone's Invited",
