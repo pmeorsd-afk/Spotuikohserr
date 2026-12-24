@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13692,
-  "last_updated": "2026-12-24T19:22:47.062Z",
+  "version": 13693,
+  "last_updated": "2026-12-24T19:22:52.897Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0U9dCX4l8rE8HTJSTQmgJh",
+      "title": "Secret - Radio Edit",
+      "artist": "Absolom",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:52.897Z"
+    },
     {
       "id": "youtube:T8BrQuCocfs",
       "title": "OST Titanic (1997): 01. Main Title",
