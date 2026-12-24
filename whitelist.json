@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13589,
-  "last_updated": "2026-12-24T19:16:31.263Z",
+  "version": 13590,
+  "last_updated": "2026-12-24T19:16:37.070Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0amFxOKBjnXbcmUL8nPPiK",
+      "title": "לא אבדה תקוותנו",
+      "artist": "אושר ביטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:37.070Z"
+    },
     {
       "id": "358J1iLXnVUZe6exr9IFbd",
       "title": "שיר לקיקי",
