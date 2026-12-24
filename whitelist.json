@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13571,
-  "last_updated": "2026-12-24T19:14:49.477Z",
+  "version": 13572,
+  "last_updated": "2026-12-24T19:14:53.779Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6k4LSIYmo32wwb1y3tcyvd",
+      "title": "Beautiful Things",
+      "artist": "הכוכב הבא, יעל אלבו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:53.779Z"
+    },
     {
       "id": "4EVfvBb9lKWpw3MC2qKDlL",
       "title": "אבא (אמיר דדון)",
