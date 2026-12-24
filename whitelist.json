@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13591,
-  "last_updated": "2026-12-24T19:16:46.142Z",
+  "version": 13593,
+  "last_updated": "2026-12-24T19:16:51.220Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Djrrm19MSgo324ouqFLOL",
+      "title": "וזה עוד לילה",
+      "artist": "Kobi Maman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:51.220Z"
+    },
+    {
+      "id": "27l956qQPd6umyn7eQk4Hn",
+      "title": "Aye Aye Aye",
+      "artist": "Final Request",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:16:51.220Z"
+    },
     {
       "id": "51sV0UomITmwZEI5k6NuSm",
       "title": "Brazil",
