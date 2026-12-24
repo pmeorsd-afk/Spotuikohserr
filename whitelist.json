@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13780,
-  "last_updated": "2026-12-24T19:55:46.994Z",
+  "version": 13781,
+  "last_updated": "2026-12-24T19:58:47.547Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ZdpwYKeqMGaKwtSyS2Kos",
+      "title": "Øfdream: Thelema (Slowed & Bass Boosted)",
+      "artist": "Øfdream",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:58:47.547Z"
+    },
     {
       "id": "0gcjc7Vt5xtcfmJgf6g2IO",
       "title": "When You Say Nothing At All",
