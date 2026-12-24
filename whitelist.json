@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13602,
-  "last_updated": "2026-12-24T19:17:14.995Z",
+  "version": 13604,
+  "last_updated": "2026-12-24T19:17:19.302Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2m8L8XoKPTJ6hOOUamaP4D",
+      "title": "נשיקה על המסך",
+      "artist": "Naor Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:19.302Z"
+    },
+    {
+      "id": "6yNv7Xcy2oAZQs7ezbkKsi",
+      "title": "אהבה כמו שלנו",
+      "artist": "אורי סבאן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:19.302Z"
+    },
     {
       "id": "youtube:nJ86tCHfEFU",
       "title": "בודד בעיר הגדולה",
