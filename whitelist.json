@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13685,
-  "last_updated": "2026-12-24T19:22:17.081Z",
+  "version": 13686,
+  "last_updated": "2026-12-24T19:22:22.105Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Xr1dTzJee307rmrkt8c0g",
+      "title": "love nwantiti (ah ah ah)",
+      "artist": "CKay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:22.105Z"
+    },
     {
       "id": "1kzQULy2tHkrUv872HlZ8Z",
       "title": "שוד",
