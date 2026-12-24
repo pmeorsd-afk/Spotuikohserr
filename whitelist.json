@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13563,
-  "last_updated": "2026-12-24T19:14:21.000Z",
+  "version": 13565,
+  "last_updated": "2026-12-24T19:14:25.917Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0uCXSGPpHIO8u21jonCfL0",
+      "title": "הולך לי מיואש",
+      "artist": "משה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:25.917Z"
+    },
+    {
+      "id": "2dWIOkGUYxjLAeY3mf8qP4",
+      "title": "מדמיין אותך",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:25.917Z"
+    },
     {
       "id": "0Srd5klSmcmrktzub0uWqC",
       "title": "לא עושה קוק",
