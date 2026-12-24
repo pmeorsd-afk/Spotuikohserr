@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13636,
-  "last_updated": "2026-12-24T19:18:15.935Z",
+  "version": 13637,
+  "last_updated": "2026-12-24T19:18:21.067Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2h3FokYb6Sk18m5lfi2f5Z",
+      "title": "מערב ראשון + התקדמתי ממך - Live",
+      "artist": "Itay Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:18:21.067Z"
+    },
     {
       "id": "50aIH68k9E62IiJ006bbne",
       "title": "To Psomi Tis Xenitias",
