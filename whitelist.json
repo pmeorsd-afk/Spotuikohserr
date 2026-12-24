@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13733,
-  "last_updated": "2026-12-24T19:26:19.581Z",
+  "version": 13735,
+  "last_updated": "2026-12-24T19:26:24.912Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ZpXpyKveQ6L7YpyY4ajci",
+      "title": "Rak Baleylot - Omri Smadar Remix",
+      "artist": "Kutiman, Shai Tsabari, Omri Smadar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:24.912Z"
+    },
+    {
+      "id": "2Pl9bkPaU5sW8a0qxF9Ngf",
+      "title": "מלכה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:24.912Z"
+    },
     {
       "id": "1FCaZiPiujF05Ak8VKyGNa",
       "title": "סלחי לי אמא",
