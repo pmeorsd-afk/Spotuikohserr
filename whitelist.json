@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13719,
-  "last_updated": "2026-12-24T19:25:31.855Z",
+  "version": 13720,
+  "last_updated": "2026-12-24T19:25:37.281Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:e5TZ0hiHEV8",
+      "title": "Fried And Helfgot  \"Mimkomcha\"",
+      "artist": "Chaim Ezagui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:37.281Z"
+    },
     {
       "id": "youtube:V9gUR3pUTIM",
       "title": "Helfgot and Mezamrim sing Carelbach's Mimkomcha",
