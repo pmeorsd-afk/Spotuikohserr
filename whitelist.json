@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13657,
-  "last_updated": "2026-12-24T19:19:45.522Z",
+  "version": 13658,
+  "last_updated": "2026-12-24T19:19:51.040Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ucfUk4WEPz456gjrkv3uo",
+      "title": "Heartwaves (feat. Sam Gray)",
+      "artist": "Klingande, Solar State, Sam Gray",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:51.040Z"
+    },
     {
       "id": "1NwjNtLjb5brVDyAaKr6J0",
       "title": "Last Song (feat. Faouzia)",
