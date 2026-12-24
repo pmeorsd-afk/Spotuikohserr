@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13791,
-  "last_updated": "2026-12-24T21:25:43.140Z",
+  "version": 13792,
+  "last_updated": "2026-12-24T21:25:47.615Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6AeEHoOXONaYFzhTho11wL",
+      "title": "צלילי הליל",
+      "artist": "Aris San",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:25:47.615Z"
+    },
     {
       "id": "6jF5ro5D10TCfdlxlM1OaH",
       "title": "יכולה לבד",
