@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13670,
-  "last_updated": "2026-12-24T19:20:43.156Z",
+  "version": 13671,
+  "last_updated": "2026-12-24T19:20:51.218Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0LMw9F30LVY92eevnHIYFo",
+      "title": "אזמר בשבחין",
+      "artist": "צבי זלבסקי, דוד בן ארזה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:51.218Z"
+    },
     {
       "id": "4PIPCsnwZMVllIbh19ADY0",
       "title": "Teardrops",
