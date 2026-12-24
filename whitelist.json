@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13573,
-  "last_updated": "2026-12-24T19:14:58.267Z",
+  "version": 13574,
+  "last_updated": "2026-12-24T19:15:03.771Z",
   "artists": [
+    {
+      "id": "2LMqps6kodqvIQBe3iyitw",
+      "canonical_name": "Yechiel Lichtiger",
+      "aliases": [
+        "Yechiel Lichtiger"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:03.771Z"
+    },
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
       "canonical_name": "יונתן בלוי",
