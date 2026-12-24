@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13792,
-  "last_updated": "2026-12-24T21:25:47.615Z",
+  "version": 13793,
+  "last_updated": "2026-12-24T21:35:50.296Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0L7zm6afBEtrNKo6C6Gj08",
+      "title": "Painkiller",
+      "artist": "Judas Priest",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:35:50.296Z"
+    },
     {
       "id": "6AeEHoOXONaYFzhTho11wL",
       "title": "צלילי הליל",
