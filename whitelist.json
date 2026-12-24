@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13560,
-  "last_updated": "2026-12-24T19:14:16.638Z",
+  "version": 13563,
+  "last_updated": "2026-12-24T19:14:21.000Z",
   "artists": [
     {
       "id": "3mEDR9Vbr9H4hAMr0QDloU",
@@ -6579,6 +6579,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Srd5klSmcmrktzub0uWqC",
+      "title": "לא עושה קוק",
+      "artist": "אברהם איילאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:21.000Z"
+    },
+    {
+      "id": "4F0DDHFINB77uA0t1Sb5aZ",
+      "title": "שש אחרי המלחמה",
+      "artist": "Avihu Pinhasov Rhythm Club, Zeev Nehama",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:21.000Z"
+    },
+    {
+      "id": "0E7LAVVhFXi4DuIDDdip06",
+      "title": "מוסיקה",
+      "artist": "אברהם איילאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:14:21.000Z"
+    },
     {
       "id": "4aw1tuId1O5iKvZRHvB3vg",
       "title": "האסל",
