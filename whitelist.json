@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13595,
-  "last_updated": "2026-12-24T19:17:00.929Z",
+  "version": 13597,
+  "last_updated": "2026-12-24T19:17:06.060Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Vi6zRqHq9z3a1qvcYbCEl",
+      "title": "עוד ידברו עלינו",
+      "artist": "רותם חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:06.060Z"
+    },
+    {
+      "id": "7yzbimr8WVyAtBX3Eg6UL9",
+      "title": "Hallelujah",
+      "artist": "Leonard Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:06.060Z"
+    },
     {
       "id": "5d7P3pgf0XsF2dVnsEhYpL",
       "title": "אלוף בדמעות",
