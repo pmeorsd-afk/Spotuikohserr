@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13744,
-  "last_updated": "2026-12-24T19:26:37.568Z",
+  "version": 13745,
+  "last_updated": "2026-12-24T19:26:42.155Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5AiPnjHayxwx2a2XkyuvrO",
+      "title": "Tombe la neige",
+      "artist": "Salvatore Adamo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:42.155Z"
+    },
     {
       "id": "2n5pxfXa9atiFBwsexG5sF",
       "title": "Les filles de mon pays",
