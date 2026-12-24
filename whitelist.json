@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13683,
-  "last_updated": "2026-12-24T19:22:12.719Z",
+  "version": 13685,
+  "last_updated": "2026-12-24T19:22:17.081Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1kzQULy2tHkrUv872HlZ8Z",
+      "title": "שוד",
+      "artist": "אוראל דהרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:17.081Z"
+    },
+    {
+      "id": "0nZUQdt97RJ429I0FuAO2r",
+      "title": "Crazy For It",
+      "artist": "Rampa, Adam Port, &ME, Boys Noize, Vinson, Keinemusik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:17.081Z"
+    },
     {
       "id": "youtube:k0OaI5NT9sI",
       "title": "ישי לוי - ריקדי",
