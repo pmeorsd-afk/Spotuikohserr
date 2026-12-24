@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13696,
-  "last_updated": "2026-12-24T19:23:02.718Z",
+  "version": 13698,
+  "last_updated": "2026-12-24T19:23:07.597Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3p0AoyBIZ5DFXZabu05KmJ",
+      "title": "אני רוצה גם",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:07.597Z"
+    },
+    {
+      "id": "6ayaPJ9EoOU2QYUizYVmGY",
+      "title": "בחולצת פסים",
+      "artist": "Ivri Lider",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:07.597Z"
+    },
     {
       "id": "4vdAAZASF2GvcQAimfKD9l",
       "title": "Angel (Ladadi O-Heyo) - Airplay Edit",
