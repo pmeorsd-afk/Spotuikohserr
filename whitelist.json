@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13698,
-  "last_updated": "2026-12-24T19:23:07.597Z",
+  "version": 13699,
+  "last_updated": "2026-12-24T19:23:14.219Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1QhOPLdEargLJT8zOZk4BA",
+      "title": "Every Move Teachin",
+      "artist": "Ghost Milli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:14.219Z"
+    },
     {
       "id": "3p0AoyBIZ5DFXZabu05KmJ",
       "title": "אני רוצה גם",
