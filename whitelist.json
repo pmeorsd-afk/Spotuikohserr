@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13661,
-  "last_updated": "2026-12-24T19:20:06.965Z",
+  "version": 13663,
+  "last_updated": "2026-12-24T19:20:12.226Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2haRBhKu8xM9fpV9CboS0w",
+      "title": "Everyone's Invited",
+      "artist": "Mark Ambor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:12.226Z"
+    },
+    {
+      "id": "6WQvT3NVZVBSGRS6EgGoS9",
+      "title": "If You Need Someone",
+      "artist": "David Kushner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:12.226Z"
+    },
     {
       "id": "0VkIdgMsMtqaEgpRJmqPfr",
       "title": "Where Have You Been",
