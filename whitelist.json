@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13774,
-  "last_updated": "2026-12-24T19:28:21.077Z",
+  "version": 13776,
+  "last_updated": "2026-12-24T19:28:25.458Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2GtKEe8Js7i4ku9NTFXAke",
+      "title": "Mizmor Shir - מזמור שיר",
+      "artist": "Yaakov Shwekey, Shloime Daskal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:25.458Z"
+    },
+    {
+      "id": "6uRozMlTHdoIzfFU4gztdN",
+      "title": "מחכה",
+      "artist": "Idan Raichel for Babies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:28:25.458Z"
+    },
     {
       "id": "7FET9gtiECWn7llt0sfvtU",
       "title": "CAREFUL",
