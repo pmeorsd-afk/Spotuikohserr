@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13666,
-  "last_updated": "2026-12-24T19:20:22.436Z",
+  "version": 13669,
+  "last_updated": "2026-12-24T19:20:28.155Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0cuAnldMMjx2nerm4dcpAy",
+      "title": "Comets",
+      "artist": "Max McNown",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:28.155Z"
+    },
+    {
+      "id": "6VwzQHIGN0ftc9IL3YsnhA",
+      "title": "Paradise",
+      "artist": "RANE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:28.155Z"
+    },
+    {
+      "id": "3YlwNZ0sd4k2UYGWgs37WH",
+      "title": "Over You",
+      "artist": "Klingande",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:20:28.155Z"
+    },
     {
       "id": "31P3lzjtP65naJF9LLnY2n",
       "title": "Who Knows",
