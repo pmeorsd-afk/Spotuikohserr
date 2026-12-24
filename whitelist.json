@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13623,
-  "last_updated": "2026-12-24T19:17:53.209Z",
+  "version": 13626,
+  "last_updated": "2026-12-24T19:17:57.670Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4N9ihX17kpP7ahLF8JnAyI",
+      "title": "Paporaki (Vaporaki)",
+      "artist": "Manos Loizos, Giannis Kalatzis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:57.670Z"
+    },
+    {
+      "id": "4t65cuZ3W78OshgG8R7H4d",
+      "title": "טורו",
+      "artist": "Subliminal, Alon De Loco, Itzik Shamli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:57.670Z"
+    },
+    {
+      "id": "01dRqoHLHNpK7PkMKkZjSM",
+      "title": "האדריכלים",
+      "artist": "Subliminal, CHULLU",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:57.670Z"
+    },
     {
       "id": "55lt0HqFFuBWlV6UhGDvxY",
       "title": "Oso Axizis Esi",
