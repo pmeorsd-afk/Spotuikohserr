@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13787,
-  "last_updated": "2026-12-24T21:08:03.686Z",
+  "version": 13788,
+  "last_updated": "2026-12-24T21:08:08.241Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "613j0sRfa8OvR36ZpHzqiu",
+      "title": "דלוק עלייך אש",
+      "artist": "Lidor Yosefi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:08:08.241Z"
+    },
     {
       "id": "6eoilldRAmDz7IOEvFizIW",
       "title": "Make It Rain",
