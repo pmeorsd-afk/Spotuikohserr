@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13577,
-  "last_updated": "2026-12-24T19:15:13.548Z",
+  "version": 13578,
+  "last_updated": "2026-12-24T19:15:19.342Z",
   "artists": [
     {
       "id": "2LMqps6kodqvIQBe3iyitw",
@@ -6590,6 +6590,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cLumc42zl9Qw6LjRz5H7M",
+      "title": "הגולה לייב",
+      "artist": "נחלא, שמעיה פוראטי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:15:19.342Z"
+    },
     {
       "id": "3KWfUlMafeQGb9dxHAqawi",
       "title": "פרה פרה",
