@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13700,
-  "last_updated": "2026-12-24T19:23:18.698Z",
+  "version": 13702,
+  "last_updated": "2026-12-24T19:23:23.166Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7rbgZkaMorKgQKNyNkrvjn",
+      "title": "אלוהי",
+      "artist": "Kobi Oz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:23.166Z"
+    },
+    {
+      "id": "4Apshjem3f24TE24Qo0hfj",
+      "title": "Temporary",
+      "artist": "Ritah Ciara",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:23.166Z"
+    },
     {
       "id": "1r6vi1i3sJ2YQaNidF0IKK",
       "title": "סתם",
