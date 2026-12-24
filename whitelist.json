@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13730,
-  "last_updated": "2026-12-24T19:26:06.647Z",
+  "version": 13731,
+  "last_updated": "2026-12-24T19:26:14.918Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ZFCrH0iyU94",
+      "title": "אני רוצה",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:26:14.918Z"
+    },
     {
       "id": "4LxDdYU3x9tyDxy3CghqdC",
       "title": "Sunrise",
