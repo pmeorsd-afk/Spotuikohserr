@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13694,
-  "last_updated": "2026-12-24T19:22:57.342Z",
+  "version": 13696,
+  "last_updated": "2026-12-24T19:23:02.718Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4vdAAZASF2GvcQAimfKD9l",
+      "title": "Angel (Ladadi O-Heyo) - Airplay Edit",
+      "artist": "Jam & Spoon, PLAVKA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:02.718Z"
+    },
+    {
+      "id": "youtube:E2aL4xRzNXI",
+      "title": "Noam Bettan - Michelle (LIVE) | Israel 🇮🇱 | Grand Final | Eurovision 2026",
+      "artist": "Eurovision Song Contest",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:23:02.718Z"
+    },
     {
       "id": "1PavRrF6Ydo0HSePmMt5tL",
       "title": "Move On Baby",
