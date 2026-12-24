@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13688,
-  "last_updated": "2026-12-24T19:22:27.094Z",
+  "version": 13690,
+  "last_updated": "2026-12-24T19:22:31.542Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0xoYZ45fgTfyQYREZPN7Sa",
+      "title": "You & Me - Rivo Remix",
+      "artist": "Disclosure, Rivo, Eliza Doolittle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:31.542Z"
+    },
+    {
+      "id": "0eUOmG9qmvsbtr6codXTmV",
+      "title": "Journey",
+      "artist": "Deco (BE), Victor Flash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:22:31.542Z"
+    },
     {
       "id": "1NkhNXHEv33NZgMF4W4SeB",
       "title": "Cloudy Eyes (Dance Tonight)",
