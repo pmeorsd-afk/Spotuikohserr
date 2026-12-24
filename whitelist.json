@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13802,
-  "last_updated": "2026-12-24T21:59:35.210Z",
+  "version": 13803,
+  "last_updated": "2026-12-24T22:24:42.838Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "20Ny2jJVMG2OxeSUlMT1Ba",
+      "title": "שטח אש",
+      "artist": "אנדרו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T22:24:42.838Z"
+    },
     {
       "id": "56oL4tuDsqP38UaizQacMy",
       "title": "Pinball Wizard - Remastered / From \"Tommy\" Original Motion Picture Soundtrack",
