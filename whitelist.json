@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13788,
-  "last_updated": "2026-12-24T21:08:08.241Z",
+  "version": 13789,
+  "last_updated": "2026-12-24T21:08:13.891Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fyYGRyQl6lx5CkcxBXVGP",
+      "title": "השיר הכי יפה שלךּ Live",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:08:13.891Z"
+    },
     {
       "id": "613j0sRfa8OvR36ZpHzqiu",
       "title": "דלוק עלייך אש",
