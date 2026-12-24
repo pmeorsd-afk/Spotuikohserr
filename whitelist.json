@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13794,
-  "last_updated": "2026-12-24T21:47:13.057Z",
+  "version": 13795,
+  "last_updated": "2026-12-24T21:47:18.420Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58sWNNWkYFhv5wM3ZPPv18",
+      "title": "עד שיעלה היום הבא",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:47:18.420Z"
+    },
     {
       "id": "2Ip7WDoKDeVGnWsnOCzinV",
       "title": "All Guns Blazing",
