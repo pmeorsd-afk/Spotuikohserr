@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13672,
-  "last_updated": "2026-12-24T19:20:56.461Z",
+  "version": 13673,
+  "last_updated": "2026-12-24T19:21:20.549Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QCY0R48lmDlzWvUvbEp4c",
+      "title": "ברא אותי",
+      "artist": "Shivi Keller",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:21:20.549Z"
+    },
     {
       "id": "2Mlr2JIlM2eMPMyf89OBtk",
       "title": "Here to Love You",
