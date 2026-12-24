@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13762,
-  "last_updated": "2026-12-24T19:27:47.289Z",
+  "version": 13764,
+  "last_updated": "2026-12-24T19:27:51.978Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2zuQ1d0dFD6gsqnUXLG0wK",
+      "title": "פריז",
+      "artist": "Shimon Buskila",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:51.978Z"
+    },
+    {
+      "id": "2bkydajJOJ4tEpJPpbfetU",
+      "title": "Tata Tata",
+      "artist": "Cairokee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:51.978Z"
+    },
     {
       "id": "7pJ1Dgg2PS2LChBgGFJv7Z",
       "title": "Kelma",
