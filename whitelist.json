@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13786,
-  "last_updated": "2026-12-24T21:07:59.029Z",
+  "version": 13787,
+  "last_updated": "2026-12-24T21:08:03.686Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6eoilldRAmDz7IOEvFizIW",
+      "title": "Make It Rain",
+      "artist": "Foy Vance",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T21:08:03.686Z"
+    },
     {
       "id": "7yVp2669YKLTEVypdIeIek",
       "title": "Lakol Zman & Dor Holech",
