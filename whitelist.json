@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13759,
-  "last_updated": "2026-12-24T19:27:37.094Z",
+  "version": 13761,
+  "last_updated": "2026-12-24T19:27:42.043Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "57a2DLt6ehR8P4zgopzqTJ",
+      "title": "להחזיק חזק",
+      "artist": "Akiva, אקווריום",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:42.043Z"
+    },
+    {
+      "id": "0rl99X2LTXz2Ot7u0qEujP",
+      "title": "Ya Lili",
+      "artist": "Balti, Hamouda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:27:42.043Z"
+    },
     {
       "id": "1IBUPdwV9TvaipSODdt8QY",
       "title": "Maghreb Gang (feat. French Montana & Khaled)",
