@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13615,
-  "last_updated": "2026-12-24T19:17:38.258Z",
+  "version": 13618,
+  "last_updated": "2026-12-24T19:17:42.892Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43ZyHQITOjhciSUUNPVRHc",
+      "title": "Gucci Gang",
+      "artist": "Lil Pump",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:42.892Z"
+    },
+    {
+      "id": "19gEmPjfqSZT0ulDRfjl0m",
+      "title": "Hot N*gga",
+      "artist": "Bobby Shmurda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:42.892Z"
+    },
+    {
+      "id": "2qB0F1alo7lLmu0wmIbUBi",
+      "title": "FAAFO'",
+      "artist": "Bodhii",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:42.892Z"
+    },
     {
       "id": "6gi6y1xwmVszDWkUqab1qw",
       "title": "OUT WEST (feat. Young Thug)",
