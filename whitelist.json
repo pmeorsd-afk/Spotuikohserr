@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13717,
-  "last_updated": "2026-12-24T19:24:48.582Z",
+  "version": 13718,
+  "last_updated": "2026-12-24T19:25:26.161Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50E5Op3ZjRibJGZjGBcGR6",
+      "title": "FEVER DREAM",
+      "artist": "Alex Warren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:25:26.161Z"
+    },
     {
       "id": "7lZ7N6NtmnpfiPSsLSHZc8",
       "title": "נצמדנו",
