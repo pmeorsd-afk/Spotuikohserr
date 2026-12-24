@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13656,
-  "last_updated": "2026-12-24T19:19:29.918Z",
+  "version": 13657,
+  "last_updated": "2026-12-24T19:19:45.522Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1NwjNtLjb5brVDyAaKr6J0",
+      "title": "Last Song (feat. Faouzia)",
+      "artist": "Alan Walker, Faouzia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:19:45.522Z"
+    },
     {
       "id": "7n4Kzq0CgTgncIESQDDqzj",
       "title": "Elements",
