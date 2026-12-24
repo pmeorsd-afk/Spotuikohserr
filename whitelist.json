@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13600,
-  "last_updated": "2026-12-24T19:17:10.593Z",
+  "version": 13602,
+  "last_updated": "2026-12-24T19:17:14.995Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:nJ86tCHfEFU",
+      "title": "בודד בעיר הגדולה",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:14.995Z"
+    },
+    {
+      "id": "2Cu5xIUmDXsMvGbnwIvRTn",
+      "title": "התבודדות",
+      "artist": "נתנאל ששון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:14.995Z"
+    },
     {
       "id": "3pRaLNL3b8x5uBOcsgvdqM",
       "title": "Hallelujah",
