@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13610,
-  "last_updated": "2026-12-24T19:17:28.503Z",
+  "version": 13613,
+  "last_updated": "2026-12-24T19:17:33.993Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jKXjxMWlq4BhH6f9GtZbu",
+      "title": "TORE UP",
+      "artist": "Don Toliver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:33.993Z"
+    },
+    {
+      "id": "29L8H1vR8G5vl13BgfVVPO",
+      "title": "אין לי שקרים",
+      "artist": "משה זאודה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:33.993Z"
+    },
+    {
+      "id": "5tDWTdixkWcZruBC0GRxR3",
+      "title": "עיניים עצובות",
+      "artist": "ירין פרחן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:33.993Z"
+    },
     {
       "id": "11hqvWU4OoeIsulahpwvQL",
       "title": "חולה אהבה",
