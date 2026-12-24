@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13594,
-  "last_updated": "2026-12-24T19:16:56.534Z",
+  "version": 13595,
+  "last_updated": "2026-12-24T19:17:00.929Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5d7P3pgf0XsF2dVnsEhYpL",
+      "title": "אלוף בדמעות",
+      "artist": "ליאם גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-24T19:17:00.929Z"
+    },
     {
       "id": "5h71o3xQmgEQmmhgeecvPk",
       "title": "אהבה של ילדים",
