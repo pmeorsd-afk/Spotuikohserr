@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13867,
-  "last_updated": "2026-12-25T08:47:09.896Z",
+  "version": 13869,
+  "last_updated": "2026-12-25T08:47:14.438Z",
   "artists": [
     {
       "id": "1wwBtahNtNOk7QzX5ZJoXu",
@@ -6623,6 +6623,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5XjCj1BysnKrjOj5p2crho",
+      "title": "Brahms : Waltz No.15 In A Flat Major Op.39",
+      "artist": "add_P Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:47:14.438Z"
+    },
+    {
+      "id": "342eOV6U2fTF09aknhQYym",
+      "title": "שיר אהבה ישן",
+      "artist": "Avi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:47:14.438Z"
+    },
     {
       "id": "0E2cXn8TD8WzNODqJEY1QW",
       "title": "Mizmor Yedid Nefesh",
