@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13931,
-  "last_updated": "2026-12-25T12:47:00.394Z",
+  "version": 13932,
+  "last_updated": "2026-12-25T12:47:08.923Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3YDYyQlRzPyG99sAt2hx64",
+      "title": "Free My Soul",
+      "artist": "Vini Vici, Space 92, CERES",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:08.923Z"
+    },
     {
       "id": "1eyq8cjUQ2daFthW2PC2GM",
       "title": "Glory of Love",
