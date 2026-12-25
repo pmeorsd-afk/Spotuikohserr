@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13887,
-  "last_updated": "2026-12-25T09:39:06.483Z",
+  "version": 13889,
+  "last_updated": "2026-12-25T09:39:11.106Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1k06D1eCfGVSgWCVNc1OXe",
+      "title": "Be 70 Dereja",
+      "artist": "Teddy Afro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:11.106Z"
+    },
+    {
+      "id": "6uWsj98L2jRc1QB94nIm0z",
+      "title": "ידיד נפש - ויחי",
+      "artist": "תזמורת אנדלוסאלם, Moshe Louk, מנור בן דוד, דניאל קרסיינטה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:11.106Z"
+    },
     {
       "id": "07nH4ifBxUB4lZcsf44Brn",
       "title": "Blame (feat. John Newman)",
