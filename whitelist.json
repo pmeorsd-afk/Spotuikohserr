@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13924,
-  "last_updated": "2026-12-25T11:32:52.931Z",
+  "version": 13925,
+  "last_updated": "2026-12-25T11:33:08.241Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "19oxx60pN3WWZ6z8Ozo5ER",
+      "title": "קצת ערפל",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T11:33:08.241Z"
+    },
     {
       "id": "4XT9Btyd0akvel5NDzBxcP",
       "title": "Mikimi",
