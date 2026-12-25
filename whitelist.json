@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13838,
-  "last_updated": "2026-12-25T05:58:13.554Z",
+  "version": 13839,
+  "last_updated": "2026-12-25T05:58:43.297Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5EF10OM8qHUwNyF2SLuaXP",
+      "title": "running up that hill (a deal with God)",
+      "artist": "sparkle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:58:43.297Z"
+    },
     {
       "id": "7xCEVaQGP6VFJp3oOAZ1aC",
       "title": "אדון הסליחות",
