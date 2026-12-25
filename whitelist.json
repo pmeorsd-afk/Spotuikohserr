@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13942,
-  "last_updated": "2026-12-25T12:47:33.709Z",
+  "version": 13944,
+  "last_updated": "2026-12-25T12:47:38.337Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6oKMzqFV6RREP7LMi9Tml0",
+      "title": "Deborah",
+      "artist": "Jon & Vangelis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:38.337Z"
+    },
+    {
+      "id": "7qXsFCYArUIzjgfS0HSE8Z",
+      "title": "POWER SLIDE - Ultra Slowed",
+      "artist": "Phonkha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:38.337Z"
+    },
     {
       "id": "4Kv3BQhoqR0YboA8xvTyWC",
       "title": "Close My Eyes (feat. SACHA)",
