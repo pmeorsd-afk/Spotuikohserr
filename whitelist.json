@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13885,
-  "last_updated": "2026-12-25T09:38:57.543Z",
+  "version": 13886,
+  "last_updated": "2026-12-25T09:39:02.108Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5tCUoeaO3qfgPM1TO6noUr",
+      "title": "שושנת הפלאים",
+      "artist": "The Revivo Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:02.108Z"
+    },
     {
       "id": "4dOo4mmhML5FljJ1QohxDb",
       "title": "בא לי - רמיקס",
