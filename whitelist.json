@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13819,
-  "last_updated": "2026-12-25T05:50:42.414Z",
+  "version": 13821,
+  "last_updated": "2026-12-25T05:50:47.145Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "45sUwuvyrepCiYp4Rst8tn",
+      "title": "Eich Af Hazman",
+      "artist": "Avi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:47.145Z"
+    },
+    {
+      "id": "youtube:YR_Rnqnbm44",
+      "title": "קשה להתגבר",
+      "artist": "Yosi Eden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:47.145Z"
+    },
     {
       "id": "0rvhS56cBehUakra33b9Vi",
       "title": "נחמה",
