@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13841,
-  "last_updated": "2026-12-25T05:58:53.799Z",
+  "version": 13844,
+  "last_updated": "2026-12-25T05:58:58.144Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Hn7BBJOJBhz0QnFDWAHry",
+      "title": "סקס סמים ועדן",
+      "artist": "Eden Manaiov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:58:58.144Z"
+    },
+    {
+      "id": "3C5Ow8bH52Mk2Wlbj2adUw",
+      "title": "Lonely",
+      "artist": "Cut Off",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:58:58.144Z"
+    },
+    {
+      "id": "54Jbug0l686NLBTwHnkzTP",
+      "title": "הכול בשביל השקל (feat. סוויסה & אייטולה)",
+      "artist": "DJ Mesh, Swissa, Ayatola",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:58:58.144Z"
+    },
     {
       "id": "0BwQvwX3Ms98wK41jFcKoj",
       "title": "It Wasn't Me",
