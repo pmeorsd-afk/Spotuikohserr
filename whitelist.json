@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13949,
-  "last_updated": "2026-12-25T12:47:47.664Z",
+  "version": 13951,
+  "last_updated": "2026-12-25T12:47:52.538Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4xriWfpDv6lHM828NpRbRX",
+      "title": "BRUTAL",
+      "artist": "Phonkha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:52.538Z"
+    },
+    {
+      "id": "5l43eMVLKjYTgf81CjMgq7",
+      "title": "מסיבת רווקים - Sharon Yosefov Remix",
+      "artist": "Itay Levi, ליאור נרקיס, Vivo, Sharon Yosefov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:52.538Z"
+    },
     {
       "id": "2kdUYBXmQtCYDe9NwW41Uc",
       "title": "ZALOR TREVA - Slowed",
