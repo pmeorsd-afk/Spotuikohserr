@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13816,
-  "last_updated": "2026-12-25T05:50:15.787Z",
+  "version": 13817,
+  "last_updated": "2026-12-25T05:50:19.520Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ty724Sb89tUw4enQvFm80",
+      "title": "יאללה עם הקצב - גרסת ברסלב",
+      "artist": "חגי דוד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:19.520Z"
+    },
     {
       "id": "youtube:ZW1k5LlCId8",
       "title": "מבקש שתשתני",
