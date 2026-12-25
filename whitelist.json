@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13963,
-  "last_updated": "2026-12-25T12:48:21.863Z",
+  "version": 13966,
+  "last_updated": "2026-12-25T12:48:26.067Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BXGIJbjDxkOsQGs4hXTgW",
+      "title": "יערת דבש",
+      "artist": "כולל אליהו, Yagel Harush",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:26.067Z"
+    },
+    {
+      "id": "7fkOokim2E5Er7H57Ic5uw",
+      "title": "Z1 - Ultra Slowed",
+      "artist": "DJ HORIZONTE, 4WIZZ, MC BN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:26.067Z"
+    },
+    {
+      "id": "1izPca4qDJXBvbDAOD9KaE",
+      "title": "סוד המזלות",
+      "artist": "Daklon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:26.067Z"
+    },
     {
       "id": "0fzT1HikLEEbp29HRQd82A",
       "title": "Orbion",
