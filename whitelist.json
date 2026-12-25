@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13897,
-  "last_updated": "2026-12-25T10:18:58.923Z",
+  "version": 13898,
+  "last_updated": "2026-12-25T10:19:03.322Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0wTP7xgh5u8oo0taYKWgyA",
+      "title": "Inner Lion",
+      "artist": "ET MUSIX, Shöngo, Barmuda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:03.322Z"
+    },
     {
       "id": "2ejkRnZWPACfuqr06gFw1w",
       "title": "Stay on These Roads",
