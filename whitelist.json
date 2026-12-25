@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13891,
-  "last_updated": "2026-12-25T09:39:15.802Z",
+  "version": 13892,
+  "last_updated": "2026-12-25T09:39:20.348Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7aRNqr3q0Cg064SNLUpX37",
+      "title": "Mar Eske Tuwaf (Fiqir Eske Meqabir)",
+      "artist": "Teddy Afro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:20.348Z"
+    },
     {
       "id": "2M9g1BMhqVT51XpDw1gThu",
       "title": "Crossfire",
