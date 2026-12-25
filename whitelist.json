@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13882,
-  "last_updated": "2026-12-25T09:30:26.679Z",
+  "version": 13884,
+  "last_updated": "2026-12-25T09:30:33.129Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3GFOSDsvg9Akru6dvwFdWk",
+      "title": "When Do I Get to Sing \"My Way\" - 2019 - Remaster",
+      "artist": "Sparks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:30:33.129Z"
+    },
+    {
+      "id": "5sUg7QMJPCxo3n2fbjtAUo",
+      "title": "בדם אהבתי - Live",
+      "artist": "Yoav Itzhak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:30:33.129Z"
+    },
     {
       "id": "0NIIKZEed0nXPz4lHnMaZg",
       "title": "In Your Eyes",
