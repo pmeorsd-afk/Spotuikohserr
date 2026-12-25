@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13846,
-  "last_updated": "2026-12-25T05:59:03.908Z",
+  "version": 13849,
+  "last_updated": "2026-12-25T05:59:08.802Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OCn9wNFSV92fnNFpwwgsN",
+      "title": "טוב לי בלעדייך",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:59:08.802Z"
+    },
+    {
+      "id": "1L71Cqdc3kG2QXFzRjFqlZ",
+      "title": "מתערבב לי",
+      "artist": "Roisha, Tonyy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:59:08.802Z"
+    },
+    {
+      "id": "56ylS1mj0KyClCZ2zJNlV3",
+      "title": "וורסים",
+      "artist": "ליעד מאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:59:08.802Z"
+    },
     {
       "id": "0D7U2VS0LmFwTCWvvcjiJX",
       "title": "חצי פיתה",
