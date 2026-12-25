@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13861,
-  "last_updated": "2026-12-25T08:01:21.668Z",
+  "version": 13862,
+  "last_updated": "2026-12-25T08:21:27.200Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02T5gzhikfkKEbM6tx11td",
+      "title": "Schubert : Standchen",
+      "artist": "add_P Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:21:27.200Z"
+    },
     {
       "id": "6fYPLt5JiAtkbaHvbmt0t2",
       "title": "מת לחבק אותך",
