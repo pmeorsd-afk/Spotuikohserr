@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13893,
-  "last_updated": "2026-12-25T10:18:44.106Z",
+  "version": 13894,
+  "last_updated": "2026-12-25T10:18:49.760Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4SGzFRK9CfD0x4ba1GPiut",
+      "title": "ישראלה",
+      "artist": "The Ultras, Eli Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:18:49.760Z"
+    },
     {
       "id": "3NNlySyuq8l7EnhYMcbTpy",
       "title": "על חומותייך ירושלים",
