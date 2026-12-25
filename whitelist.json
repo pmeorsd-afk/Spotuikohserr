@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13903,
-  "last_updated": "2026-12-25T10:19:17.978Z",
+  "version": 13905,
+  "last_updated": "2026-12-25T10:19:22.969Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4rKsQBxDysJWqXpY5TAekd",
+      "title": "Blessed",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:22.969Z"
+    },
+    {
+      "id": "15zJeVUmKFnbrxm9dxcxYD",
+      "title": "Sorry I'm Here For Someone Else",
+      "artist": "Benson Boone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:22.969Z"
+    },
     {
       "id": "2t77hjgJY4sC9DoX5uaVUD",
       "title": "Don't Give Up",
