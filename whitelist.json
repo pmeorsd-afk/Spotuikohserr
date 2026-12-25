@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13910,
-  "last_updated": "2026-12-25T10:19:40.369Z",
+  "version": 13911,
+  "last_updated": "2026-12-25T10:21:35.618Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:XlJuY21J-WQ",
+      "title": "\"לכה דודי\"- פרויקט שירי שבת",
+      "artist": "mmaammi1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:21:35.618Z"
+    },
     {
       "id": "4FaSg6ZYnYOZNAhlIJdndm",
       "title": "Snow Crystal",
