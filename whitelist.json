@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13955,
-  "last_updated": "2026-12-25T12:48:07.660Z",
+  "version": 13958,
+  "last_updated": "2026-12-25T12:48:12.668Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qVFC3hDLKdLYRvC2oBGo7",
+      "title": "FUNK INFERNAL (SUPER SLOWED)",
+      "artist": "DYGO, Mxng0",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:12.668Z"
+    },
+    {
+      "id": "7Idbzqo78sfUM7aVoMNgYg",
+      "title": "ארץ ישראל",
+      "artist": "Shmulik Kraus",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:12.668Z"
+    },
+    {
+      "id": "53qFulKEEvEXs6zaFNOEnm",
+      "title": "אבא מי אני - Live 2026 - Imaginary Tour",
+      "artist": "Bubby.m",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:12.668Z"
+    },
     {
       "id": "2sjwJDExUzeRGiViBfuQJw",
       "title": "עוד אבינו חי",
