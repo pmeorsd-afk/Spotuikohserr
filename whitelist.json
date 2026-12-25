@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13968,
-  "last_updated": "2026-12-25T12:48:35.428Z",
+  "version": 13969,
+  "last_updated": "2026-12-25T12:49:22.742Z",
   "artists": [
+    {
+      "id": "5QSLWWUBlw22ft1KviB4Pi",
+      "canonical_name": "Yeshayahu",
+      "aliases": [
+        "Yeshayahu"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:22.742Z"
+    },
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
       "canonical_name": "יענקיז yankiz",
