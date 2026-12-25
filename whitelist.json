@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13821,
-  "last_updated": "2026-12-25T05:50:47.145Z",
+  "version": 13823,
+  "last_updated": "2026-12-25T05:50:51.755Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5KWmLfDVApMm4syamdMZNW",
+      "title": "Way Down We Go - Live in Þríhnúkagígur",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:51.755Z"
+    },
+    {
+      "id": "0qGP35zfVdoCIt2p3gNn4h",
+      "title": "Rhythm of Inner Flow",
+      "artist": "Martijn de Wildt",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:51.755Z"
+    },
     {
       "id": "45sUwuvyrepCiYp4Rst8tn",
       "title": "Eich Af Hazman",
