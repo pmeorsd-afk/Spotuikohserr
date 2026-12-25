@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13898,
-  "last_updated": "2026-12-25T10:19:03.322Z",
+  "version": 13900,
+  "last_updated": "2026-12-25T10:19:08.385Z",
   "artists": [
+    {
+      "id": "5YvFq8nun2NvebgmMBQxMt",
+      "canonical_name": "יענקיז yankiz",
+      "aliases": [
+        "יענקיז yankiz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:08.385Z"
+    },
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
       "canonical_name": "Sochi Majeski",
@@ -6645,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7nP1qynpvXNHsvgxfdLwbG",
+      "title": "שבת טיש סט שירי שבת סוחף ומרגש",
+      "artist": "יענקיז yankiz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:08.385Z"
+    },
     {
       "id": "0wTP7xgh5u8oo0taYKWgyA",
       "title": "Inner Lion",
