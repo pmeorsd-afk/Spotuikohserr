@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13911,
-  "last_updated": "2026-12-25T10:21:35.618Z",
+  "version": 13913,
+  "last_updated": "2026-12-25T10:21:40.631Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6djCOY8krAnQw8JFK4fbYa",
+      "title": "Rosa",
+      "artist": "Bandidos do Cante",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:21:40.631Z"
+    },
+    {
+      "id": "4rUqU8SKMG22liqDKsiIp9",
+      "title": "Nothing Breaks Like a Heart - Spotify Singles",
+      "artist": "Damiano David",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:21:40.631Z"
+    },
     {
       "id": "youtube:XlJuY21J-WQ",
       "title": "\"לכה דודי\"- פרויקט שירי שבת",
