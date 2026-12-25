@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13969,
-  "last_updated": "2026-12-25T12:49:22.742Z",
+  "version": 13971,
+  "last_updated": "2026-12-25T12:49:27.366Z",
   "artists": [
+    {
+      "id": "1vX8QitAMXXt1VWfnubcxx",
+      "canonical_name": "Hershy Weinberger",
+      "aliases": [
+        "Hershy Weinberger"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:27.366Z"
+    },
     {
       "id": "5QSLWWUBlw22ft1KviB4Pi",
       "canonical_name": "Yeshayahu",
@@ -6667,6 +6678,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1c7nN4iUMxNsz7Gv9ismSo",
+      "title": "באלייכט אלע וולעלטן",
+      "artist": "Hershy Weinberger",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:27.366Z"
+    },
     {
       "id": "2adxIpvVwmSMUV3JrPYCNp",
       "title": "Tishmor hazak",
