@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13908,
-  "last_updated": "2026-12-25T10:19:31.657Z",
+  "version": 13909,
+  "last_updated": "2026-12-25T10:19:35.948Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Pqda5SFqZdf4z25TG29eJ",
+      "title": "קוראים לך אהבה",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:35.948Z"
+    },
     {
       "id": "youtube:PG7lQlofMbg",
       "title": "ידיד נפש -\"פרויקט שירי שבת\"",
