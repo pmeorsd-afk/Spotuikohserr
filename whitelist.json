@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13874,
-  "last_updated": "2026-12-25T08:58:00.420Z",
+  "version": 13875,
+  "last_updated": "2026-12-25T08:58:04.980Z",
   "artists": [
     {
       "id": "3DLJI6FgVm8gjvEfMiVWh8",
@@ -6634,6 +6634,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0NaLz4D1gMUt0dZtGTfZko",
+      "title": "Fijord Moonlight",
+      "artist": "fijorddd, moonlighttt, true viking",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:58:04.980Z"
+    },
     {
       "id": "4SMEcSh8i8y1SuxBqyGzdo",
       "title": "תנו שבח",
