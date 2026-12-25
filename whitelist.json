@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13825,
-  "last_updated": "2026-12-25T05:50:56.437Z",
+  "version": 13827,
+  "last_updated": "2026-12-25T05:51:00.501Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "298FwfQ3lxyZYs9J8bj3rK",
+      "title": "The Cider House Rules - Violin & Piano Version",
+      "artist": "Paul Hankinson Covers, Clara Tietz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:00.501Z"
+    },
+    {
+      "id": "0B2p8GIJPDq3nc58ezYLMG",
+      "title": "No Good - Live at United Record Pressing",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:00.501Z"
+    },
     {
       "id": "youtube:-O7kplbUTtU",
       "title": "יוסי עדן את שלי",
