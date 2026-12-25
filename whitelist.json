@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13985,
-  "last_updated": "2026-12-25T13:18:07.669Z",
+  "version": 13986,
+  "last_updated": "2026-12-25T13:18:12.126Z",
   "artists": [
     {
       "id": "5QjwI21mbWUU3uiWtjM6Lc",
@@ -6689,6 +6689,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1V2nnTB3Lx8aPpSaufOueW",
+      "title": "Mizrach",
+      "artist": "Lipa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:18:12.126Z"
+    },
     {
       "id": "0IsIY8pfu1yaGkPUD7pkDx",
       "title": "Guess featuring billie eilish",
