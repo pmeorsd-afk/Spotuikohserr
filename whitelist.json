@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13832,
-  "last_updated": "2026-12-25T05:51:15.166Z",
+  "version": 13835,
+  "last_updated": "2026-12-25T05:51:19.532Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pbEt2WYIt6jffiL8PzlRj",
+      "title": "Choosin' Texas - Acoustic Instrumental",
+      "artist": "Edward Ong",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:19.532Z"
+    },
+    {
+      "id": "6PypGyiu0Y2lCDBN1XZEnP",
+      "title": "Everybody Hurts",
+      "artist": "R.E.M.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:19.532Z"
+    },
+    {
+      "id": "6M9PqIDQaLArjqiFTldfRV",
+      "title": "גדי וי 3",
+      "artist": "Eagle Eye",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:19.532Z"
+    },
     {
       "id": "53YdMEaigCT5iMmss69ZuD",
       "title": "Sweet Harmony - Edit",
