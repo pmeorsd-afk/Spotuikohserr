@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13983,
-  "last_updated": "2026-12-25T13:12:02.236Z",
+  "version": 13984,
+  "last_updated": "2026-12-25T13:12:27.411Z",
   "artists": [
+    {
+      "id": "5QjwI21mbWUU3uiWtjM6Lc",
+      "canonical_name": "Dekel",
+      "aliases": [
+        "Dekel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:12:27.411Z"
+    },
     {
       "id": "1vX8QitAMXXt1VWfnubcxx",
       "canonical_name": "Hershy Weinberger",
