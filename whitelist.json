@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13967,
-  "last_updated": "2026-12-25T12:48:30.871Z",
+  "version": 13968,
+  "last_updated": "2026-12-25T12:48:35.428Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2adxIpvVwmSMUV3JrPYCNp",
+      "title": "Tishmor hazak",
+      "artist": "Yeshayahu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:35.428Z"
+    },
     {
       "id": "3KRAsQKFeJcTqXxYLKd6Vd",
       "title": "סורו ממני",
