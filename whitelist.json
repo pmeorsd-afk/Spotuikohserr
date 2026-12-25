@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13979,
-  "last_updated": "2026-12-25T12:56:02.542Z",
+  "version": 13980,
+  "last_updated": "2026-12-25T13:00:34.277Z",
   "artists": [
     {
       "id": "1vX8QitAMXXt1VWfnubcxx",
@@ -6678,6 +6678,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7KFrqDn5zU8q9CE3vdbyz2",
+      "title": "אשאל אלוקיי",
+      "artist": "Daklon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:00:34.277Z"
+    },
     {
       "id": "1wJNH6cko8Whrp2zMnpKML",
       "title": "Ya Rayah",
