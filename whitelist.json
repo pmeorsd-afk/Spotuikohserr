@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13900,
-  "last_updated": "2026-12-25T10:19:08.385Z",
+  "version": 13902,
+  "last_updated": "2026-12-25T10:19:12.893Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4zpXgqzxtBCABFfwzCXqHX",
+      "title": "Wherever You Go (feat. John Martin) - Alan Walker Extended Remix",
+      "artist": "Alok, John Martin, Alan Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:12.893Z"
+    },
+    {
+      "id": "1OlNRQFvFyg0Hq0dAOju70",
+      "title": "Whole Again (feat. John Martin)",
+      "artist": "Steve Aoki, KAAZE, John Martin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:12.893Z"
+    },
     {
       "id": "7nP1qynpvXNHsvgxfdLwbG",
       "title": "שבת טיש סט שירי שבת סוחף ומרגש",
