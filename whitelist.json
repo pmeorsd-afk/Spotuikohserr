@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13966,
-  "last_updated": "2026-12-25T12:48:26.067Z",
+  "version": 13967,
+  "last_updated": "2026-12-25T12:48:30.871Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3KRAsQKFeJcTqXxYLKd6Vd",
+      "title": "סורו ממני",
+      "artist": "Daklon, Haim Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:48:30.871Z"
+    },
     {
       "id": "5BXGIJbjDxkOsQGs4hXTgW",
       "title": "יערת דבש",
