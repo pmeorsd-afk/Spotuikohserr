@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13876,
-  "last_updated": "2026-12-25T09:08:25.287Z",
+  "version": 13877,
+  "last_updated": "2026-12-25T09:08:39.093Z",
   "artists": [
+    {
+      "id": "2mkOsOrJ4HcjzsgJHoQB5r",
+      "canonical_name": "Sochi Majeski",
+      "aliases": [
+        "Sochi Majeski"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:08:39.093Z"
+    },
     {
       "id": "3DLJI6FgVm8gjvEfMiVWh8",
       "canonical_name": "יואל הערש פוקס",
