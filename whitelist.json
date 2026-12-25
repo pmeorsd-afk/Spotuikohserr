@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13827,
-  "last_updated": "2026-12-25T05:51:00.501Z",
+  "version": 13828,
+  "last_updated": "2026-12-25T05:51:05.727Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:c_F58Zl_1jQ",
+      "title": "אבא לא מבקר",
+      "artist": "Yosi Eden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:05.727Z"
+    },
     {
       "id": "298FwfQ3lxyZYs9J8bj3rK",
       "title": "The Cider House Rules - Violin & Piano Version",
