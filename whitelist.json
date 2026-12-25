@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13823,
-  "last_updated": "2026-12-25T05:50:51.755Z",
+  "version": 13825,
+  "last_updated": "2026-12-25T05:50:56.437Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:-O7kplbUTtU",
+      "title": "יוסי עדן את שלי",
+      "artist": "חריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:56.437Z"
+    },
+    {
+      "id": "1nSNgASM6kzAVyqVZdI4j5",
+      "title": "The Swan",
+      "artist": "Kevin Yang Wu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:56.437Z"
+    },
     {
       "id": "5KWmLfDVApMm4syamdMZNW",
       "title": "Way Down We Go - Live in Þríhnúkagígur",
