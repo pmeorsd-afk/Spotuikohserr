@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13814,
-  "last_updated": "2026-12-25T05:50:11.768Z",
+  "version": 13816,
+  "last_updated": "2026-12-25T05:50:15.787Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ZW1k5LlCId8",
+      "title": "מבקש שתשתני",
+      "artist": "Yosi Eden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:15.787Z"
+    },
+    {
+      "id": "6himSFyMZq8vecDmZncSGC",
+      "title": "Vor Í Vaglaskógi - Live at Þjóðhátíð í Vestmannaeyjum Festival, 2024",
+      "artist": "KALEO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:15.787Z"
+    },
     {
       "id": "youtube:5y2ci3gOsf8",
       "title": "זה כואב לי",
