@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13919,
-  "last_updated": "2026-12-25T10:52:22.639Z",
+  "version": 13920,
+  "last_updated": "2026-12-25T10:52:27.273Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -112432,6 +112432,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-23T19:58:12.432Z"
+    },
+    {
+      "id": "70daa3a4d3b1ccb94887e0298ab9c2b2d0a73819ef8e9b82",
+      "url": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/thisisv3/0zzoB1YCAFamA4SL7VEhxy/he",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-25T10:52:27.273Z"
     }
   ],
   "search_images": [
