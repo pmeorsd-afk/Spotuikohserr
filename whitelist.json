@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13907,
-  "last_updated": "2026-12-25T10:19:27.166Z",
+  "version": 13908,
+  "last_updated": "2026-12-25T10:19:31.657Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:PG7lQlofMbg",
+      "title": "ידיד נפש -\"פרויקט שירי שבת\"",
+      "artist": "mmaammi1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:19:31.657Z"
+    },
     {
       "id": "6suvEFYH0RFjwN95Yvo3kg",
       "title": "What Becomes Of The Broken Hearted",
