@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13997,
-  "last_updated": "2026-12-25T13:38:19.007Z",
+  "version": 13999,
+  "last_updated": "2026-12-25T13:38:23.602Z",
   "artists": [
     {
       "id": "5QjwI21mbWUU3uiWtjM6Lc",
@@ -6689,6 +6689,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rr98nGFlzehk7JpZSQtS6",
+      "title": "הבל החן שקר היופי",
+      "artist": "השרוף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:38:23.602Z"
+    },
+    {
+      "id": "6DctiR6RIEdPnTOrR3N9Ew",
+      "title": "Maamin Benisim - Remix",
+      "artist": "Yaakov Shwekey, רועי הרוש",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:38:23.602Z"
+    },
     {
       "id": "2qlsZtgBVJV0hqTwlxfq4Q",
       "title": "Echoes in the Current",
