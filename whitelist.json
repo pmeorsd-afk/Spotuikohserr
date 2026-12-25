@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13992,
-  "last_updated": "2026-12-25T13:38:00.123Z",
+  "version": 13993,
+  "last_updated": "2026-12-25T13:38:04.453Z",
   "artists": [
     {
       "id": "5QjwI21mbWUU3uiWtjM6Lc",
@@ -6689,6 +6689,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78hh8xrsMMwkmnVddEaCu7",
+      "title": "worst case scenario - acoustic version",
+      "artist": "jayo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:38:04.453Z"
+    },
     {
       "id": "779jpZikRmH99DiSVpwCHD",
       "title": "soak city (do it)",
