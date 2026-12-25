@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13921,
-  "last_updated": "2026-12-25T10:58:48.429Z",
+  "version": 13923,
+  "last_updated": "2026-12-25T10:58:53.588Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4INDiWSKvqSKDEu7mh8HFz",
+      "title": "Mo Money Mo Problems (feat. Puff Daddy & Mase) - 2014 Remaster",
+      "artist": "The Notorious B.I.G., Mase, Diddy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:58:53.588Z"
+    },
+    {
+      "id": "0xdYzkbBBfTevSyOJqWUSX",
+      "title": "Sky's the Limit (feat. 112) - 2014 Remaster",
+      "artist": "The Notorious B.I.G., 112",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:58:53.588Z"
+    },
     {
       "id": "2DnXXNkr3YQICQqdg9NH9F",
       "title": "One More Chance / Stay with Me - Remix; 2007 Remaster",
