@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13828,
-  "last_updated": "2026-12-25T05:51:05.727Z",
+  "version": 13830,
+  "last_updated": "2026-12-25T05:51:10.403Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1aA42QXwTEEtFyR2ZQBhHN",
+      "title": "B blossom",
+      "artist": "Yosef shimoni",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:10.403Z"
+    },
+    {
+      "id": "4EnKWWf3YhlQc4J1iENf4c",
+      "title": "The Road to Hell, Pt. II - 2019 Remaster",
+      "artist": "Chris Rea",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:10.403Z"
+    },
     {
       "id": "youtube:c_F58Zl_1jQ",
       "title": "אבא לא מבקר",
