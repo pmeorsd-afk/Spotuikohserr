@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13818,
-  "last_updated": "2026-12-25T05:50:24.823Z",
+  "version": 13819,
+  "last_updated": "2026-12-25T05:50:42.414Z",
   "artists": [
+    {
+      "id": "5aOoU2mcDLb2i6jgAdTM8O",
+      "canonical_name": "Amgosha",
+      "aliases": [
+        "Amgosha"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:42.414Z"
+    },
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
       "canonical_name": "שמעיה פוראטי",
