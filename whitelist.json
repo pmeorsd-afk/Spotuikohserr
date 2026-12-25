@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13817,
-  "last_updated": "2026-12-25T05:50:19.520Z",
+  "version": 13818,
+  "last_updated": "2026-12-25T05:50:24.823Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0rvhS56cBehUakra33b9Vi",
+      "title": "נחמה",
+      "artist": "Amgosha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:24.823Z"
+    },
     {
       "id": "6ty724Sb89tUw4enQvFm80",
       "title": "יאללה עם הקצב - גרסת ברסלב",
