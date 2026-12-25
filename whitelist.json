@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13926,
-  "last_updated": "2026-12-25T11:33:30.036Z",
+  "version": 13928,
+  "last_updated": "2026-12-25T11:33:34.562Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "49PyCCLOdJi0jHkGyyY2vv",
+      "title": "Sonate Pacifique",
+      "artist": "L'Impératrice, Isaac Delusion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T11:33:34.562Z"
+    },
+    {
+      "id": "72LKSYwvDYp9acfM5TEgBK",
+      "title": "Praying for Time - Remastered",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T11:33:34.562Z"
+    },
     {
       "id": "727Z2S2mtNH46CbP9EWPwY",
       "title": "If You Love Her",
