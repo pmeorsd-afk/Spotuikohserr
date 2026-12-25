@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13889,
-  "last_updated": "2026-12-25T09:39:11.106Z",
+  "version": 13891,
+  "last_updated": "2026-12-25T09:39:15.802Z",
   "artists": [
     {
       "id": "2mkOsOrJ4HcjzsgJHoQB5r",
@@ -6645,6 +6645,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2M9g1BMhqVT51XpDw1gThu",
+      "title": "Crossfire",
+      "artist": "Frank Walker, Alexander Stewart",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:15.802Z"
+    },
+    {
+      "id": "6GRDI9suQHikFP6euIXnpq",
+      "title": "Hero",
+      "artist": "Family of the Year",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:39:15.802Z"
+    },
     {
       "id": "1k06D1eCfGVSgWCVNc1OXe",
       "title": "Be 70 Dereja",
