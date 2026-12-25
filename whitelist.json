@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13978,
-  "last_updated": "2026-12-25T12:49:40.467Z",
+  "version": 13979,
+  "last_updated": "2026-12-25T12:56:02.542Z",
   "artists": [
     {
       "id": "1vX8QitAMXXt1VWfnubcxx",
@@ -6678,6 +6678,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wJNH6cko8Whrp2zMnpKML",
+      "title": "Ya Rayah",
+      "artist": "Rachid Taha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:56:02.542Z"
+    },
     {
       "id": "1iSUH0OEjvWzwh142tGkXu",
       "title": "נעים מאוד לואי",
