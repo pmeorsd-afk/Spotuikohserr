@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13982,
-  "last_updated": "2026-12-25T13:11:54.094Z",
+  "version": 13983,
+  "last_updated": "2026-12-25T13:12:02.236Z",
   "artists": [
     {
       "id": "1vX8QitAMXXt1VWfnubcxx",
@@ -6678,6 +6678,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6d3fS4e4lKxXMQFU6P7gGn",
+      "title": "אני לא",
+      "artist": "אדם זרו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T13:12:02.236Z"
+    },
     {
       "id": "15X9FfcnEPAMZzKcpPHZVl",
       "title": "Floyd",
