@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13860,
-  "last_updated": "2026-12-25T07:49:08.068Z",
+  "version": 13861,
+  "last_updated": "2026-12-25T08:01:21.668Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fYPLt5JiAtkbaHvbmt0t2",
+      "title": "מת לחבק אותך",
+      "artist": "Rubi Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:01:21.668Z"
+    },
     {
       "id": "2tqbHZ6cANf6fQBOeXl86i",
       "title": "שלום עליכם - Live",
