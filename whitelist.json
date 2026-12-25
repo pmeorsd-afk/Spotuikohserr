@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13915,
-  "last_updated": "2026-12-25T10:52:09.595Z",
+  "version": 13916,
+  "last_updated": "2026-12-25T10:52:14.451Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7BmEpo23pZMQHcIjNTxcVQ",
+      "title": "Poso mou lipi",
+      "artist": "Sotis Volanis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:52:14.451Z"
+    },
     {
       "id": "youtube:dOubUY2JVLk",
       "title": "אשת חיל-פרויקט שירי שבת-לחן מקורי:בן ציון שנקר",
