@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13951,
-  "last_updated": "2026-12-25T12:47:52.538Z",
+  "version": 13953,
+  "last_updated": "2026-12-25T12:47:56.906Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50n8ZbIj2FRraLU1sQEMYl",
+      "title": "death of alzamalir - Slowed + Reverb",
+      "artist": "ilyhiryu",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:56.906Z"
+    },
+    {
+      "id": "7JzzResdZU56uuQmuv8L1c",
+      "title": "GRANDE MEDO (SLOWED+REVERB)",
+      "artist": "dvspair",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:56.906Z"
+    },
     {
       "id": "4xriWfpDv6lHM828NpRbRX",
       "title": "BRUTAL",
