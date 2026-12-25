@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13930,
-  "last_updated": "2026-12-25T12:46:46.372Z",
+  "version": 13931,
+  "last_updated": "2026-12-25T12:47:00.394Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eyq8cjUQ2daFthW2PC2GM",
+      "title": "Glory of Love",
+      "artist": "Peter Cetera",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:00.394Z"
+    },
     {
       "id": "5jOWcp8CkodjVCLuxZHCqR",
       "title": "I Walk on Water",
