@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13871,
-  "last_updated": "2026-12-25T08:57:55.345Z",
+  "version": 13874,
+  "last_updated": "2026-12-25T08:58:00.420Z",
   "artists": [
+    {
+      "id": "3DLJI6FgVm8gjvEfMiVWh8",
+      "canonical_name": "יואל הערש פוקס",
+      "aliases": [
+        "יואל הערש פוקס"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:58:00.420Z"
+    },
     {
       "id": "1wwBtahNtNOk7QzX5ZJoXu",
       "canonical_name": "Shalhevet Orchestra",
@@ -6623,6 +6634,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4SMEcSh8i8y1SuxBqyGzdo",
+      "title": "תנו שבח",
+      "artist": "משה דוד וייסמאנדל, יואל הערש פוקס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:58:00.420Z"
+    },
+    {
+      "id": "6KQGmuNoMEGyGARofwx2Z0",
+      "title": "Valzer d'Inverno - Slowed & Reverb",
+      "artist": "Andrea Vanzo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:58:00.420Z"
+    },
     {
       "id": "6YwZLq8gH1xlisCD5TUqbk",
       "title": "Sentimental Violin",
