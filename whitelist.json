@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13835,
-  "last_updated": "2026-12-25T05:51:19.532Z",
+  "version": 13836,
+  "last_updated": "2026-12-25T05:55:40.886Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0ctik0WqwkHITPc3iSOr19",
+      "title": "Careless Whisper - Extended Mix",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:55:40.886Z"
+    },
     {
       "id": "5pbEt2WYIt6jffiL8PzlRj",
       "title": "Choosin' Texas - Acoustic Instrumental",
