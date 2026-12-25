@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13914,
-  "last_updated": "2026-12-25T10:51:53.296Z",
+  "version": 13915,
+  "last_updated": "2026-12-25T10:52:09.595Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:dOubUY2JVLk",
+      "title": "אשת חיל-פרויקט שירי שבת-לחן מקורי:בן ציון שנקר",
+      "artist": "mmaammi1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:52:09.595Z"
+    },
     {
       "id": "1gM8FKkfjTaE9mSr6cGunI",
       "title": "100 קילו",
