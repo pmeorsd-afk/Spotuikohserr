@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13875,
-  "last_updated": "2026-12-25T08:58:04.980Z",
+  "version": 13876,
+  "last_updated": "2026-12-25T09:08:25.287Z",
   "artists": [
     {
       "id": "3DLJI6FgVm8gjvEfMiVWh8",
@@ -6634,6 +6634,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5JxmirMZIxstByWKsZvqq7",
+      "title": "Shabbos Hayom Lashem",
+      "artist": "Sochi Majeski",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T09:08:25.287Z"
+    },
     {
       "id": "0NaLz4D1gMUt0dZtGTfZko",
       "title": "Fijord Moonlight",
