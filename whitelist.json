@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13812,
-  "last_updated": "2026-12-25T05:50:01.053Z",
+  "version": 13813,
+  "last_updated": "2026-12-25T05:50:07.594Z",
   "artists": [
     {
       "id": "4vP4untpBU0qwSXnYv11sS",
@@ -6601,6 +6601,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58yXNHzdCXUO62dn1H4hGa",
+      "title": "אדג'יו - סונטה מס 7",
+      "artist": "Shem-Tov Levy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:50:07.594Z"
+    },
     {
       "id": "4dYhse0clrMQgMrCHyCnwR",
       "title": "good girl",
