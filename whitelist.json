@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13830,
-  "last_updated": "2026-12-25T05:51:10.403Z",
+  "version": 13832,
+  "last_updated": "2026-12-25T05:51:15.166Z",
   "artists": [
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
@@ -6612,6 +6612,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "53YdMEaigCT5iMmss69ZuD",
+      "title": "Sweet Harmony - Edit",
+      "artist": "The Beloved",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:15.166Z"
+    },
+    {
+      "id": "2yAeioQo1VTRNVSE176Zwi",
+      "title": "פרטיזן",
+      "artist": "Gangshmang",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T05:51:15.166Z"
+    },
     {
       "id": "1aA42QXwTEEtFyR2ZQBhHN",
       "title": "B blossom",
