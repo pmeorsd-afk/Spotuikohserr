@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13916,
-  "last_updated": "2026-12-25T10:52:14.451Z",
+  "version": 13918,
+  "last_updated": "2026-12-25T10:52:18.270Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sB5ABUU3isDUBvMHy0ELa",
+      "title": "סימני פרידה",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:52:18.270Z"
+    },
+    {
+      "id": "0yoFggBJmALsgWYdw5YKz4",
+      "title": "אשת נעורים, אל רם, לנין תם",
+      "artist": "תזמורת אנדלוסאלם, Moshe Louk, מנור בן דוד, דניאל קרסיינטה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T10:52:18.270Z"
+    },
     {
       "id": "7BmEpo23pZMQHcIjNTxcVQ",
       "title": "Poso mou lipi",
