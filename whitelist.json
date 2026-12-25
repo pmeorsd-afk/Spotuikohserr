@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 13865,
-  "last_updated": "2026-12-25T08:47:05.112Z",
+  "version": 13867,
+  "last_updated": "2026-12-25T08:47:09.896Z",
   "artists": [
+    {
+      "id": "1wwBtahNtNOk7QzX5ZJoXu",
+      "canonical_name": "Shalhevet Orchestra",
+      "aliases": [
+        "Shalhevet Orchestra"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:47:09.896Z"
+    },
     {
       "id": "5aOoU2mcDLb2i6jgAdTM8O",
       "canonical_name": "Amgosha",
@@ -6612,6 +6623,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0E2cXn8TD8WzNODqJEY1QW",
+      "title": "Mizmor Yedid Nefesh",
+      "artist": "גלעד פוטולסקי, Shalhevet Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T08:47:09.896Z"
+    },
     {
       "id": "3BntzKsnLf2pc0dsvE3Zav",
       "title": "Bad Dreams",
