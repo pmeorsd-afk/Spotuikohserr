@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13947,
-  "last_updated": "2026-12-25T12:47:43.027Z",
+  "version": 13949,
+  "last_updated": "2026-12-25T12:47:47.664Z",
   "artists": [
     {
       "id": "5YvFq8nun2NvebgmMBQxMt",
@@ -6656,6 +6656,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2kdUYBXmQtCYDe9NwW41Uc",
+      "title": "ZALOR TREVA - Slowed",
+      "artist": "Phonkha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:47.664Z"
+    },
+    {
+      "id": "2SazgP5s7MLmqutf947WxK",
+      "title": "Passinho - Slowed",
+      "artist": "SCXR SOUL, SXID, GFSTR",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:47:47.664Z"
+    },
     {
       "id": "7uKhREEHI1wEjY7pLqgQ3B",
       "title": "XTZY (SLOWED)",
