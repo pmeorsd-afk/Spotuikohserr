@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 13975,
-  "last_updated": "2026-12-25T12:49:35.837Z",
+  "version": 13978,
+  "last_updated": "2026-12-25T12:49:40.467Z",
   "artists": [
     {
       "id": "1vX8QitAMXXt1VWfnubcxx",
@@ -6678,6 +6678,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1iSUH0OEjvWzwh142tGkXu",
+      "title": "נעים מאוד לואי",
+      "artist": "Loai Ali",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:40.467Z"
+    },
+    {
+      "id": "22vgEDb5hykfaTwLuskFGD",
+      "title": "Sucker",
+      "artist": "Jonas Brothers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:40.467Z"
+    },
+    {
+      "id": "1EOeuTJycdpBpljAanNa1Y",
+      "title": "בראשית",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-25T12:49:40.467Z"
+    },
     {
       "id": "3UNNY91XFmTYkHpjBxK6nM",
       "title": "GRANDE IMPÉRIO",
