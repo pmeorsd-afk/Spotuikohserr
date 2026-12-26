@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14042,
-  "last_updated": "2026-12-26T15:58:14.442Z",
+  "version": 14044,
+  "last_updated": "2026-12-26T15:58:17.990Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7IERdyvi94K6ffxYt6Xb7X",
+      "title": "Рваные джинсы",
+      "artist": "Eldzhey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:17.990Z"
+    },
+    {
+      "id": "52WUIYvDUHExHu2gsa5qes",
+      "title": "אופטיקאי מדופלם",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:17.990Z"
+    },
     {
       "id": "2WeDu0QB8FlNel61v1VnoG",
       "title": "Не виновен",
