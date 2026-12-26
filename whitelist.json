@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14208,
-  "last_updated": "2026-12-26T23:09:49.518Z",
+  "version": 14209,
+  "last_updated": "2026-12-26T23:22:24.337Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:TJI6jF3usHc",
+      "title": "ישיבה כפרית חיצים - לעולם יהא אדם ירא שמים | קרבני אליך",
+      "artist": "ישיבה כפרית חיצים - איתמר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T23:22:24.337Z"
+    },
     {
       "id": "5EYBryPOgIEPB7r5QIy6eG",
       "title": "Fallin' All In You",
