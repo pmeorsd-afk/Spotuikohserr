@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14031,
-  "last_updated": "2026-12-26T15:57:19.600Z",
+  "version": 14034,
+  "last_updated": "2026-12-26T15:57:24.113Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CoDc4XQKnCQ1qPd49Ks6v",
+      "title": "הכל טוב",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:57:24.113Z"
+    },
+    {
+      "id": "4ThyHM57HG7pnLudis9b0M",
+      "title": "Promises",
+      "artist": "Jhené Aiko, Namiko, Miyagi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:57:24.113Z"
+    },
+    {
+      "id": "3lIHa4fUwNKOCSS5k3Za0i",
+      "title": "nothing",
+      "artist": "Steve Lacy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:57:24.113Z"
+    },
     {
       "id": "1NFugIO4hPIbu2EEn9Mssr",
       "title": "בא לי",
