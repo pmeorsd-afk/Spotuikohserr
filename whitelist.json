@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14046,
-  "last_updated": "2026-12-26T15:58:22.847Z",
+  "version": 14048,
+  "last_updated": "2026-12-26T15:58:27.902Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6H7KQ2kxXbaxqXvVSxFEtT",
+      "title": "Обнял, поцеловал",
+      "artist": "Whole Lotta Swag",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:27.902Z"
+    },
+    {
+      "id": "5aoxXCX4Z8yZyqXsyYthRL",
+      "title": "Либералы",
+      "artist": "Icegergert",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:27.902Z"
+    },
     {
       "id": "0bwjstShKcgSv2nhpIwhCz",
       "title": "עתיד מתוק",
