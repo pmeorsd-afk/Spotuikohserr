@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14050,
-  "last_updated": "2026-12-26T15:58:32.966Z",
+  "version": 14052,
+  "last_updated": "2026-12-26T15:58:37.456Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5zPHKmfCgspeD8wdZDtLHr",
+      "title": "Sofia Coppola",
+      "artist": "YASMI, MACAN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:37.456Z"
+    },
+    {
+      "id": "5ROXW4XyjFjw4Y3qFFzV8a",
+      "title": "אבל אין",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:37.456Z"
+    },
     {
       "id": "7LA9NZs7wdzE4LDwuInyFS",
       "title": "77 rus",
