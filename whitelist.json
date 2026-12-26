@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14175,
-  "last_updated": "2026-12-26T20:30:18.015Z",
+  "version": 14176,
+  "last_updated": "2026-12-26T20:57:01.390Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2dQkYOeefXeWNyvWZxmjHM",
+      "title": "הייה לי חבר הייה לי אח",
+      "artist": "Dudu Tassa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:57:01.390Z"
+    },
     {
       "id": "0UyZ7r4pdPhe0RrWSQJdUK",
       "title": "פאקינג תער",
