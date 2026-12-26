@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14081,
-  "last_updated": "2026-12-26T17:12:00.540Z",
+  "version": 14082,
+  "last_updated": "2026-12-26T17:14:02.419Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3CLSHJv5aUROAN2vfOyCOh",
+      "title": "Close Eyes",
+      "artist": "DVRST",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:14:02.419Z"
+    },
     {
       "id": "3VvHGb4SxuVt9A35ytpWNQ",
       "title": "Magic - From \"Hexed\"",
