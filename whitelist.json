@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14190,
-  "last_updated": "2026-12-26T21:43:23.135Z",
+  "version": 14191,
+  "last_updated": "2026-12-26T22:07:08.098Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NaIsTOweoalNaKN11GMKX",
+      "title": "הכל עוד אפשרי",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:07:08.098Z"
+    },
     {
       "id": "7gzlOCi41kXkpsccOsQpyd",
       "title": "Bigharar",
