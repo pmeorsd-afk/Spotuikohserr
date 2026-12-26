@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14165,
-  "last_updated": "2026-12-26T20:21:35.117Z",
+  "version": 14168,
+  "last_updated": "2026-12-26T20:21:40.070Z",
   "artists": [
     {
       "id": "2il6oNhuMrdUEMgF1OnX6r",
@@ -6711,6 +6711,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:iO9_rhaLjZE",
+      "title": "החתונה",
+      "artist": "ברי ובר, פנחס ביכלר, Hershy Weinberger, אהרלה סמט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:21:40.070Z"
+    },
+    {
+      "id": "0IwJiGzHhR2a4SGRNzwqxa",
+      "title": "אם את איתי (מתוך המיקרו דרמה הסא\"לית)",
+      "artist": "עילי צ'פמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:21:40.070Z"
+    },
+    {
+      "id": "69bHJ9qs5FrUJbKP8xU8uZ",
+      "title": "Disco Inferno",
+      "artist": "50 Cent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:21:40.070Z"
+    },
     {
       "id": "2hZFuu7Nn4kbHozvDyy0BX",
       "title": "חזרי אלי",
