@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14153,
-  "last_updated": "2026-12-26T19:39:13.967Z",
+  "version": 14156,
+  "last_updated": "2026-12-26T19:39:19.478Z",
   "artists": [
+    {
+      "id": "2il6oNhuMrdUEMgF1OnX6r",
+      "canonical_name": "Kobi Brummer",
+      "aliases": [
+        "Kobi Brummer"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:39:19.478Z"
+    },
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
       "canonical_name": "אושי פרוש",
@@ -6700,6 +6711,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "51Qnnsdntjw9v6SYLpbhX8",
+      "title": "Notte d'inverno",
+      "artist": "Girolamo Parisi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:39:19.478Z"
+    },
+    {
+      "id": "4DS1t3isGSJPGzgnh7ZVjU",
+      "title": "Yeled Tov",
+      "artist": "Moshe Tischler, Kobi Brummer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:39:19.478Z"
+    },
     {
       "id": "21AUcUUd70VZ5U7HJcH5D8",
       "title": "התחלה חדשה",
