@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14041,
-  "last_updated": "2026-12-26T15:58:10.347Z",
+  "version": 14042,
+  "last_updated": "2026-12-26T15:58:14.442Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2WeDu0QB8FlNel61v1VnoG",
+      "title": "Не виновен",
+      "artist": "Icegergert, A-THIS 52",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:14.442Z"
+    },
     {
       "id": "33xRp6ZX1DKraRFHR9ZDck",
       "title": "Forest",
