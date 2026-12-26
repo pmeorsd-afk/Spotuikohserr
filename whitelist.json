@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14173,
-  "last_updated": "2026-12-26T20:26:05.696Z",
+  "version": 14174,
+  "last_updated": "2026-12-26T20:26:10.164Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1golLrmqyxDWedF7YUHCOD",
+      "title": "edamame",
+      "artist": "bbno$, Rich Brian",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:26:10.164Z"
+    },
     {
       "id": "7CrCGWSzI0FTPVdJwIi2PE",
       "title": "Tov Lehodos",
