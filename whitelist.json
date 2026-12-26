@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14177,
-  "last_updated": "2026-12-26T20:57:05.699Z",
+  "version": 14178,
+  "last_updated": "2026-12-26T20:57:10.095Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ptyHcWfL03bxM4tIrL0dM",
+      "title": "7 Years",
+      "artist": "Lukas Graham",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:57:10.095Z"
+    },
     {
       "id": "6iLLUV3zO0W2ZYrixyyZrx",
       "title": "מעבר להרי העמלק",
