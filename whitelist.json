@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14025,
-  "last_updated": "2026-12-26T15:56:52.919Z",
+  "version": 14026,
+  "last_updated": "2026-12-26T15:56:57.762Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6J1NjtqknCwDVOfn0Bzdnr",
+      "title": "Лезгинка 6",
+      "artist": "Дени Ценроев",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:56:57.762Z"
+    },
     {
       "id": "5hojz663pUP9lTUlEHxZ1Y",
       "title": "Old And Wise",
