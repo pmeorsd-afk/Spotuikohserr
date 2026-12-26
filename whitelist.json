@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14082,
-  "last_updated": "2026-12-26T17:14:02.419Z",
+  "version": 14083,
+  "last_updated": "2026-12-26T17:15:28.297Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "43anFt9Splkt7fl1ixOlVV",
+      "title": "Бумер",
+      "artist": "ST",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:15:28.297Z"
+    },
     {
       "id": "3CLSHJv5aUROAN2vfOyCOh",
       "title": "Close Eyes",
