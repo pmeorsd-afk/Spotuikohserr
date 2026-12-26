@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14176,
-  "last_updated": "2026-12-26T20:57:01.390Z",
+  "version": 14177,
+  "last_updated": "2026-12-26T20:57:05.699Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6iLLUV3zO0W2ZYrixyyZrx",
+      "title": "מעבר להרי העמלק",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:57:05.699Z"
+    },
     {
       "id": "2dQkYOeefXeWNyvWZxmjHM",
       "title": "הייה לי חבר הייה לי אח",
