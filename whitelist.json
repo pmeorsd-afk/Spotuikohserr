@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14106,
-  "last_updated": "2026-12-26T18:04:53.317Z",
+  "version": 14107,
+  "last_updated": "2026-12-26T18:04:57.766Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sNESr6pQfIhL3krM8CtZn",
+      "title": "Numb / Encore",
+      "artist": "JAŸ-Z, Linkin Park",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:04:57.766Z"
+    },
     {
       "id": "5QKMJO3aMgxgukNhnLOMAc",
       "title": "רגע קטן",
