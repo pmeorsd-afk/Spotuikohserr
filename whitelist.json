@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14039,
-  "last_updated": "2026-12-26T15:58:05.968Z",
+  "version": 14041,
+  "last_updated": "2026-12-26T15:58:10.347Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33xRp6ZX1DKraRFHR9ZDck",
+      "title": "Forest",
+      "artist": "Choi Yu Ree",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:10.347Z"
+    },
+    {
+      "id": "6A297r5nVjE6eXGI6h00SL",
+      "title": "Hardwired (feat. Miranda Lambert)",
+      "artist": "Stephen Wilson Jr., Miranda Lambert",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:10.347Z"
+    },
     {
       "id": "5Wb6F0H8lcRVmLTufUFhFa",
       "title": "Shakermaker - Remastered",
