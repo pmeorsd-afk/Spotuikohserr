@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14055,
-  "last_updated": "2026-12-26T15:58:42.426Z",
+  "version": 14057,
+  "last_updated": "2026-12-26T15:58:46.936Z",
   "artists": [
+    {
+      "id": "517NByhwSiSisC8rQZlcIv",
+      "canonical_name": "אופק אדנק",
+      "aliases": [
+        "אופק אדנק"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:46.936Z"
+    },
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
       "canonical_name": "אושי פרוש",
@@ -6700,6 +6711,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0gA5CAHcCmO1qZaFvC108Y",
+      "title": "שלוש בלילה",
+      "artist": "Teapacks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:46.936Z"
+    },
     {
       "id": "2yQPgMDNdNlSnH9UctQWd6",
       "title": "אניגודין",
