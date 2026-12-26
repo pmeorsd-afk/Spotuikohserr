@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14202,
-  "last_updated": "2026-12-26T22:50:51.738Z",
+  "version": 14204,
+  "last_updated": "2026-12-26T22:50:56.401Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "21TcDbGosp7w9YhTjOszgA",
+      "title": "Imagination",
+      "artist": "Shawn Mendes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:50:56.401Z"
+    },
+    {
+      "id": "2QZ7WLBE8h2y1Y5Fb8RYbH",
+      "title": "In My Blood",
+      "artist": "Shawn Mendes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:50:56.401Z"
+    },
     {
       "id": "2bT1PH7Cw3J9p3t7nlXCdh",
       "title": "If I Can't Have You",
