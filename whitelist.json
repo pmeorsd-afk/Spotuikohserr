@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14206,
-  "last_updated": "2026-12-26T23:02:32.764Z",
+  "version": 14207,
+  "last_updated": "2026-12-26T23:06:11.572Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HBZA5flZLE435QTztThqH",
+      "title": "Stuck with U (with Justin Bieber)",
+      "artist": "Ariana Grande, Justin Bieber",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T23:06:11.572Z"
+    },
     {
       "id": "0S2h5J28YNHKABzacOgBfl",
       "title": "תפילה שנאמרה בפי האנוסים; המבדיל",
