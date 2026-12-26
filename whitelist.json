@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14022,
-  "last_updated": "2026-12-26T15:56:43.916Z",
+  "version": 14023,
+  "last_updated": "2026-12-26T15:56:48.509Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "72a9JWKqJ8SGo0OdyCS12P",
+      "title": "Personal Jesus",
+      "artist": "Depeche Mode",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:56:48.509Z"
+    },
     {
       "id": "3XgIjwbYETc4QaijTq41lc",
       "title": "When I Need You",
