@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14135,
-  "last_updated": "2026-12-26T18:48:29.743Z",
+  "version": 14136,
+  "last_updated": "2026-12-26T18:48:34.239Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4xKOuvUPMQnUnfHK3BESLH",
+      "title": "Always on my mind - 2023 Remaster",
+      "artist": "Pet Shop Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:48:34.239Z"
+    },
     {
       "id": "73YTJNeXISV9QHMG82ZrwP",
       "title": "Say What",
