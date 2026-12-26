@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14205,
-  "last_updated": "2026-12-26T23:02:28.190Z",
+  "version": 14206,
+  "last_updated": "2026-12-26T23:02:32.764Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0S2h5J28YNHKABzacOgBfl",
+      "title": "תפילה שנאמרה בפי האנוסים; המבדיל",
+      "artist": "Yossi Banai, Yehoram Gaon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T23:02:32.764Z"
+    },
     {
       "id": "5YABYtKx9qa56vBjlXDbmw",
       "title": "Snooze (Acoustic) (feat. Justin Bieber)",
