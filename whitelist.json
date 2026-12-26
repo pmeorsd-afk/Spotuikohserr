@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14030,
-  "last_updated": "2026-12-26T15:57:12.120Z",
+  "version": 14031,
+  "last_updated": "2026-12-26T15:57:19.600Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1NFugIO4hPIbu2EEn9Mssr",
+      "title": "בא לי",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:57:19.600Z"
+    },
     {
       "id": "4XHQyvbrBsQaaBUW1VvmsL",
       "title": "My Band",
