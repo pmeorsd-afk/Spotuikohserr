@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14004,
-  "last_updated": "2026-12-26T15:55:28.736Z",
+  "version": 14007,
+  "last_updated": "2026-12-26T15:55:33.089Z",
   "artists": [
+    {
+      "id": "3i8WRbySxLsmm8aeD5Eepo",
+      "canonical_name": "אושי פרוש",
+      "aliases": [
+        "אושי פרוש"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:55:33.089Z"
+    },
     {
       "id": "5QjwI21mbWUU3uiWtjM6Lc",
       "canonical_name": "Dekel",
@@ -6689,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:WgVzX4G0W6E",
+      "title": "האדרת והאמונה -\"פרויקט שירי שבת\"",
+      "artist": "mmaammi1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:55:33.089Z"
+    },
+    {
+      "id": "4NO9kdagBWgpL9Fv1lUcGL",
+      "title": "בימים ההם בזמן הזה",
+      "artist": "יואלי דוידוביץ, דודי אייזנשטיין, אושי פרוש, הרשי סגל, מקהלת קאפלה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:55:33.089Z"
+    },
     {
       "id": "youtube:XSiOCeak9T0",
       "title": "פרויקט שירי שבת-\"שיר מזמור ליום השבת\" האחים גת",
