@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14071,
-  "last_updated": "2026-12-26T16:44:38.729Z",
+  "version": 14072,
+  "last_updated": "2026-12-26T17:00:10.282Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2tvHKR7E0O7GNR3QDjULfH",
+      "title": "Я чужая (версия 2008) (feat. D.I.P. Project) - Versija 2008",
+      "artist": "Infiniti, D.I.P. Project",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:00:10.282Z"
+    },
     {
       "id": "4ZOgoUPWyg1noNJoW7ZScP",
       "title": "Don't Lose Hope",
