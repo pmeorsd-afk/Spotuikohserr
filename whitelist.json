@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14191,
-  "last_updated": "2026-12-26T22:07:08.098Z",
+  "version": 14194,
+  "last_updated": "2026-12-26T22:07:12.865Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:SFgeERr3QZw",
+      "title": "אלבום מלוה מלכה  ברסלב  3 אגיל ואשמח",
+      "artist": "burstein's klezmerBasement",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:07:12.865Z"
+    },
+    {
+      "id": "youtube:TThM-wvumzA",
+      "title": "אלבום מלוה מלכה ברסלב 1 במוצאי",
+      "artist": "burstein's klezmerBasement",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:07:12.865Z"
+    },
+    {
+      "id": "0pi8Ijs16qk0b8e4TWPrI1",
+      "title": "Roya",
+      "artist": "Moein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:07:12.865Z"
+    },
     {
       "id": "5NaIsTOweoalNaKN11GMKX",
       "title": "הכל עוד אפשרי",
