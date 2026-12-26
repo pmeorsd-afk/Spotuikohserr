@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14174,
-  "last_updated": "2026-12-26T20:26:10.164Z",
+  "version": 14175,
+  "last_updated": "2026-12-26T20:30:18.015Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0UyZ7r4pdPhe0RrWSQJdUK",
+      "title": "פאקינג תער",
+      "artist": "טל בן גיגי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:30:18.015Z"
+    },
     {
       "id": "1golLrmqyxDWedF7YUHCOD",
       "title": "edamame",
