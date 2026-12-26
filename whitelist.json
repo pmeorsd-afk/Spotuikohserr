@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14068,
-  "last_updated": "2026-12-26T16:13:25.132Z",
+  "version": 14069,
+  "last_updated": "2026-12-26T16:44:29.539Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Z7C8ClE8UEaH70jCCeJH2",
+      "title": "Ten Crack Commandments - 2014 Remaster",
+      "artist": "The Notorious B.I.G.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T16:44:29.539Z"
+    },
     {
       "id": "6UAagtFxeJaKnIilLKFzeC",
       "title": "The Journey from Kurdistan",
