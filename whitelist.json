@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14069,
-  "last_updated": "2026-12-26T16:44:29.539Z",
+  "version": 14070,
+  "last_updated": "2026-12-26T16:44:33.955Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1rgGlFcDx7UJ4TAzoTJhtg",
+      "title": "עד שתחזור - Live",
+      "artist": "Idan Rafael Haviv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T16:44:33.955Z"
+    },
     {
       "id": "1Z7C8ClE8UEaH70jCCeJH2",
       "title": "Ten Crack Commandments - 2014 Remaster",
