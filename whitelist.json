@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14172,
-  "last_updated": "2026-12-26T20:26:00.583Z",
+  "version": 14173,
+  "last_updated": "2026-12-26T20:26:05.696Z",
   "artists": [
+    {
+      "id": "7sy8PVAojvgzoNRsaVbqaH",
+      "canonical_name": "Yehuda Mendelson",
+      "aliases": [
+        "Yehuda Mendelson"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T20:26:05.696Z"
+    },
     {
       "id": "2il6oNhuMrdUEMgF1OnX6r",
       "canonical_name": "Kobi Brummer",
