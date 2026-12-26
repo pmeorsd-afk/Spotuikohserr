@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14147,
-  "last_updated": "2026-12-26T18:58:08.335Z",
+  "version": 14148,
+  "last_updated": "2026-12-26T18:58:12.702Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1KNCpsUEi6VdDIBzZ1cMVd",
+      "title": "Kelly Watch the Stars",
+      "artist": "Air",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:58:12.702Z"
+    },
     {
       "id": "36qn2bFfZzUwM6eIv2XOc9",
       "title": "Titles",
