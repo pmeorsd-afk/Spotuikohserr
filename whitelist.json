@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14108,
-  "last_updated": "2026-12-26T18:05:02.923Z",
+  "version": 14109,
+  "last_updated": "2026-12-26T18:07:45.077Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:V6ZgvEeK8ko",
+      "title": "Salim Halali Live-Tah Tkhabbel-JACK TORDJMAN",
+      "artist": "Jack Tordjman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:07:45.077Z"
+    },
     {
       "id": "youtube:wtX3AzE0ozw",
       "title": "לא עוזב את העיר (Live)",
