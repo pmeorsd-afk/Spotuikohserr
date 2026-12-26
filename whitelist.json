@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14048,
-  "last_updated": "2026-12-26T15:58:27.902Z",
+  "version": 14050,
+  "last_updated": "2026-12-26T15:58:32.966Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7LA9NZs7wdzE4LDwuInyFS",
+      "title": "77 rus",
+      "artist": "MACAN, Side Step",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:32.966Z"
+    },
+    {
+      "id": "3MIsd1TNzTjW5PtDzzJ4DE",
+      "title": "כרים עבדול זמר",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:32.966Z"
+    },
     {
       "id": "6H7KQ2kxXbaxqXvVSxFEtT",
       "title": "Обнял, поцеловал",
