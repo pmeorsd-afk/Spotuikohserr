@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14194,
-  "last_updated": "2026-12-26T22:07:12.865Z",
+  "version": 14195,
+  "last_updated": "2026-12-26T22:07:17.880Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:nVKDqNjxYq0",
+      "title": "אלבום מלוה מלכה  ברסלב 6 אדיר איום ונורא",
+      "artist": "burstein's klezmerBasement",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:07:17.880Z"
+    },
     {
       "id": "youtube:SFgeERr3QZw",
       "title": "אלבום מלוה מלכה  ברסלב  3 אגיל ואשמח",
