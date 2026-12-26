@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14198,
-  "last_updated": "2026-12-26T22:36:23.944Z",
+  "version": 14200,
+  "last_updated": "2026-12-26T22:36:28.437Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Ze2B7KDiJ34",
+      "title": "אלבום מלוה מלכה  ברסלב  8 אמר השם ליעקב",
+      "artist": "burstein's klezmerBasement",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:36:28.437Z"
+    },
+    {
+      "id": "0F8wL6gXlso23zt5Iord8p",
+      "title": "הנסיכה",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:36:28.437Z"
+    },
     {
       "id": "youtube:FgTLNQ3qnfE",
       "title": "אלבום מלוה מלכה  ברסלב 7 איש חסיד",
