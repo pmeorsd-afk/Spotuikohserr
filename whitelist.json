@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14060,
-  "last_updated": "2026-12-26T15:58:51.313Z",
+  "version": 14061,
+  "last_updated": "2026-12-26T15:58:55.543Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "11lPqZVaiRCtDLKPs0mxxi",
+      "title": "עוד שבת",
+      "artist": "Teapacks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:55.543Z"
+    },
     {
       "id": "4oJOfBz4ImEAli5MsRciw6",
       "title": "אמיתי",
