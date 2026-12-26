@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14089,
-  "last_updated": "2026-12-26T17:23:58.710Z",
+  "version": 14090,
+  "last_updated": "2026-12-26T17:26:26.392Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7fNbXL5Yplqc87KKn2WJhb",
+      "title": "... инсту",
+      "artist": "Skryptonite",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:26:26.392Z"
+    },
     {
       "id": "1lA2Rw9Ma0KQoLHvDuKhr9",
       "title": "Таблетка",
