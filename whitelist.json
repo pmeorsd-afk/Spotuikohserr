@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14099,
-  "last_updated": "2026-12-26T18:04:24.673Z",
+  "version": 14101,
+  "last_updated": "2026-12-26T18:04:29.076Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4I2RAr4wKPPUOEQW58vjvM",
+      "title": "El Hantoor",
+      "artist": "Saad El Soghayar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:04:29.076Z"
+    },
+    {
+      "id": "3qK13qdcAWbcQpuJtUq4B3",
+      "title": "دبكه نار",
+      "artist": "Akram Assaf",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:04:29.076Z"
+    },
     {
       "id": "55Y1pW1uwNcUGC6gcJbZzF",
       "title": "אלטנורה",
