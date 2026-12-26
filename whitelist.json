@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14156,
-  "last_updated": "2026-12-26T19:39:19.478Z",
+  "version": 14157,
+  "last_updated": "2026-12-26T19:39:24.133Z",
   "artists": [
     {
       "id": "2il6oNhuMrdUEMgF1OnX6r",
@@ -6711,6 +6711,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:5dLVE1aTaQk",
+      "title": "מחרוזת פאנק חב\"דית חדשה, אנרגטית ומקפיצה! שמחה פרידמן & יהודה גלילי ותזמורתו | Chabad Funk medley",
+      "artist": "שמחה פרידמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:39:24.133Z"
+    },
     {
       "id": "51Qnnsdntjw9v6SYLpbhX8",
       "title": "Notte d'inverno",
