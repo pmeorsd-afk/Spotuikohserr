@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14161,
-  "last_updated": "2026-12-26T19:57:21.764Z",
+  "version": 14163,
+  "last_updated": "2026-12-26T19:57:26.679Z",
   "artists": [
     {
       "id": "2il6oNhuMrdUEMgF1OnX6r",
@@ -6711,6 +6711,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6o14wDuea4PlUtLhR45YPT",
+      "title": "ELECTROSOULS",
+      "artist": "HARDX, NX!ZE, HRXSTAL",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:57:26.679Z"
+    },
+    {
+      "id": "2ZZhOGKsMYqcfQr9HeQYb8",
+      "title": "והריקותי לכם ברכה",
+      "artist": "Yishai Riboh, צמאה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T19:57:26.679Z"
+    },
     {
       "id": "0M8WKo3kOTOMNRW7PVEhO5",
       "title": "SANYA TEKK",
