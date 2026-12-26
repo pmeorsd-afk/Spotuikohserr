@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14117,
-  "last_updated": "2026-12-26T18:15:27.191Z",
+  "version": 14119,
+  "last_updated": "2026-12-26T18:15:31.852Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:fOqbFtA3TZc",
+      "title": "Jacob Zerad  - belarej",
+      "artist": "Luther Lutherking",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:15:31.852Z"
+    },
+    {
+      "id": "3kv0lHXKrW8oltTe7fYbBq",
+      "title": "Peru - R3HAB Remix",
+      "artist": "Fireboy DML, Ed Sheeran, R3HAB",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:15:31.852Z"
+    },
     {
       "id": "646pXmilpKaPZIjgHzwPhR",
       "title": "Pretty Girls Walk",
