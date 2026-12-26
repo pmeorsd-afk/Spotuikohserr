@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14007,
-  "last_updated": "2026-12-26T15:55:33.089Z",
+  "version": 14008,
+  "last_updated": "2026-12-26T15:55:37.596Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63mvy7n8PaPKSunReFwAF9",
+      "title": "Shade",
+      "artist": "Dekel, Shtuby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:55:37.596Z"
+    },
     {
       "id": "youtube:WgVzX4G0W6E",
       "title": "האדרת והאמונה -\"פרויקט שירי שבת\"",
