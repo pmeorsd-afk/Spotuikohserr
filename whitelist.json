@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14196,
-  "last_updated": "2026-12-26T22:36:19.483Z",
+  "version": 14198,
+  "last_updated": "2026-12-26T22:36:23.944Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:FgTLNQ3qnfE",
+      "title": "אלבום מלוה מלכה  ברסלב 7 איש חסיד",
+      "artist": "burstein's klezmerBasement",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:36:23.944Z"
+    },
+    {
+      "id": "1iVWiYzglJ0AiaoFRV24cU",
+      "title": "מדברים עלייך",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T22:36:23.944Z"
+    },
     {
       "id": "0EHKwzFBapbjQ8397dNKse",
       "title": "הו סלסלאת",
