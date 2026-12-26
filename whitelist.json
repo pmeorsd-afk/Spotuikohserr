@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14143,
-  "last_updated": "2026-12-26T18:49:41.027Z",
+  "version": 14144,
+  "last_updated": "2026-12-26T18:50:28.682Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KCI3VjtdBm1n0IaWE9LfN",
+      "title": "Bird`s Eye View",
+      "artist": "Eitan Reiter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T18:50:28.682Z"
+    },
     {
       "id": "0bW1ctrbUrg1E3bC4lu0SO",
       "title": "Wish You Weren’t Here",
