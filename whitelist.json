@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14072,
-  "last_updated": "2026-12-26T17:00:10.282Z",
+  "version": 14074,
+  "last_updated": "2026-12-26T17:00:15.416Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2GPg9ukLh6FGmzwvoTZbIh",
+      "title": "קורא לך",
+      "artist": "Dor Daniel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:00:15.416Z"
+    },
+    {
+      "id": "14zTEHA2ji6ww3eKu8J77z",
+      "title": "Vodka - Remix",
+      "artist": "Valley (ESP), Dok & Martin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T17:00:15.416Z"
+    },
     {
       "id": "2tvHKR7E0O7GNR3QDjULfH",
       "title": "Я чужая (версия 2008) (feat. D.I.P. Project) - Versija 2008",
