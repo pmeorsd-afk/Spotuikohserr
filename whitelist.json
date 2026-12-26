@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14016,
-  "last_updated": "2026-12-26T15:56:24.261Z",
+  "version": 14017,
+  "last_updated": "2026-12-26T15:56:30.401Z",
   "artists": [
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
@@ -6700,6 +6700,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6U8VClxjq0sgg3Buypgnn3",
+      "title": "Let It Be",
+      "artist": "הכוכב הבא, עדן גולן, ואלרי חמאתי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:56:30.401Z"
+    },
     {
       "id": "7Hlmf107ViNCjdqaEcdn5c",
       "title": "אדון הסליחות",
