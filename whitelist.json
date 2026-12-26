@@ -1,19 +1,8 @@
 {
   "schema_version": 2,
-  "version": 14057,
-  "last_updated": "2026-12-26T15:58:46.936Z",
+  "version": 14060,
+  "last_updated": "2026-12-26T15:58:51.313Z",
   "artists": [
-    {
-      "id": "517NByhwSiSisC8rQZlcIv",
-      "canonical_name": "אופק אדנק",
-      "aliases": [
-        "אופק אדנק"
-      ],
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-26T15:58:46.936Z"
-    },
     {
       "id": "3i8WRbySxLsmm8aeD5Eepo",
       "canonical_name": "אושי פרוש",
@@ -6711,6 +6700,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4oJOfBz4ImEAli5MsRciw6",
+      "title": "אמיתי",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:51.313Z"
+    },
+    {
+      "id": "6DK6S35Cl6IPtQ6I0shoXk",
+      "title": "כוכבת",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-26T15:58:51.313Z"
+    },
     {
       "id": "0gA5CAHcCmO1qZaFvC108Y",
       "title": "שלוש בלילה",
