@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14327,
-  "last_updated": "2026-12-27T11:36:07.558Z",
+  "version": 14328,
+  "last_updated": "2026-12-27T11:45:49.367Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rbHZEvzIjfGrdMUVQ432x",
+      "title": "טיפות אמונה",
+      "artist": "Kobi Maman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:45:49.367Z"
+    },
     {
       "id": "3hAi8fDRZ0MfWIpzDFUIQw",
       "title": "איזה יום יפה",
