@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14373,
-  "last_updated": "2026-12-27T19:22:58.190Z",
+  "version": 14374,
+  "last_updated": "2026-12-27T19:23:02.850Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2vuJfIia3vCAz00rCInOGk",
+      "title": "עבודה",
+      "artist": "ATAR MAYNER, אלמוג, Rasta Hai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:02.850Z"
+    },
     {
       "id": "5C20vDqpMIDJRHfEbYXeHe",
       "title": "שירה",
