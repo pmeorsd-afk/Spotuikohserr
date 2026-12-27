@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14260,
-  "last_updated": "2026-12-27T07:27:29.269Z",
+  "version": 14261,
+  "last_updated": "2026-12-27T07:27:33.569Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2K6Nk2bR9xPE39EY9mARVa",
+      "title": "Sweet Lies",
+      "artist": "Qendresa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:27:33.569Z"
+    },
     {
       "id": "6NE6Ga1F2I1CNRux6cGaQa",
       "title": "תמיד אוהב אותי",
