@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14319,
-  "last_updated": "2026-12-27T11:32:38.289Z",
+  "version": 14322,
+  "last_updated": "2026-12-27T11:32:43.811Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3P1McilgPsFB1tln72Gh8F",
+      "title": "Waiting on You",
+      "artist": "OMAO, NADARO, Robin Vane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:43.811Z"
+    },
+    {
+      "id": "0YufJ8rlFaAzAE9LRW7BcU",
+      "title": "DOMILITANT - Slowed",
+      "artist": "HIMXN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:43.811Z"
+    },
+    {
+      "id": "5yES0Lg3buGyjfJlOTziUP",
+      "title": "מספיק טוב",
+      "artist": "Doli & Penn, Stephane Legar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:43.811Z"
+    },
     {
       "id": "6L4TB5f3z7kcgMm7PnVnPl",
       "title": "פרח הלילך",
