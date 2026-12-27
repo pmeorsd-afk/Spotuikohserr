@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14296,
-  "last_updated": "2026-12-27T10:54:51.314Z",
+  "version": 14300,
+  "last_updated": "2026-12-27T10:54:56.100Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3VQiQ8vLrhBkQLwnV4wqym",
+      "title": "החיבוק האחרון",
+      "artist": "Omer Adam, Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:54:56.100Z"
+    },
+    {
+      "id": "6IGt7uT55KUBu2Pb9KQ3z0",
+      "title": "הארי פוטר",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:54:56.100Z"
+    },
+    {
+      "id": "4FCsg5oyXNmdLftj8ZeP63",
+      "title": "ניו יורק עד חיפה",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:54:56.100Z"
+    },
+    {
+      "id": "7I7RlotTZx8OFMLmH4mnmN",
+      "title": "בין הביטלס למדונה",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:54:56.100Z"
+    },
     {
       "id": "5bMIwUwEHRePQWVt0A0Cem",
       "title": "מיליון פעם",
