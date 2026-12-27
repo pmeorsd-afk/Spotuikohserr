@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14469,
-  "last_updated": "2026-12-27T19:29:31.488Z",
+  "version": 14472,
+  "last_updated": "2026-12-27T19:35:45.178Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -117328,6 +117328,27 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-27T19:28:58.766Z"
+    },
+    {
+      "id": "176271a7f377c799a0fd930873c11ac0dd437c3563fb01fd",
+      "url": "https://i.scdn.co/image/ab67616d00001e02bc9d2d2cd4d773819442b94e",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-27T19:35:45.178Z"
+    },
+    {
+      "id": "e310b339025b276640cf1abe6cba335fe43f53104ca0795e",
+      "url": "https://i.scdn.co/image/ab67616d0000b273bc9d2d2cd4d773819442b94e",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-27T19:35:45.178Z"
+    },
+    {
+      "id": "1dcb3fa5ebd491a1b0a9cfc19e3aa5d7bcc4a20c93dd7fd9",
+      "url": "https://i.scdn.co/image/ab67616d00004851bc9d2d2cd4d773819442b94e",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-27T19:35:45.178Z"
     }
   ],
   "search_images": [
