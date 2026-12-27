@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14324,
-  "last_updated": "2026-12-27T11:33:09.604Z",
+  "version": 14325,
+  "last_updated": "2026-12-27T11:34:12.012Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5fbUDiHbqq2i4hmYw8751y",
+      "title": "הפרוטה והירח",
+      "artist": "Aric Lavie, Chocolate Menta Mastik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:34:12.012Z"
+    },
     {
       "id": "2pcT3qNN0nhlleATbz2SV7",
       "title": "מנגלים",
