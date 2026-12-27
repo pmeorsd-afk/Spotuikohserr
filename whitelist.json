@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14247,
-  "last_updated": "2026-12-27T07:26:42.772Z",
+  "version": 14249,
+  "last_updated": "2026-12-27T07:26:47.017Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HkSXmHPXtNtaaosJ4ejVS",
+      "title": "Currency (Count On Me) (ft Cimafunk and PAMÉ)",
+      "artist": "ANOTR, Cimafunk, PAMÉ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:47.017Z"
+    },
+    {
+      "id": "00gj0HfJg3ET2JcO7aUwOS",
+      "title": "שיר ערש",
+      "artist": "Matti Caspi, Sasha Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:47.017Z"
+    },
     {
       "id": "7zMUCLm1TN9o9JlLISztxO",
       "title": "Burning Love",
