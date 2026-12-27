@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14398,
-  "last_updated": "2026-12-27T19:24:58.610Z",
+  "version": 14400,
+  "last_updated": "2026-12-27T19:25:03.109Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1NeLwFETswx8Fzxl2AFl91",
+      "title": "Something About Us",
+      "artist": "Daft Punk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:03.109Z"
+    },
+    {
+      "id": "2TcwEYyydQuEMJwdmSgVLD",
+      "title": "When I Need You - Remastered",
+      "artist": "Leo Sayer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:03.109Z"
+    },
     {
       "id": "6MrILERJLA3Jcq0E9poZsp",
       "title": "Without You",
