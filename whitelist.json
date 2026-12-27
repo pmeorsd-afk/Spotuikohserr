@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14256,
-  "last_updated": "2026-12-27T07:27:15.400Z",
+  "version": 14258,
+  "last_updated": "2026-12-27T07:27:20.050Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ceAzq5xZeHMKSd51i58o7",
+      "title": "קנאביס",
+      "artist": "ברווזי הנחל, רון לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:27:20.050Z"
+    },
+    {
+      "id": "1OWBh1eVxUdA1Z6UA8r4nh",
+      "title": "the feeling",
+      "artist": "Steve Lacy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:27:20.050Z"
+    },
     {
       "id": "72icSMy4I93ByFY5HKcUVp",
       "title": "آمين",
