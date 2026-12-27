@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14316,
-  "last_updated": "2026-12-27T11:32:33.539Z",
+  "version": 14319,
+  "last_updated": "2026-12-27T11:32:38.289Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6L4TB5f3z7kcgMm7PnVnPl",
+      "title": "פרח הלילך",
+      "artist": "Arik Einstein, Avner Kenner, ואבנר קנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:38.289Z"
+    },
+    {
+      "id": "2xHJoLG0opSkrvjRPC9G7D",
+      "title": "MERCURY - SLOWED",
+      "artist": "Proof Nation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:38.289Z"
+    },
+    {
+      "id": "3I9MNfeQxkKfxIualTvKoC",
+      "title": "אין ייאוש בלילות",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:38.289Z"
+    },
     {
       "id": "0vQzsTanducQ7j9ibpe9GA",
       "title": "DESTINY - Slowed",
