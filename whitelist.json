@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14479,
-  "last_updated": "2026-12-27T20:32:58.486Z",
+  "version": 14480,
+  "last_updated": "2026-12-27T20:33:03.304Z",
   "artists": [
     {
       "id": "39clh8apRfriXBPcEfpmfH",
@@ -6810,6 +6810,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78NkgDcFLvK1tA3GJBK6HG",
+      "title": "הכל בראש שלי",
+      "artist": "אברהם חתומה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T20:33:03.304Z"
+    },
     {
       "id": "3HoXEKlgLqdkuU4V2pgyCX",
       "title": "עונג שבת",
