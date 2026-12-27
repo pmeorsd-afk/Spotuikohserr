@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14456,
-  "last_updated": "2026-12-27T19:28:49.980Z",
+  "version": 14458,
+  "last_updated": "2026-12-27T19:28:54.412Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02zlnWQOohvzqUmIrglXVh",
+      "title": "מכת זקנה (עם סבא אורי)",
+      "artist": "Hatikva 6, Tamir Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:54.412Z"
+    },
+    {
+      "id": "2FMXdUiagU2lQIrLHpR5at",
+      "title": "מתפלל",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:54.412Z"
+    },
     {
       "id": "49G3ExbNrPDgopoEwjhEsQ",
       "title": "Runway Walk (Bonus) (feat. Brevi)",
