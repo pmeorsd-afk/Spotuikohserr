@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14374,
-  "last_updated": "2026-12-27T19:23:02.850Z",
+  "version": 14377,
+  "last_updated": "2026-12-27T19:23:07.085Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2pz9pL9Tf2FA7EJnhhxV3u",
+      "title": "בשביל האהבה",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:07.085Z"
+    },
+    {
+      "id": "7lgvU7WnwcNZ8dbGUz8yhP",
+      "title": "Bitch Please II",
+      "artist": "Eminem, Dr. Dre, Snoop Dogg, Xzibit, Nate Dogg",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:07.085Z"
+    },
+    {
+      "id": "3RlU693N2frGYxedETQHI8",
+      "title": "Hip Hop Hooray - Remastered",
+      "artist": "Naughty By Nature",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:07.085Z"
+    },
     {
       "id": "2vuJfIia3vCAz00rCInOGk",
       "title": "עבודה",
