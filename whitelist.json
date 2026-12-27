@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14442,
-  "last_updated": "2026-12-27T19:27:56.464Z",
+  "version": 14443,
+  "last_updated": "2026-12-27T19:28:01.143Z",
   "artists": [
     {
       "id": "27BuXQvNtIT4TMBKXua0LD",
@@ -6788,6 +6788,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1I8aoVY3rZODbo5nHir7o6",
+      "title": "שיתחדש",
+      "artist": "וויזניץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:01.143Z"
+    },
     {
       "id": "1dcj4TudLPu1ZD6g9YUmtE",
       "title": "שרים תניא ספרדית פרק לב 1",
