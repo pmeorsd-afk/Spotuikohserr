@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14377,
-  "last_updated": "2026-12-27T19:23:07.085Z",
+  "version": 14378,
+  "last_updated": "2026-12-27T19:23:29.394Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2eXlwgFPe6HgFaPJO8xQHK",
+      "title": "Wanksta",
+      "artist": "50 Cent",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:29.394Z"
+    },
     {
       "id": "2pz9pL9Tf2FA7EJnhhxV3u",
       "title": "בשביל האהבה",
