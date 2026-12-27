@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14326,
-  "last_updated": "2026-12-27T11:34:19.159Z",
+  "version": 14327,
+  "last_updated": "2026-12-27T11:36:07.558Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3hAi8fDRZ0MfWIpzDFUIQw",
+      "title": "איזה יום יפה",
+      "artist": "Shlishiyat gesher hayarkon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:36:07.558Z"
+    },
     {
       "id": "3vazxVQ2ArYaU4WGKqdI18",
       "title": "This Is The Life - The Sunnefield Remix",
