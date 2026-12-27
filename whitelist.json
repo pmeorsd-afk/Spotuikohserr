@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14451,
-  "last_updated": "2026-12-27T19:28:39.751Z",
+  "version": 14454,
+  "last_updated": "2026-12-27T19:28:44.536Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6ngvbdu4AVrPrBye2em06E",
+      "title": "מחרוזת עם ישראל חי - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:44.536Z"
+    },
+    {
+      "id": "5qQBg1lTO9CNcCylm0slms",
+      "title": "אחרי הלב",
+      "artist": "חובי, הלם תרבות",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:44.536Z"
+    },
+    {
+      "id": "6OPweaLTbi3neCnLHPh5Zo",
+      "title": "לוחמת - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:44.536Z"
+    },
     {
       "id": "2hHje3agUzdsFW6dDD3zBf",
       "title": "נקודה טובה",
