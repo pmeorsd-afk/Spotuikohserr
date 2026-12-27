@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14289,
-  "last_updated": "2026-12-27T10:24:11.965Z",
+  "version": 14290,
+  "last_updated": "2026-12-27T10:24:27.216Z",
   "artists": [
+    {
+      "id": "2FB5gAUtZlAHK7i5W4DcvM",
+      "canonical_name": "Klezmer Kavanah",
+      "aliases": [
+        "Klezmer Kavanah"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:24:27.216Z"
+    },
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
       "canonical_name": "Aryeh Leib Hurwitz",
