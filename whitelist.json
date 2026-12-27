@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14230,
-  "last_updated": "2026-12-27T07:26:05.929Z",
+  "version": 14232,
+  "last_updated": "2026-12-27T07:26:10.297Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sr0AtnREX71H2dgRchZ06",
+      "title": "Adrenaline",
+      "artist": "Lawson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:10.297Z"
+    },
+    {
+      "id": "4FSIfpGQEdJsLXIbufqvOo",
+      "title": "Baby Blue",
+      "artist": "Luke Hemmings",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:10.297Z"
+    },
     {
       "id": "427fYkFx1Arn2qGQeGVGNT",
       "title": "Blue Lester",
