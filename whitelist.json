@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 14241,
-  "last_updated": "2026-12-27T07:26:33.520Z",
+  "version": 14245,
+  "last_updated": "2026-12-27T07:26:38.357Z",
   "artists": [
+    {
+      "id": "6JJzkQPKVHahSKc5SMQkpA",
+      "canonical_name": "Aryeh Leib Hurwitz",
+      "aliases": [
+        "Aryeh Leib Hurwitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:38.357Z"
+    },
+    {
+      "id": "71Mx0vrZPK4hse5m30Cn4E",
+      "canonical_name": "Lubavitch Mesivta of Chicago",
+      "aliases": [
+        "Lubavitch Mesivta of Chicago"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:38.357Z"
+    },
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
       "canonical_name": "Yehuda Mendelson",
@@ -6722,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Pz43Hjp2VHgLzrWsWaFJc",
+      "title": "ניגון לשבת ויום טוב ״ווארקע״",
+      "artist": "Seder Nigunim, Aryeh Leib Hurwitz, Lubavitch Mesivta of Chicago",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:38.357Z"
+    },
+    {
+      "id": "0bRXwKfigvpKZUurwqAlEh",
+      "title": "Lovely Day",
+      "artist": "Bill Withers",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:38.357Z"
+    },
     {
       "id": "1i9B60CCWKfNOIKVhXmDzf",
       "title": "right person, wrong time",
