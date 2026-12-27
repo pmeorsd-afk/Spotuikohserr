@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14372,
-  "last_updated": "2026-12-27T19:22:53.766Z",
+  "version": 14373,
+  "last_updated": "2026-12-27T19:22:58.190Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5C20vDqpMIDJRHfEbYXeHe",
+      "title": "שירה",
+      "artist": "Avihu Pinhasov Rhythm Club",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:22:58.190Z"
+    },
     {
       "id": "2zoobJFEB9h15fjYjRd6oP",
       "title": "Hail Mary",
