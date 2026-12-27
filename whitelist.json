@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14444,
-  "last_updated": "2026-12-27T19:28:15.705Z",
+  "version": 14446,
+  "last_updated": "2026-12-27T19:28:20.491Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4hGedkefUsDX3WOWL3oyvZ",
+      "title": "ושיויתי השם",
+      "artist": "וויזניץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:20.491Z"
+    },
+    {
+      "id": "5glmAf4s8SXe0Dg74GmJWa",
+      "title": "שרים תניא אשכנזית פרק א 1",
+      "artist": "אלאור ולנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:20.491Z"
+    },
     {
       "id": "1I8aoVY3rZODbo5nHir7o6",
       "title": "שיתחדש",
