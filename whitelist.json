@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14329,
-  "last_updated": "2026-12-27T11:46:07.460Z",
+  "version": 14330,
+  "last_updated": "2026-12-27T11:46:12.059Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5hs2x2p2ncGi10IsIYJoTz",
+      "title": "X-DUST",
+      "artist": "6SIXSIX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:46:12.059Z"
+    },
     {
       "id": "1awbIRXX6xRQ5CupUGNrvs",
       "title": "מחכים למשיח - Remastered 2025",
