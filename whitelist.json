@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14229,
-  "last_updated": "2026-12-27T07:26:00.365Z",
+  "version": 14230,
+  "last_updated": "2026-12-27T07:26:05.929Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "427fYkFx1Arn2qGQeGVGNT",
+      "title": "Blue Lester",
+      "artist": "Lester Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:05.929Z"
+    },
     {
       "id": "4Ec4Df3E4J5tu7Atc8JVq9",
       "title": "Skip This Town",
