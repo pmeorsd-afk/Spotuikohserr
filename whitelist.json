@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14224,
-  "last_updated": "2026-12-27T07:25:45.635Z",
+  "version": 14226,
+  "last_updated": "2026-12-27T07:25:50.069Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Eqg0CQ7bK3RQIMPw1A7pl",
+      "title": "Malibu Nights",
+      "artist": "LANY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:25:50.069Z"
+    },
+    {
+      "id": "4CqcSXiP80hINkNHpcZLsG",
+      "title": "All or Nothing",
+      "artist": "Mathew V",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:25:50.069Z"
+    },
     {
       "id": "0DsIoA5io9H9ViOl2YNLcR",
       "title": "Backwards",
