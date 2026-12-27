@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14462,
-  "last_updated": "2026-12-27T19:29:08.993Z",
+  "version": 14464,
+  "last_updated": "2026-12-27T19:29:13.488Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "37LZluzRExLxVCNId2PQQI",
+      "title": "Angels Among Demons",
+      "artist": "Instrumental Core, Really Slow Motion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:13.488Z"
+    },
+    {
+      "id": "4JtvyWkWQTPVcroZf8JJkp",
+      "title": "Heart of Courage",
+      "artist": "Thomas Bergersen, Two Steps from Hell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:13.488Z"
+    },
     {
       "id": "3iqIEqu6VRLyHjohEOAtBS",
       "title": "אוי אוי אוחנה בית\"ר",
