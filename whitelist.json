@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14278,
-  "last_updated": "2026-12-27T08:20:47.388Z",
+  "version": 14279,
+  "last_updated": "2026-12-27T08:26:18.602Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5g9vqpTCX1tBAso7d0gWpE",
+      "title": "חיים שלמים",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:26:18.602Z"
+    },
     {
       "id": "5ofAX1L6o8URHaZCNa71PS",
       "title": "להתעורר",
