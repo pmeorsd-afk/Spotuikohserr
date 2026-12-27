@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14348,
-  "last_updated": "2026-12-27T12:22:59.666Z",
+  "version": 14350,
+  "last_updated": "2026-12-27T12:23:04.715Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2WsuSYJNXGKXVYkHPnq2yp",
+      "title": "Ransom (with Juice WRLD) - Remix",
+      "artist": "Lil Tecca, Juice WRLD",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T12:23:04.715Z"
+    },
+    {
+      "id": "7IohFKIwrb75c4XaqX7WWo",
+      "title": "This Is Love",
+      "artist": "will.i.am, Eva Simons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T12:23:04.715Z"
+    },
     {
       "id": "3OAS2UxLtATKtKIYJw3ImL",
       "title": "MAJESTIC - Super Slowed",
