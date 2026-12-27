@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14464,
-  "last_updated": "2026-12-27T19:29:13.488Z",
+  "version": 14465,
+  "last_updated": "2026-12-27T19:29:17.930Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67oo5EMAtpzo16y8UYWRp8",
+      "title": "מחרוזת החשמל חוזר אל הבירה - פרוייקט היציע בית״ר ירושלים",
+      "artist": "אדיר ניזרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:17.930Z"
+    },
     {
       "id": "37LZluzRExLxVCNId2PQQI",
       "title": "Angels Among Demons",
