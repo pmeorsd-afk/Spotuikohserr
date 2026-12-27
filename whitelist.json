@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14285,
-  "last_updated": "2026-12-27T09:54:45.818Z",
+  "version": 14286,
+  "last_updated": "2026-12-27T10:21:08.582Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5DUzRInSMXGnxTP7Iil1Fp",
+      "title": "כל הציפורים - מתוך המופע האקוסטי",
+      "artist": "Harel Skaat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:21:08.582Z"
+    },
     {
       "id": "7t6be6kHk1Y2ewwgRPJSqi",
       "title": "Broken Road",
