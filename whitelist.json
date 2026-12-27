@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14378,
-  "last_updated": "2026-12-27T19:23:29.394Z",
+  "version": 14379,
+  "last_updated": "2026-12-27T19:23:33.673Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2stEJLTY3p7LBqW2XwHw4A",
+      "title": "Krazy",
+      "artist": "Makaveli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:33.673Z"
+    },
     {
       "id": "2eXlwgFPe6HgFaPJO8xQHK",
       "title": "Wanksta",
