@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14277,
-  "last_updated": "2026-12-27T08:18:52.775Z",
+  "version": 14278,
+  "last_updated": "2026-12-27T08:20:47.388Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ofAX1L6o8URHaZCNa71PS",
+      "title": "להתעורר",
+      "artist": "ATAR MAYNER",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:20:47.388Z"
+    },
     {
       "id": "2t9OtmD7blUIpPwBJHFThl",
       "title": "איפה את",
