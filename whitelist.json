@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14386,
-  "last_updated": "2026-12-27T19:24:16.171Z",
+  "version": 14387,
+  "last_updated": "2026-12-27T19:24:21.050Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "389QX9Q1eUOEZ19vtzzI9O",
+      "title": "While My Guitar Gently Weeps - Remastered 2009",
+      "artist": "The Beatles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:24:21.050Z"
+    },
     {
       "id": "6XVz7357lAAhx3GZwFXYfT",
       "title": "VERSIONS OF FOREVER",
