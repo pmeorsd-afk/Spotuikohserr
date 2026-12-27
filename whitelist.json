@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14483,
-  "last_updated": "2026-12-27T21:09:08.954Z",
+  "version": 14484,
+  "last_updated": "2026-12-27T21:36:19.395Z",
   "artists": [
     {
       "id": "39clh8apRfriXBPcEfpmfH",
@@ -6810,6 +6810,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pzdGtVvs6RWZKbCJ8oAFu",
+      "title": "לחיות כמו מלך",
+      "artist": "Apocalipsa, Hoodyman, נהוראי מלכה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T21:36:19.395Z"
+    },
     {
       "id": "5xzuSSzKXI7uRp4lo86rHl",
       "title": "ובכן אבוא",
