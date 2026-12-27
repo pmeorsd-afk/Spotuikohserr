@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14262,
-  "last_updated": "2026-12-27T07:27:38.060Z",
+  "version": 14263,
+  "last_updated": "2026-12-27T07:30:19.155Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7rFE9rzLN7vwn76c0fLFsb",
+      "title": "Pa Mi",
+      "artist": "Morad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:30:19.155Z"
+    },
     {
       "id": "6JEj6CyL340dVNY3rHGKnT",
       "title": "لو مرة بس",
