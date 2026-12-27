@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14287,
-  "last_updated": "2026-12-27T10:21:12.938Z",
+  "version": 14288,
+  "last_updated": "2026-12-27T10:21:17.979Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6KP0uqskqToOypGXpMwBEl",
+      "title": "חלומות וחלונות שחורים",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:21:17.979Z"
+    },
     {
       "id": "3aauaXWRgwCMoykMbI0Jq1",
       "title": "I Feel Like I'm Drowning",
