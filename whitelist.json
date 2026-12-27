@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14477,
-  "last_updated": "2026-12-27T20:32:52.821Z",
+  "version": 14479,
+  "last_updated": "2026-12-27T20:32:58.486Z",
   "artists": [
+    {
+      "id": "39clh8apRfriXBPcEfpmfH",
+      "canonical_name": "מקהלת נגינה",
+      "aliases": [
+        "מקהלת נגינה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T20:32:58.486Z"
+    },
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
       "canonical_name": "וויזניץ",
@@ -6799,6 +6810,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HoXEKlgLqdkuU4V2pgyCX",
+      "title": "עונג שבת",
+      "artist": "מוטי איידנסון, עקיבא גרומן, מקהלת נגינה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T20:32:58.486Z"
+    },
     {
       "id": "0ARK753YaiJbpLUk7z5yIM",
       "title": "Dilemma",
