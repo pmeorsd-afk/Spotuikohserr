@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14380,
-  "last_updated": "2026-12-27T19:23:46.390Z",
+  "version": 14382,
+  "last_updated": "2026-12-27T19:23:50.764Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7j6MgFRwAs59wfOqH59QzB",
+      "title": "Bad Romance",
+      "artist": "Cora Ash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:50.764Z"
+    },
+    {
+      "id": "2ZHb4yHnTk71UvshqrNw47",
+      "title": "Poker Face",
+      "artist": "Mira Frost",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:50.764Z"
+    },
     {
       "id": "2gABnPYOMsyxThmsOQ4uWK",
       "title": "Tequila Sunrise (feat. Barron Ricks)",
