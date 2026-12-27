@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14267,
-  "last_updated": "2026-12-27T08:00:17.538Z",
+  "version": 14269,
+  "last_updated": "2026-12-27T08:00:21.855Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nzCatp8RMWXVJygCW5hGI",
+      "title": "סרט פשע - גרסת הכוכב הבא",
+      "artist": "Kfir Tsafrir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:00:21.855Z"
+    },
+    {
+      "id": "2jqcqb8joitfWwwh7jBhPP",
+      "title": "The Winner Takes It All",
+      "artist": "הכוכב הבא, עדן בר, Yam Refaeli",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:00:21.855Z"
+    },
     {
       "id": "youtube:QGAaZZ30sSY",
       "title": "Andy Statman Trio Plays Bluegrass",
