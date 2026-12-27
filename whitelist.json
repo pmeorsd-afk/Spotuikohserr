@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14436,
-  "last_updated": "2026-12-27T19:27:42.500Z",
+  "version": 14437,
+  "last_updated": "2026-12-27T19:27:47.040Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "73BeGA7ugAW92CMiPugtpa",
+      "title": "שלום אהובתי - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:47.040Z"
+    },
     {
       "id": "0XpGQ2tyxTMKkyK9jMd9pK",
       "title": "שדות של אירוסים",
