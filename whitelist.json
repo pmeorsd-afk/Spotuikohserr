@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14334,
-  "last_updated": "2026-12-27T11:54:34.004Z",
+  "version": 14335,
+  "last_updated": "2026-12-27T11:59:21.693Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4h2tsEvwk25eHrE7hJlnqB",
+      "title": "Mercy",
+      "artist": "Lewis Capaldi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:59:21.693Z"
+    },
     {
       "id": "2bdCO4UTMX1ennK2I4rFpD",
       "title": "Always",
