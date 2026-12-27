@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14306,
-  "last_updated": "2026-12-27T11:32:03.120Z",
+  "version": 14308,
+  "last_updated": "2026-12-27T11:32:08.340Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2aUL6tMV8U7CPK6MZFIJX3",
+      "title": "Treasure",
+      "artist": "Marcus Ellis, Will Church",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:08.340Z"
+    },
+    {
+      "id": "3djwGcSC2YIagLorz2iP4f",
+      "title": "Control",
+      "artist": "Unora, Chris Crone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:08.340Z"
+    },
     {
       "id": "0Y936MWzMQiPy2uVSmF2w5",
       "title": "סרט איטלקי",
