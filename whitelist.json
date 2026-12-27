@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14302,
-  "last_updated": "2026-12-27T11:31:53.131Z",
+  "version": 14304,
+  "last_updated": "2026-12-27T11:31:57.688Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1VspXUp6AEBvwFLv8AiDJb",
+      "title": "כל היופי שלך",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:31:57.688Z"
+    },
+    {
+      "id": "4q1AC6XDzf8F23XHHUwNxz",
+      "title": "צ'או אמורה",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:31:57.688Z"
+    },
     {
       "id": "5XK64IWkJUkEdOMOzNNtwS",
       "title": "כשהגלגל יסתובב",
