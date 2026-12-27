@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14461,
-  "last_updated": "2026-12-27T19:29:04.588Z",
+  "version": 14462,
+  "last_updated": "2026-12-27T19:29:08.993Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iqIEqu6VRLyHjohEOAtBS",
+      "title": "אוי אוי אוחנה בית\"ר",
+      "artist": "אדיר ניזרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:08.993Z"
+    },
     {
       "id": "619YMtGW1vTVVfPmf1izDh",
       "title": "מחרוזת שלש רגלים",
