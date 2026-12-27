@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14283,
-  "last_updated": "2026-12-27T09:40:34.080Z",
+  "version": 14284,
+  "last_updated": "2026-12-27T09:45:31.744Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2n51SEiPzqf8Xr6gNKTBsj",
+      "title": "מחרוזת שרולי גרין",
+      "artist": "שרולי קלצקין",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T09:45:31.744Z"
+    },
     {
       "id": "0QfmQhr5npxuWQ4zzUDUhB",
       "title": "Just A Dream",
