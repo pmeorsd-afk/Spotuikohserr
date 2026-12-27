@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14440,
-  "last_updated": "2026-12-27T19:27:51.535Z",
+  "version": 14442,
+  "last_updated": "2026-12-27T19:27:56.464Z",
   "artists": [
+    {
+      "id": "27BuXQvNtIT4TMBKXua0LD",
+      "canonical_name": "אלאור ולנר",
+      "aliases": [
+        "אלאור ולנר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:56.464Z"
+    },
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
       "canonical_name": "איציק אייזנשטט",
@@ -6777,6 +6788,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1dcj4TudLPu1ZD6g9YUmtE",
+      "title": "שרים תניא ספרדית פרק לב 1",
+      "artist": "אלאור ולנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:56.464Z"
+    },
     {
       "id": "18qVG6x2E0lNSkSg7Cbyx8",
       "title": "פזמון אחר - Live",
