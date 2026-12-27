@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14420,
-  "last_updated": "2026-12-27T19:25:54.588Z",
+  "version": 14421,
+  "last_updated": "2026-12-27T19:25:59.316Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5SkeGcuQg3609yWyIOYODQ",
+      "title": "So Beautiful feat. Vano - Original mix",
+      "artist": "Dashdot",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:59.316Z"
+    },
     {
       "id": "2p7s2BQecbU8bSHeP8sw4n",
       "title": "Raven Iron (Viking Music)",
