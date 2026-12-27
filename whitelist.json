@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14448,
-  "last_updated": "2026-12-27T19:28:25.061Z",
+  "version": 14449,
+  "last_updated": "2026-12-27T19:28:29.843Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1f7BOaGhSwKwHx1Ydv9Jhf",
+      "title": "תניא פרק א",
+      "artist": "Eran Israel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:29.843Z"
+    },
     {
       "id": "6AQf4uL9fIvLVpzQVrWlFW",
       "title": "מחרוזת באתי אלייך - Live",
