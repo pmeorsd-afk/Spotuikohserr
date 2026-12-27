@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14446,
-  "last_updated": "2026-12-27T19:28:20.491Z",
+  "version": 14448,
+  "last_updated": "2026-12-27T19:28:25.061Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6AQf4uL9fIvLVpzQVrWlFW",
+      "title": "מחרוזת באתי אלייך - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:25.061Z"
+    },
+    {
+      "id": "6JEskcndkoJvFveIQG8dlN",
+      "title": "Miguel Phonk - Slowed",
+      "artist": "DJ TUFF",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:28:25.061Z"
+    },
     {
       "id": "4hGedkefUsDX3WOWL3oyvZ",
       "title": "ושיויתי השם",
