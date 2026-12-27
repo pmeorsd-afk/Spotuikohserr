@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14414,
-  "last_updated": "2026-12-27T19:25:39.777Z",
+  "version": 14416,
+  "last_updated": "2026-12-27T19:25:44.401Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3TKi9R2cUg56cLTym2SmjS",
+      "title": "Chanel",
+      "artist": "La Mano 1.9",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:44.401Z"
+    },
+    {
+      "id": "07AbRgKmb5KfppwtZbZqDI",
+      "title": "Slipping Away",
+      "artist": "LEISURE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:44.401Z"
+    },
     {
       "id": "6FfgsAZ4s1D6X7jKNpw7lt",
       "title": "ATL",
