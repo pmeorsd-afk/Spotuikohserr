@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14288,
-  "last_updated": "2026-12-27T10:21:17.979Z",
+  "version": 14289,
+  "last_updated": "2026-12-27T10:24:11.965Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2TeBAwhw4rlncKOdHlYf8o",
+      "title": "Hanerot Halalu",
+      "artist": "Klezmer Kavanah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:24:11.965Z"
+    },
     {
       "id": "6KP0uqskqToOypGXpMwBEl",
       "title": "חלומות וחלונות שחורים",
