@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14331,
-  "last_updated": "2026-12-27T11:46:16.820Z",
+  "version": 14332,
+  "last_updated": "2026-12-27T11:54:29.579Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5FCEBbYd4slRi3jApjMt4R",
+      "title": "PULSAÇÃO CARIOCA",
+      "artist": "Xantesha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:54:29.579Z"
+    },
     {
       "id": "3FBqG4BfWt5cukNBwE6CpF",
       "title": "Don't Matter",
