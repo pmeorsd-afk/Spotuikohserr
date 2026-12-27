@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14282,
-  "last_updated": "2026-12-27T08:42:21.812Z",
+  "version": 14283,
+  "last_updated": "2026-12-27T09:40:34.080Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0QfmQhr5npxuWQ4zzUDUhB",
+      "title": "Just A Dream",
+      "artist": "Kurt Hugo Schneider, Christina Grimmie, Sam Tsui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T09:40:34.080Z"
+    },
     {
       "id": "31rD8Rzi2aiX8TyIsiLvsn",
       "title": "רוקדת",
