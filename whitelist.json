@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14481,
-  "last_updated": "2026-12-27T20:33:08.136Z",
+  "version": 14482,
+  "last_updated": "2026-12-27T21:09:00.643Z",
   "artists": [
     {
       "id": "39clh8apRfriXBPcEfpmfH",
@@ -6810,6 +6810,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:avPAL4Ctxtg",
+      "title": "בן צור – הנך יפה",
+      "artist": "בן צור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T21:09:00.643Z"
+    },
     {
       "id": "4D5ZHcNvvA984qE7To5eqb",
       "title": "אדם הוא אדם",
