@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14291,
-  "last_updated": "2026-12-27T10:28:00.692Z",
+  "version": 14292,
+  "last_updated": "2026-12-27T10:28:05.443Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2X1hIcJ8n1QIRFfRXzMT7a",
+      "title": "Hava Nagila",
+      "artist": "Klezmer Kavanah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:28:05.443Z"
+    },
     {
       "id": "0rAImc4thDCc2k3Ucy7pmQ",
       "title": "O Chanukah",
