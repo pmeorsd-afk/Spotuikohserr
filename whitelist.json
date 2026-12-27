@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14332,
-  "last_updated": "2026-12-27T11:54:29.579Z",
+  "version": 14334,
+  "last_updated": "2026-12-27T11:54:34.004Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2bdCO4UTMX1ennK2I4rFpD",
+      "title": "Always",
+      "artist": "Isak Danielson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:54:34.004Z"
+    },
+    {
+      "id": "1K2RnVhm3eauKnA8PAcPu1",
+      "title": "Heat Waves - Slowed",
+      "artist": "Glass Animals",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:54:34.004Z"
+    },
     {
       "id": "5FCEBbYd4slRi3jApjMt4R",
       "title": "PULSAÇÃO CARIOCA",
