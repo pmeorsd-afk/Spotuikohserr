@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14279,
-  "last_updated": "2026-12-27T08:26:18.602Z",
+  "version": 14280,
+  "last_updated": "2026-12-27T08:26:23.081Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2o5pi8pZXbyixmCMRRuKjI",
+      "title": "מדינה של גנבים",
+      "artist": "ATAR MAYNER, Dor3, Rasta Hai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:26:23.081Z"
+    },
     {
       "id": "5g9vqpTCX1tBAso7d0gWpE",
       "title": "חיים שלמים",
