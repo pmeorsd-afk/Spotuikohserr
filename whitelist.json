@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14431,
-  "last_updated": "2026-12-27T19:27:23.069Z",
+  "version": 14433,
+  "last_updated": "2026-12-27T19:27:27.578Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4VtRHZ4tBDHaWltVAytlLY",
+      "title": "go",
+      "artist": "Cat Burns",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:27.578Z"
+    },
+    {
+      "id": "2kuO3JxyFI9Uh2Z1UsS8kK",
+      "title": "ים של דמעות",
+      "artist": "אליאב זוהר, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:27.578Z"
+    },
     {
       "id": "5yubOrE7OjnvCWiPhd7ixA",
       "title": "Tu Quieres Duro",
