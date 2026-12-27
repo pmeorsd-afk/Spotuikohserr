@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14421,
-  "last_updated": "2026-12-27T19:25:59.316Z",
+  "version": 14423,
+  "last_updated": "2026-12-27T19:26:07.486Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3E6nfgaW7hbfStGCEk8Rkk",
+      "title": "Lalena",
+      "artist": "Deep Purple",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:26:07.486Z"
+    },
+    {
+      "id": "5rF6YUIlgiat22OT1lWspJ",
+      "title": "Seventeen Going Under",
+      "artist": "Sam Fender",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:26:07.486Z"
+    },
     {
       "id": "5SkeGcuQg3609yWyIOYODQ",
       "title": "So Beautiful feat. Vano - Original mix",
