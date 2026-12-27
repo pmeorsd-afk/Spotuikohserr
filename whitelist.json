@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14362,
-  "last_updated": "2026-12-27T19:22:20.493Z",
+  "version": 14364,
+  "last_updated": "2026-12-27T19:22:25.225Z",
   "artists": [
+    {
+      "id": "6xORtavv6sGeOar5fH4n7z",
+      "canonical_name": "איציק אייזנשטט",
+      "aliases": [
+        "איציק אייזנשטט"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:22:25.225Z"
+    },
     {
       "id": "05B4eT5OyPlWwjjJsLxm74",
       "canonical_name": "הפרוייקט הים תינוקי",
@@ -6766,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "09CugpOa80sLHoyIAKFcLW",
+      "title": "מחרוזת תפילה",
+      "artist": "יואלי דוידוביץ, מענדי וייס, איציק אייזנשטט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:22:25.225Z"
+    },
     {
       "id": "1E4FE3X2ijaPXGrTLFfkI7",
       "title": "RUNNING",
