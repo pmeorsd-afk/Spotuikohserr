@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14437,
-  "last_updated": "2026-12-27T19:27:47.040Z",
+  "version": 14440,
+  "last_updated": "2026-12-27T19:27:51.535Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18qVG6x2E0lNSkSg7Cbyx8",
+      "title": "פזמון אחר - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:51.535Z"
+    },
+    {
+      "id": "7DY756WOLyOz2Xnhw4EFiC",
+      "title": "São Paulo (feat. Anitta)",
+      "artist": "The Weeknd, Anitta",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:51.535Z"
+    },
+    {
+      "id": "54eyefhni7ss3o9VS27WtR",
+      "title": "מחרוזת בגדים ומתנות - Live",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:51.535Z"
+    },
     {
       "id": "73BeGA7ugAW92CMiPugtpa",
       "title": "שלום אהובתי - Live",
