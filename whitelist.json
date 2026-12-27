@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14465,
-  "last_updated": "2026-12-27T19:29:17.930Z",
+  "version": 14466,
+  "last_updated": "2026-12-27T19:29:22.393Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3aFnwBgcX9mY5Jxta74gnM",
+      "title": "Frag Out",
+      "artist": "DJ Assass1n",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:22.393Z"
+    },
     {
       "id": "67oo5EMAtpzo16y8UYWRp8",
       "title": "מחרוזת החשמל חוזר אל הבירה - פרוייקט היציע בית״ר ירושלים",
