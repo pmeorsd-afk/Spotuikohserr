@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14275,
-  "last_updated": "2026-12-27T08:15:18.428Z",
+  "version": 14276,
+  "last_updated": "2026-12-27T08:18:47.964Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "301bzWHvVO3mmJO0MohiDZ",
+      "title": "את לא רוצה להיכנס למחשבות שלי",
+      "artist": "Maor Ashkenazi, JAMAA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:18:47.964Z"
+    },
     {
       "id": "6jzFNHegR7v1a6i3lryRLh",
       "title": "במקום בו אני גר - לייב קיסריה 2026",
