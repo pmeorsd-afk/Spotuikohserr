@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14323,
-  "last_updated": "2026-12-27T11:33:05.019Z",
+  "version": 14324,
+  "last_updated": "2026-12-27T11:33:09.604Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2pcT3qNN0nhlleATbz2SV7",
+      "title": "מנגלים",
+      "artist": "Doli & Penn, Static & Ben El, Agam Buhbut, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:33:09.604Z"
+    },
     {
       "id": "51CFRSy1SU6yDzmFmbFSCA",
       "title": "Be Alright",
