@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14403,
-  "last_updated": "2026-12-27T19:25:12.573Z",
+  "version": 14406,
+  "last_updated": "2026-12-27T19:25:16.663Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "72jYQj3RgTR1DFLfibD71B",
+      "title": "ARASAN DA",
+      "artist": "UZI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:16.663Z"
+    },
+    {
+      "id": "6sghbExwQySHgaMjuYNa0X",
+      "title": "YAPAMAM",
+      "artist": "Lvbel C5",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:16.663Z"
+    },
+    {
+      "id": "2MvIexkUblP1QdpBzKot3N",
+      "title": "CINDY",
+      "artist": "UZI",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:25:16.663Z"
+    },
     {
       "id": "4RJY7X7EgYVKYv0Fp1XJ3z",
       "title": "Dâr-ı Dünya",
