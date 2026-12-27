@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14459,
-  "last_updated": "2026-12-27T19:28:58.766Z",
+  "version": 14461,
+  "last_updated": "2026-12-27T19:29:04.588Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "619YMtGW1vTVVfPmf1izDh",
+      "title": "מחרוזת שלש רגלים",
+      "artist": "שרולי קלצקין, מוישי כהנא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:04.588Z"
+    },
+    {
+      "id": "1YtHpYEbbfQQIyxXkdxEoW",
+      "title": "Protectors of the Earth",
+      "artist": "Thomas Bergersen, Two Steps from Hell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:04.588Z"
+    },
     {
       "id": "02zlnWQOohvzqUmIrglXVh",
       "title": "מכת זקנה (עם סבא אורי)",
