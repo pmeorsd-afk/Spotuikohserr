@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14295,
-  "last_updated": "2026-12-27T10:38:47.792Z",
+  "version": 14296,
+  "last_updated": "2026-12-27T10:54:51.314Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5bMIwUwEHRePQWVt0A0Cem",
+      "title": "מיליון פעם",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T10:54:51.314Z"
+    },
     {
       "id": "4q4veRUNBYiMNlUnk4mhoa",
       "title": "טיזינג",
