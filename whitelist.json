@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14245,
-  "last_updated": "2026-12-27T07:26:38.357Z",
+  "version": 14247,
+  "last_updated": "2026-12-27T07:26:42.772Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7zMUCLm1TN9o9JlLISztxO",
+      "title": "Burning Love",
+      "artist": "Elvis Presley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:42.772Z"
+    },
+    {
+      "id": "6rv7DcBRzayMzyKmiMy2b5",
+      "title": "הופעה ראשונה - Live",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:42.772Z"
+    },
     {
       "id": "6Pz43Hjp2VHgLzrWsWaFJc",
       "title": "ניגון לשבת ויום טוב ״ווארקע״",
