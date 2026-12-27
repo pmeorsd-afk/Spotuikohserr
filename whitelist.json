@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14353,
-  "last_updated": "2026-12-27T12:31:08.881Z",
+  "version": 14354,
+  "last_updated": "2026-12-27T12:31:20.799Z",
   "artists": [
+    {
+      "id": "05B4eT5OyPlWwjjJsLxm74",
+      "canonical_name": "הפרוייקט הים תינוקי",
+      "aliases": [
+        "הפרוייקט הים תינוקי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T12:31:20.799Z"
+    },
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
       "canonical_name": "Klezmer Kavanah",
