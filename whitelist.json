@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14484,
-  "last_updated": "2026-12-27T21:36:19.395Z",
+  "version": 14487,
+  "last_updated": "2026-12-27T21:36:24.487Z",
   "artists": [
     {
       "id": "39clh8apRfriXBPcEfpmfH",
@@ -6810,6 +6810,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03LA9jv5b4vrtV4uFn60wu",
+      "title": "תדברי אליי",
+      "artist": "Lee B.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T21:36:24.487Z"
+    },
+    {
+      "id": "0FEk8LwY8h4rAR63ggfhV0",
+      "title": "Ritual",
+      "artist": "Tiësto, Jonas Blue, Rita Ora",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T21:36:24.487Z"
+    },
+    {
+      "id": "6K7JLAobfpeDmdbulKiWzq",
+      "title": "Minilik",
+      "artist": "Teddy Afro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T21:36:24.487Z"
+    },
     {
       "id": "4pzdGtVvs6RWZKbCJ8oAFu",
       "title": "לחיות כמו מלך",
