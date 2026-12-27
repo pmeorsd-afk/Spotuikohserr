@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14379,
-  "last_updated": "2026-12-27T19:23:33.673Z",
+  "version": 14380,
+  "last_updated": "2026-12-27T19:23:46.390Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gABnPYOMsyxThmsOQ4uWK",
+      "title": "Tequila Sunrise (feat. Barron Ricks)",
+      "artist": "Cypress Hill, Barron Ricks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:23:46.390Z"
+    },
     {
       "id": "2stEJLTY3p7LBqW2XwHw4A",
       "title": "Krazy",
