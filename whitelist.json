@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14273,
-  "last_updated": "2026-12-27T08:08:51.568Z",
+  "version": 14274,
+  "last_updated": "2026-12-27T08:15:08.236Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0VgQrZgWmIDO20EqbVCiLX",
+      "title": "עבד כי ימלוך",
+      "artist": "Tamir Bar, שם טוב האבי, Michael Swissa, Yishay Swissa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:15:08.236Z"
+    },
     {
       "id": "6vONaXzKda8JLWFCLdGZvL",
       "title": "תקווה",
