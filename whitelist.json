@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14311,
-  "last_updated": "2026-12-27T11:32:24.267Z",
+  "version": 14313,
+  "last_updated": "2026-12-27T11:32:28.874Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4n1EEobKB0UuTPHwsFBpwv",
+      "title": "יכול להיות שזה נגמר - ארץ ישראל הישנה והטובה - רימאסטרינג",
+      "artist": "Arik Einstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:28.874Z"
+    },
+    {
+      "id": "4x6Ad0GGz5ZEQ1n6XmB12K",
+      "title": "FUNK DA NÉVOA (Slowed)",
+      "artist": "Xantesha",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T11:32:28.874Z"
+    },
     {
       "id": "2ORdOoz31E3HSo4iA9ModQ",
       "title": "ים של דמעות",
