@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14347,
-  "last_updated": "2026-12-27T12:15:50.599Z",
+  "version": 14348,
+  "last_updated": "2026-12-27T12:22:59.666Z",
   "artists": [
     {
       "id": "2FB5gAUtZlAHK7i5W4DcvM",
@@ -6755,6 +6755,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3OAS2UxLtATKtKIYJw3ImL",
+      "title": "MAJESTIC - Super Slowed",
+      "artist": "$werve",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T12:22:59.666Z"
+    },
     {
       "id": "0Wkv4ohM9SVWCwpBXxqshn",
       "title": "GRIMISH! - Slowed",
