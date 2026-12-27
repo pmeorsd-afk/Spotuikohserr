@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14272,
-  "last_updated": "2026-12-27T08:00:26.268Z",
+  "version": 14273,
+  "last_updated": "2026-12-27T08:08:51.568Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vONaXzKda8JLWFCLdGZvL",
+      "title": "תקווה",
+      "artist": "Tamir Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:08:51.568Z"
+    },
     {
       "id": "6TKjmsOfHzgVhn1L4LoJN2",
       "title": "קחי לך זמן",
