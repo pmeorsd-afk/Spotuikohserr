@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14430,
-  "last_updated": "2026-12-27T19:27:12.308Z",
+  "version": 14431,
+  "last_updated": "2026-12-27T19:27:23.069Z",
   "artists": [
     {
       "id": "6xORtavv6sGeOar5fH4n7z",
@@ -6777,6 +6777,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5yubOrE7OjnvCWiPhd7ixA",
+      "title": "Tu Quieres Duro",
+      "artist": "Héctor \"El Father\"",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:27:23.069Z"
+    },
     {
       "id": "0p10d9T2bj8e0iq1fBIOM9",
       "title": "Who Dem?",
