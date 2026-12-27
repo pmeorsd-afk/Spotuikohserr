@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14209,
-  "last_updated": "2026-12-26T23:22:24.337Z",
+  "version": 14210,
+  "last_updated": "2026-12-27T07:25:06.058Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "39hHUnYBmyMwprzRaPODCX",
+      "title": "Free Your Mind",
+      "artist": "Prospa, Cloonee, Sybil",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:25:06.058Z"
+    },
     {
       "id": "youtube:TJI6jF3usHc",
       "title": "ישיבה כפרית חיצים - לעולם יהא אדם ירא שמים | קרבני אליך",
