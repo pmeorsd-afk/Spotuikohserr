@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14466,
-  "last_updated": "2026-12-27T19:29:22.393Z",
+  "version": 14468,
+  "last_updated": "2026-12-27T19:29:27.051Z",
   "artists": [
     {
       "id": "4ZyrIJxei58HTMPBiVxc0N",
@@ -6799,6 +6799,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3M2YiuxtDXn98Blb8BwERx",
+      "title": "Show Me Love",
+      "artist": "Godsonfresh, King Beamo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:27.051Z"
+    },
+    {
+      "id": "1Khj14Y4zAhzYaOFXqPjFQ",
+      "title": "פנתרה (גרסת בית\"ר)",
+      "artist": "אדיר ניזרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T19:29:27.051Z"
+    },
     {
       "id": "3aFnwBgcX9mY5Jxta74gnM",
       "title": "Frag Out",
