@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14236,
-  "last_updated": "2026-12-27T07:26:14.618Z",
+  "version": 14237,
+  "last_updated": "2026-12-27T07:26:19.391Z",
   "artists": [
     {
       "id": "7sy8PVAojvgzoNRsaVbqaH",
@@ -6722,6 +6722,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "06MTgzoOSw4cNIBN3RVWIO",
+      "title": "Gangsta's Paradise",
+      "artist": "Mira Frost",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:26:19.391Z"
+    },
     {
       "id": "328iy0LRjQforjuxRhuPzr",
       "title": "Roses In The Rain",
