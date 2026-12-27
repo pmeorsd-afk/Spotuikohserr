@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14265,
-  "last_updated": "2026-12-27T08:00:13.112Z",
+  "version": 14267,
+  "last_updated": "2026-12-27T08:00:17.538Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:QGAaZZ30sSY",
+      "title": "Andy Statman Trio Plays Bluegrass",
+      "artist": "gullivergarden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:00:17.538Z"
+    },
+    {
+      "id": "0Tcg2DOTuPJp0m0lVHqyzq",
+      "title": "השיבה לאוקטובר",
+      "artist": "Liran Danino",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T08:00:17.538Z"
+    },
     {
       "id": "youtube:rmpiYXSbjVE",
       "title": "I Do Not Ride The Horse",
