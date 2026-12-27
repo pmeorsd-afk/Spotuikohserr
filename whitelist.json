@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14354,
-  "last_updated": "2026-12-27T12:31:20.799Z",
+  "version": 14355,
+  "last_updated": "2026-12-27T12:35:27.640Z",
   "artists": [
     {
       "id": "05B4eT5OyPlWwjjJsLxm74",
@@ -6766,6 +6766,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2cbNQyFGO2oCYyEruNAb7H",
+      "title": "עם אחד",
+      "artist": "שם טוב האבי, Tamir Bar, Jimbo J, Michael Swissa, Shekel, Benny Esterkin, אברהם לגסה, Amit Ulman, Lukach, דורון גוברמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T12:35:27.640Z"
+    },
     {
       "id": "1fe5TzrnrJ4pDfkLipGd53",
       "title": "הנך יפה",
