@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14258,
-  "last_updated": "2026-12-27T07:27:20.050Z",
+  "version": 14259,
+  "last_updated": "2026-12-27T07:27:24.488Z",
   "artists": [
     {
       "id": "6JJzkQPKVHahSKc5SMQkpA",
@@ -6744,6 +6744,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7diOdheSq08XNNt0kO23Ro",
+      "title": "Beggin'",
+      "artist": "The Four Seasons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-27T07:27:24.488Z"
+    },
     {
       "id": "4ceAzq5xZeHMKSd51i58o7",
       "title": "קנאביס",
