@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14720,
-  "last_updated": "2026-12-28T19:58:44.742Z",
+  "version": 14721,
+  "last_updated": "2026-12-28T20:01:09.581Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4LBSF6BLWjeTBWzM0txJ2W",
+      "title": "Secret Arrival",
+      "artist": "Oforia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:01:09.581Z"
+    },
     {
       "id": "youtube:NoedA_m97fg",
       "title": "With Or Without You (Daniel Lanois Remix)",
