@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14578,
-  "last_updated": "2026-12-28T19:42:42.297Z",
+  "version": 14580,
+  "last_updated": "2026-12-28T19:42:47.135Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7te1c0gA9jXoL9K5XgJPiC",
+      "title": "Sequence - Original Mix",
+      "artist": "SOME1",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:42:47.135Z"
+    },
+    {
+      "id": "5hNnxMnzNjKLdKPomIRZpn",
+      "title": "Gaslighting",
+      "artist": "Oforia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:42:47.135Z"
+    },
     {
       "id": "6uA2DfnmkTmUSH6K49u7YT",
       "title": "Skin on Skin",
