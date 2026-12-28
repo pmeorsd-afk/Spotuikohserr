@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14555,
-  "last_updated": "2026-12-28T19:40:12.315Z",
+  "version": 14556,
+  "last_updated": "2026-12-28T19:40:17.084Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5SwdQORgPGD9CCq60f3Lac",
+      "title": "בתוך הראש שלי",
+      "artist": "Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:40:17.084Z"
+    },
     {
       "id": "6DpDUsVgeAGSO82NgDKxFM",
       "title": "California",
