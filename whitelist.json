@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14658,
-  "last_updated": "2026-12-28T19:46:49.439Z",
+  "version": 14661,
+  "last_updated": "2026-12-28T19:46:54.697Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:B8aal-gveRY",
+      "title": "בן סנוף - אם אשכחך ירושלים / Ben Snof - If I forget you Jerusalem",
+      "artist": "Ofer Francis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:54.697Z"
+    },
+    {
+      "id": "0CnE69w3UHMTH3r5LGbAjP",
+      "title": "Back In Business",
+      "artist": "Tory Lanez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:54.697Z"
+    },
+    {
+      "id": "0D8sZDa12qaqYnB59si09m",
+      "title": "Wind Of Change - Soundcheck Mix",
+      "artist": "YHK Sound, DJ PHIL",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:54.697Z"
+    },
     {
       "id": "5NoUgO4Kr93QymQGQlBC7b",
       "title": "Up Where We Belong",
