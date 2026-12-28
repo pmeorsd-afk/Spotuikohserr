@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14710,
-  "last_updated": "2026-12-28T19:49:12.676Z",
+  "version": 14712,
+  "last_updated": "2026-12-28T19:49:17.193Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DZm4eSk84yJ6DH0RsFHOZ",
+      "title": "NEBULA",
+      "artist": "OTVphonk, $werve, Y1LIAS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:17.193Z"
+    },
+    {
+      "id": "4kjI1gwQZRKNDkw1nI475M",
+      "title": "MY EYES",
+      "artist": "Travis Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:17.193Z"
+    },
     {
       "id": "6zLc0BHtRCtI3Mw57RBLoX",
       "title": "הבחורה שלי - Live",
