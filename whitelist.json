@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14690,
-  "last_updated": "2026-12-28T19:48:29.333Z",
+  "version": 14693,
+  "last_updated": "2026-12-28T19:48:33.774Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58TAYrGFbvlxtjNENU2C0F",
+      "title": "כרוב בתנור",
+      "artist": "אורי חזקיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:33.774Z"
+    },
+    {
+      "id": "3DEFS8V758u55VcqPdkfas",
+      "title": "מתרגשים בחו\"ל",
+      "artist": "אורי חזקיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:33.774Z"
+    },
+    {
+      "id": "01ztmPzyuw2eHFvAvIPlic",
+      "title": "סיבוב להום סנטר",
+      "artist": "אורי חזקיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:33.774Z"
+    },
     {
       "id": "0Cq5UOSrvfzJN5pUWx8Prb",
       "title": "השמלה החדשה שלי",
