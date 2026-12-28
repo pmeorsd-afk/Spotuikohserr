@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14673,
-  "last_updated": "2026-12-28T19:47:29.869Z",
+  "version": 14674,
+  "last_updated": "2026-12-28T19:47:34.545Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1awcX8oN2EFjel5blVvVCU",
+      "title": "Mazaphonk",
+      "artist": "0to8, Alexi Action, Infraction",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:34.545Z"
+    },
     {
       "id": "2Ui909zWCwDtSqQFX9Q7pk",
       "title": "Gaming Phonk",
