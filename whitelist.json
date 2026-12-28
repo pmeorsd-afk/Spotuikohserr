@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14656,
-  "last_updated": "2026-12-28T19:46:44.655Z",
+  "version": 14658,
+  "last_updated": "2026-12-28T19:46:49.439Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5NoUgO4Kr93QymQGQlBC7b",
+      "title": "Up Where We Belong",
+      "artist": "Joe Cocker, Jennifer Warnes",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:49.439Z"
+    },
+    {
+      "id": "3dWQzdypxjoL6TacMYTIjj",
+      "title": "Hustle Grammar",
+      "artist": "Shad-Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:49.439Z"
+    },
     {
       "id": "3mHRQOtyHB8vpZP94Nf1u3",
       "title": "For the People",
