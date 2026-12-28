@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14683,
-  "last_updated": "2026-12-28T19:48:10.304Z",
+  "version": 14685,
+  "last_updated": "2026-12-28T19:48:15.943Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "78ZqE2tjAxbqEGGlvGnQfT",
+      "title": "A Whiter Shade of Pale - Original Single Version",
+      "artist": "Procol Harum",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:15.943Z"
+    },
+    {
+      "id": "1tDFB3flGEwCdt2CcYJ6w6",
+      "title": "אז למה לי פוליטיקה עכשיו",
+      "artist": "Mashina",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:15.943Z"
+    },
     {
       "id": "3ix6K4wZY29bCujrSznwFZ",
       "title": "Let's Dance - 2018 Remaster",
