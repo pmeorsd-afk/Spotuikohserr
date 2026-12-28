@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14756,
-  "last_updated": "2026-12-28T22:06:23.860Z",
+  "version": 14759,
+  "last_updated": "2026-12-28T22:06:28.550Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3WUUVpAbuTmJOslCbXBDv7",
+      "title": "HABIBI",
+      "artist": "Afroto",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:06:28.550Z"
+    },
+    {
+      "id": "52bNoj1OQsjhpFFYbVlhL5",
+      "title": "MONW3AT 2019",
+      "artist": "Afroto, Marwan Moussa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:06:28.550Z"
+    },
+    {
+      "id": "7GEXE4KOwTUQhEFr66aith",
+      "title": "מודה אני + יום השישי - Live",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:06:28.550Z"
+    },
     {
       "id": "40vlD56hzbDT66TaGWTiQk",
       "title": "תגידו לה - Live",
