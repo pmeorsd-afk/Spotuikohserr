@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14564,
-  "last_updated": "2026-12-28T19:41:30.586Z",
+  "version": 14567,
+  "last_updated": "2026-12-28T19:41:35.750Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0N9wa6XSRl74iOj00Bkxos",
+      "title": "Desert Sky",
+      "artist": "Geoglyph",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:35.750Z"
+    },
+    {
+      "id": "70Vsir4Wan3TrEzGCIZy0l",
+      "title": "ככה כל יום",
+      "artist": "Eden Hason",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:35.750Z"
+    },
+    {
+      "id": "1ap4sd4bM97SMJKtbCxX0O",
+      "title": "A Gentle Breeze",
+      "artist": "Geoglyph",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:35.750Z"
+    },
     {
       "id": "1eRwNzoFo1t1v1jxGQmyid",
       "title": "מחרוזת מזרחית",
