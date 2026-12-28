@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14523,
-  "last_updated": "2026-12-28T19:37:45.157Z",
+  "version": 14525,
+  "last_updated": "2026-12-28T19:37:50.766Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5dxDkGjPL7FiaRkHQ82h5s",
+      "title": "The Last Light Between Us (Dark Rock)",
+      "artist": "Thorne Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:37:50.766Z"
+    },
+    {
+      "id": "4lEIXpVeT8I0NuBs2SgtEY",
+      "title": "While My Guitar Gently Weeps",
+      "artist": "Peter Frampton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:37:50.766Z"
+    },
     {
       "id": "0BVvxwqHNF3EuAHvw2nWaF",
       "title": "Rasputin - Sped Up",
