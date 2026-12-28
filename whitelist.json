@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14593,
-  "last_updated": "2026-12-28T19:43:46.358Z",
+  "version": 14595,
+  "last_updated": "2026-12-28T19:43:50.898Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5uDJGYSs12cgAI0sNJKVaS",
+      "title": "Miss You - לייב אצל עידו פורת",
+      "artist": "Roy Kafri, גלגלצ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:50.898Z"
+    },
+    {
+      "id": "youtube:E1HKLk_kUyI",
+      "title": "כמו כל יום",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:50.898Z"
+    },
     {
       "id": "5227RNj3nTPws7ZssfCEUN",
       "title": "מריאור",
