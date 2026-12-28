@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14696,
-  "last_updated": "2026-12-28T19:48:38.508Z",
+  "version": 14698,
+  "last_updated": "2026-12-28T19:48:43.017Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6i0V12jOa3mr6uu4WYhUBr",
+      "title": "Heathens",
+      "artist": "Twenty One Pilots",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:43.017Z"
+    },
+    {
+      "id": "1UkHLMeAyWcr4cOgbI0mif",
+      "title": "Yedid Nefesh",
+      "artist": "Eitan Masuri",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:43.017Z"
+    },
     {
       "id": "6v4lWVNg2H7tPNPitqY2LR",
       "title": "תגידי - Live",
