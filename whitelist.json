@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14529,
-  "last_updated": "2026-12-28T19:38:09.263Z",
+  "version": 14532,
+  "last_updated": "2026-12-28T19:38:13.841Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2EHfaOBfI8SCUntirG9ygB",
+      "title": "מים עמוקים",
+      "artist": "רביב כנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:13.841Z"
+    },
+    {
+      "id": "0DvszyeOcWNvd5oY6TyIqQ",
+      "title": "Love on the Brain",
+      "artist": "תאי, הכוכב הבא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:13.841Z"
+    },
+    {
+      "id": "7aBFBmSHhUNxipxIynxLO9",
+      "title": "אמא אם הייתי",
+      "artist": "הכוכב הבא, רועי בנימין, נתן אקרמן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:13.841Z"
+    },
     {
       "id": "3l0riXJs0N7e45PwArYjh0",
       "title": "I Don't Want To Miss A Thing",
