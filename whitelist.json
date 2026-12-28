@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14515,
-  "last_updated": "2026-12-28T19:37:30.012Z",
+  "version": 14517,
+  "last_updated": "2026-12-28T19:37:34.860Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3G69vJMWsX6ZohTykad2AU",
+      "title": "One",
+      "artist": "U2",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:37:34.860Z"
+    },
+    {
+      "id": "1PBdo2bPgdXcLZvXtjdzyZ",
+      "title": "(Sittin' On) the Dock of the Bay",
+      "artist": "Otis Redding",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:37:34.860Z"
+    },
     {
       "id": "5UQz990DLkLjj1hHplQNf4",
       "title": "THE WARRIOR WITHIN Powerful _ Pop Rock _ Anthem",
