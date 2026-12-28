@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14607,
-  "last_updated": "2026-12-28T19:44:31.968Z",
+  "version": 14608,
+  "last_updated": "2026-12-28T19:44:37.262Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "59nN1fjyD0c4sfTpXIeP3H",
+      "title": "Shaqam",
+      "artist": "Mazhar Nasih",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:37.262Z"
+    },
     {
       "id": "5JvAaZcudgx6OL3lYJMgUE",
       "title": "למה זמרים ערים בלילה",
