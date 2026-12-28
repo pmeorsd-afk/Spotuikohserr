@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14595,
-  "last_updated": "2026-12-28T19:43:50.898Z",
+  "version": 14597,
+  "last_updated": "2026-12-28T19:43:55.554Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "70d8omRI2p7qesFOiy55Ro",
+      "title": "I Can Love You Like That",
+      "artist": "All-4-One",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:55.554Z"
+    },
+    {
+      "id": "7y6cdxRZEY31W7LZ0VzzAs",
+      "title": "Miguel Phonk - Mega Miguel Funk",
+      "artist": "DJ TUFF",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:55.554Z"
+    },
     {
       "id": "5uDJGYSs12cgAI0sNJKVaS",
       "title": "Miss You - לייב אצל עידו פורת",
