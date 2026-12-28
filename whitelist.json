@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14591,
-  "last_updated": "2026-12-28T19:43:37.292Z",
+  "version": 14592,
+  "last_updated": "2026-12-28T19:43:42.142Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34jrxuZdG3kajHlHYhAD2z",
+      "title": "הדרך שלך",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:42.142Z"
+    },
     {
       "id": "24fQpRwKFkC3Fe8QtvvrNw",
       "title": "Back for Good - Radio Mix",
