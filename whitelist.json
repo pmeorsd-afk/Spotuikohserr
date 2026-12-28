@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14654,
-  "last_updated": "2026-12-28T19:46:39.843Z",
+  "version": 14656,
+  "last_updated": "2026-12-28T19:46:44.655Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3mHRQOtyHB8vpZP94Nf1u3",
+      "title": "For the People",
+      "artist": "Yahel, I. Zen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:44.655Z"
+    },
     {
       "id": "3ctHq3dW1l745lpETPyWe2",
       "title": "The Prayer",
@@ -118977,6 +118986,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-27T20:05:48.559Z"
+    },
+    {
+      "id": "03f06e427478ea17d0c18e8bc008e46685d2c21496fc557f",
+      "url": "https://mosaic.scdn.co/640/ab67616d00001e02bd6fb04d0694f51e5b4aea14ab67616d00001e02c24a2e184e88ec88fd657104ab67616d00001e02d38cae7bf40f500ea2cad238ab67616d00001e02e983284c84c1aa115de7d53e",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-28T19:46:44.655Z"
     }
   ],
   "search_images": [
