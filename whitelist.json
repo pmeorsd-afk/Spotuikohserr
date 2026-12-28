@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14621,
-  "last_updated": "2026-12-28T19:45:23.471Z",
+  "version": 14622,
+  "last_updated": "2026-12-28T19:45:39.616Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5yw66blhtE2qCWpnL2HZSj",
+      "title": "עולם שלם",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:39.616Z"
+    },
     {
       "id": "6wGDUCTMG60Q1oZZSl4qEb",
       "title": "החיים - Live",
