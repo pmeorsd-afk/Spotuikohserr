@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14606,
-  "last_updated": "2026-12-28T19:44:19.822Z",
+  "version": 14607,
+  "last_updated": "2026-12-28T19:44:31.968Z",
   "artists": [
+    {
+      "id": "5YofZfd6ghN4U8YUG1tLhD",
+      "canonical_name": "Zrilly Werzberger",
+      "aliases": [
+        "Zrilly Werzberger"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:31.968Z"
+    },
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
       "canonical_name": "Dan Salomon",
