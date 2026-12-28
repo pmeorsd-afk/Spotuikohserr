@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14567,
-  "last_updated": "2026-12-28T19:41:35.750Z",
+  "version": 14569,
+  "last_updated": "2026-12-28T19:41:40.831Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6cv16RGKAhCExzmg3Wn0wg",
+      "title": "Protozoa",
+      "artist": "Mattura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:40.831Z"
+    },
+    {
+      "id": "3PjcYZDgqX5BpRpMagfpk6",
+      "title": "París Como Hakimi",
+      "artist": "Morad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:40.831Z"
+    },
     {
       "id": "0N9wa6XSRl74iOj00Bkxos",
       "title": "Desert Sky",
