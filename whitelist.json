@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14712,
-  "last_updated": "2026-12-28T19:49:17.193Z",
+  "version": 14715,
+  "last_updated": "2026-12-28T19:49:21.798Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Uts1QFB4u2YNIMiqcb4de",
+      "title": "peekaboo (feat. azchike)",
+      "artist": "Kendrick Lamar, AZ Chike",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:21.798Z"
+    },
+    {
+      "id": "67nepsnrcZkowTxMWigSbb",
+      "title": "MELTDOWN (feat. Drake)",
+      "artist": "Travis Scott, Drake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:21.798Z"
+    },
+    {
+      "id": "5S0Sl9JjV8mWo2OnnuZpU4",
+      "title": "רק אותי",
+      "artist": "Rotem Shafran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:21.798Z"
+    },
     {
       "id": "4DZm4eSk84yJ6DH0RsFHOZ",
       "title": "NEBULA",
