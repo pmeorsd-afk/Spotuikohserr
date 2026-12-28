@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14685,
-  "last_updated": "2026-12-28T19:48:15.943Z",
+  "version": 14688,
+  "last_updated": "2026-12-28T19:48:20.312Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:SjHiX5vDI70",
+      "title": "פאר טסי מארח את אלון דה לוקו - שתיתי",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:20.312Z"
+    },
+    {
+      "id": "7hS3i9y9gi81OOFT1rCfSU",
+      "title": "London",
+      "artist": "James Newton Howard",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:20.312Z"
+    },
+    {
+      "id": "6YzFMB7UtO7hP85JczFGP3",
+      "title": "Paper Planes",
+      "artist": "Marc Atlas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:20.312Z"
+    },
     {
       "id": "78ZqE2tjAxbqEGGlvGnQfT",
       "title": "A Whiter Shade of Pale - Original Single Version",
