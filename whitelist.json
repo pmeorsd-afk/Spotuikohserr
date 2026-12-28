@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14662,
-  "last_updated": "2026-12-28T19:46:59.001Z",
+  "version": 14664,
+  "last_updated": "2026-12-28T19:47:03.810Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3P4v70V3Zt804r2c9dZivK",
+      "title": "Somewhere in Brooklyn",
+      "artist": "Bruno Mars",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:03.810Z"
+    },
+    {
+      "id": "6ucR4KfvsBFWCMVFDvyKKl",
+      "title": "Apologize",
+      "artist": "Timbaland, OneRepublic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:03.810Z"
+    },
     {
       "id": "18xb87vqplkgi6jBI4fxuI",
       "title": "OUTSIDE HARDSTYLE",
