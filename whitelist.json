@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14666,
-  "last_updated": "2026-12-28T19:47:08.790Z",
+  "version": 14668,
+  "last_updated": "2026-12-28T19:47:13.889Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Uza9LGCVGYeDc6gYS0agF",
+      "title": "הלוואי ולא יהיה לך אף אחד",
+      "artist": "טל בן גיגי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:13.889Z"
+    },
+    {
+      "id": "4VGCoF57PZF5WvCmog2Q1n",
+      "title": "שמעתי שהמשכת",
+      "artist": "אילון אלקיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:13.889Z"
+    },
     {
       "id": "7rF9UQhXrZxe5emsYIMYV4",
       "title": "רק עוד רגע",
