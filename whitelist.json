@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14725,
-  "last_updated": "2026-12-28T20:12:08.485Z",
+  "version": 14726,
+  "last_updated": "2026-12-28T20:12:13.104Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0r5SDap9gsB4xiFHUtPi72",
+      "title": "SUCCESS - Slowed",
+      "artist": "$werve",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:12:13.104Z"
+    },
     {
       "id": "4czKiOCID0wzQcA00FOXAF",
       "title": "MONTAGEM VANDELA - Slowed",
