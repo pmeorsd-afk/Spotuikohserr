@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14574,
-  "last_updated": "2026-12-28T19:41:55.588Z",
+  "version": 14575,
+  "last_updated": "2026-12-28T19:41:59.711Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "74tHYg8dyAEnG86H1CgQhi",
+      "title": "Audio Soul",
+      "artist": "A Perfect Sphere, Perfect Stranger, Sphera",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:59.711Z"
+    },
     {
       "id": "2f1I5YmvtL2vFKWKH2HikM",
       "title": "Vatos Locos",
