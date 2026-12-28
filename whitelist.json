@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14638,
-  "last_updated": "2026-12-28T19:46:11.580Z",
+  "version": 14641,
+  "last_updated": "2026-12-28T19:46:16.401Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:0SqAuJpBa7s",
+      "title": "חיליק פרנק - ניגוני מירון",
+      "artist": "JROOT Live",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:16.401Z"
+    },
+    {
+      "id": "37zyZt2HBpYbu3FFLYT2b4",
+      "title": "הרדופים - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:16.401Z"
+    },
+    {
+      "id": "youtube:Z8NLCrxRacU",
+      "title": "מחרוזת שירים על רבי שמעון בר יוחאי לכבוד לג בעומר!!",
+      "artist": "דדדדד דדדדדדדדד",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:16.401Z"
+    },
     {
       "id": "youtube:Yvn6Q48IKsI",
       "title": "לכבוד התנא האלוהי רבי שמעון בר יוחאי תולדות אהרון",
