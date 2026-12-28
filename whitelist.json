@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14698,
-  "last_updated": "2026-12-28T19:48:43.017Z",
+  "version": 14700,
+  "last_updated": "2026-12-28T19:48:48.519Z",
   "artists": [
+    {
+      "id": "0QBrF7hJMWG74KbLRFOlYD",
+      "canonical_name": "Eitan Masuri",
+      "aliases": [
+        "Eitan Masuri"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:48.519Z"
+    },
     {
       "id": "4rEY98efxjv93VBCYudNkc",
       "canonical_name": "שימי קפלן",
@@ -6876,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0oA9wBGDY4uyILLg4GymWP",
+      "title": "Tom's Diner",
+      "artist": "AnnenMayKantereit, Giant Rooks",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:48.519Z"
+    },
     {
       "id": "6i0V12jOa3mr6uu4WYhUBr",
       "title": "Heathens",
