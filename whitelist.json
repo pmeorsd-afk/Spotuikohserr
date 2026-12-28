@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14622,
-  "last_updated": "2026-12-28T19:45:39.616Z",
+  "version": 14624,
+  "last_updated": "2026-12-28T19:45:44.106Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5D41pgO6m9WVDd86T0sVNc",
+      "title": "Wired To The T",
+      "artist": "Dorrough Music",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:44.106Z"
+    },
+    {
+      "id": "10FuuFlZYtMCtjzBa452CZ",
+      "title": "ליד הבית שגרתי בו - Live",
+      "artist": "Shlomo Artzi, Peter Roth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:44.106Z"
+    },
     {
       "id": "5yw66blhtE2qCWpnL2HZSj",
       "title": "עולם שלם",
