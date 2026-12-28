@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14680,
-  "last_updated": "2026-12-28T19:48:00.568Z",
+  "version": 14682,
+  "last_updated": "2026-12-28T19:48:05.186Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6DDYVqxjj0x1HFaKKX5pZd",
+      "title": "Warm Dead Dog",
+      "artist": "Jam & Spoon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:05.186Z"
+    },
+    {
+      "id": "3ix6K4wZY29bCujrSznwFZ",
+      "title": "Let's Dance - 2018 Remaster",
+      "artist": "David Bowie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:05.186Z"
+    },
     {
       "id": "5tBAYKNG48Ia2n4RLBDQPZ",
       "title": "DROPSIK TEKK - Ultra Slowed",
