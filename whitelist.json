@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14726,
-  "last_updated": "2026-12-28T20:12:13.104Z",
+  "version": 14728,
+  "last_updated": "2026-12-28T20:12:18.865Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uK9L235j4KlVvGz42bWWn",
+      "title": "לונה פארק",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:12:18.865Z"
+    },
     {
       "id": "0r5SDap9gsB4xiFHUtPi72",
       "title": "SUCCESS - Slowed",
@@ -119589,6 +119598,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-28T19:46:44.655Z"
+    },
+    {
+      "id": "61245e96684aed4d4cd97293752f46e2e7d6eb84420de77e",
+      "url": "https://i.scdn.co/image/ab6761610000e5ebd7acaa12a830076ee44ce790",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-28T20:12:18.865Z"
     }
   ],
   "search_images": [
