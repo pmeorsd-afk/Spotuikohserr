@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14492,
-  "last_updated": "2026-12-28T19:27:57.895Z",
+  "version": 14493,
+  "last_updated": "2026-12-28T19:28:15.205Z",
   "artists": [
+    {
+      "id": "67Ygw2JvHLt0998zG3x29r",
+      "canonical_name": "Dan Salomon",
+      "aliases": [
+        "Dan Salomon"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:28:15.205Z"
+    },
     {
       "id": "2KPMdf7Dee0Mg3yDogYc2M",
       "canonical_name": "אורי אבני",
