@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14604,
-  "last_updated": "2026-12-28T19:44:15.183Z",
+  "version": 14606,
+  "last_updated": "2026-12-28T19:44:19.822Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5JvAaZcudgx6OL3lYJMgUE",
+      "title": "למה זמרים ערים בלילה",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:19.822Z"
+    },
+    {
+      "id": "3428tYTjVBKadTO1WmHt0e",
+      "title": "Kefitzat HaDerech - קפיצת הדרך",
+      "artist": "Zrilly Werzberger",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:19.822Z"
+    },
     {
       "id": "190UVsHE0TXFUEX1Ueuztl",
       "title": "הענק הירוק",
