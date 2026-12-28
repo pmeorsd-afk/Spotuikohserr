@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14671,
-  "last_updated": "2026-12-28T19:47:24.700Z",
+  "version": 14673,
+  "last_updated": "2026-12-28T19:47:29.869Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Ui909zWCwDtSqQFX9Q7pk",
+      "title": "Gaming Phonk",
+      "artist": "Alexi Action",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:29.869Z"
+    },
+    {
+      "id": "1udpTdh4cEoU324RjZJwO0",
+      "title": "Mete Brasa",
+      "artist": "Emerel Gray, Alexi Action",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:29.869Z"
+    },
     {
       "id": "1su2Abmw6Ssb5b67ZRcOu2",
       "title": "Kerosene Phonk",
