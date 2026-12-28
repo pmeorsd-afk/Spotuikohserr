@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14702,
-  "last_updated": "2026-12-28T19:48:53.220Z",
+  "version": 14704,
+  "last_updated": "2026-12-28T19:48:58.127Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5krpOUA9IlZNdHaJvFjgx3",
+      "title": "BAD NEWS (Mona Lisa)",
+      "artist": "Jack Harris",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:58.127Z"
+    },
+    {
+      "id": "75yQstAlXbQkQfQe4HhSqq",
+      "title": "Bitter Mind",
+      "artist": "Dylan Espeseth",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:58.127Z"
+    },
     {
       "id": "7l7EzhYjcawWii3LhtZhEy",
       "title": "ילד מוזר",
