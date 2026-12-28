@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14753,
-  "last_updated": "2026-12-28T22:06:13.021Z",
+  "version": 14754,
+  "last_updated": "2026-12-28T22:06:18.579Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2H2olj9FzwuSmFCteO7xFy",
+      "title": "אבא - Live",
+      "artist": "Omer Adam, Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:06:18.579Z"
+    },
     {
       "id": "43G3wig28hJ8pUqGvs8hbw",
       "title": "Yareach",
