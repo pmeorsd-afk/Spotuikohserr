@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14542,
-  "last_updated": "2026-12-28T19:39:29.469Z",
+  "version": 14544,
+  "last_updated": "2026-12-28T19:39:34.744Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4Y6BmcGRFZm6FSNNuTuY7o",
+      "title": "MONTAGEM FUGIR",
+      "artist": "svlient",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:39:34.744Z"
+    },
+    {
+      "id": "7FQas9SMSrlUMgcGELFTbq",
+      "title": "YARA YARA PHONK",
+      "artist": "BRAZILIAN MASTER, PHONK GROOVE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:39:34.744Z"
+    },
     {
       "id": "25QAFXl8QgxKW6hNaZYmzX",
       "title": "Levitation Nation - Remastered, 2019",
