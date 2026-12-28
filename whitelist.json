@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14504,
-  "last_updated": "2026-12-28T19:36:27.049Z",
+  "version": 14505,
+  "last_updated": "2026-12-28T19:36:31.847Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4jx2pMRaR4qXF1sm2cLFqc",
+      "title": "נוכל להסתדר",
+      "artist": "בנאל בן ציון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:31.847Z"
+    },
     {
       "id": "5rai8qIzKshf31XxVnbVnu",
       "title": "לא חוקי 2",
