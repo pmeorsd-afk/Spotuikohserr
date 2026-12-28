@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14719,
-  "last_updated": "2026-12-28T19:58:40.136Z",
+  "version": 14720,
+  "last_updated": "2026-12-28T19:58:44.742Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:NoedA_m97fg",
+      "title": "With Or Without You (Daniel Lanois Remix)",
+      "artist": "U2",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:58:44.742Z"
+    },
     {
       "id": "5VvtvRa8PqAbaj7CUNcU3Q",
       "title": "Resonant Structure",
