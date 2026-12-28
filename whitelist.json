@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14633,
-  "last_updated": "2026-12-28T19:46:02.385Z",
+  "version": 14635,
+  "last_updated": "2026-12-28T19:46:07.030Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1q5PXXBQL1UI4jth5UPQN0",
+      "title": "זה מה שנשאר - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:07.030Z"
+    },
+    {
+      "id": "344px5kXBXFhdfYaJJ63yr",
+      "title": "בואי ניקח לנו יום - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:07.030Z"
+    },
     {
       "id": "6GQcqhTC9A2y29lIadEN5m",
       "title": "Word to the Wise",
