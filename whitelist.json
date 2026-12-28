@@ -1,8 +1,41 @@
 {
   "schema_version": 2,
-  "version": 14642,
-  "last_updated": "2026-12-28T19:46:21.104Z",
+  "version": 14646,
+  "last_updated": "2026-12-28T19:46:26.570Z",
   "artists": [
+    {
+      "id": "4rEY98efxjv93VBCYudNkc",
+      "canonical_name": "שימי קפלן",
+      "aliases": [
+        "שימי קפלן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:26.570Z"
+    },
+    {
+      "id": "5i8ubEm4HhxbRDqztJZ7ON",
+      "canonical_name": "מוישי הולצמן",
+      "aliases": [
+        "מוישי הולצמן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:26.570Z"
+    },
+    {
+      "id": "3emy7q2yvgmvETwi5S4RGT",
+      "canonical_name": "סטייג'",
+      "aliases": [
+        "סטייג'"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:26.570Z"
+    },
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
       "canonical_name": "Zrilly Werzberger",
@@ -6843,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1u1of0dY9L9C96RxS6Dms3",
+      "title": "אף פעם לא תדעי - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:26.570Z"
+    },
     {
       "id": "0RRrlL79Ye3hRJLid54NMU",
       "title": "חלק ד'",
