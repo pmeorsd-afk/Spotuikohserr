@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14735,
-  "last_updated": "2026-12-28T20:41:09.455Z",
+  "version": 14738,
+  "last_updated": "2026-12-28T20:41:14.841Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6fTVo6VDnlcMtZ5EHFz1S4",
+      "title": "Uninvited - feat. Bailey Tzuke",
+      "artist": "Freemasons, Bailey Tzuke",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:41:14.841Z"
+    },
+    {
+      "id": "0yoNh8o6Pq2T0YFEq4oXws",
+      "title": "When You Touch Me - feat. Katherine Ellis",
+      "artist": "Freemasons, Katherine Ellis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:41:14.841Z"
+    },
+    {
+      "id": "19lE9eTwJOBnV0ofaPVlFl",
+      "title": "The One - Freemasons Vocal Club Mix",
+      "artist": "Kylie Minogue",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:41:14.841Z"
+    },
     {
       "id": "30yPlDGFZo4wTrfxp3PdoQ",
       "title": "Rain Down Love (feat. Siedah Garrett)",
