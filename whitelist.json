@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14494,
-  "last_updated": "2026-12-28T19:28:20.895Z",
+  "version": 14495,
+  "last_updated": "2026-12-28T19:36:00.639Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1c4aFA4cSGdMb1jMafOuJf",
+      "title": "Скажи, что ты моя",
+      "artist": "TENCA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:00.639Z"
+    },
     {
       "id": "4PBW3dZ40zBJb0yX480E1c",
       "title": "Waltz",
