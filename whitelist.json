@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14532,
-  "last_updated": "2026-12-28T19:38:13.841Z",
+  "version": 14533,
+  "last_updated": "2026-12-28T19:38:19.465Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "33NrneNlOH4lDZvmqL917x",
+      "title": "(مع مروان مخول وتيريز سليمان) إله الثورة",
+      "artist": "Tamer Nafar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:19.465Z"
+    },
     {
       "id": "2EHfaOBfI8SCUntirG9ygB",
       "title": "מים עמוקים",
