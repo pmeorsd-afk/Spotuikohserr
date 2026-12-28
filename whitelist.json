@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14704,
-  "last_updated": "2026-12-28T19:48:58.127Z",
+  "version": 14706,
+  "last_updated": "2026-12-28T19:49:02.654Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ozQ7ysuXTpJwbqx7GvoRY",
+      "title": "Around Me",
+      "artist": "Noodah05",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:02.654Z"
+    },
+    {
+      "id": "54SPWmVWGQTkHT9Vcme7G5",
+      "title": "לא יהיו פה מלחמות",
+      "artist": "משה כורסיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:02.654Z"
+    },
     {
       "id": "5krpOUA9IlZNdHaJvFjgx3",
       "title": "BAD NEWS (Mona Lisa)",
