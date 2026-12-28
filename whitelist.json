@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14503,
-  "last_updated": "2026-12-28T19:36:20.978Z",
+  "version": 14504,
+  "last_updated": "2026-12-28T19:36:27.049Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5rai8qIzKshf31XxVnbVnu",
+      "title": "לא חוקי 2",
+      "artist": "בנאל בן ציון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:27.049Z"
+    },
     {
       "id": "413iy3RoFZfzYVDPUFaYWI",
       "title": "Neptune's Selection",
