@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14668,
-  "last_updated": "2026-12-28T19:47:13.889Z",
+  "version": 14669,
+  "last_updated": "2026-12-28T19:47:19.084Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01kfSdF9zfcDLri5sSWEoL",
+      "title": "RAVE",
+      "artist": "Dxrk ダーク",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:19.084Z"
+    },
     {
       "id": "2Uza9LGCVGYeDc6gYS0agF",
       "title": "הלוואי ולא יהיה לך אף אחד",
