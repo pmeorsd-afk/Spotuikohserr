@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14557,
-  "last_updated": "2026-12-28T19:40:26.358Z",
+  "version": 14558,
+  "last_updated": "2026-12-28T19:40:33.052Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:03mHx5VxvH8",
+      "title": "מחרוזת בבויה (Live סולסטארס 2026)",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:40:33.052Z"
+    },
     {
       "id": "1d9kELaJfCItqFSHhevkyK",
       "title": "הקדשה",
