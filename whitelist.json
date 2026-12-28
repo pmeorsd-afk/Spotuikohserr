@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14501,
-  "last_updated": "2026-12-28T19:36:15.549Z",
+  "version": 14503,
+  "last_updated": "2026-12-28T19:36:20.978Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "413iy3RoFZfzYVDPUFaYWI",
+      "title": "Neptune's Selection",
+      "artist": "Dezachyo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:20.978Z"
+    },
+    {
+      "id": "2wPF7zWdlxjf3GPnJ2cKaw",
+      "title": "מה אתה עושה כשאתה קם בבוקר",
+      "artist": "Arik Einstein, Shalom Hanoch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:20.978Z"
+    },
     {
       "id": "1OEwPKy6N2KXc0rEJ4Ekm7",
       "title": "האיש שנשאר",
