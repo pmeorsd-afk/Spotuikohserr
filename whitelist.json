@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14597,
-  "last_updated": "2026-12-28T19:43:55.554Z",
+  "version": 14598,
+  "last_updated": "2026-12-28T19:44:00.528Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2KhrPRV0V1FS2l4eQMJUWt",
+      "title": "Sweet",
+      "artist": "Cigarettes After Sex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:00.528Z"
+    },
     {
       "id": "70d8omRI2p7qesFOiy55Ro",
       "title": "I Can Love You Like That",
