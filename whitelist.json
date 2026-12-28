@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14641,
-  "last_updated": "2026-12-28T19:46:16.401Z",
+  "version": 14642,
+  "last_updated": "2026-12-28T19:46:21.104Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0RRrlL79Ye3hRJLid54NMU",
+      "title": "חלק ד'",
+      "artist": "סטייג', roimemu choir, מוישי הולצמן, שיעלה רוט, מנדי רוט, שימי קפלן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:21.104Z"
+    },
     {
       "id": "youtube:0SqAuJpBa7s",
       "title": "חיליק פרנק - ניגוני מירון",
