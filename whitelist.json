@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14661,
-  "last_updated": "2026-12-28T19:46:54.697Z",
+  "version": 14662,
+  "last_updated": "2026-12-28T19:46:59.001Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "18xb87vqplkgi6jBI4fxuI",
+      "title": "OUTSIDE HARDSTYLE",
+      "artist": "SICK LEGEND, GYM HARDSTYLE, HARDSTYLE BRAH",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:59.001Z"
+    },
     {
       "id": "youtube:B8aal-gveRY",
       "title": "בן סנוף - אם אשכחך ירושלים / Ben Snof - If I forget you Jerusalem",
