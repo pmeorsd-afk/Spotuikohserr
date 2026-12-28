@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14580,
-  "last_updated": "2026-12-28T19:42:47.135Z",
+  "version": 14581,
+  "last_updated": "2026-12-28T19:42:52.476Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0q3YB8CrNl32Ojb9hvOC6S",
+      "title": "היי תום",
+      "artist": "הכוכב הבא, Mika Moshe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:42:52.476Z"
+    },
     {
       "id": "7te1c0gA9jXoL9K5XgJPiC",
       "title": "Sequence - Original Mix",
