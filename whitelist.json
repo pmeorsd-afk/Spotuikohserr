@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14708,
-  "last_updated": "2026-12-28T19:49:07.306Z",
+  "version": 14710,
+  "last_updated": "2026-12-28T19:49:12.676Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6zLc0BHtRCtI3Mw57RBLoX",
+      "title": "הבחורה שלי - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:12.676Z"
+    },
+    {
+      "id": "5pINbzoqCAT6dkfHYPGFEm",
+      "title": "Funk de glory mano (Extra Slowed)",
+      "artist": "FIFTYPHONK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:12.676Z"
+    },
     {
       "id": "3l5AydfXj1aVrW6RPvfqHX",
       "title": "בר-אל",
