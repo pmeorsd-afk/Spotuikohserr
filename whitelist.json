@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14537,
-  "last_updated": "2026-12-28T19:38:57.768Z",
+  "version": 14539,
+  "last_updated": "2026-12-28T19:39:02.839Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Jpfouu85jkCMBZKxJLzZD",
+      "title": "אי אפשר לשקר את הלב",
+      "artist": "Hadag Nahash, Lea Shabat, Peled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:39:02.839Z"
+    },
+    {
+      "id": "7H0ya83CMmgFcOhw0UB6ow",
+      "title": "Space Song",
+      "artist": "Beach House",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:39:02.839Z"
+    },
     {
       "id": "0SVfaNq8jB4boSfBjEQhf3",
       "title": "Ya Weel Weely",
