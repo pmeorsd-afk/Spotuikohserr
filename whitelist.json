@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14527,
-  "last_updated": "2026-12-28T19:38:04.150Z",
+  "version": 14529,
+  "last_updated": "2026-12-28T19:38:09.263Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3l0riXJs0N7e45PwArYjh0",
+      "title": "I Don't Want To Miss A Thing",
+      "artist": "הכוכב הבא, עדן גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:09.263Z"
+    },
+    {
+      "id": "5E30LdtzQTGqRvNd7l6kG5",
+      "title": "Daddy Issues",
+      "artist": "The Neighbourhood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:38:09.263Z"
+    },
     {
       "id": "7MlDNspYwfqnHxORufupwq",
       "title": "Sex, Drugs, Etc.",
