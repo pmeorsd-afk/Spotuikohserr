@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14496,
-  "last_updated": "2026-12-28T19:36:05.178Z",
+  "version": 14499,
+  "last_updated": "2026-12-28T19:36:10.111Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1vix5RsrbXjxKvAAwi2YJu",
+      "title": "חוזר לנשום",
+      "artist": "יונתן ארצי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:10.111Z"
+    },
+    {
+      "id": "youtube:qv1WLVXY4P8",
+      "title": "הרב יגאל כהן - מציאת זיווג : איך לבחור בן זוג? HD",
+      "artist": "ענפים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:10.111Z"
+    },
+    {
+      "id": "0rX3rTbwKVMfpMIIHak8mQ",
+      "title": "ראשית חיי",
+      "artist": "יונתן ארצי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:10.111Z"
+    },
     {
       "id": "4g7qsUmZs8Yr67a0SdrkVR",
       "title": "קח לך אישה ובנה לה בית",
