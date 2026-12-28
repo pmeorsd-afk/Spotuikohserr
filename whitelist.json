@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14729,
-  "last_updated": "2026-12-28T20:15:32.373Z",
+  "version": 14730,
+  "last_updated": "2026-12-28T20:15:44.689Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2sm7lZtdhrMZEdy2jUTIwL",
+      "title": "רשתות חברתיות",
+      "artist": "אסף יצחקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:15:44.689Z"
+    },
     {
       "id": "50i54PMYINGqbwrGBGg7ID",
       "title": "מחרוזת בית״ר זה עד המוות",
