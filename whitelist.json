@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14562,
-  "last_updated": "2026-12-28T19:41:21.452Z",
+  "version": 14563,
+  "last_updated": "2026-12-28T19:41:26.084Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "64ffF3RaNbwFCduJBL5rIe",
+      "title": "Deep Blue - Extended Mix",
+      "artist": "Giulio Cercato",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:26.084Z"
+    },
     {
       "id": "2i8Nd3yps7ti4qLsxSKCjZ",
       "title": "Deep Blue",
