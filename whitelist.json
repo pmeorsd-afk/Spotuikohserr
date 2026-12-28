@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14495,
-  "last_updated": "2026-12-28T19:36:00.639Z",
+  "version": 14496,
+  "last_updated": "2026-12-28T19:36:05.178Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4g7qsUmZs8Yr67a0SdrkVR",
+      "title": "קח לך אישה ובנה לה בית",
+      "artist": "Arik Einstein, Shalom Hanoch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:05.178Z"
+    },
     {
       "id": "1c4aFA4cSGdMb1jMafOuJf",
       "title": "Скажи, что ты моя",
