@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14728,
-  "last_updated": "2026-12-28T20:12:18.865Z",
+  "version": 14729,
+  "last_updated": "2026-12-28T20:15:32.373Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "50i54PMYINGqbwrGBGg7ID",
+      "title": "מחרוזת בית״ר זה עד המוות",
+      "artist": "אדיר ניזרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:15:32.373Z"
+    },
     {
       "id": "7uK9L235j4KlVvGz42bWWn",
       "title": "לונה פארק",
