@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14489,
-  "last_updated": "2026-12-28T19:27:28.283Z",
+  "version": 14490,
+  "last_updated": "2026-12-28T19:27:34.299Z",
   "artists": [
     {
       "id": "39clh8apRfriXBPcEfpmfH",
@@ -6810,6 +6810,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6FDttIvoJuDk8smz8G7YhH",
+      "title": "אור גנוז",
+      "artist": "Botzer, אורי אבני",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:27:34.299Z"
+    },
     {
       "id": "64l78UmSaPPiMnD5XSmKQN",
       "title": "ואת - מתוך המופע האקוסטי",
