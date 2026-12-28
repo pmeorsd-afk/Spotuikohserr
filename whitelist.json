@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14689,
-  "last_updated": "2026-12-28T19:48:24.595Z",
+  "version": 14690,
+  "last_updated": "2026-12-28T19:48:29.333Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Cq5UOSrvfzJN5pUWx8Prb",
+      "title": "השמלה החדשה שלי",
+      "artist": "Ran Danker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:29.333Z"
+    },
     {
       "id": "4VTt8lvSK1uIiCbK0n3hxf",
       "title": "חצי בן אדם",
