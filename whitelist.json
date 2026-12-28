@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14700,
-  "last_updated": "2026-12-28T19:48:48.519Z",
+  "version": 14702,
+  "last_updated": "2026-12-28T19:48:53.220Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7l7EzhYjcawWii3LhtZhEy",
+      "title": "ילד מוזר",
+      "artist": "Shir Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:53.220Z"
+    },
+    {
+      "id": "7ayVWsadQhF7T5AdMOFSjc",
+      "title": "Armed & Dangerous",
+      "artist": "Alfie Castley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:53.220Z"
+    },
     {
       "id": "0oA9wBGDY4uyILLg4GymWP",
       "title": "Tom's Diner",
