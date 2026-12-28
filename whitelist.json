@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14741,
-  "last_updated": "2026-12-28T22:05:21.466Z",
+  "version": 14742,
+  "last_updated": "2026-12-28T22:05:48.330Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Aw5ezGEP0a3Aawsf98lXR",
+      "title": "רוחות רעות",
+      "artist": "מאור אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:05:48.330Z"
+    },
     {
       "id": "0XFz1nUfSCj1aTEteANNra",
       "title": "התקווה",
