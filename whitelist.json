@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14592,
-  "last_updated": "2026-12-28T19:43:42.142Z",
+  "version": 14593,
+  "last_updated": "2026-12-28T19:43:46.358Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5227RNj3nTPws7ZssfCEUN",
+      "title": "מריאור",
+      "artist": "E-Z",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:46.358Z"
+    },
     {
       "id": "34jrxuZdG3kajHlHYhAD2z",
       "title": "הדרך שלך",
