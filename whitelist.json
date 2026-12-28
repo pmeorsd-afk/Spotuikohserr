@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14721,
-  "last_updated": "2026-12-28T20:01:09.581Z",
+  "version": 14722,
+  "last_updated": "2026-12-28T20:01:14.370Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3zoIy4ZqZoq1nFshkGjgdo",
+      "title": "Tayos Caves, Ecuador i",
+      "artist": "Jon Hopkins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:01:14.370Z"
+    },
     {
       "id": "4LBSF6BLWjeTBWzM0txJ2W",
       "title": "Secret Arrival",
