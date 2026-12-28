@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14706,
-  "last_updated": "2026-12-28T19:49:02.654Z",
+  "version": 14708,
+  "last_updated": "2026-12-28T19:49:07.306Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3l5AydfXj1aVrW6RPvfqHX",
+      "title": "בר-אל",
+      "artist": "יגל אושרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:07.306Z"
+    },
+    {
+      "id": "5dTpQZ8bczbjhIvnnXwkZb",
+      "title": "Funk De Estrela",
+      "artist": "Raiden",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:49:07.306Z"
+    },
     {
       "id": "5ozQ7ysuXTpJwbqx7GvoRY",
       "title": "Around Me",
