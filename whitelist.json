@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14571,
-  "last_updated": "2026-12-28T19:41:45.963Z",
+  "version": 14573,
+  "last_updated": "2026-12-28T19:41:50.536Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7plr6rkeFiv6q7hIJZuK82",
+      "title": "Color Incline",
+      "artist": "Rhizomorphic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:50.536Z"
+    },
+    {
+      "id": "5adc8lqWDbhF4HeIZNf6Wf",
+      "title": "Spring Loaded",
+      "artist": "Rhizomorphic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:50.536Z"
+    },
     {
       "id": "1Ixi7vcTIvgyeFlbqy1QQ7",
       "title": "Habla Claro",
