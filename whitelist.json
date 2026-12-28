@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14558,
-  "last_updated": "2026-12-28T19:40:33.052Z",
+  "version": 14559,
+  "last_updated": "2026-12-28T19:40:38.440Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wVmm16wHHmMxzeTvvGIma",
+      "title": "חמסה חמסה",
+      "artist": "שרקי, Almog Tabeka, Tzukush",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:40:38.440Z"
+    },
     {
       "id": "youtube:03mHx5VxvH8",
       "title": "מחרוזת בבויה (Live סולסטארס 2026)",
