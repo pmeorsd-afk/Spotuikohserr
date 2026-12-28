@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14585,
-  "last_updated": "2026-12-28T19:43:16.672Z",
+  "version": 14587,
+  "last_updated": "2026-12-28T19:43:21.971Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2DB0uSWZr5MjupiXd685sJ",
+      "title": "מזמור לתודה",
+      "artist": "Moshe Perez, Berry Sakharof, Yaniv Ben Mashiach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:21.971Z"
+    },
+    {
+      "id": "2MghvFLH5oZMowmCZFkqO7",
+      "title": "Rise to the Occasion",
+      "artist": "Climie Fisher",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:21.971Z"
+    },
     {
       "id": "4vUmTMuQqjdnvlZmAH61Qk",
       "title": "South of the Border (feat. Camila Cabello & Cardi B)",
