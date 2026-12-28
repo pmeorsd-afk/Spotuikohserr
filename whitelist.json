@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14674,
-  "last_updated": "2026-12-28T19:47:34.545Z",
+  "version": 14676,
+  "last_updated": "2026-12-28T19:47:39.248Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4CNLDX9V3IDQk1CBS5btxN",
+      "title": "נופל וקם",
+      "artist": "דילן דרור, שרקי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:39.248Z"
+    },
+    {
+      "id": "1vh48ugV0R0IL0b3T2tytB",
+      "title": "Billionaire",
+      "artist": "Thank You Hashem, TYH Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:47:39.248Z"
+    },
     {
       "id": "1awcX8oN2EFjel5blVvVCU",
       "title": "Mazaphonk",
