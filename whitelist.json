@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14505,
-  "last_updated": "2026-12-28T19:36:31.847Z",
+  "version": 14507,
+  "last_updated": "2026-12-28T19:36:36.734Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4td13Lv3XWLpVFYoONvdoV",
+      "title": "אתם בלב",
+      "artist": "Stephane Legar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:36.734Z"
+    },
+    {
+      "id": "23L26h3ipkW5AFwqNCVcSn",
+      "title": "נחייך ונשמח",
+      "artist": "בנאל בן ציון, אליאן כהן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:36:36.734Z"
+    },
     {
       "id": "4jx2pMRaR4qXF1sm2cLFqc",
       "title": "נוכל להסתדר",
