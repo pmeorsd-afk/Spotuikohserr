@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14650,
-  "last_updated": "2026-12-28T19:46:31.225Z",
+  "version": 14652,
+  "last_updated": "2026-12-28T19:46:35.453Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7a11oB2JvKCVGD0WQ9IBxH",
+      "title": "Crystal",
+      "artist": "Blue Planet Corporation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:35.453Z"
+    },
+    {
+      "id": "3BGD3VT5lIj5OUcSEpYvfV",
+      "title": "תשמח",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:35.453Z"
+    },
     {
       "id": "7jslhIiELQkgW9IHeYNOWE",
       "title": "Big Rings",
