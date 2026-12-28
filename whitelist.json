@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14618,
-  "last_updated": "2026-12-28T19:45:14.316Z",
+  "version": 14619,
+  "last_updated": "2026-12-28T19:45:18.905Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "67Te39PWcI2lZhVsoOT9F1",
+      "title": "שיר חייל - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:18.905Z"
+    },
     {
       "id": "087kLoUYxx0zvkyB5GKzeq",
       "title": "לא עוזב את העיר - Live",
