@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14631,
-  "last_updated": "2026-12-28T19:45:58.208Z",
+  "version": 14633,
+  "last_updated": "2026-12-28T19:46:02.385Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6GQcqhTC9A2y29lIadEN5m",
+      "title": "Word to the Wise",
+      "artist": "Matt Corman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:02.385Z"
+    },
+    {
+      "id": "3AP8hFAR69boy3AY1Gss4b",
+      "title": "איסלנד - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:02.385Z"
+    },
     {
       "id": "3FzBYeM2lpiCcqYXbYvdfr",
       "title": "ימים כאלה - Live",
