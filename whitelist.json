@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14627,
-  "last_updated": "2026-12-28T19:45:48.754Z",
+  "version": 14629,
+  "last_updated": "2026-12-28T19:45:53.409Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5CXmEtuMuAfy9ySQurflQ5",
+      "title": "Bust It Open",
+      "artist": "Lil Wil",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:53.409Z"
+    },
+    {
+      "id": "419ZVn4pAq6Z6mp47X7h1d",
+      "title": "לארוז את הדברים",
+      "artist": "Maor Ashkenazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:53.409Z"
+    },
     {
       "id": "42EF4nkh1HIYX3MRxfaMpE",
       "title": "DARK CARNIVAL - ULTRA SLOWED",
