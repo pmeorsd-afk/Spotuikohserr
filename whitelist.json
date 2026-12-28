@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14693,
-  "last_updated": "2026-12-28T19:48:33.774Z",
+  "version": 14696,
+  "last_updated": "2026-12-28T19:48:38.508Z",
   "artists": [
     {
       "id": "4rEY98efxjv93VBCYudNkc",
@@ -6876,6 +6876,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6v4lWVNg2H7tPNPitqY2LR",
+      "title": "תגידי - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:38.508Z"
+    },
+    {
+      "id": "3FDmCqbpZK3E0Yr0GoS1zI",
+      "title": "שאלתי מה קרה - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:38.508Z"
+    },
+    {
+      "id": "1xOuTMvW33EPdHaMr2HTSx",
+      "title": "אנד וון דה סקיי איז טילילי",
+      "artist": "אורי חזקיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:48:38.508Z"
+    },
     {
       "id": "58TAYrGFbvlxtjNENU2C0F",
       "title": "כרוב בתנור",
