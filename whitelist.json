@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14616,
-  "last_updated": "2026-12-28T19:45:02.908Z",
+  "version": 14617,
+  "last_updated": "2026-12-28T19:45:07.577Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CSgonP6XiecNZf50jecwM",
+      "title": "TOP PLAYER",
+      "artist": "The Luxe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:45:07.577Z"
+    },
     {
       "id": "6jueZem1mbOyJj2RGjFlP6",
       "title": "אני היום אשירה למרן אביר יעקב",
