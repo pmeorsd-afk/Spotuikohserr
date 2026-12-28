@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14738,
-  "last_updated": "2026-12-28T20:41:14.841Z",
+  "version": 14739,
+  "last_updated": "2026-12-28T22:05:16.683Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2L4AWflzKlmqaiOuStnsxj",
+      "title": "IL - יִשְׂרָאֵל - הַתִּקְוָה - ההמנון הישראלי",
+      "artist": "תזמורת בינלאומית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:05:16.683Z"
+    },
     {
       "id": "6fTVo6VDnlcMtZ5EHFz1S4",
       "title": "Uninvited - feat. Bailey Tzuke",
