@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14635,
-  "last_updated": "2026-12-28T19:46:07.030Z",
+  "version": 14638,
+  "last_updated": "2026-12-28T19:46:11.580Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Yvn6Q48IKsI",
+      "title": "לכבוד התנא האלוהי רבי שמעון בר יוחאי תולדות אהרון",
+      "artist": "1 sabti (sabtie)",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:11.580Z"
+    },
+    {
+      "id": "3NPYT4nilQ6YW1uA8I7orI",
+      "title": "Speakerbox (feat. Lafa Taylor)",
+      "artist": "Bassnectar, Lafa Taylor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:11.580Z"
+    },
+    {
+      "id": "10AeGng4neOolXjqBDw1Ey",
+      "title": "מלך העולם - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:46:11.580Z"
+    },
     {
       "id": "1q5PXXBQL1UI4jth5UPQN0",
       "title": "זה מה שנשאר - Live",
