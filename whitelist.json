@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14584,
-  "last_updated": "2026-12-28T19:43:11.958Z",
+  "version": 14585,
+  "last_updated": "2026-12-28T19:43:16.672Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4vUmTMuQqjdnvlZmAH61Qk",
+      "title": "South of the Border (feat. Camila Cabello & Cardi B)",
+      "artist": "Ed Sheeran, Camila Cabello, Cardi B",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:43:16.672Z"
+    },
     {
       "id": "1OvxKenwzl78d77PO7QSjL",
       "title": "Classic - Original Radio Version 96' - Remastered",
