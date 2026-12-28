@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14612,
-  "last_updated": "2026-12-28T19:44:47.475Z",
+  "version": 14613,
+  "last_updated": "2026-12-28T19:44:53.567Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jNRYEJH8LgmvzTxziGl2c",
+      "title": "מכונית על שלט",
+      "artist": "פאר טסי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:53.567Z"
+    },
     {
       "id": "6sXfoxB5UfnUR6Ckun5hFD",
       "title": "געגוע",
