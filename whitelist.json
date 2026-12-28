@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14569,
-  "last_updated": "2026-12-28T19:41:40.831Z",
+  "version": 14571,
+  "last_updated": "2026-12-28T19:41:45.963Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Ixi7vcTIvgyeFlbqy1QQ7",
+      "title": "Habla Claro",
+      "artist": "Eladio Carrion, Morad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:45.963Z"
+    },
+    {
+      "id": "4pj8ITwIpBgDmokSL6QO8f",
+      "title": "Panta Rhey",
+      "artist": "Mattura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:45.963Z"
+    },
     {
       "id": "6cv16RGKAhCExzmg3Wn0wg",
       "title": "Protozoa",
