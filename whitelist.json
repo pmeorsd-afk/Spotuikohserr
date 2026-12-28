@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14610,
-  "last_updated": "2026-12-28T19:44:42.986Z",
+  "version": 14612,
+  "last_updated": "2026-12-28T19:44:47.475Z",
   "artists": [
     {
       "id": "5YofZfd6ghN4U8YUG1tLhD",
@@ -6843,6 +6843,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6sXfoxB5UfnUR6Ckun5hFD",
+      "title": "געגוע",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:47.475Z"
+    },
+    {
+      "id": "6N1V96O57TivE5t0ssZdBq",
+      "title": "STEEL TEKK - Slowed",
+      "artist": "TRXNQL, 4fter3cho",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:44:47.475Z"
+    },
     {
       "id": "2MXQCJq10cNtaUN8OjdCVf",
       "title": "ללי",
