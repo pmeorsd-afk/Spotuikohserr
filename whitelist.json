@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14724,
-  "last_updated": "2026-12-28T20:11:54.621Z",
+  "version": 14725,
+  "last_updated": "2026-12-28T20:12:08.485Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4czKiOCID0wzQcA00FOXAF",
+      "title": "MONTAGEM VANDELA - Slowed",
+      "artist": "Rushex, YAQUP DURAN, MONTAGEM",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T20:12:08.485Z"
+    },
     {
       "id": "2cNiEK1eKohflahkk87PJ6",
       "title": "KARVENORA - Slowed",
