@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14742,
-  "last_updated": "2026-12-28T22:05:48.330Z",
+  "version": 14745,
+  "last_updated": "2026-12-28T22:05:52.567Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ewMYDw5zXqKsFDh1HPbbr",
+      "title": "Can You Feel The Love Tonight - Remastered 2017",
+      "artist": "Elton John",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:05:52.567Z"
+    },
+    {
+      "id": "1bWZol5kTamj4q8D3Wgxrn",
+      "title": "ילדה שלי",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:05:52.567Z"
+    },
+    {
+      "id": "0GMs0WH1MPi3vXbHOFryVn",
+      "title": "כמו שיכור",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T22:05:52.567Z"
+    },
     {
       "id": "1Aw5ezGEP0a3Aawsf98lXR",
       "title": "רוחות רעות",
