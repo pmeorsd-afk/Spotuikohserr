@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14718,
-  "last_updated": "2026-12-28T19:58:35.193Z",
+  "version": 14719,
+  "last_updated": "2026-12-28T19:58:40.136Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5VvtvRa8PqAbaj7CUNcU3Q",
+      "title": "Resonant Structure",
+      "artist": "Geoglyph",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:58:40.136Z"
+    },
     {
       "id": "youtube:gQ4RJkV3Aqs",
       "title": "Running To Stand Still (Daniel Lanois Remix)",
