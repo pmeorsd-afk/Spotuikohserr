@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14490,
-  "last_updated": "2026-12-28T19:27:34.299Z",
+  "version": 14491,
+  "last_updated": "2026-12-28T19:27:50.112Z",
   "artists": [
+    {
+      "id": "2KPMdf7Dee0Mg3yDogYc2M",
+      "canonical_name": "אורי אבני",
+      "aliases": [
+        "אורי אבני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:27:50.112Z"
+    },
     {
       "id": "39clh8apRfriXBPcEfpmfH",
       "canonical_name": "מקהלת נגינה",
