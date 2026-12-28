@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14508,
-  "last_updated": "2026-12-28T19:36:41.830Z",
+  "version": 14509,
+  "last_updated": "2026-12-28T19:37:05.967Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3HuSZTZX4tN0yTQXGNK2A6",
+      "title": "חיבוקי",
+      "artist": "אנדרדוס, אסי ויהונתן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:37:05.967Z"
+    },
     {
       "id": "3Y5CZovzmLFp39oQLptWyn",
       "title": "פעם גנב, תמיד גנב",
