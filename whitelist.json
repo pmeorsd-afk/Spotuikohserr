@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14491,
-  "last_updated": "2026-12-28T19:27:50.112Z",
+  "version": 14492,
+  "last_updated": "2026-12-28T19:27:57.895Z",
   "artists": [
     {
       "id": "2KPMdf7Dee0Mg3yDogYc2M",
@@ -6821,6 +6821,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2ysTNymodlZnSVofDcMjL1",
+      "title": "ידידי",
+      "artist": "Botzer, Dan Salomon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:27:57.895Z"
+    },
     {
       "id": "6FDttIvoJuDk8smz8G7YhH",
       "title": "אור גנוז",
