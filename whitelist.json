@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14563,
-  "last_updated": "2026-12-28T19:41:26.084Z",
+  "version": 14564,
+  "last_updated": "2026-12-28T19:41:30.586Z",
   "artists": [
     {
       "id": "67Ygw2JvHLt0998zG3x29r",
@@ -6832,6 +6832,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1eRwNzoFo1t1v1jxGQmyid",
+      "title": "מחרוזת מזרחית",
+      "artist": "אבישי אשל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-28T19:41:30.586Z"
+    },
     {
       "id": "64ffF3RaNbwFCduJBL5rIe",
       "title": "Deep Blue - Extended Mix",
