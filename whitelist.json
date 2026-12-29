@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14930,
-  "last_updated": "2026-12-29T19:56:45.771Z",
+  "version": 14931,
+  "last_updated": "2026-12-29T19:56:50.952Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7K6xMPtAjTuLPNlJMLf5bS",
+      "title": "Another Brick in the Wall, Pt. 1",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:50.952Z"
+    },
     {
       "id": "00mO8JKk2wQ7VqdPcY1r4O",
       "title": "Peur des filles",
