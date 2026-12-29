@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14761,
-  "last_updated": "2026-12-29T19:41:15.579Z",
+  "version": 14763,
+  "last_updated": "2026-12-29T19:41:21.378Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "79gBXNOoE0nOYpHmgRj9sX",
+      "title": "Code Eternity",
+      "artist": "Asura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:21.378Z"
+    },
+    {
+      "id": "73rnf4jyPsUvDSqHt1pqU7",
+      "title": "אצא לי השוקה",
+      "artist": "Hop! Channel, Sharonit Children Choir, Ami Mandelman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:21.378Z"
+    },
     {
       "id": "4g5r8tkfN2F6wbxoS5v3x6",
       "title": "VODOO",
