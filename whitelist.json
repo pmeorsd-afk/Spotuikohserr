@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14960,
-  "last_updated": "2026-12-29T20:00:15.450Z",
+  "version": 14961,
+  "last_updated": "2026-12-29T20:01:05.529Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4u9f8hqstB7iITDJNzKhQx",
+      "title": "My Generation - Stereo Version",
+      "artist": "The Who",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:05.529Z"
+    },
     {
       "id": "3V6hDYkzMWhH0vWbk9E4bT",
       "title": "לא חשוב לי לאן",
