@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14922,
-  "last_updated": "2026-12-29T19:56:30.513Z",
+  "version": 14926,
+  "last_updated": "2026-12-29T19:56:36.136Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0MWVAXk8VkCw6oyEjfrpJS",
+      "title": "פרי גנך",
+      "artist": "Eli Luzon, Aviva Avidan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:36.136Z"
+    },
+    {
+      "id": "5AQeBhJfQ3eb3YMWMneXQ1",
+      "title": "עצבים בגוף",
+      "artist": "Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:36.136Z"
+    },
+    {
+      "id": "0LFD8sLm1SNBMG9xZr9QOG",
+      "title": "revolt",
+      "artist": "KIL KROOK",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:36.136Z"
+    },
+    {
+      "id": "4HvjcnmrvQZFyIlVpG3g4n",
+      "title": "עד מתי אלוהי",
+      "artist": "Eyal Golan, Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:36.136Z"
+    },
     {
       "id": "5Z1ii4CjY4rhKy45kh6NdN",
       "title": "NAPALM - Super Slowed",
