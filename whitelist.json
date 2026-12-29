@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15004,
-  "last_updated": "2026-12-29T21:07:12.624Z",
+  "version": 15005,
+  "last_updated": "2026-12-29T21:09:40.261Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1phlsiYN78TTUStvoEzoOQ",
+      "title": "מחפש את הכיוון - אקוסטי",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:09:40.261Z"
+    },
     {
       "id": "0kk5ewx5ap8riWMwtt06JV",
       "title": "איך אפשר שלא?",
