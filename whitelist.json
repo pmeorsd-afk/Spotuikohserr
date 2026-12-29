@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14841,
-  "last_updated": "2026-12-29T19:46:11.433Z",
+  "version": 14844,
+  "last_updated": "2026-12-29T19:46:17.283Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2XCrX5eufThkFcPDq4uLxG",
+      "title": "Older (feat. Sierra Deaton)",
+      "artist": "5 Seconds of Summer, Sierra Deaton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:46:17.283Z"
+    },
+    {
+      "id": "5r2DfR9MoEXKdaJ1Ru9oEy",
+      "title": "Name in Lights - Stripped",
+      "artist": "BANNERS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:46:17.283Z"
+    },
+    {
+      "id": "26ahZjCgbrvcaJJGdmb9Zx",
+      "title": "רוקדת מול כולם",
+      "artist": "Ivri Lider, אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:46:17.283Z"
+    },
     {
       "id": "5y4m1YdwhfYJUrhf1tNycy",
       "title": "Caramel",
