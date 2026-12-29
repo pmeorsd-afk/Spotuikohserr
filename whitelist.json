@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14835,
-  "last_updated": "2026-12-29T19:45:55.367Z",
+  "version": 14837,
+  "last_updated": "2026-12-29T19:45:59.914Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63bZ2OSAf1VapUNHRAEOO1",
+      "title": "Emotions",
+      "artist": "5 Seconds of Summer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:59.914Z"
+    },
+    {
+      "id": "4aqlgwaZNzb94QuHP6y58X",
+      "title": "לכאורה",
+      "artist": "Omer Adam, Static & Ben El",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:59.914Z"
+    },
     {
       "id": "0Qc78jjiHk3vIQdHffFyIG",
       "title": "Easy For You To Say",
