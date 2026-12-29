@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14954,
-  "last_updated": "2026-12-29T19:57:59.649Z",
+  "version": 14955,
+  "last_updated": "2026-12-29T19:58:05.137Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0jiEKj0fXevcv46JXUdcKh",
+      "title": "1979",
+      "artist": "The Smashing Pumpkins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:58:05.137Z"
+    },
     {
       "id": "1yJ5fyqBusR7Verj8JGsKV",
       "title": "Miss Independent",
