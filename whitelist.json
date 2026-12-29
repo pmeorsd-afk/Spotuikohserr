@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14997,
-  "last_updated": "2026-12-29T20:50:26.198Z",
+  "version": 14998,
+  "last_updated": "2026-12-29T20:50:30.648Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6a8YU1VqGT3ohpOprQgxIA",
+      "title": "INSIDIOUS",
+      "artist": "LAJA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:50:30.648Z"
+    },
     {
       "id": "02iBJuwOOcP2AnXVf9ywAW",
       "title": "Carbon 15",
