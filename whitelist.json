@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14879,
-  "last_updated": "2026-12-29T19:50:50.466Z",
+  "version": 14882,
+  "last_updated": "2026-12-29T19:50:56.475Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1QFh8OH1e78dGd3VyJZCAC",
+      "title": "Boys Don't Cry",
+      "artist": "The Cure",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:50:56.475Z"
+    },
+    {
+      "id": "4Q50Iecki1XRdnZlOdLa1Q",
+      "title": "אם את כבר הולכת - חי באולפן גלגלצ",
+      "artist": "נדב חנציס, גלגלצ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:50:56.475Z"
+    },
+    {
+      "id": "2jL6nA6CFNf3qFREKqBW01",
+      "title": "Footprints on the world",
+      "artist": "Escher",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:50:56.475Z"
+    },
     {
       "id": "5ZPrBJgQoYFniCxwunrt5G",
       "title": "מחרוזת חתונות",
