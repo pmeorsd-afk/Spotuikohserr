@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14800,
-  "last_updated": "2026-12-29T19:42:52.241Z",
+  "version": 14802,
+  "last_updated": "2026-12-29T19:42:57.084Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5kpvIPJAjlrBNCa8KbAlHM",
+      "title": "Give Me Everything - R.P. Remix",
+      "artist": "Mcboy, R.P.",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:57.084Z"
+    },
+    {
+      "id": "5VJBU2x2PKxdRzHkQr58Q9",
+      "title": "מי אם לא אני",
+      "artist": "Yonatan Kalimi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:57.084Z"
+    },
     {
       "id": "01WfAj7G1aZx9yegqN1gBB",
       "title": "Take On Me - Remix",
