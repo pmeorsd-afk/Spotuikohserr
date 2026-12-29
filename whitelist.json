@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14967,
-  "last_updated": "2026-12-29T20:01:57.767Z",
+  "version": 14968,
+  "last_updated": "2026-12-29T20:02:02.854Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2BCVX5ukVQregr9i6301QJ",
+      "title": "יהיה טוב",
+      "artist": "David Broza",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:02.854Z"
+    },
     {
       "id": "6XUbLIdcxlCuQzKX6UUWuq",
       "title": "באושר ובעוני",
