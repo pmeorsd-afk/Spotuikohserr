@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14993,
-  "last_updated": "2026-12-29T20:50:15.562Z",
+  "version": 14994,
+  "last_updated": "2026-12-29T20:50:20.927Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3iERWrLM5pDscV6UI0vjRA",
+      "title": "7 דקות בגן עדן",
+      "artist": "Noam Bettan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:50:20.927Z"
+    },
     {
       "id": "6xs4VRBmOJncxEf2TGpxwm",
       "title": "תירוצים",
