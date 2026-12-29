@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14766,
-  "last_updated": "2026-12-29T19:41:33.688Z",
+  "version": 14769,
+  "last_updated": "2026-12-29T19:41:39.137Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1UkYBAp4L2BAxEAFNEaSMC",
+      "title": "Enraiza",
+      "artist": "Ovnimoon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:39.137Z"
+    },
+    {
+      "id": "4zyCSivk6GnbhSYBwwNoZU",
+      "title": "Lucent",
+      "artist": "Arhetip",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:39.137Z"
+    },
+    {
+      "id": "4YM2x4aNWe362BqGLJIQHq",
+      "title": "Space Travellers - Original Mix",
+      "artist": "Kokobloko, Radice",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:39.137Z"
+    },
     {
       "id": "7CFi5cc9cHhcr3LW2SN3jL",
       "title": "Out of Control",
