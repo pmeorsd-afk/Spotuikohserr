@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14981,
-  "last_updated": "2026-12-29T20:02:43.173Z",
+  "version": 14985,
+  "last_updated": "2026-12-29T20:02:49.403Z",
   "artists": [
+    {
+      "id": "4emyRB30dAWAeR0ZurBufo",
+      "canonical_name": "ישראל דגן",
+      "aliases": [
+        "ישראל דגן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:49.403Z"
+    },
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
       "canonical_name": "SHRAGA",
@@ -6942,6 +6953,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "61x3IZkpKT1TOhZuerbUbj",
+      "title": "שהשמש תעבור עלי",
+      "artist": "Hanan Yovel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:49.403Z"
+    },
+    {
+      "id": "6E33S0dAqMdu1YjBlinYUP",
+      "title": "ספרי תמה",
+      "artist": "Daklon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:49.403Z"
+    },
+    {
+      "id": "0knbMPVHpFbsx38pLoYSRs",
+      "title": "Hysteria",
+      "artist": "Muse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:49.403Z"
+    },
     {
       "id": "youtube:c-hasFoirbc",
       "title": "ציון גולן - אבא שמעון (עם מילים)",
