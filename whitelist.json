@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14978,
-  "last_updated": "2026-12-29T20:02:37.082Z",
+  "version": 14981,
+  "last_updated": "2026-12-29T20:02:43.173Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:c-hasFoirbc",
+      "title": "ציון גולן - אבא שמעון (עם מילים)",
+      "artist": "Sara Kariv",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:43.173Z"
+    },
+    {
+      "id": "1YRKdckw52iRbH1ZpbClfy",
+      "title": "לא נורא",
+      "artist": "Shuky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:43.173Z"
+    },
+    {
+      "id": "7tmr7sulW0XjIhcP6dnUhK",
+      "title": "תורה ותפילה",
+      "artist": "הראל טל, ישראל דגן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:43.173Z"
+    },
     {
       "id": "1O6HcBV6baD0mUYDmwVzFH",
       "title": "ללא מילה",
