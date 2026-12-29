@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14948,
-  "last_updated": "2026-12-29T19:57:36.168Z",
+  "version": 14949,
+  "last_updated": "2026-12-29T19:57:43.564Z",
   "artists": [
     {
       "id": "5hn003Gg6xKKbVKHSZ8OCQ",
@@ -6920,6 +6920,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6hdcm79TkVm8oXyVUGFnxV",
+      "title": "מסיבת פרידה",
+      "artist": "Mergui",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:43.564Z"
+    },
     {
       "id": "0yuAWlxq59xT3agQ965OxE",
       "title": "Sunsetz",
