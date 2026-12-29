@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15000,
-  "last_updated": "2026-12-29T20:57:17.408Z",
+  "version": 15001,
+  "last_updated": "2026-12-29T20:57:22.889Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2OW747nJv2CLeNgVjotyOx",
+      "title": "ברוך השם אני נושם",
+      "artist": "ליאור נרקיס, Shuky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:57:22.889Z"
+    },
     {
       "id": "05BmkrPdkz8wjqHTnyVjXn",
       "title": "העץ הוא גבוה",
