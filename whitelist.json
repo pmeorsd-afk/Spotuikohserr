@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14938,
-  "last_updated": "2026-12-29T19:57:11.410Z",
+  "version": 14940,
+  "last_updated": "2026-12-29T19:57:16.133Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4RBbIPUGgYBKiExshxMN9c",
+      "title": "Bang Bang",
+      "artist": "Hypaton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:16.133Z"
+    },
+    {
+      "id": "1GEOSS415bZVHNuXWlCT6b",
+      "title": "Mother",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:16.133Z"
+    },
     {
       "id": "4e2VvM51eqaRmGTKrEf1SP",
       "title": "יפה אהבה",
