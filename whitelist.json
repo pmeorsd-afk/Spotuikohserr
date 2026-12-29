@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14955,
-  "last_updated": "2026-12-29T19:58:05.137Z",
+  "version": 14956,
+  "last_updated": "2026-12-29T19:58:10.180Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OEZUo7vdniYzzFblgsFDA",
+      "title": "You & Me",
+      "artist": "Peder B. Helland",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:58:10.180Z"
+    },
     {
       "id": "0jiEKj0fXevcv46JXUdcKh",
       "title": "1979",
