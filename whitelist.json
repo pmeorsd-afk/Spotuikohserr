@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14765,
-  "last_updated": "2026-12-29T19:41:26.531Z",
+  "version": 14766,
+  "last_updated": "2026-12-29T19:41:33.688Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CFi5cc9cHhcr3LW2SN3jL",
+      "title": "Out of Control",
+      "artist": "Humanoids, Martian Arts",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:33.688Z"
+    },
     {
       "id": "64Dv0KloSbWxNlEAvGvr79",
       "title": "Starchild",
