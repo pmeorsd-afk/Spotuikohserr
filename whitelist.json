@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15006,
-  "last_updated": "2026-12-29T21:14:42.983Z",
+  "version": 15008,
+  "last_updated": "2026-12-29T21:14:46.841Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J6aaddKZAGfJSBM8Ur5es",
+      "title": "תמיד יחכו לך",
+      "artist": "Iris & Ofer Portugaly, Lea Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:14:46.841Z"
+    },
+    {
+      "id": "1nigwV3mw4Zcu2q7HGSqr4",
+      "title": "לבד - אקוסטי",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:14:46.841Z"
+    },
     {
       "id": "youtube:sTXAA96W1Ww",
       "title": "תחזור (Tachzor)",
