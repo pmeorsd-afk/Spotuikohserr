@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14935,
-  "last_updated": "2026-12-29T19:57:01.559Z",
+  "version": 14936,
+  "last_updated": "2026-12-29T19:57:06.810Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2aQpISWUBToaF84DDiTeRV",
+      "title": "Be My Lover (feat. La Bouche) - 2023 Mix",
+      "artist": "Hypaton, David Guetta, La Bouche",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:06.810Z"
+    },
     {
       "id": "1kzc35hNy9LC4jqCbzzSIP",
       "title": "עוד דקה את נעלמת",
