@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14887,
-  "last_updated": "2026-12-29T19:51:38.085Z",
+  "version": 14889,
+  "last_updated": "2026-12-29T19:51:44.982Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5nmdlQxT6c7jEeeC0447sT",
+      "title": "תבואי אליי",
+      "artist": "רועי אדרי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:51:44.982Z"
+    },
+    {
+      "id": "6evml42Hv1jDPRTf9yn4d8",
+      "title": "HABITS (STAY HIGH) - HARDSTYLE",
+      "artist": "HARD DEMON, Mr Demon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:51:44.982Z"
+    },
     {
       "id": "05XINMeu4XBmnYe2BgJhoL",
       "title": "Не Киряй",
