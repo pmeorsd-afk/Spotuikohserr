@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14871,
-  "last_updated": "2026-12-29T19:48:21.583Z",
+  "version": 14873,
+  "last_updated": "2026-12-29T19:48:26.733Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Z6AgRcGaf56lhtpjM0uIw",
+      "title": "נתתי לך הכל",
+      "artist": "הלל רצון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:48:26.733Z"
+    },
+    {
+      "id": "7K6n0I4S5TmfFSL9RItlZU",
+      "title": "לחיות בעולמך",
+      "artist": "David Zitun",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:48:26.733Z"
+    },
     {
       "id": "1i2brk2fRS6IzOnyneFiPw",
       "title": "Air, Pt. 1",
