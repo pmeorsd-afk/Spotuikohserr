@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14781,
-  "last_updated": "2026-12-29T19:41:55.825Z",
+  "version": 14784,
+  "last_updated": "2026-12-29T19:42:00.527Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2T1IOXtQuUGmyiWktjXgZC",
+      "title": "בלי פאניקה",
+      "artist": "שרקי, חן פורתי, גפן גרינברג",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:00.527Z"
+    },
+    {
+      "id": "2I3FPFfHrGlDPMcLVsFXpd",
+      "title": "Greywater",
+      "artist": "Hans Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:00.527Z"
+    },
+    {
+      "id": "4uqfL7UKwWPF1bpZok6zGs",
+      "title": "Skin",
+      "artist": "Hans Williams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:00.527Z"
+    },
     {
       "id": "5qnjluxK6dyYIMWTZv2LOb",
       "title": "Bou Nirkod",
