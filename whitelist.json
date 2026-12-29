@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14821,
-  "last_updated": "2026-12-29T19:44:37.935Z",
+  "version": 14823,
+  "last_updated": "2026-12-29T19:44:42.738Z",
   "artists": [
+    {
+      "id": "7mZkqr9jSXmzeccNZLbjpk",
+      "canonical_name": "אליה דרעי",
+      "aliases": [
+        "אליה דרעי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:42.738Z"
+    },
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
       "canonical_name": "Eitan Masuri",
@@ -6887,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "47ii9DKnTgJ1RxDwwyWXN0",
+      "title": "בשיר חדש",
+      "artist": "אליה דרעי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:42.738Z"
+    },
     {
       "id": "4kOJSc29HG2Ap6CSOncW1Y",
       "title": "גלי",
