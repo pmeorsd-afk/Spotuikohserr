@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14964,
-  "last_updated": "2026-12-29T20:01:29.477Z",
+  "version": 14966,
+  "last_updated": "2026-12-29T20:01:34.559Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2n9fC0A4ptmWqYeMXEVaok",
+      "title": "GOOD CREDIT (with Kendrick Lamar)",
+      "artist": "Playboi Carti, Kendrick Lamar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:34.559Z"
+    },
+    {
+      "id": "3tFed7YsjGnIfxeLEQwx3R",
+      "title": "Sticky (feat. GloRilla, Sexyy Red & Lil Wayne)",
+      "artist": "Tyler, The Creator, GloRilla, Sexyy Red, Lil Wayne",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:34.559Z"
+    },
     {
       "id": "65C1jNuqudlwy5alEsgRAN",
       "title": "יום הולדת",
