@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14805,
-  "last_updated": "2026-12-29T19:43:01.753Z",
+  "version": 14808,
+  "last_updated": "2026-12-29T19:43:06.336Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5dXhjxF4OkDZI8x1xxJSGQ",
+      "title": "אהבה כמו שלנו",
+      "artist": "היוצרים, Liat Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:06.336Z"
+    },
+    {
+      "id": "0A6nzrnr0lUreHRTx3fRru",
+      "title": "Hasta Siempre",
+      "artist": "Carlos Puebla Y Los Tradicionales",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:06.336Z"
+    },
+    {
+      "id": "5ogeh2lHACM0BK9T3iOG0y",
+      "title": "Total Eclypse of the Heart - Factory Team Mix",
+      "artist": "Radiorama",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:06.336Z"
+    },
     {
       "id": "3OsZ6dNKobE6CLloaUrYo3",
       "title": "What's Up - Groove Coverage Remix Edit",
