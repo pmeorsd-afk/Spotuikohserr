@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 14950,
-  "last_updated": "2026-12-29T19:57:49.446Z",
+  "version": 14952,
+  "last_updated": "2026-12-29T19:57:54.138Z",
   "artists": [
+    {
+      "id": "0KaNNL6snIphHXPR1S9aQd",
+      "canonical_name": "SHRAGA",
+      "aliases": [
+        "SHRAGA"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:54.138Z"
+    },
+    {
+      "id": "7yy3dIuZJr61YmlzcgCW0u",
+      "canonical_name": "Sheves Chaverim",
+      "aliases": [
+        "Sheves Chaverim"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:54.138Z"
+    },
     {
       "id": "5hn003Gg6xKKbVKHSZ8OCQ",
       "canonical_name": "בערי הירשמן",
