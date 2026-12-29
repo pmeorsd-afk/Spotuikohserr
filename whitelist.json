@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14833,
-  "last_updated": "2026-12-29T19:45:49.394Z",
+  "version": 14835,
+  "last_updated": "2026-12-29T19:45:55.367Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Qc78jjiHk3vIQdHffFyIG",
+      "title": "Easy For You To Say",
+      "artist": "5 Seconds of Summer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:55.367Z"
+    },
+    {
+      "id": "6QcOEPC0bX799hITIgj3vU",
+      "title": "Bad Omens",
+      "artist": "5 Seconds of Summer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:55.367Z"
+    },
     {
       "id": "1KsH7WWZx5d7sIKpVNbZbP",
       "title": "Bomba",
