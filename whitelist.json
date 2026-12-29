@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15001,
-  "last_updated": "2026-12-29T20:57:22.889Z",
+  "version": 15002,
+  "last_updated": "2026-12-29T21:01:08.135Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1wF7Uu4T43s4EwkYIES1qJ",
+      "title": "רכה כמו משי - אקוסטי",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:01:08.135Z"
+    },
     {
       "id": "2OW747nJv2CLeNgVjotyOx",
       "title": "ברוך השם אני נושם",
