@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14810,
-  "last_updated": "2026-12-29T19:43:52.519Z",
+  "version": 14812,
+  "last_updated": "2026-12-29T19:43:57.642Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5I6jmTlKfTa3ZJcPmGMRV8",
+      "title": "לילה לא רגוע",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:57.642Z"
+    },
+    {
+      "id": "3G1Na74xxuAhiWLyXDPCFN",
+      "title": "I Need A Doctor - Edited Version",
+      "artist": "Dr. Dre, Eminem, Skylar Grey",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:57.642Z"
+    },
     {
       "id": "5p9xZnIrpQzx0CtWsHKz9l",
       "title": "03 - לייב מתוך אגן הים התיכון",
