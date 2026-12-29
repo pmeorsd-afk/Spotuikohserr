@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14936,
-  "last_updated": "2026-12-29T19:57:06.810Z",
+  "version": 14938,
+  "last_updated": "2026-12-29T19:57:11.410Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4e2VvM51eqaRmGTKrEf1SP",
+      "title": "יפה אהבה",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:11.410Z"
+    },
+    {
+      "id": "2NjPCdFDpK34ByY02wGLXO",
+      "title": "מחרוזת בניגון הישן",
+      "artist": "Eli Luzon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:11.410Z"
+    },
     {
       "id": "2aQpISWUBToaF84DDiTeRV",
       "title": "Be My Lover (feat. La Bouche) - 2023 Mix",
