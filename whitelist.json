@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14990,
-  "last_updated": "2026-12-29T20:31:00.497Z",
+  "version": 14991,
+  "last_updated": "2026-12-29T20:31:05.495Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "273uCXd7NPrInaiNqtkOrA",
+      "title": "Tarzan Boy",
+      "artist": "Baltimora",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:31:05.495Z"
+    },
     {
       "id": "4Ou9gM83u9s7g4N6KIT2Cm",
       "title": "קול גלגל - הופעה חיה",
