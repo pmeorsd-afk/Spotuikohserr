@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14830,
-  "last_updated": "2026-12-29T19:45:37.145Z",
+  "version": 14832,
+  "last_updated": "2026-12-29T19:45:42.882Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1QAvmMUR9gDtKr9OCtCzh1",
+      "title": "SE FUE",
+      "artist": "Moncho Chavea, Morad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:42.882Z"
+    },
+    {
+      "id": "4AwosqR4q6wSZKfux0S19P",
+      "title": "Contento",
+      "artist": "Morad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:42.882Z"
+    },
     {
       "id": "3B2km86Z77cAoOr9e5JHEN",
       "title": "Not In Love",
