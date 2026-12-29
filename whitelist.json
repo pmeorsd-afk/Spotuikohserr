@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14763,
-  "last_updated": "2026-12-29T19:41:21.378Z",
+  "version": 14765,
+  "last_updated": "2026-12-29T19:41:26.531Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "64Dv0KloSbWxNlEAvGvr79",
+      "title": "Starchild",
+      "artist": "Asura",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:26.531Z"
+    },
+    {
+      "id": "71Sck2XNaxGs5eqKA9CrO4",
+      "title": "Phase 02 - Broken Radio Echo",
+      "artist": "Solar Fields",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:26.531Z"
+    },
     {
       "id": "79gBXNOoE0nOYpHmgRj9sX",
       "title": "Code Eternity",
