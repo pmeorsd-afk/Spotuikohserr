@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14987,
-  "last_updated": "2026-12-29T20:27:51.418Z",
+  "version": 14988,
+  "last_updated": "2026-12-29T20:30:46.829Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34lfu3S4fIcKZRNXzbdbo7",
+      "title": "Live Another Day",
+      "artist": "Kordhell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:30:46.829Z"
+    },
     {
       "id": "1EPi3TSB6vGbGQ4IHVpxco",
       "title": "AVANGARD - Slowed",
