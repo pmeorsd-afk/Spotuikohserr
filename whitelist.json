@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14769,
-  "last_updated": "2026-12-29T19:41:39.137Z",
+  "version": 14772,
+  "last_updated": "2026-12-29T19:41:45.329Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:X_n60cyN2R4",
+      "title": "\"ניגון כלות הנפש\" - Fingerstyle guitar by Moshe Malov",
+      "artist": "Moshikk9",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:45.329Z"
+    },
+    {
+      "id": "2ddDE4MXgWkETFfZYhC9Qj",
+      "title": "Pyramidion",
+      "artist": "Geoglyph",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:45.329Z"
+    },
+    {
+      "id": "youtube:I0NIt3Ru0yA",
+      "title": "Ningun Poltova - Fingerstyle guitar solo (ניגון פולטובה\" - מוישי מלוב\")",
+      "artist": "Moshikk9",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:45.329Z"
+    },
     {
       "id": "1UkYBAp4L2BAxEAFNEaSMC",
       "title": "Enraiza",
