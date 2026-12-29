@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14976,
-  "last_updated": "2026-12-29T20:02:32.080Z",
+  "version": 14978,
+  "last_updated": "2026-12-29T20:02:37.082Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1O6HcBV6baD0mUYDmwVzFH",
+      "title": "ללא מילה",
+      "artist": "Zion Golan, צפריר יפרח",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:37.082Z"
+    },
+    {
+      "id": "youtube:S0fQL-6mhV8",
+      "title": "בך אבטח",
+      "artist": "ציון גולן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:37.082Z"
+    },
     {
       "id": "7zrRXC0hTloTHVrYPbVsuy",
       "title": "עבד של המכונה",
