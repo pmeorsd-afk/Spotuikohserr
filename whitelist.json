@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14966,
-  "last_updated": "2026-12-29T20:01:34.559Z",
+  "version": 14967,
+  "last_updated": "2026-12-29T20:01:57.767Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6XUbLIdcxlCuQzKX6UUWuq",
+      "title": "באושר ובעוני",
+      "artist": "Shay Amar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:57.767Z"
+    },
     {
       "id": "2n9fC0A4ptmWqYeMXEVaok",
       "title": "GOOD CREDIT (with Kendrick Lamar)",
