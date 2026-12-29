@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14962,
-  "last_updated": "2026-12-29T20:01:24.750Z",
+  "version": 14964,
+  "last_updated": "2026-12-29T20:01:29.477Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "65C1jNuqudlwy5alEsgRAN",
+      "title": "יום הולדת",
+      "artist": "Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:29.477Z"
+    },
+    {
+      "id": "70TGNwQDvF5b6GQWlYPr8p",
+      "title": "BAND4BAND (feat. Lil Baby)",
+      "artist": "Central Cee, Lil Baby",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:01:29.477Z"
+    },
     {
       "id": "4yMMsS5QaEcsHZkKwdEyLv",
       "title": "Love Potions",
