@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14949,
-  "last_updated": "2026-12-29T19:57:43.564Z",
+  "version": 14950,
+  "last_updated": "2026-12-29T19:57:49.446Z",
   "artists": [
     {
       "id": "5hn003Gg6xKKbVKHSZ8OCQ",
@@ -6920,6 +6920,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4cSySzKPqOJgh034C2n2Vs",
+      "title": "Hashem Loves You",
+      "artist": "Ari Goldwag, Sheves Chaverim, SHRAGA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:49.446Z"
+    },
     {
       "id": "6hdcm79TkVm8oXyVUGFnxV",
       "title": "מסיבת פרידה",
