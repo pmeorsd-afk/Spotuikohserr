@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14814,
-  "last_updated": "2026-12-29T19:44:11.252Z",
+  "version": 14815,
+  "last_updated": "2026-12-29T19:44:16.064Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5uzZpr1dOZPVYHCyrneqY2",
+      "title": "Jahbulam",
+      "artist": "Vegas (Brazil), Vermont (BR)",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:16.064Z"
+    },
     {
       "id": "61uiik4aMgYF9LtHn6QlHU",
       "title": "DEVIL TO ME",
