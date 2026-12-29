@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14832,
-  "last_updated": "2026-12-29T19:45:42.882Z",
+  "version": 14833,
+  "last_updated": "2026-12-29T19:45:49.394Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1KsH7WWZx5d7sIKpVNbZbP",
+      "title": "Bomba",
+      "artist": "Kendji Girac, Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:49.394Z"
+    },
     {
       "id": "1QAvmMUR9gDtKr9OCtCzh1",
       "title": "SE FUE",
