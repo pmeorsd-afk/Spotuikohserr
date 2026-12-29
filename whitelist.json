@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14826,
-  "last_updated": "2026-12-29T19:45:16.246Z",
+  "version": 14827,
+  "last_updated": "2026-12-29T19:45:25.030Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:2Riq7cCyMI8",
+      "title": "בית ספר למוסיקה 2020 🎵 הדואט המצמרר של זוהר זכרוב וחיים ציפל",
+      "artist": "קשת 12 - הטלוויזיה של הישראלים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:25.030Z"
+    },
     {
       "id": "7EsCKyyp6DHl9upPNwj8vp",
       "title": "הדרכים הידועות",
