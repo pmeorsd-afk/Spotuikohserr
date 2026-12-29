@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14793,
-  "last_updated": "2026-12-29T19:42:33.291Z",
+  "version": 14795,
+  "last_updated": "2026-12-29T19:42:38.468Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2SzCxX6M6vDwdEwnHDiTaY",
+      "title": "Jesus to a Child",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:38.468Z"
+    },
+    {
+      "id": "13MSeJTo8vpXLTUMFttDfU",
+      "title": "יודו לך רעיוני | אשמח בך",
+      "artist": "קלניא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:38.468Z"
+    },
     {
       "id": "48S1uIGRi1RSO5SH0qrxlc",
       "title": "אשמח בך",
