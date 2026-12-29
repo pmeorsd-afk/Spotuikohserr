@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14846,
-  "last_updated": "2026-12-29T19:46:23.243Z",
+  "version": 14847,
+  "last_updated": "2026-12-29T19:46:55.497Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2NJ5VtRtbiyxWnV4AXNbPt",
+      "title": "HAZE",
+      "artist": "5 Seconds of Summer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:46:55.497Z"
+    },
     {
       "id": "4R1fcNFZqbzlQdme9N4xyy",
       "title": "Flatline",
