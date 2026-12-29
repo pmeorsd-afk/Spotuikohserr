@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14856,
-  "last_updated": "2026-12-29T19:47:21.247Z",
+  "version": 14858,
+  "last_updated": "2026-12-29T19:47:26.716Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ndtxl9RzC8m8klmhnU0Ae",
+      "title": "רוצי קטנה",
+      "artist": "Rami Kleinstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:47:26.716Z"
+    },
+    {
+      "id": "7N2rGqOwOL4RoGMQuUQnfK",
+      "title": "Wonderful Life",
+      "artist": "Katie Melua",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:47:26.716Z"
+    },
     {
       "id": "3YXG57Sbn1ZXKi4TWCgpJ0",
       "title": "Wyw my sweetie #JerseyClub - Slowed",
