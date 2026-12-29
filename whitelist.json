@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14850,
-  "last_updated": "2026-12-29T19:47:04.807Z",
+  "version": 14851,
+  "last_updated": "2026-12-29T19:47:09.411Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ICl0Mn6yNOQ",
+      "title": "שיעור וניגון  ג - הרב שלום סבג",
+      "artist": "zohar148",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:47:09.411Z"
+    },
     {
       "id": "1XcPFhBIMCUgXlBC5CuBOM",
       "title": "good old days",
