@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14999,
-  "last_updated": "2026-12-29T20:53:29.193Z",
+  "version": 15000,
+  "last_updated": "2026-12-29T20:57:17.408Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "05BmkrPdkz8wjqHTnyVjXn",
+      "title": "העץ הוא גבוה",
+      "artist": "Iris & Ofer Portugaly, Eli Magen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:57:17.408Z"
+    },
     {
       "id": "17B0K0yVYOKlxQZ3H759D0",
       "title": "הגננים היום עצובים",
