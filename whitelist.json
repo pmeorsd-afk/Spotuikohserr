@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14759,
-  "last_updated": "2026-12-28T22:06:28.550Z",
+  "version": 14761,
+  "last_updated": "2026-12-29T19:41:15.579Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4g5r8tkfN2F6wbxoS5v3x6",
+      "title": "VODOO",
+      "artist": "Afroto, ZIAD ZAZA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:15.579Z"
+    },
+    {
+      "id": "02u5FltyeyDQar59ST3Mzz",
+      "title": "Midnight Chill with Jazz",
+      "artist": "Instrumental Jazz Music Ambient",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:15.579Z"
+    },
     {
       "id": "3WUUVpAbuTmJOslCbXBDv7",
       "title": "HABIBI",
