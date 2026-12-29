@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15003,
-  "last_updated": "2026-12-29T21:01:12.578Z",
+  "version": 15004,
+  "last_updated": "2026-12-29T21:07:12.624Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0kk5ewx5ap8riWMwtt06JV",
+      "title": "איך אפשר שלא?",
+      "artist": "Iris & Ofer Portugaly, Doron Talmon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:07:12.624Z"
+    },
     {
       "id": "2Q0VN3sbRDPreUWmyw7JSb",
       "title": "אני רואה אותה בדרך לגימנסיה",
