@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14824,
-  "last_updated": "2026-12-29T19:44:54.804Z",
+  "version": 14825,
+  "last_updated": "2026-12-29T19:45:06.909Z",
   "artists": [
     {
       "id": "7mZkqr9jSXmzeccNZLbjpk",
@@ -6898,6 +6898,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:5ZU30-bkPno",
+      "title": "בית ספר למוסיקה 2020 🤩 מה ג'סטין ביבר היה אומר על הביצוע של לירון בכור?",
+      "artist": "קשת 12 - הטלוויזיה של הישראלים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:45:06.909Z"
+    },
     {
       "id": "5NQQ6ftTdFzy1iaPAwBnzP",
       "title": "מקיאה את היופי - Remix by Criptic",
