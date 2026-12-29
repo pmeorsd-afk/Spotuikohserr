@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14912,
-  "last_updated": "2026-12-29T19:52:59.565Z",
+  "version": 14913,
+  "last_updated": "2026-12-29T19:53:04.312Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6YhIlnshCcseDlMNfzRgx6",
+      "title": "What's Up - Deep house",
+      "artist": "HARDMAX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:53:04.312Z"
+    },
     {
       "id": "6wWaVoUOzLQJHd3bWAUpdZ",
       "title": "Never Recover (Lil Baby & Gunna, Drake)",
