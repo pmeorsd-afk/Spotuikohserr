@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14931,
-  "last_updated": "2026-12-29T19:56:50.952Z",
+  "version": 14934,
+  "last_updated": "2026-12-29T19:56:56.417Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "234FH45JCpahRxC5hOAAGf",
+      "title": "Prada (feat. RAYE & D-Block Europe) - David Guetta & Hypaton Extended Remix",
+      "artist": "cassö, David Guetta, Hypaton, RAYE, D-Block Europe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:56.417Z"
+    },
+    {
+      "id": "2O3l4X1yTua8oMMCtazkyo",
+      "title": "The Happiest Days of Our Lives",
+      "artist": "Pink Floyd",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:56.417Z"
+    },
+    {
+      "id": "6Lv3ki3NKCgZske0H428c5",
+      "title": "רעיה",
+      "artist": "Zohar Argov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:56:56.417Z"
+    },
     {
       "id": "7K6xMPtAjTuLPNlJMLf5bS",
       "title": "Another Brick in the Wall, Pt. 1",
