@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14972,
-  "last_updated": "2026-12-29T20:02:13.031Z",
+  "version": 14973,
+  "last_updated": "2026-12-29T20:02:17.150Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2MQIu4NW9qQ6hAlHufmIBN",
+      "title": "One of These Nights - 2013 Remaster",
+      "artist": "Eagles",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:17.150Z"
+    },
     {
       "id": "2aYHxnMF2umAavtgBvmkY1",
       "title": "Thought I Was Dead (feat. ScHoolboy Q & Santigold)",
