@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14797,
-  "last_updated": "2026-12-29T19:42:43.158Z",
+  "version": 14798,
+  "last_updated": "2026-12-29T19:42:47.766Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4k9kUxg1xhY2wCkoV5hc9O",
+      "title": "The Winner Takes It All - Elektrik Bet Remix",
+      "artist": "Koofee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:47.766Z"
+    },
     {
       "id": "6feSLWkHGvIg8AAY8PE4ZM",
       "title": "I Drove All Night (DJ ReMix) (As Made Famous by Cyndi Lauper)",
