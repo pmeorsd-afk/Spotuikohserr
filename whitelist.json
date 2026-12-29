@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14798,
-  "last_updated": "2026-12-29T19:42:47.766Z",
+  "version": 14800,
+  "last_updated": "2026-12-29T19:42:52.241Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "01WfAj7G1aZx9yegqN1gBB",
+      "title": "Take On Me - Remix",
+      "artist": "The Infield Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:52.241Z"
+    },
+    {
+      "id": "6CWNuo1am53AU1F8X4QWRI",
+      "title": "Living on a Prayer (Dj $TU Remix)",
+      "artist": "Dj $TU",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:52.241Z"
+    },
     {
       "id": "4k9kUxg1xhY2wCkoV5hc9O",
       "title": "The Winner Takes It All - Elektrik Bet Remix",
