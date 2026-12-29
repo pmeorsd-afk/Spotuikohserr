@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15002,
-  "last_updated": "2026-12-29T21:01:08.135Z",
+  "version": 15003,
+  "last_updated": "2026-12-29T21:01:12.578Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2Q0VN3sbRDPreUWmyw7JSb",
+      "title": "אני רואה אותה בדרך לגימנסיה",
+      "artist": "Iris & Ofer Portugaly, Miki Gavrielov",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:01:12.578Z"
+    },
     {
       "id": "1wF7Uu4T43s4EwkYIES1qJ",
       "title": "רכה כמו משי - אקוסטי",
