@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14820,
-  "last_updated": "2026-12-29T19:44:32.644Z",
+  "version": 14821,
+  "last_updated": "2026-12-29T19:44:37.935Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kOJSc29HG2Ap6CSOncW1Y",
+      "title": "גלי",
+      "artist": "Yermi Kaplan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:37.935Z"
+    },
     {
       "id": "42qD8hfbrmwNuqP7mQfC3X",
       "title": "אין יאוש בעולם כלל",
