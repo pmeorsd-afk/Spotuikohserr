@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14795,
-  "last_updated": "2026-12-29T19:42:38.468Z",
+  "version": 14797,
+  "last_updated": "2026-12-29T19:42:43.158Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6feSLWkHGvIg8AAY8PE4ZM",
+      "title": "I Drove All Night (DJ ReMix) (As Made Famous by Cyndi Lauper)",
+      "artist": "DJ Remix Factory",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:43.158Z"
+    },
+    {
+      "id": "2D5EO5doOmy1sDQRkvZI0k",
+      "title": "בפרק הבא",
+      "artist": "Bar Tzabary",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:43.158Z"
+    },
     {
       "id": "2SzCxX6M6vDwdEwnHDiTaY",
       "title": "Jesus to a Child",
