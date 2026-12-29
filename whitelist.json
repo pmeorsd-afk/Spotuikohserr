@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14970,
-  "last_updated": "2026-12-29T20:02:07.887Z",
+  "version": 14972,
+  "last_updated": "2026-12-29T20:02:13.031Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2aYHxnMF2umAavtgBvmkY1",
+      "title": "Thought I Was Dead (feat. ScHoolboy Q & Santigold)",
+      "artist": "Tyler, The Creator, ScHoolboy Q, Santigold",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:13.031Z"
+    },
+    {
+      "id": "2ajvusOxR5d9dxwvMf8zzp",
+      "title": "תחזיקי בי",
+      "artist": "Gadi Finegold, עדן אלבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:02:13.031Z"
+    },
     {
       "id": "7yLVCbfLqSVvPxmgERhWJX",
       "title": "חיכיתי לך שנים",
