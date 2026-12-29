@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14957,
-  "last_updated": "2026-12-29T19:58:14.719Z",
+  "version": 14959,
+  "last_updated": "2026-12-29T19:58:20.565Z",
   "artists": [
     {
       "id": "0KaNNL6snIphHXPR1S9aQd",
@@ -6942,6 +6942,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7oufeov2Bg9nyx8bLAQ8uA",
+      "title": "Been So Long",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:58:20.565Z"
+    },
+    {
+      "id": "3lPLvelGXeFbolR4PXiA5U",
+      "title": "אני שומע שוב",
+      "artist": "Nati Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:58:20.565Z"
+    },
     {
       "id": "5y5AkEON3hWGuPJgxUJObc",
       "title": "Nobody's Clown",
