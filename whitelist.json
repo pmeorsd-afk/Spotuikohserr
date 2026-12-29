@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14906,
-  "last_updated": "2026-12-29T19:52:38.202Z",
+  "version": 14907,
+  "last_updated": "2026-12-29T19:52:43.998Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "03ywPhoXRgbyy1zysGNmKE",
+      "title": "אל תהיי עצובה",
+      "artist": "דניאל חן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:52:43.998Z"
+    },
     {
       "id": "6cxXpUu74DIZlorvTWd82Z",
       "title": "חום יולי אוגוסט - Live",
