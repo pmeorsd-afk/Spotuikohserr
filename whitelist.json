@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14790,
-  "last_updated": "2026-12-29T19:42:20.709Z",
+  "version": 14792,
+  "last_updated": "2026-12-29T19:42:25.980Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4yA2SM7XCLkSgkBUSoZb5S",
+      "title": "Sing",
+      "artist": "Travis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:25.980Z"
+    },
+    {
+      "id": "3JlsrMO3w1Qg1IZr98beTD",
+      "title": "Luxury Life",
+      "artist": "Dj Marat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:42:25.980Z"
+    },
     {
       "id": "0FP36VBG2rMSkUD0Od3pCG",
       "title": "Easy on Me - Remastered 2024",
