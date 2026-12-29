@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14991,
-  "last_updated": "2026-12-29T20:31:05.495Z",
+  "version": 14992,
+  "last_updated": "2026-12-29T20:31:10.963Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2JvPJ8ydPuN2NhpH4oti6I",
+      "title": "Dance Hall Days",
+      "artist": "Wang Chung",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:31:10.963Z"
+    },
     {
       "id": "273uCXd7NPrInaiNqtkOrA",
       "title": "Tarzan Boy",
