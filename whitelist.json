@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14817,
-  "last_updated": "2026-12-29T19:44:21.492Z",
+  "version": 14818,
+  "last_updated": "2026-12-29T19:44:27.217Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6IAuH3hgTRpUUdmOGubXGS",
+      "title": "Can I Call You Rose?",
+      "artist": "Thee Sacred Souls",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:27.217Z"
+    },
     {
       "id": "0W7X1iY78wrduyuKUH5awq",
       "title": "שאגת טדי | מחרוזת אוהדי בית״ר",
