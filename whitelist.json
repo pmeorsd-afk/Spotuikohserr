@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14802,
-  "last_updated": "2026-12-29T19:42:57.084Z",
+  "version": 14805,
+  "last_updated": "2026-12-29T19:43:01.753Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3OsZ6dNKobE6CLloaUrYo3",
+      "title": "What's Up - Groove Coverage Remix Edit",
+      "artist": "Max Deejay, DJ Miko",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:01.753Z"
+    },
+    {
+      "id": "7oMwdruQ3TZAHKBhamsvPt",
+      "title": "Maniac (A.R. Remix)",
+      "artist": "Lawrence",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:01.753Z"
+    },
+    {
+      "id": "7lACD0w1OF2TIizLSBQbX3",
+      "title": "The Winner Takes It All - Remix",
+      "artist": "Mixologia",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:43:01.753Z"
+    },
     {
       "id": "5kpvIPJAjlrBNCa8KbAlHM",
       "title": "Give Me Everything - R.P. Remix",
