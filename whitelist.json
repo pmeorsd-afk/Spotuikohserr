@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14815,
-  "last_updated": "2026-12-29T19:44:16.064Z",
+  "version": 14817,
+  "last_updated": "2026-12-29T19:44:21.492Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0W7X1iY78wrduyuKUH5awq",
+      "title": "שאגת טדי | מחרוזת אוהדי בית״ר",
+      "artist": "עומרי זליג OMRI ZELIG",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:21.492Z"
+    },
+    {
+      "id": "3GGCj07gDMyNoazFzBxSVA",
+      "title": "SONAR",
+      "artist": "Housenatic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:44:21.492Z"
+    },
     {
       "id": "5uzZpr1dOZPVYHCyrneqY2",
       "title": "Jahbulam",
