@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 14945,
-  "last_updated": "2026-12-29T19:57:30.779Z",
+  "version": 14948,
+  "last_updated": "2026-12-29T19:57:36.168Z",
   "artists": [
+    {
+      "id": "5hn003Gg6xKKbVKHSZ8OCQ",
+      "canonical_name": "בערי הירשמן",
+      "aliases": [
+        "בערי הירשמן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:36.168Z"
+    },
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
       "canonical_name": "להקת מעגלים",
@@ -6909,6 +6920,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0yuAWlxq59xT3agQ965OxE",
+      "title": "Sunsetz",
+      "artist": "Cigarettes After Sex",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:36.168Z"
+    },
+    {
+      "id": "4xKxELh91LwoFpV7Gq5jwC",
+      "title": "מי כמוך",
+      "artist": "בערי הירשמן, Ahrele Samet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:36.168Z"
+    },
     {
       "id": "6gDaaBVfxp5n735AmPCn9R",
       "title": "זר כיסופים",
