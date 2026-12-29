@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14778,
-  "last_updated": "2026-12-29T19:41:50.757Z",
+  "version": 14781,
+  "last_updated": "2026-12-29T19:41:55.825Z",
   "artists": [
     {
       "id": "0QBrF7hJMWG74KbLRFOlYD",
@@ -6887,6 +6887,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qnjluxK6dyYIMWTZv2LOb",
+      "title": "Bou Nirkod",
+      "artist": "Michoel Pruzansky",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:55.825Z"
+    },
+    {
+      "id": "5F9rTHXFqm56Gyo6RCCVKJ",
+      "title": "Shine - Freemasons Radio",
+      "artist": "Luther Vandross, Freemasons",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:55.825Z"
+    },
+    {
+      "id": "6YfIfLUAYDYRPZBQdGfPOP",
+      "title": "קיץ עצוב",
+      "artist": "רואי אדם",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:41:55.825Z"
+    },
     {
       "id": "5EhAJdZCsTNlmBiHpxxzkq",
       "title": "Ascension",
