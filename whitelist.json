@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14944,
-  "last_updated": "2026-12-29T19:57:25.127Z",
+  "version": 14945,
+  "last_updated": "2026-12-29T19:57:30.779Z",
   "artists": [
     {
       "id": "5gjOsOdrXIili4iXOeAdoZ",
@@ -6909,6 +6909,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gDaaBVfxp5n735AmPCn9R",
+      "title": "זר כיסופים",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T19:57:30.779Z"
+    },
     {
       "id": "5yMyLZu4wPvWcbLFiRhYVM",
       "title": "Empty Spaces",
