@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14992,
-  "last_updated": "2026-12-29T20:31:10.963Z",
+  "version": 14993,
+  "last_updated": "2026-12-29T20:50:15.562Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6xs4VRBmOJncxEf2TGpxwm",
+      "title": "תירוצים",
+      "artist": "טליסמאן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:50:15.562Z"
+    },
     {
       "id": "2JvPJ8ydPuN2NhpH4oti6I",
       "title": "Dance Hall Days",
