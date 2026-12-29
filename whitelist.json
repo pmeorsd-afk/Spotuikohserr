@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15005,
-  "last_updated": "2026-12-29T21:09:40.261Z",
+  "version": 15006,
+  "last_updated": "2026-12-29T21:14:42.983Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:sTXAA96W1Ww",
+      "title": "תחזור (Tachzor)",
+      "artist": "עידן רייכל, Roni Dalumi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T21:14:42.983Z"
+    },
     {
       "id": "1phlsiYN78TTUStvoEzoOQ",
       "title": "מחפש את הכיוון - אקוסטי",
