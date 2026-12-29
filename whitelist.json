@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 14986,
-  "last_updated": "2026-12-29T20:02:54.346Z",
+  "version": 14987,
+  "last_updated": "2026-12-29T20:27:51.418Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1EPi3TSB6vGbGQ4IHVpxco",
+      "title": "AVANGARD - Slowed",
+      "artist": "LONOWN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-29T20:27:51.418Z"
+    },
     {
       "id": "0cXStNML1X6nD43psyEUhy",
       "title": "KILLERS FROM THE NORTHSIDE",
