@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15282,
-  "last_updated": "2026-12-30T17:35:02.165Z",
+  "version": 15283,
+  "last_updated": "2026-12-30T17:35:13.291Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7FQnekg3bDNXwC3io9ebGl",
+      "title": "My Fight Song",
+      "artist": "GrizzleyChimp",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:13.291Z"
+    },
     {
       "id": "63GLN4rCURCaSnF8ni33Ui",
       "title": "שעת סיפור עם סבא אורי (סקיט)",
