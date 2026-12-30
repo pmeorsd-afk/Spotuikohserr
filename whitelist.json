@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15219,
-  "last_updated": "2026-12-30T17:24:15.254Z",
+  "version": 15220,
+  "last_updated": "2026-12-30T17:24:29.467Z",
   "artists": [
+    {
+      "id": "34jheSvHNb5gEOybnNoO0Z",
+      "canonical_name": "Shneor Navon",
+      "aliases": [
+        "Shneor Navon"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:29.467Z"
+    },
     {
       "id": "4HlXcSNDE6qSsJLpUGZZ2v",
       "canonical_name": "Shirasa - שירתא",
