@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15100,
-  "last_updated": "2026-12-30T07:59:48.595Z",
+  "version": 15101,
+  "last_updated": "2026-12-30T07:59:53.132Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Klq6eQjmwh7KSaT4P0Odm",
+      "title": "ברית עולם",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:53.132Z"
+    },
     {
       "id": "7LadSLwlR3G7uVfGMPKNyv",
       "title": "מנגינות רקע לסקירה",
