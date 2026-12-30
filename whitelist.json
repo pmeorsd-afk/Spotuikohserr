@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15245,
-  "last_updated": "2026-12-30T17:30:04.560Z",
+  "version": 15247,
+  "last_updated": "2026-12-30T17:30:10.273Z",
   "artists": [
     {
       "id": "1c9BdRSZi8bYU5ltNwMKpV",
@@ -7206,6 +7206,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:CjyGcJUN46c",
+      "title": "החזן העולמי יצחק מאיר הלפגוט בקונצרט חזנות - תור פלוס שבת שירה וחזנות",
+      "artist": "Tour Plus-תור פלוס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:10.273Z"
+    },
+    {
+      "id": "3ysM3dAG51A0zvxv1ToG9r",
+      "title": "יש בך",
+      "artist": "משתתפי הפסטיגל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:10.273Z"
+    },
     {
       "id": "4pCEueB6H48Ge1vPEecj3b",
       "title": "Geri Ver",
