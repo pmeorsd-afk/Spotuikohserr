@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15182,
-  "last_updated": "2026-12-30T12:51:04.383Z",
+  "version": 15183,
+  "last_updated": "2026-12-30T12:51:09.692Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7qGTqLLIHXStOkmnSkZAbY",
+      "title": "Serotonin",
+      "artist": "Tom Walker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:51:09.692Z"
+    },
     {
       "id": "4Sqjy8Zu1qMWxU1ozfsGMs",
       "title": "מוד (MOOD)",
