@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15084,
-  "last_updated": "2026-12-30T07:59:14.560Z",
+  "version": 15087,
+  "last_updated": "2026-12-30T07:59:19.041Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0gc7eNWWRvRIIfIxPv7XzR",
+      "title": "אהובת הספן",
+      "artist": "David D'Or, Habrera Hativeet, Shlomo Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:19.041Z"
+    },
+    {
+      "id": "1NTzmzdyvIWgu1aYTGedtJ",
+      "title": "Love Rehab (Dun Dun)",
+      "artist": "Issac Frank, Mae Hill",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:19.041Z"
+    },
+    {
+      "id": "2GSmLzxalbMbuYx1PkSnQi",
+      "title": "זמן אהבה",
+      "artist": "David D'Or, Ehud Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:19.041Z"
+    },
     {
       "id": "3l1qhqzzwa3tnEIXfQAIlB",
       "title": "הומסיק",
