@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15178,
-  "last_updated": "2026-12-30T12:50:53.826Z",
+  "version": 15181,
+  "last_updated": "2026-12-30T12:50:59.250Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:_9wKi1keg8g",
+      "title": "Thank You For Loving Me (Acoustic Version)",
+      "artist": "Bon Jovi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:59.250Z"
+    },
+    {
+      "id": "youtube:SRvCvsRp5ho",
+      "title": "Wanted Dead Or Alive (Official Music Video)",
+      "artist": "Bon Jovi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:59.250Z"
+    },
+    {
+      "id": "youtube:qF3D2oiy6YA",
+      "title": "We Weren't Born To Follow",
+      "artist": "Bon Jovi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:59.250Z"
+    },
     {
       "id": "youtube:uCg2BoKiuOM",
       "title": "Have A Nice Day",
