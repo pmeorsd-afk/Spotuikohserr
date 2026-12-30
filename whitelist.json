@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15345,
-  "last_updated": "2026-12-30T18:29:43.191Z",
+  "version": 15346,
+  "last_updated": "2026-12-30T19:31:48.289Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gLU8J94jXBAMOBwL15V14",
+      "title": "GOTHAM CITY",
+      "artist": "LAJA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:31:48.289Z"
+    },
     {
       "id": "1tXKc8Djw0F8KSAtla3uAM",
       "title": "Gotta Be Cool - Extended",
