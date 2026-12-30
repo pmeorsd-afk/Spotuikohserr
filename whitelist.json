@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15113,
-  "last_updated": "2026-12-30T08:16:08.777Z",
+  "version": 15115,
+  "last_updated": "2026-12-30T08:16:23.123Z",
   "artists": [
+    {
+      "id": "3ygsNPKB4FF6ZTaB7eJ0Iv",
+      "canonical_name": "משה מנדלוביץ",
+      "aliases": [
+        "משה מנדלוביץ"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:23.123Z"
+    },
+    {
+      "id": "0FQd9u5miqD0dy5tC4qKXq",
+      "canonical_name": "לוי לפקוביץ",
+      "aliases": [
+        "לוי לפקוביץ"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:23.123Z"
+    },
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
       "canonical_name": "Shimon Moskowitz",
