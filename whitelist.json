@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15253,
-  "last_updated": "2026-12-30T17:30:33.841Z",
+  "version": 15256,
+  "last_updated": "2026-12-30T17:30:44.890Z",
   "artists": [
     {
       "id": "56aNUpxph4CdF6U7cmdfTs",
@@ -7217,6 +7217,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "62Wf2fR2nQcuJ87vePTjKY",
+      "title": "Velvet Banners",
+      "artist": "Medieval Fantasy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:44.890Z"
+    },
+    {
+      "id": "2ltpz0N6g4A7TwwLFk9biF",
+      "title": "Cure (VIVINOS - ALNST Original Soundtrack Part.7)",
+      "artist": "AKUGETSU, PARK BYEONG HOON",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:44.890Z"
+    },
+    {
+      "id": "4Ey0LK1HzksUqm9JLzzKuD",
+      "title": "One Day",
+      "artist": "Tate McRae",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:44.890Z"
+    },
     {
       "id": "3M86H6MtG19fppBKFz5sBA",
       "title": "Keys Waited Beside the Empty Glass",
