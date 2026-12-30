@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15165,
-  "last_updated": "2026-12-30T12:50:13.762Z",
+  "version": 15166,
+  "last_updated": "2026-12-30T12:50:18.938Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cPCBqMHx2fbEyN1bkcqhH",
+      "title": "Nigun L'shabbos V'yom tov lll",
+      "artist": "Shua Katzman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:18.938Z"
+    },
     {
       "id": "1ZiN3wseympSLDIFkaWHHC",
       "title": "Give Me Love (Give Me Peace on Earth)",
