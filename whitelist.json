@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15377,
-  "last_updated": "2026-12-30T19:33:04.699Z",
+  "version": 15379,
+  "last_updated": "2026-12-30T21:27:04.548Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:IEK-YJQb_PU",
+      "title": "בא לי",
+      "artist": "ששון איפרם שאולוב, משה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:04.548Z"
+    },
+    {
+      "id": "57yL3161hUMuw06zzzUCHi",
+      "title": "Doubt",
+      "artist": "Twenty One Pilots",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:04.548Z"
+    },
     {
       "id": "1D7WdVMO6DikWAzYNBPOeL",
       "title": "Like a Prayer - Techno Mix",
