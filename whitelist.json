@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15212,
-  "last_updated": "2026-12-30T17:22:46.790Z",
+  "version": 15213,
+  "last_updated": "2026-12-30T17:23:22.379Z",
   "artists": [
     {
       "id": "33r1QgY7eFtEpYVkYUlHku",
@@ -7074,6 +7074,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6vhid1a0q9PyanPdQzyejd",
+      "title": "Speakeasy Heartbeat",
+      "artist": "Blackwater Groove",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:23:22.379Z"
+    },
     {
       "id": "5ORMXdhl5QpZXGPZamKb4o",
       "title": "Nihavent Oriental",
