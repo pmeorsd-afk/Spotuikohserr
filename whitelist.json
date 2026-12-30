@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15008,
-  "last_updated": "2026-12-29T21:14:46.841Z",
+  "version": 15009,
+  "last_updated": "2026-12-30T07:56:10.383Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "55e9vBJvI8FdU0DRDgfmfk",
+      "title": "אני מנגן",
+      "artist": "Uzi Hitman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:10.383Z"
+    },
     {
       "id": "7J6aaddKZAGfJSBM8Ur5es",
       "title": "תמיד יחכו לך",
