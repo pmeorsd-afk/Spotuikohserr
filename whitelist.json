@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15116,
-  "last_updated": "2026-12-30T08:17:01.237Z",
+  "version": 15117,
+  "last_updated": "2026-12-30T08:44:08.596Z",
   "artists": [
+    {
+      "id": "2ig6MiWM1qSfyNfprwvJo6",
+      "canonical_name": "אהרל'ה נחשוני",
+      "aliases": [
+        "אהרל'ה נחשוני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:44:08.596Z"
+    },
     {
       "id": "3ygsNPKB4FF6ZTaB7eJ0Iv",
       "canonical_name": "משה מנדלוביץ",
