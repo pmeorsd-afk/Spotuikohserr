@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15269,
-  "last_updated": "2026-12-30T17:34:33.091Z",
+  "version": 15270,
+  "last_updated": "2026-12-30T17:34:40.404Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "49m6yJ7M4qU66GtlAOX7lp",
+      "title": "Kendimi Kaybediyorum",
+      "artist": "ANIL ÖZGEN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:40.404Z"
+    },
     {
       "id": "6Lsh9eKYxBoUgF3WSbsRX1",
       "title": "Martı",
