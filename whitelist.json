@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15220,
-  "last_updated": "2026-12-30T17:24:29.467Z",
+  "version": 15222,
+  "last_updated": "2026-12-30T17:24:34.350Z",
   "artists": [
+    {
+      "id": "0y2URDnZZFQU11T8lhGdIP",
+      "canonical_name": "Avi Piamenta",
+      "aliases": [
+        "Avi Piamenta"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:34.350Z"
+    },
+    {
+      "id": "2uWBms1B4HTFNL6tTtQsyD",
+      "canonical_name": "Mendy Chanin",
+      "aliases": [
+        "Mendy Chanin"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:34.350Z"
+    },
     {
       "id": "34jheSvHNb5gEOybnNoO0Z",
       "canonical_name": "Shneor Navon",
