@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15094,
-  "last_updated": "2026-12-30T07:59:29.241Z",
+  "version": 15095,
+  "last_updated": "2026-12-30T07:59:34.214Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1J3OmWoLweRgS3QnBawS8R",
+      "title": "רק מספר",
+      "artist": "Jimbo J",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:34.214Z"
+    },
     {
       "id": "6EtoKA8QUAAegeWBO9zJrC",
       "title": "Nihavent Saz Semaisi",
