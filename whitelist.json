@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15322,
-  "last_updated": "2026-12-30T18:28:56.928Z",
+  "version": 15324,
+  "last_updated": "2026-12-30T18:29:01.802Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:ppLQaaAQmrk",
+      "title": "\"מלכה שלי\"",
+      "artist": "ששון איפרם שאולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:01.802Z"
+    },
+    {
+      "id": "3ff93VTp2DBbNnDEsAW8Cm",
+      "title": "SEVMEYİ DENEMEDİN",
+      "artist": "BLOK3",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:01.802Z"
+    },
     {
       "id": "youtube:Y8Qbvb7uN7g",
       "title": "איתי לוי - שורדים אהבה | Itay Levi - Sordim Hahava",
