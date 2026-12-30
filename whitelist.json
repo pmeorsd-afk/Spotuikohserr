@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15257,
-  "last_updated": "2026-12-30T17:31:13.920Z",
+  "version": 15258,
+  "last_updated": "2026-12-30T17:31:35.954Z",
   "artists": [
+    {
+      "id": "0Sctok0Xgrn39g44dYEmGK",
+      "canonical_name": "ינון אהרוני",
+      "aliases": [
+        "ינון אהרוני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:31:35.954Z"
+    },
     {
       "id": "03IENd5pogc4cUBFZMHDRT",
       "canonical_name": "Petachya Spolter",
