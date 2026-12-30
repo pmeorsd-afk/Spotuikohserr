@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15235,
-  "last_updated": "2026-12-30T17:26:00.623Z",
+  "version": 15237,
+  "last_updated": "2026-12-30T17:26:05.030Z",
   "artists": [
     {
       "id": "1gIm6OItijEIjmfVIkeEHx",
@@ -7195,6 +7195,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WVzv7EH1DeNHH66xhSdCj",
+      "title": "Shakli Habetek",
+      "artist": "Hamada Nashawaty",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:26:05.030Z"
+    },
+    {
+      "id": "5WRttCP71gqWn4RXvFHUgX",
+      "title": "למה לי לקחת ללב",
+      "artist": "ניצן עין הבר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:26:05.030Z"
+    },
     {
       "id": "7kf8GXRqWWnZ6NT8uIq5VV",
       "title": "Yüksek Dağlara Doğru",
