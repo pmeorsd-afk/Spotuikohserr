@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15038,
-  "last_updated": "2026-12-30T07:57:17.721Z",
+  "version": 15039,
+  "last_updated": "2026-12-30T07:57:22.829Z",
   "artists": [
     {
       "id": "5Uin3aafhgAluWFXJvUhG6",
@@ -6975,15 +6975,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "3xm4SaoX04FGozo35fxfMv",
-      "title": "אני נקי",
-      "artist": "נירה רבינוביץ",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-30T07:57:17.721Z"
-    },
     {
       "id": "0sYMBqWiB8sqweHSDrmG8u",
       "title": "פרת משה רבנו",
