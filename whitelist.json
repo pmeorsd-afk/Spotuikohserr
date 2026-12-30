@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15225,
-  "last_updated": "2026-12-30T17:25:09.387Z",
+  "version": 15226,
+  "last_updated": "2026-12-30T17:25:19.340Z",
   "artists": [
+    {
+      "id": "4rLKrgGhQWS8SqFvaSrKBy",
+      "canonical_name": "Shira Choir",
+      "aliases": [
+        "Shira Choir"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:19.340Z"
+    },
     {
       "id": "6bOBqso3m8HUX11LySGY5c",
       "canonical_name": "Sababa Band",
