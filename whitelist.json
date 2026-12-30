@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15190,
-  "last_updated": "2026-12-30T12:51:38.246Z",
+  "version": 15191,
+  "last_updated": "2026-12-30T13:18:10.125Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4qcYb3pQTNSK1CRjpY9gQE",
+      "title": "Tzomo (Arr. for String Quartet)",
+      "artist": "Israel Edelson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T13:18:10.125Z"
+    },
     {
       "id": "youtube:bY3vXr7fm8k",
       "title": "It's My Life",
