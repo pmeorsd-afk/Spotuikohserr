@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15306,
-  "last_updated": "2026-12-30T17:36:13.634Z",
+  "version": 15311,
+  "last_updated": "2026-12-30T17:36:18.543Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6H1fzzgkTo8fPEaeDB4LHv",
+      "title": "Trap Hymnal",
+      "artist": "Shad-Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:18.543Z"
+    },
+    {
+      "id": "63jXAWemvinkEIvezsQ99Y",
+      "title": "Canticum Vesperi",
+      "artist": "Tristeria",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:18.543Z"
+    },
+    {
+      "id": "41MUg4TRs7nOX8QThEsMcR",
+      "title": "Pursuer Hollow Knight Silksong Sea of Sorrow Ost Theme Music",
+      "artist": "Burma Bergamo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:18.543Z"
+    },
+    {
+      "id": "77txMVVegn3x2xcuIYBkrc",
+      "title": "Pick N Roll",
+      "artist": "Spence Lee, Big Blake",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:18.543Z"
+    },
+    {
+      "id": "73rNK8ENtjE5bIy5iDFHLt",
+      "title": "Holly Thorn",
+      "artist": "MAmeLLe",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:18.543Z"
+    },
     {
       "id": "4rLpoYY4aFb8AfQvENqxJ1",
       "title": "Awoke",
