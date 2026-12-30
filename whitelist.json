@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15321,
-  "last_updated": "2026-12-30T18:28:51.904Z",
+  "version": 15322,
+  "last_updated": "2026-12-30T18:28:56.928Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Y8Qbvb7uN7g",
+      "title": "איתי לוי - שורדים אהבה | Itay Levi - Sordim Hahava",
+      "artist": "איתי לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:28:56.928Z"
+    },
     {
       "id": "42Ru0DQVLTlz8KjPXbqRJR",
       "title": "Liyot Yeoudi",
