@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15073,
-  "last_updated": "2026-12-30T07:58:53.424Z",
+  "version": 15074,
+  "last_updated": "2026-12-30T07:58:58.860Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2PFIZFcGry0po3ZfRZkzKc",
+      "title": "Hysteria",
+      "artist": "Def Leppard",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:58.860Z"
+    },
     {
       "id": "48lkLcxq7wFjwy6PtytEMe",
       "title": "חוזה בנשמה",
