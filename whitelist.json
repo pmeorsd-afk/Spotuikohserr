@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15009,
-  "last_updated": "2026-12-30T07:56:10.383Z",
+  "version": 15011,
+  "last_updated": "2026-12-30T07:56:15.954Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4eJM77BJ4YyvzvPx8iWftb",
+      "title": "ברבאבא",
+      "artist": "ציפי שביט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:15.954Z"
+    },
+    {
+      "id": "2YhsnvLASY4ypm87O78zHD",
+      "title": "Kareiv",
+      "artist": "Yitzchok Honig יצחק האניג, Sruly Altman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:15.954Z"
+    },
     {
       "id": "55e9vBJvI8FdU0DRDgfmfk",
       "title": "אני מנגן",
