@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15133,
-  "last_updated": "2026-12-30T10:05:01.240Z",
+  "version": 15136,
+  "last_updated": "2026-12-30T10:05:06.628Z",
   "artists": [
+    {
+      "id": "6waw90GXk1TPGCcN42nfiA",
+      "canonical_name": "Isaac Honig",
+      "aliases": [
+        "Isaac Honig"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:06.628Z"
+    },
     {
       "id": "2ig6MiWM1qSfyNfprwvJo6",
       "canonical_name": "אהרל'ה נחשוני",
@@ -7019,6 +7030,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5fy4vfEtv6lzqLx2Mt7stF",
+      "title": "It's a Sin - 2018 Remaster",
+      "artist": "Pet Shop Boys",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:06.628Z"
+    },
+    {
+      "id": "3Hya20ZNnlLzGLCpzJR6bv",
+      "title": "I'm Your Boogie Man",
+      "artist": "KC & The Sunshine Band",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:06.628Z"
+    },
     {
       "id": "09Mb3uVnVmFCmm2uTSmVfU",
       "title": "Scene One: Regression",
