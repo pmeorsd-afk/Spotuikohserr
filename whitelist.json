@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15346,
-  "last_updated": "2026-12-30T19:31:48.289Z",
+  "version": 15349,
+  "last_updated": "2026-12-30T19:31:54.548Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2rhmjUU57blXd38ket5gNE",
+      "title": "Water",
+      "artist": "Marlon Hoffstadt, Niko Rubio",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:31:54.548Z"
+    },
+    {
+      "id": "7wl0LtPHqc4ZwvEPEN7HKq",
+      "title": "הכל מלמעלה",
+      "artist": "Subliminal, Gad Elbaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:31:54.548Z"
+    },
+    {
+      "id": "1hRXKFYtb95um6dVuNkNPE",
+      "title": "אור החיים",
+      "artist": "בניה ברבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:31:54.548Z"
+    },
     {
       "id": "6gLU8J94jXBAMOBwL15V14",
       "title": "GOTHAM CITY",
