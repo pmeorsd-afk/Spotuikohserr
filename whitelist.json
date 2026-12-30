@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15335,
-  "last_updated": "2026-12-30T18:29:26.726Z",
+  "version": 15339,
+  "last_updated": "2026-12-30T18:29:32.234Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Ie6hgTV2zARc4z77ohKZi",
+      "title": "הטבעת נפלה",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:32.234Z"
+    },
+    {
+      "id": "2ySe0QAUGAT0UL3fLeXfZN",
+      "title": "Gitme Kal",
+      "artist": "Kaelurê",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:32.234Z"
+    },
+    {
+      "id": "3gMdGWnC6VSJ08grtvDOTP",
+      "title": "Sol Yanım",
+      "artist": "Erkan Yesilyurt",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:32.234Z"
+    },
+    {
+      "id": "6ZJcA9K3glWpS99CnfrvPl",
+      "title": "Yangınlara Doğdu Güneş",
+      "artist": "Emre Fel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:32.234Z"
+    },
     {
       "id": "7gD3MDEe6q5xDzmTq3HYq4",
       "title": "Kimsesiz Yâr",
