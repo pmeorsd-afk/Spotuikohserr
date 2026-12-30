@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15011,
-  "last_updated": "2026-12-30T07:56:15.954Z",
+  "version": 15012,
+  "last_updated": "2026-12-30T07:56:38.596Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0dTDQ5a34LqYqqPgFPckO1",
+      "title": "אני",
+      "artist": "Effi Ben Israel, Uzi Hitman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:38.596Z"
+    },
     {
       "id": "4eJM77BJ4YyvzvPx8iWftb",
       "title": "ברבאבא",
