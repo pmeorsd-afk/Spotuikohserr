@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15053,
-  "last_updated": "2026-12-30T07:58:01.031Z",
+  "version": 15054,
+  "last_updated": "2026-12-30T07:58:15.972Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,15 +6986,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "6DL1iRaHuLbGrK8ij7pcNa",
-      "title": "ריקוד עצי הגן",
-      "artist": "Yaffa Yarkoni",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-30T07:58:01.031Z"
-    },
     {
       "id": "09pCPJBwNiJmm2Gp88S8la",
       "title": "מי זה מסתתר",
