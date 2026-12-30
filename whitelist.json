@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15206,
-  "last_updated": "2026-12-30T17:22:33.607Z",
+  "version": 15212,
+  "last_updated": "2026-12-30T17:22:46.790Z",
   "artists": [
+    {
+      "id": "33r1QgY7eFtEpYVkYUlHku",
+      "canonical_name": "Boris Savchuk",
+      "aliases": [
+        "Boris Savchuk"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
     {
       "id": "4i4bFvmrHlkchdwrlYlqUh",
       "canonical_name": "Chayala Neuhaus",
@@ -7063,6 +7074,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ORMXdhl5QpZXGPZamKb4o",
+      "title": "Nihavent Oriental",
+      "artist": "Nicos",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
+    {
+      "id": "2N8jIpNMutjwnt50OroVVL",
+      "title": "Dennis Rodman (feat. Tyga)",
+      "artist": "A$AP Ferg, Tyga",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
+    {
+      "id": "0Wm1dOSFzZJOrvrvr1cnQK",
+      "title": "All Day",
+      "artist": "Tilden Parc",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
+    {
+      "id": "1e5SBUMJfQ9Mx3Zk0OXZmg",
+      "title": "אפר ואבק - Remastered",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
+    {
+      "id": "3vlJhFR4zy5vK633NCgAiD",
+      "title": "Curve Ball",
+      "artist": "Xavy Rusan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:46.790Z"
+    },
     {
       "id": "1C6iCY3EQeTlfcnnEcKwTC",
       "title": "Armud",
