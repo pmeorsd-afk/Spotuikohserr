@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15158,
-  "last_updated": "2026-12-30T12:49:04.531Z",
+  "version": 15160,
+  "last_updated": "2026-12-30T12:49:08.760Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3S8jK1mGzQi24ilFb45DAZ",
+      "title": "Lonely (with benny blanco)",
+      "artist": "Justin Bieber, benny blanco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:49:08.760Z"
+    },
+    {
+      "id": "7db6RON60tWzdrOy7kx5fv",
+      "title": "Tzomo Lcho Nafshi",
+      "artist": "Richard W Samuels",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:49:08.760Z"
+    },
     {
       "id": "5W8HXMOMLtXLz0RGKUtnlZ",
       "title": "Last One Standing (feat. Polo G, Mozzy & Eminem) - From Venom: Let There Be Carnage",
