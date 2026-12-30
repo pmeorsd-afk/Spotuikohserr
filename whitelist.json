@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15301,
-  "last_updated": "2026-12-30T17:36:03.254Z",
+  "version": 15304,
+  "last_updated": "2026-12-30T17:36:08.064Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5MDt8nzv2O62rIDlwGYQWO",
+      "title": "Water Finds a Way",
+      "artist": "Dynamedion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:08.064Z"
+    },
+    {
+      "id": "1XlDEv3Z4TE9xKAQtGW3Kk",
+      "title": "מעצב לשמחה",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:08.064Z"
+    },
+    {
+      "id": "3uZugyZkVv7L1okkFKBNSY",
+      "title": "She Lives in a Castle",
+      "artist": "DREAM ALLIANCE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:08.064Z"
+    },
     {
       "id": "2PLqaZFfEtq3QiUzElMf5D",
       "title": "Hellbound Holler",
