@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15043,
-  "last_updated": "2026-12-30T07:57:32.856Z",
+  "version": 15044,
+  "last_updated": "2026-12-30T07:57:37.492Z",
   "artists": [
     {
       "id": "5Uin3aafhgAluWFXJvUhG6",
@@ -6975,6 +6975,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ZdE8YpHP9ZzQnXqY0F46x",
+      "title": "Anovim",
+      "artist": "Shimon Moskowitz, Mordechai Ben David, The Shira Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:37.492Z"
+    },
     {
       "id": "2cqx9W8WHDZx7N9ar932en",
       "title": "לפילה יש נזלת",
