@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15247,
-  "last_updated": "2026-12-30T17:30:10.273Z",
+  "version": 15249,
+  "last_updated": "2026-12-30T17:30:16.909Z",
   "artists": [
     {
       "id": "1c9BdRSZi8bYU5ltNwMKpV",
@@ -7206,6 +7206,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sWEoaJVrbp8Ef2je3qlad",
+      "title": "Constantinople",
+      "artist": "Can Atilla",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:16.909Z"
+    },
+    {
+      "id": "1ADpL67fmiAlIORwEpuP9C",
+      "title": "Sky",
+      "artist": "Tiberio Gracco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:16.909Z"
+    },
     {
       "id": "youtube:CjyGcJUN46c",
       "title": "החזן העולמי יצחק מאיר הלפגוט בקונצרט חזנות - תור פלוס שבת שירה וחזנות",
