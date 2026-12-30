@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15299,
-  "last_updated": "2026-12-30T17:35:46.700Z",
+  "version": 15300,
+  "last_updated": "2026-12-30T17:35:52.198Z",
   "artists": [
+    {
+      "id": "2iD5k9G8Nl4TMUsmQLaiKH",
+      "canonical_name": "Yossi Rodal",
+      "aliases": [
+        "Yossi Rodal"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:52.198Z"
+    },
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
       "canonical_name": "Yisroel Laub",
