@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15243,
-  "last_updated": "2026-12-30T17:29:42.092Z",
+  "version": 15244,
+  "last_updated": "2026-12-30T17:29:47.907Z",
   "artists": [
+    {
+      "id": "1c9BdRSZi8bYU5ltNwMKpV",
+      "canonical_name": "ישיבת שערי דעת",
+      "aliases": [
+        "ישיבת שערי דעת"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:29:47.907Z"
+    },
     {
       "id": "1gIm6OItijEIjmfVIkeEHx",
       "canonical_name": "Kippalive",
