@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15224,
-  "last_updated": "2026-12-30T17:25:04.150Z",
+  "version": 15225,
+  "last_updated": "2026-12-30T17:25:09.387Z",
   "artists": [
+    {
+      "id": "6bOBqso3m8HUX11LySGY5c",
+      "canonical_name": "Sababa Band",
+      "aliases": [
+        "Sababa Band"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:09.387Z"
+    },
     {
       "id": "25ap5b69f1jKXxnzJcpChd",
       "canonical_name": "קלניא",
