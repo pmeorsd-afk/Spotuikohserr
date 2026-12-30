@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15229,
-  "last_updated": "2026-12-30T17:25:29.868Z",
+  "version": 15230,
+  "last_updated": "2026-12-30T17:25:41.770Z",
   "artists": [
+    {
+      "id": "1gIm6OItijEIjmfVIkeEHx",
+      "canonical_name": "Kippalive",
+      "aliases": [
+        "Kippalive"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:41.770Z"
+    },
     {
       "id": "6391vZjXMcgjVVRbTjjbBQ",
       "canonical_name": "Simcha Leiner",
