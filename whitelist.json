@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15105,
-  "last_updated": "2026-12-30T08:00:03.314Z",
+  "version": 15108,
+  "last_updated": "2026-12-30T08:00:08.278Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Mzf55QDNX5H6I9UqrM8gR",
+      "title": "תרקוד - גרסת שלמה והאנדלוסים",
+      "artist": "Shlomo Artzi, התזמורת האנדלוסית הישראלית אשדוד, Patrick Sebag",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:00:08.278Z"
+    },
+    {
+      "id": "2YxrLqrR7crzcQCuX08P5q",
+      "title": "Really Wanna Be With You",
+      "artist": "Durand Jones & The Indications, Durand Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:00:08.278Z"
+    },
+    {
+      "id": "2AHZICZHpwfW0jGQnNUUlW",
+      "title": "Don't Worry (with Ray Dalton) - Radio Edit",
+      "artist": "Madcon, Ray Dalton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:00:08.278Z"
+    },
     {
       "id": "25Tzr0Q9Fpyc5IfYub6ht0",
       "title": "לא טוב היות האדם לבדו",
