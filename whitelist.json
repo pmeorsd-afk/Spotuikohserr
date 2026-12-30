@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15087,
-  "last_updated": "2026-12-30T07:59:19.041Z",
+  "version": 15092,
+  "last_updated": "2026-12-30T07:59:23.751Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6DZQNXZf3Ebc0EKwKmyqiN",
+      "title": "הלב יודע",
+      "artist": "David D'Or, Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:23.751Z"
+    },
+    {
+      "id": "21Hv5ADsTwUNzzvYanOAj3",
+      "title": "יש לך",
+      "artist": "Shlomi Shabat",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:23.751Z"
+    },
+    {
+      "id": "32q5jL4gY8SBUVAFy0bSUv",
+      "title": "נר על החלון",
+      "artist": "Stella Maris",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:23.751Z"
+    },
+    {
+      "id": "5LSjqM4TSdVVTI5XfF9yU5",
+      "title": "תנו לגדול בשקט",
+      "artist": "Shlomi Shabat, Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:23.751Z"
+    },
+    {
+      "id": "3ekyM2RKssRCbqVhrVt2R0",
+      "title": "Hello My Name Is",
+      "artist": "Kyle Hume",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:23.751Z"
+    },
     {
       "id": "0gc7eNWWRvRIIfIxPv7XzR",
       "title": "אהובת הספן",
