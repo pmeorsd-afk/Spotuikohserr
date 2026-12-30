@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15237,
-  "last_updated": "2026-12-30T17:26:05.030Z",
+  "version": 15239,
+  "last_updated": "2026-12-30T17:26:10.355Z",
   "artists": [
     {
       "id": "1gIm6OItijEIjmfVIkeEHx",
@@ -7195,6 +7195,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5GPIDX1qqjdrtpyMHehLfT",
+      "title": "גן של שושנים",
+      "artist": "Eli Luzon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:26:10.355Z"
+    },
+    {
+      "id": "5URMpPsXR5KaDhrALNLdfY",
+      "title": "Dayan Yüreğim",
+      "artist": "Ayfer Vardar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:26:10.355Z"
+    },
     {
       "id": "5WVzv7EH1DeNHH66xhSdCj",
       "title": "Shakli Habetek",
