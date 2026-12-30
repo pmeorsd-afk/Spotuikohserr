@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15024,
-  "last_updated": "2026-12-30T07:57:03.370Z",
+  "version": 15028,
+  "last_updated": "2026-12-30T07:57:08.233Z",
   "artists": [
     {
       "id": "0Tx3aqDIyJrsIQ2sRIjzNc",
@@ -6964,6 +6964,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "47LxqpJ0hvdKVPDPzHYD76",
+      "title": "ציידת הנמשים",
+      "artist": "Anan Al Makel Quartet, Didi Shahar, רינת הופר, ירדן בר כוכבא-הלפרין, Idan Alterman, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:08.233Z"
+    },
+    {
+      "id": "6WUsQyPvqS50PO28jRCeVq",
+      "title": "שיירה של נמלים ונמלה",
+      "artist": "Inbal Smadar, Tal Blecharovitz, רותם זהבי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:08.233Z"
+    },
+    {
+      "id": "4EW8M6S2y3iFhopmlWM5ui",
+      "title": "לולה שבלולה",
+      "artist": "Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:08.233Z"
+    },
+    {
+      "id": "1XjTv75bPpSzkdzb2vqzfm",
+      "title": "מי יודע מדוע ולמה לובשת הזברה פיג'מה",
+      "artist": "מוסיקה אורגנית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:08.233Z"
+    },
     {
       "id": "5J2sJaTeMretu6jmdbUBL0",
       "title": "שני פרפרים",
