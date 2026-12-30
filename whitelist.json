@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15386,
-  "last_updated": "2026-12-30T21:27:34.209Z",
+  "version": 15389,
+  "last_updated": "2026-12-30T21:27:38.941Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1TQrMNDH29GjOnQa528bm6",
+      "title": "Mandjou",
+      "artist": "MoBlack, Bedouin, Feki Station, Salif Keita",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:38.941Z"
+    },
+    {
+      "id": "1rFMYAZxBoAKSzXI54brMu",
+      "title": "You Don't Know Me",
+      "artist": "Jax Jones, RAYE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:38.941Z"
+    },
     {
       "id": "2cVwPi5aYMCP4R0ZtHSnaA",
       "title": "Pressure",
@@ -125521,6 +125539,13 @@
       "scope": "home",
       "status": "approved",
       "updated_at": "2026-12-30T07:59:43.896Z"
+    },
+    {
+      "id": "0958adc8b2b9a27ac4618a584d15ae3ca159d395da9bc02f",
+      "url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/38360721/38360721-1764845336008-caf2b3b5510a1.jpg",
+      "scope": "home",
+      "status": "approved",
+      "updated_at": "2026-12-30T21:27:38.941Z"
     }
   ],
   "search_images": [
