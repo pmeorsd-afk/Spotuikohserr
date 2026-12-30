@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15045,
-  "last_updated": "2026-12-30T07:57:41.906Z",
+  "version": 15046,
+  "last_updated": "2026-12-30T07:57:47.250Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0CIjcAwO0icjNvhl93Bryy",
+      "title": "כד קטן",
+      "artist": "Yaffa Yarkoni, Kids Choir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:47.250Z"
+    },
     {
       "id": "4ZdE8YpHP9ZzQnXqY0F46x",
       "title": "Anovim",
