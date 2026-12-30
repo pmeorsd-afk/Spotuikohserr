@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15101,
-  "last_updated": "2026-12-30T07:59:53.132Z",
+  "version": 15103,
+  "last_updated": "2026-12-30T07:59:57.637Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3sXAAkkejrZAs57QHjnuZf",
+      "title": "Is It Any Wonder?",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:57.637Z"
+    },
+    {
+      "id": "59FqreVbI6rLyFaxIUnAEg",
+      "title": "Circles",
+      "artist": "Durand Jones & The Indications, Durand Jones",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:57.637Z"
+    },
     {
       "id": "1Klq6eQjmwh7KSaT4P0Odm",
       "title": "ברית עולם",
