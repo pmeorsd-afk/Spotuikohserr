@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15258,
-  "last_updated": "2026-12-30T17:31:35.954Z",
+  "version": 15259,
+  "last_updated": "2026-12-30T17:32:56.403Z",
   "artists": [
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
@@ -7239,6 +7239,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "28Czcje0xQEofj6MBIECUH",
+      "title": "Mountain Tale",
+      "artist": "Aleksandar Cupara",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:32:56.403Z"
+    },
     {
       "id": "62Wf2fR2nQcuJ87vePTjKY",
       "title": "Velvet Banners",
