@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15136,
-  "last_updated": "2026-12-30T10:05:06.628Z",
+  "version": 15142,
+  "last_updated": "2026-12-30T10:05:11.868Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,60 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7JEwMd4dIgOmauVAcwrW39",
+      "title": "מחרוזת: בטיילת",
+      "artist": "Stalos & Oren Chen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
+    {
+      "id": "0ire4j2mcGovF5JA1D2cTp",
+      "title": "Don't Leave Me This Way (with Sarah Jane Morris)",
+      "artist": "The Communards, Sarah Jane Morris",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
+    {
+      "id": "39qjT6d16GYsjXkrsHuciH",
+      "title": "א יידישע ראסטהמאן",
+      "artist": "Ehud Banai, Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
+    {
+      "id": "60pRQamxtl7W30qPKrtrH6",
+      "title": "Nasseeny Leih",
+      "artist": "Tamer Hosny",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
+    {
+      "id": "2kFw8mBZgxO4Tc1UHXLepm",
+      "title": "גיוועלד גישריגין",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
+    {
+      "id": "5ubjJgkN5Jfl2vQk4YLG2n",
+      "title": "Lovesong",
+      "artist": "Red Band, Mosh Ben Ari",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:11.868Z"
+    },
     {
       "id": "5fy4vfEtv6lzqLx2Mt7stF",
       "title": "It's a Sin - 2018 Remaster",
