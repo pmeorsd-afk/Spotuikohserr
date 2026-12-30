@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15262,
-  "last_updated": "2026-12-30T17:34:15.551Z",
+  "version": 15267,
+  "last_updated": "2026-12-30T17:34:21.231Z",
   "artists": [
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
@@ -7239,6 +7239,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7xRAt6E9tT4bq16OgOA9pV",
+      "title": "Afternoon party",
+      "artist": "Ciara Quinn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:21.231Z"
+    },
+    {
+      "id": "7uexLtVOUD0rmKHjMm6yIh",
+      "title": "א יידישע זינגר",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:21.231Z"
+    },
+    {
+      "id": "7rF0oweNNGascw7ckrG9XV",
+      "title": "I Make My Own",
+      "artist": "Jax Raven",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:21.231Z"
+    },
+    {
+      "id": "6zCtYE5tDPEYOFE1AAwl6O",
+      "title": "שוטר על הליקופטר",
+      "artist": "Hatikva 6, Margalit Tzan'ani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:21.231Z"
+    },
+    {
+      "id": "4Crc7ivhSnkt38IIlUECWM",
+      "title": "למה מי?!",
+      "artist": "Full Trunk",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:21.231Z"
+    },
     {
       "id": "5Gxzv5d7Guqq6zPwAHbp2I",
       "title": "לא כמו שאני",
