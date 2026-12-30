@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15099,
-  "last_updated": "2026-12-30T07:59:43.896Z",
+  "version": 15100,
+  "last_updated": "2026-12-30T07:59:48.595Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7LadSLwlR3G7uVfGMPKNyv",
+      "title": "מנגינות רקע לסקירה",
+      "artist": "תזמורת צה\"ל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:48.595Z"
+    },
     {
       "id": "6W9rbkBueZQrwuzO24GHZ2",
       "title": "Witchoo",
