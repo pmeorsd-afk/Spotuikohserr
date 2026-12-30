@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15142,
-  "last_updated": "2026-12-30T10:05:11.868Z",
+  "version": 15144,
+  "last_updated": "2026-12-30T10:05:17.349Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jVJAojK3LFKETjI2gYb8O",
+      "title": "I Promised Myself",
+      "artist": "Nick Kamen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:17.349Z"
+    },
+    {
+      "id": "5LYJ631w9ps5h9tdvac7yP",
+      "title": "Easy Lover",
+      "artist": "Philip Bailey, Phil Collins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:17.349Z"
+    },
     {
       "id": "7JEwMd4dIgOmauVAcwrW39",
       "title": "מחרוזת: בטיילת",
