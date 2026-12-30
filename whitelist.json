@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15249,
-  "last_updated": "2026-12-30T17:30:16.909Z",
+  "version": 15252,
+  "last_updated": "2026-12-30T17:30:22.047Z",
   "artists": [
+    {
+      "id": "56aNUpxph4CdF6U7cmdfTs",
+      "canonical_name": "עמוס עבר הדני",
+      "aliases": [
+        "עמוס עבר הדני"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:22.047Z"
+    },
     {
       "id": "1c9BdRSZi8bYU5ltNwMKpV",
       "canonical_name": "ישיבת שערי דעת",
@@ -7206,6 +7217,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7HZqrNq3zCCWOmG3Zd1vX9",
+      "title": "זה יום גדול",
+      "artist": "דודו אהרון, Haim Israel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:22.047Z"
+    },
+    {
+      "id": "1j1shw1drvJCIlOXEZY9BD",
+      "title": "you broke my heart",
+      "artist": "kobzx2z, Myla",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:22.047Z"
+    },
     {
       "id": "3sWEoaJVrbp8Ef2je3qlad",
       "title": "Constantinople",
