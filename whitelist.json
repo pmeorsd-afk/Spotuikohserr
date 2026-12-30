@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15046,
-  "last_updated": "2026-12-30T07:57:47.250Z",
+  "version": 15048,
+  "last_updated": "2026-12-30T07:57:51.716Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3rQL2D4pVou1fdGA38xzXM",
+      "title": "בשתי ידיים",
+      "artist": "Effi Ben Israel, Uzi Hitman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:51.716Z"
+    },
+    {
+      "id": "027tYsVxBz6Xy7g6fu0qtK",
+      "title": "הכובע של דודה טובה",
+      "artist": "Ofra Weingarten, Dudu Zar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:51.716Z"
+    },
     {
       "id": "0CIjcAwO0icjNvhl93Bryy",
       "title": "כד קטן",
