@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15126,
-  "last_updated": "2026-12-30T08:45:30.969Z",
+  "version": 15127,
+  "last_updated": "2026-12-30T10:04:39.701Z",
   "artists": [
     {
       "id": "2ig6MiWM1qSfyNfprwvJo6",
@@ -7019,6 +7019,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3Ov4J4HgpQjH4gly5MaddT",
+      "title": "אלעד",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:04:39.701Z"
+    },
     {
       "id": "7pZQiPMRbDTYSTEOeL5rjy",
       "title": "Won't find again",
