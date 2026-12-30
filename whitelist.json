@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15218,
-  "last_updated": "2026-12-30T17:24:09.255Z",
+  "version": 15219,
+  "last_updated": "2026-12-30T17:24:15.254Z",
   "artists": [
+    {
+      "id": "4HlXcSNDE6qSsJLpUGZZ2v",
+      "canonical_name": "Shirasa - שירתא",
+      "aliases": [
+        "Shirasa - שירתא"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:15.254Z"
+    },
     {
       "id": "22c8QWKxi3FzfQe1dET8CY",
       "canonical_name": "Moshe Mendlowitz",
