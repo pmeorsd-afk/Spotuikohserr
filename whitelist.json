@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15300,
-  "last_updated": "2026-12-30T17:35:52.198Z",
+  "version": 15301,
+  "last_updated": "2026-12-30T17:36:03.254Z",
   "artists": [
+    {
+      "id": "4hP9phvfxIsZP0xVKgVpRu",
+      "canonical_name": "iZZy D JaY",
+      "aliases": [
+        "iZZy D JaY"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:03.254Z"
+    },
     {
       "id": "2iD5k9G8Nl4TMUsmQLaiKH",
       "canonical_name": "Yossi Rodal",
