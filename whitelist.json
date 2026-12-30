@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15277,
-  "last_updated": "2026-12-30T17:34:51.602Z",
+  "version": 15280,
+  "last_updated": "2026-12-30T17:34:57.239Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4HLAWnIDd2RdXTZNU2mZ8U",
+      "title": "אני מאמין",
+      "artist": "Hadag Nahash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:57.239Z"
+    },
+    {
+      "id": "0o3youltmCGV5OOQTrFTlM",
+      "title": "Cevher Tema - Yaylılar Versiyon",
+      "artist": "Murat Evgin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:57.239Z"
+    },
+    {
+      "id": "2kAEnpcWOoIkDorH3Ww0ZT",
+      "title": "Black Orchard",
+      "artist": "Shad-Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:57.239Z"
+    },
     {
       "id": "00bap9Vl9oFRpdW0M4JHJP",
       "title": "Enchanted Dunes",
