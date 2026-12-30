@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15062,
-  "last_updated": "2026-12-30T07:58:32.172Z",
+  "version": 15063,
+  "last_updated": "2026-12-30T07:58:37.699Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1O6GC4fRm9qP9b1hPovRau",
+      "title": "Will to Love",
+      "artist": "Neil Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:37.699Z"
+    },
     {
       "id": "0EV1bOhNsTm4ssrGH0fNYD",
       "title": "הזוהר לארגוב",
