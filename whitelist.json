@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15360,
-  "last_updated": "2026-12-30T19:32:17.739Z",
+  "version": 15362,
+  "last_updated": "2026-12-30T19:32:23.109Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2nonlwKUzNelquwnOW0ZEk",
+      "title": "Ya Seidi - Afro House",
+      "artist": "TwoMood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:32:23.109Z"
+    },
+    {
+      "id": "5UhCVdO5bb2YTnnAQgvrKu",
+      "title": "באה לי טוב - Remix",
+      "artist": "Subliminal, Avi Mesika, Kobi Peretz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:32:23.109Z"
+    },
     {
       "id": "4e54GhjU0PAXwbGvbwAPz6",
       "title": "Ömrüm",
