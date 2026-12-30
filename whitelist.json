@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15155,
-  "last_updated": "2026-12-30T12:48:50.023Z",
+  "version": 15156,
+  "last_updated": "2026-12-30T12:48:54.497Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0iNNBmwkQ4siamxT0nBNyg",
+      "title": "לרקוד",
+      "artist": "משה כורסיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:48:54.497Z"
+    },
     {
       "id": "74NMuMgXjJ9rSnNqEQuxYs",
       "title": "Stav Ya Pitu (Arr. for String Quartet)",
