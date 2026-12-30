@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15111,
-  "last_updated": "2026-12-30T08:16:03.887Z",
+  "version": 15113,
+  "last_updated": "2026-12-30T08:16:08.777Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6SOA5SfLCvERWsPuubTsLM",
+      "title": "תן לי קצת ממך",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:08.777Z"
+    },
+    {
+      "id": "16fhpoxoXW6pJylizne1zr",
+      "title": "מותק",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:08.777Z"
+    },
     {
       "id": "4zSOjCI8EawIRQ47NluYKD",
       "title": "חיה בתוך קופסא",
