@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15396,
-  "last_updated": "2026-12-30T21:27:58.634Z",
+  "version": 15398,
+  "last_updated": "2026-12-30T21:28:04.078Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:2xYCV42G0H8",
+      "title": "לאבא שלי יש סולם",
+      "artist": "ששון איפרם שאולוב, עמיר בניון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:28:04.078Z"
+    },
+    {
+      "id": "2VyaGJJI8dOiv36F8vHZIL",
+      "title": "Slow Down",
+      "artist": "Chase Atlantic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:28:04.078Z"
+    },
     {
       "id": "5AWVGdsk88fcsrssrAdyEN",
       "title": "Fall Into Me",
