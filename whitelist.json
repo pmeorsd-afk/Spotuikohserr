@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15014,
-  "last_updated": "2026-12-30T07:56:42.819Z",
+  "version": 15017,
+  "last_updated": "2026-12-30T07:56:47.512Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3n5TnFrjl7OhX3yta7DwfA",
+      "title": "Atu Bechartunee",
+      "artist": "Yitzchok Honig יצחק האניג, Yanky Ausch",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:47.512Z"
+    },
+    {
+      "id": "6rJqd4H6BRIbfRxWLcJOE8",
+      "title": "מה אוכלים היום?",
+      "artist": "Effi Ben Israel, Uzi Hitman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:47.512Z"
+    },
+    {
+      "id": "6tGDQOYvZXrvhvNSUwrSMA",
+      "title": "אמור שלום",
+      "artist": "ליאורי עידן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:47.512Z"
+    },
     {
       "id": "4ai7wvbz1RIHTKU34tvShq",
       "title": "שיר הציפורים",
