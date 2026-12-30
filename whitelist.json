@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15103,
-  "last_updated": "2026-12-30T07:59:57.637Z",
+  "version": 15105,
+  "last_updated": "2026-12-30T08:00:03.314Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "25Tzr0Q9Fpyc5IfYub6ht0",
+      "title": "לא טוב היות האדם לבדו",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:00:03.314Z"
+    },
+    {
+      "id": "3XITcXbaKS08ardf8ahKqM",
+      "title": "Cruisin to the Park",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:00:03.314Z"
+    },
     {
       "id": "3sXAAkkejrZAs57QHjnuZf",
       "title": "Is It Any Wonder?",
