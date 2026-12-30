@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15222,
-  "last_updated": "2026-12-30T17:24:34.350Z",
+  "version": 15223,
+  "last_updated": "2026-12-30T17:24:42.828Z",
   "artists": [
+    {
+      "id": "533GyrTonPuIyLS6XtZz4H",
+      "canonical_name": "Gavriel Pelcovitz",
+      "aliases": [
+        "Gavriel Pelcovitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:42.828Z"
+    },
     {
       "id": "0y2URDnZZFQU11T8lhGdIP",
       "canonical_name": "Avi Piamenta",
