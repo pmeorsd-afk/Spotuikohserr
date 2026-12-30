@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15343,
-  "last_updated": "2026-12-30T18:29:38.031Z",
+  "version": 15345,
+  "last_updated": "2026-12-30T18:29:43.191Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1tXKc8Djw0F8KSAtla3uAM",
+      "title": "Gotta Be Cool - Extended",
+      "artist": "Rafael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:43.191Z"
+    },
+    {
+      "id": "youtube:BRjFVg2-juw",
+      "title": "יש אמת אחת",
+      "artist": "Ben Zur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:43.191Z"
+    },
     {
       "id": "5iGDPjKwzSwRo8IpP7QFvU",
       "title": "Sevduğum",
