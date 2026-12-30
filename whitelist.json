@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15230,
-  "last_updated": "2026-12-30T17:25:41.770Z",
+  "version": 15232,
+  "last_updated": "2026-12-30T17:25:47.769Z",
   "artists": [
     {
       "id": "1gIm6OItijEIjmfVIkeEHx",
@@ -7195,6 +7195,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7jGJllHe8N4AaJHPkMkCK5",
+      "title": "Nihavend Longa",
+      "artist": "Osman İşmen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:47.769Z"
+    },
+    {
+      "id": "3bhcBb6yoIIC70jAiYxLsu",
+      "title": "Sevdaluğun Sarmadı",
+      "artist": "Yusuf Güney",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:47.769Z"
+    },
     {
       "id": "6kogFSJESKjYOEO3R8fp4k",
       "title": "שיר למזכרת",
