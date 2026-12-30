@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15044,
-  "last_updated": "2026-12-30T07:57:37.492Z",
+  "version": 15045,
+  "last_updated": "2026-12-30T07:57:41.906Z",
   "artists": [
+    {
+      "id": "58n5kIyLf88bzFqouNtTS6",
+      "canonical_name": "Shimon Moskowitz",
+      "aliases": [
+        "Shimon Moskowitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:41.906Z"
+    },
     {
       "id": "5Uin3aafhgAluWFXJvUhG6",
       "canonical_name": "דניאל אלישע",
