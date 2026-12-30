@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15067,
-  "last_updated": "2026-12-30T07:58:42.517Z",
+  "version": 15070,
+  "last_updated": "2026-12-30T07:58:47.480Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "40vsOMljwhHCibpToRULGo",
+      "title": "Nân",
+      "artist": "Alis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:47.480Z"
+    },
+    {
+      "id": "0Z7XX7XRQ5VZm6aG6qmwcT",
+      "title": "Sleep Song",
+      "artist": "Graham Nash",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:47.480Z"
+    },
+    {
+      "id": "3Yhups7SQrNQTUx5w8DHKS",
+      "title": "Paradise",
+      "artist": "Onda Norte",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:47.480Z"
+    },
     {
       "id": "youtube:bAVXKCTCfJQ",
       "title": "אחת ממיליון - Takkeh Takkeh",
