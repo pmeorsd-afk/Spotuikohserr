@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15061,
-  "last_updated": "2026-12-30T07:58:27.415Z",
+  "version": 15062,
+  "last_updated": "2026-12-30T07:58:32.172Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0EV1bOhNsTm4ssrGH0fNYD",
+      "title": "הזוהר לארגוב",
+      "artist": "שריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:32.172Z"
+    },
     {
       "id": "31yosE7hbuGV7PqbzgTkou",
       "title": "Godspeed Survival",
