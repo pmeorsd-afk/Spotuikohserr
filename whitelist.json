@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15057,
-  "last_updated": "2026-12-30T07:58:21.555Z",
+  "version": 15061,
+  "last_updated": "2026-12-30T07:58:27.415Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "31yosE7hbuGV7PqbzgTkou",
+      "title": "Godspeed Survival",
+      "artist": "Shad-Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:27.415Z"
+    },
+    {
+      "id": "0opNrO491IOE6lqCP48qoV",
+      "title": "מספרים עלייך (לייב האנגר 11)",
+      "artist": "Haim Ifargan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:27.415Z"
+    },
+    {
+      "id": "6uAt2PE7YB5gHeCAFeD7G6",
+      "title": "Just As Long As We're Together",
+      "artist": "Jalen Ngonda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:27.415Z"
+    },
+    {
+      "id": "5168Bzgaz2eFBpD3ZaTo50",
+      "title": "כרמל",
+      "artist": "שריף",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:27.415Z"
+    },
     {
       "id": "68TkU8WrTkVAS59YNtkaW3",
       "title": "דיג דיג דוג",
