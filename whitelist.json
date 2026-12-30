@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15157,
-  "last_updated": "2026-12-30T12:48:59.245Z",
+  "version": 15158,
+  "last_updated": "2026-12-30T12:49:04.531Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5W8HXMOMLtXLz0RGKUtnlZ",
+      "title": "Last One Standing (feat. Polo G, Mozzy & Eminem) - From Venom: Let There Be Carnage",
+      "artist": "Skylar Grey, Polo G, Mozzy, Eminem",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:49:04.531Z"
+    },
     {
       "id": "0Nf3vtVBfiayZL7c8r4KBO",
       "title": "Gas Pedal",
