@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15077,
-  "last_updated": "2026-12-30T07:59:04.357Z",
+  "version": 15080,
+  "last_updated": "2026-12-30T07:59:09.080Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6AyfBYsrJZL3QG4N53vp9B",
+      "title": "שמור על העולם",
+      "artist": "David D'Or",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:09.080Z"
+    },
+    {
+      "id": "3CNLrZJST54nE4PUkS83Sl",
+      "title": "Power Over Me",
+      "artist": "Dermot Kennedy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:09.080Z"
+    },
+    {
+      "id": "4oA77fzDM7JGYBjev0jHWg",
+      "title": "כל הכוכבים",
+      "artist": "David D'Or",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:09.080Z"
+    },
     {
       "id": "7v9h4ZOK8ffi5LUrgVgyDJ",
       "title": "גלגל מסתובב",
