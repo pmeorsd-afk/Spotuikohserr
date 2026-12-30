@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15260,
-  "last_updated": "2026-12-30T17:34:10.417Z",
+  "version": 15262,
+  "last_updated": "2026-12-30T17:34:15.551Z",
   "artists": [
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
@@ -7239,6 +7239,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5Gxzv5d7Guqq6zPwAHbp2I",
+      "title": "לא כמו שאני",
+      "artist": "Hatikva 6",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:15.551Z"
+    },
+    {
+      "id": "1n2HRAftKT0WvzARFABgdO",
+      "title": "Light It Up",
+      "artist": "Darco",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:15.551Z"
+    },
     {
       "id": "792THH1vYdcsSLV1vBVOIp",
       "title": "Don't Take Me Home",
