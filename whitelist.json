@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15227,
-  "last_updated": "2026-12-30T17:25:24.169Z",
+  "version": 15229,
+  "last_updated": "2026-12-30T17:25:29.868Z",
   "artists": [
+    {
+      "id": "6391vZjXMcgjVVRbTjjbBQ",
+      "canonical_name": "Simcha Leiner",
+      "aliases": [
+        "Simcha Leiner"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:29.868Z"
+    },
     {
       "id": "4rLKrgGhQWS8SqFvaSrKBy",
       "canonical_name": "Shira Choir",
@@ -7173,6 +7184,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6kogFSJESKjYOEO3R8fp4k",
+      "title": "שיר למזכרת",
+      "artist": "עופר בדיחי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:29.868Z"
+    },
     {
       "id": "37rJomknDBNNT45e3Hn4IT",
       "title": "INFINITUM",
