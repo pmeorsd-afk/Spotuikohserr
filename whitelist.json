@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15196,
-  "last_updated": "2026-12-30T17:21:50.471Z",
+  "version": 15197,
+  "last_updated": "2026-12-30T17:21:55.997Z",
   "artists": [
+    {
+      "id": "5Qh89NoKmcQw1EvGcxfIpZ",
+      "canonical_name": "Dovid Pearlman",
+      "aliases": [
+        "Dovid Pearlman"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:21:55.997Z"
+    },
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
       "canonical_name": "Admur Hazaken",
