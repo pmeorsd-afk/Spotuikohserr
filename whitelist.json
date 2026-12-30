@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15267,
-  "last_updated": "2026-12-30T17:34:21.231Z",
+  "version": 15268,
+  "last_updated": "2026-12-30T17:34:27.383Z",
   "artists": [
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
@@ -7239,6 +7239,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Lsh9eKYxBoUgF3WSbsRX1",
+      "title": "Martı",
+      "artist": "Göksel Baktagir",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:27.383Z"
+    },
     {
       "id": "7xRAt6E9tT4bq16OgOA9pV",
       "title": "Afternoon party",
