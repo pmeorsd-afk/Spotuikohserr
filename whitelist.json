@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15021,
-  "last_updated": "2026-12-30T07:56:58.706Z",
+  "version": 15024,
+  "last_updated": "2026-12-30T07:57:03.370Z",
   "artists": [
     {
       "id": "0Tx3aqDIyJrsIQ2sRIjzNc",
@@ -6964,6 +6964,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5J2sJaTeMretu6jmdbUBL0",
+      "title": "שני פרפרים",
+      "artist": "Inbal Smadar, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:03.370Z"
+    },
+    {
+      "id": "4knz4aU5PmTJaM9Fyv6q2G",
+      "title": "ענן על מקל",
+      "artist": "Anan Al Makel Quartet, Didi Shahar, רינת הופר, ירדן בר כוכבא-הלפרין, Idan Alterman, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:03.370Z"
+    },
+    {
+      "id": "4irMEtmAJGFhrmFzlJS8Cz",
+      "title": "שני אינדיאנים",
+      "artist": "Alma Zohar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:03.370Z"
+    },
     {
       "id": "6UR5PPRhuoFyRpetnfPc4A",
       "title": "עולם הפוך",
