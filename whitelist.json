@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15197,
-  "last_updated": "2026-12-30T17:21:55.997Z",
+  "version": 15198,
+  "last_updated": "2026-12-30T17:22:21.712Z",
   "artists": [
+    {
+      "id": "4i4bFvmrHlkchdwrlYlqUh",
+      "canonical_name": "Chayala Neuhaus",
+      "aliases": [
+        "Chayala Neuhaus"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:21.712Z"
+    },
     {
       "id": "5Qh89NoKmcQw1EvGcxfIpZ",
       "canonical_name": "Dovid Pearlman",
