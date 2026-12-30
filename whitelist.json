@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15074,
-  "last_updated": "2026-12-30T07:58:58.860Z",
+  "version": 15077,
+  "last_updated": "2026-12-30T07:59:04.357Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7v9h4ZOK8ffi5LUrgVgyDJ",
+      "title": "גלגל מסתובב",
+      "artist": "Idan Raichel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:04.357Z"
+    },
+    {
+      "id": "6vnWPMI7yG1UWm6KOOVPCV",
+      "title": "לעזאזל איך לא ידעתי",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:04.357Z"
+    },
+    {
+      "id": "6fmztPjcq03CIK7uanuboC",
+      "title": "אן דן דינו",
+      "artist": "אברהם איילאו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:04.357Z"
+    },
     {
       "id": "2PFIZFcGry0po3ZfRZkzKc",
       "title": "Hysteria",
