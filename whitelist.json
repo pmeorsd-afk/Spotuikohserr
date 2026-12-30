@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15354,
-  "last_updated": "2026-12-30T19:32:06.062Z",
+  "version": 15357,
+  "last_updated": "2026-12-30T19:32:12.015Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7DGDV7TCZyxnRQv1uxH4en",
+      "title": "set me free - Joris Voorn Remix",
+      "artist": "Aaron Hibell, Alex Wann, Joris Voorn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:32:12.015Z"
+    },
+    {
+      "id": "6pNyPfxTnp0yOQAkPGr6PB",
+      "title": "Wai Wai",
+      "artist": "Clüb De Combat, ליל צ'ופצ'יק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:32:12.015Z"
+    },
+    {
+      "id": "6eFKSZLuJH9X9CwKyT2Ec1",
+      "title": "דרך ארוכה",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T19:32:12.015Z"
+    },
     {
       "id": "youtube:b-XMwfHFlAk",
       "title": "עוקף מלמעלה - מוקי",
