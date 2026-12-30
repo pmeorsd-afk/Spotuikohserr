@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15223,
-  "last_updated": "2026-12-30T17:24:42.828Z",
+  "version": 15224,
+  "last_updated": "2026-12-30T17:25:04.150Z",
   "artists": [
+    {
+      "id": "25ap5b69f1jKXxnzJcpChd",
+      "canonical_name": "קלניא",
+      "aliases": [
+        "קלניא"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:25:04.150Z"
+    },
     {
       "id": "533GyrTonPuIyLS6XtZz4H",
       "canonical_name": "Gavriel Pelcovitz",
