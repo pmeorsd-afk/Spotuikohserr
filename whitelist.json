@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15063,
-  "last_updated": "2026-12-30T07:58:37.699Z",
+  "version": 15067,
+  "last_updated": "2026-12-30T07:58:42.517Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:bAVXKCTCfJQ",
+      "title": "אחת ממיליון - Takkeh Takkeh",
+      "artist": "Elmor Ashkenazi, אורגד לוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:42.517Z"
+    },
+    {
+      "id": "youtube:9xf-whaiFmc",
+      "title": "אופק אדנק - והיא צועקת",
+      "artist": "אופק אדנק",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:42.517Z"
+    },
+    {
+      "id": "youtube:iKMMz7sITHs",
+      "title": "הגוף שלה עליי",
+      "artist": "אופק אדנק - Ofek Adanek  -  הלן אדנק Ellen Adanek",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:42.517Z"
+    },
+    {
+      "id": "1UUFNgegWM5Ym5pVsYE1nM",
+      "title": "It's a Dream",
+      "artist": "Neil Young",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:42.517Z"
+    },
     {
       "id": "1O6GC4fRm9qP9b1hPovRau",
       "title": "Will to Love",
