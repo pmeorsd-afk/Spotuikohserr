@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15109,
-  "last_updated": "2026-12-30T08:01:00.908Z",
+  "version": 15111,
+  "last_updated": "2026-12-30T08:16:03.887Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4zSOjCI8EawIRQ47NluYKD",
+      "title": "חיה בתוך קופסא",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:03.887Z"
+    },
+    {
+      "id": "0zHKc0qoAof5OpidZ50tGX",
+      "title": "בננ",
+      "artist": "Korin Allal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:16:03.887Z"
+    },
     {
       "id": "58zsLZPvfflaiIbNWoA22O",
       "title": "Human",
