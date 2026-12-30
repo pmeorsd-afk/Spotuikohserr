@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15130,
-  "last_updated": "2026-12-30T10:04:49.324Z",
+  "version": 15131,
+  "last_updated": "2026-12-30T10:04:56.145Z",
   "artists": [
     {
       "id": "2ig6MiWM1qSfyNfprwvJo6",
@@ -7019,6 +7019,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7CeF4VXPoaUbNB3NNHIXfM",
+      "title": "Scene Two: I. Overture 1928",
+      "artist": "Dream Theater",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:04:56.145Z"
+    },
     {
       "id": "2jksZGeUQsSCcvrzIbipvi",
       "title": "מחט על תקליט (feat. רביד פלוטניק)",
