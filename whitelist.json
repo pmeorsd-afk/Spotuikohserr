@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15399,
-  "last_updated": "2026-12-30T21:28:08.717Z",
+  "version": 15401,
+  "last_updated": "2026-12-30T21:28:18.669Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3hvvCCnS4JyToL2R8XmMyf",
+      "title": "Olurmusun?",
+      "artist": "MERO, Poizi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:28:18.669Z"
+    },
+    {
+      "id": "youtube:tXVZ9XRnIyc",
+      "title": "הדם שלי",
+      "artist": "ששון איפרם שאולוב, Odeya",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:28:18.669Z"
+    },
     {
       "id": "youtube:5Gp8iKD0mZg",
       "title": "התקדמתי ממך",
