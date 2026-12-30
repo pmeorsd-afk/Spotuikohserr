@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15028,
-  "last_updated": "2026-12-30T07:57:08.233Z",
+  "version": 15034,
+  "last_updated": "2026-12-30T07:57:13.079Z",
   "artists": [
+    {
+      "id": "5Uin3aafhgAluWFXJvUhG6",
+      "canonical_name": "דניאל אלישע",
+      "aliases": [
+        "דניאל אלישע"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
     {
       "id": "0Tx3aqDIyJrsIQ2sRIjzNc",
       "canonical_name": "Sruly Altman",
@@ -6964,6 +6975,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0P2MCY4eSTjYZhrYuQlOUR",
+      "title": "פשטידה",
+      "artist": "Anan Al Makel Quartet, Didi Shahar, רינת הופר, ירדן בר כוכבא-הלפרין, Idan Alterman, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
+    {
+      "id": "5WV84h5YLK6QAyCDP4J8be",
+      "title": "קיפודה עם מזוודה",
+      "artist": "Anan Al Makel Quartet, Didi Shahar, רינת הופר, ירדן בר כוכבא-הלפרין, Idan Alterman, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
+    {
+      "id": "45F6wOUl1g71G9Pd8lssPx",
+      "title": "סוד",
+      "artist": "Inbal Smadar, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
+    {
+      "id": "6FkIMAdiUSLGlQlNiimboX",
+      "title": "רעווא דרעווין",
+      "artist": "דניאל אלישע",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
+    {
+      "id": "5EwmspH6AoIiIz8QrRSrDD",
+      "title": "סוסים",
+      "artist": "מוסיקה אורגנית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:13.079Z"
+    },
     {
       "id": "47LxqpJ0hvdKVPDPzHYD76",
       "title": "ציידת הנמשים",
