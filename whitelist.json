@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15389,
-  "last_updated": "2026-12-30T21:27:38.941Z",
+  "version": 15390,
+  "last_updated": "2026-12-30T21:27:44.078Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7um8PyolPZ2U6vyIHdnKgI",
+      "title": "מביט אל המרומים",
+      "artist": "Moshe Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:44.078Z"
+    },
     {
       "id": "1TQrMNDH29GjOnQa528bm6",
       "title": "Mandjou",
