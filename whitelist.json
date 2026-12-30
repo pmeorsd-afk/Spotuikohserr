@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15163,
-  "last_updated": "2026-12-30T12:50:08.328Z",
+  "version": 15165,
+  "last_updated": "2026-12-30T12:50:13.762Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ZiN3wseympSLDIFkaWHHC",
+      "title": "Give Me Love (Give Me Peace on Earth)",
+      "artist": "George Harrison",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:13.762Z"
+    },
+    {
+      "id": "6WA8vJdtLEfn6Au8rindQa",
+      "title": "הכל לטובה",
+      "artist": "Vivo, שילה אליה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:13.762Z"
+    },
     {
       "id": "4ZoBC5MhSEzuknIgAkBaoT",
       "title": "My Life",
