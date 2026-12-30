@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15039,
-  "last_updated": "2026-12-30T07:57:22.829Z",
+  "version": 15042,
+  "last_updated": "2026-12-30T07:57:28.016Z",
   "artists": [
     {
       "id": "5Uin3aafhgAluWFXJvUhG6",
@@ -6975,6 +6975,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5YYueA8PYVl2orqkVKbosI",
+      "title": "אני רוקד עם אמא",
+      "artist": "Nurit Hirsh, Sharon Shahal, Dalik Wollinitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:28.016Z"
+    },
+    {
+      "id": "1rxNaZZ2jvmNoQtW83MOUO",
+      "title": "Tikim (Bags)",
+      "artist": "Anan Al Makel Quartet",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:28.016Z"
+    },
+    {
+      "id": "0lkHlpjDSun2Rq7NYzBBhU",
+      "title": "איפה כואב",
+      "artist": "Anan Al Makel Quartet, Didi Shahar, רינת הופר, ירדן בר כוכבא-הלפרין, Idan Alterman, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:28.016Z"
+    },
     {
       "id": "0sYMBqWiB8sqweHSDrmG8u",
       "title": "פרת משה רבנו",
