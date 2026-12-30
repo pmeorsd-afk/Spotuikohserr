@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15280,
-  "last_updated": "2026-12-30T17:34:57.239Z",
+  "version": 15282,
+  "last_updated": "2026-12-30T17:35:02.165Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "63GLN4rCURCaSnF8ni33Ui",
+      "title": "שעת סיפור עם סבא אורי (סקיט)",
+      "artist": "Hatikva 6, Tamir Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:02.165Z"
+    },
+    {
+      "id": "3tiaqjTTiPH4uWia0nmbvD",
+      "title": "Deadbolt Dreams",
+      "artist": "Shad-Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:02.165Z"
+    },
     {
       "id": "4HLAWnIDd2RdXTZNU2mZ8U",
       "title": "אני מאמין",
