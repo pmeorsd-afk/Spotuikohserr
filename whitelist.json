@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15214,
-  "last_updated": "2026-12-30T17:23:44.783Z",
+  "version": 15215,
+  "last_updated": "2026-12-30T17:23:57.733Z",
   "artists": [
+    {
+      "id": "22c8QWKxi3FzfQe1dET8CY",
+      "canonical_name": "Moshe Mendlowitz",
+      "aliases": [
+        "Moshe Mendlowitz"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:23:57.733Z"
+    },
     {
       "id": "33r1QgY7eFtEpYVkYUlHku",
       "canonical_name": "Boris Savchuk",
