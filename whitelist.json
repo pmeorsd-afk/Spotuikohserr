@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15259,
-  "last_updated": "2026-12-30T17:32:56.403Z",
+  "version": 15260,
+  "last_updated": "2026-12-30T17:34:10.417Z",
   "artists": [
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
@@ -7239,6 +7239,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "792THH1vYdcsSLV1vBVOIp",
+      "title": "Don't Take Me Home",
+      "artist": "Elias Kane",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:10.417Z"
+    },
     {
       "id": "28Czcje0xQEofj6MBIECUH",
       "title": "Mountain Tale",
