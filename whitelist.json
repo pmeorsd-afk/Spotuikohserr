@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15194,
-  "last_updated": "2026-12-30T17:21:30.043Z",
+  "version": 15196,
+  "last_updated": "2026-12-30T17:21:50.471Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3jzDnNW0LjemxVeMJgxoW4",
+      "title": "Hamalach",
+      "artist": "Soulful Acappella",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:21:50.471Z"
+    },
+    {
+      "id": "4OVT0rWMnxL4iUngxscrfj",
+      "title": "Öykü - Hayal",
+      "artist": "Volkan Akmehmet, İnanç Şanver",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:21:50.471Z"
+    },
     {
       "id": "7lYjBFlx6818Zu7trwSnSZ",
       "title": "Whispers from Another Lifetime",
