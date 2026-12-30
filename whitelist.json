@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15173,
-  "last_updated": "2026-12-30T12:50:38.913Z",
+  "version": 15174,
+  "last_updated": "2026-12-30T12:50:43.531Z",
   "artists": [
+    {
+      "id": "192SxpXT7Mqc5gNPlQdwe0",
+      "canonical_name": "Admur Hazaken",
+      "aliases": [
+        "Admur Hazaken"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:43.531Z"
+    },
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
       "canonical_name": "Isaac Honig",
