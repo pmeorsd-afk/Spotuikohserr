@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15034,
-  "last_updated": "2026-12-30T07:57:13.079Z",
+  "version": 15038,
+  "last_updated": "2026-12-30T07:57:17.721Z",
   "artists": [
     {
       "id": "5Uin3aafhgAluWFXJvUhG6",
@@ -6975,6 +6975,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3xm4SaoX04FGozo35fxfMv",
+      "title": "אני נקי",
+      "artist": "נירה רבינוביץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:17.721Z"
+    },
+    {
+      "id": "0sYMBqWiB8sqweHSDrmG8u",
+      "title": "פרת משה רבנו",
+      "artist": "Hop! Channel, Uri Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:17.721Z"
+    },
+    {
+      "id": "4uTdOxY38QVxIZzKW1KaP4",
+      "title": "החתול בלעם",
+      "artist": "Inbal Smadar, Tal Blecharovitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:17.721Z"
+    },
+    {
+      "id": "1MWR5qKLoA7pEKuTllbGip",
+      "title": "הענק וגנו",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:17.721Z"
+    },
     {
       "id": "0P2MCY4eSTjYZhrYuQlOUR",
       "title": "פשטידה",
