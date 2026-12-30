@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15252,
-  "last_updated": "2026-12-30T17:30:22.047Z",
+  "version": 15253,
+  "last_updated": "2026-12-30T17:30:33.841Z",
   "artists": [
     {
       "id": "56aNUpxph4CdF6U7cmdfTs",
@@ -7217,6 +7217,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3M86H6MtG19fppBKFz5sBA",
+      "title": "Keys Waited Beside the Empty Glass",
+      "artist": "NELMAVIO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:30:33.841Z"
+    },
     {
       "id": "7HZqrNq3zCCWOmG3Zd1vX9",
       "title": "זה יום גדול",
