@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15270,
-  "last_updated": "2026-12-30T17:34:40.404Z",
+  "version": 15273,
+  "last_updated": "2026-12-30T17:34:45.531Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5pNKudAVCV5vIbRJRpXga6",
+      "title": "Panduri Chill",
+      "artist": "KARTVELIAN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:45.531Z"
+    },
+    {
+      "id": "5819frmBC0bpJE71FcXcgI",
+      "title": "back to it (leaving the loop)",
+      "artist": "Nadia Kell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:45.531Z"
+    },
+    {
+      "id": "165tgyRSEJWqk8cPrbcZZs",
+      "title": "Waiting for Spring",
+      "artist": "Tenki Diaries, kiyo visions",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:45.531Z"
+    },
     {
       "id": "49m6yJ7M4qU66GtlAOX7lp",
       "title": "Kendimi Kaybediyorum",
