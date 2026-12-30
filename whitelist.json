@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15070,
-  "last_updated": "2026-12-30T07:58:47.480Z",
+  "version": 15073,
+  "last_updated": "2026-12-30T07:58:53.424Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "48lkLcxq7wFjwy6PtytEMe",
+      "title": "חוזה בנשמה",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:53.424Z"
+    },
+    {
+      "id": "2c9uahaCAzSlAiL5DJc6mr",
+      "title": "The Wind",
+      "artist": "John Michael Howell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:53.424Z"
+    },
+    {
+      "id": "6aybzjLxocD14YySwF3aus",
+      "title": "Burning Down",
+      "artist": "Alex Warren",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:53.424Z"
+    },
     {
       "id": "40vsOMljwhHCibpToRULGo",
       "title": "Nân",
