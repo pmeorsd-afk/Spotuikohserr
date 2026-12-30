@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15012,
-  "last_updated": "2026-12-30T07:56:38.596Z",
+  "version": 15014,
+  "last_updated": "2026-12-30T07:56:42.819Z",
   "artists": [
     {
       "id": "4emyRB30dAWAeR0ZurBufo",
@@ -6953,6 +6953,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ai7wvbz1RIHTKU34tvShq",
+      "title": "שיר הציפורים",
+      "artist": "ליאורי עידן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:42.819Z"
+    },
+    {
+      "id": "16ebm3ggzQsjPQzZSKkFkz",
+      "title": "אנדנדינו",
+      "artist": "Hana Laszlo, Miki Kam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:56:42.819Z"
+    },
     {
       "id": "0dTDQ5a34LqYqqPgFPckO1",
       "title": "אני",
