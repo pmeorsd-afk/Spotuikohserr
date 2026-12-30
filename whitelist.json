@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15080,
-  "last_updated": "2026-12-30T07:59:09.080Z",
+  "version": 15084,
+  "last_updated": "2026-12-30T07:59:14.560Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3l1qhqzzwa3tnEIXfQAIlB",
+      "title": "הומסיק",
+      "artist": "Amir Dadon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:14.560Z"
+    },
+    {
+      "id": "7p0YvDBE8oXeSYD588QjDg",
+      "title": "אני עף",
+      "artist": "David D'Or",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:14.560Z"
+    },
+    {
+      "id": "1QJBW6PyM4McFjIlVnuMbn",
+      "title": "באה מאהבה",
+      "artist": "David D'Or, Habrera Hativeet, Shlomo Bar",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:14.560Z"
+    },
+    {
+      "id": "1ZzD2VtLD04z5b5ayeuRFt",
+      "title": "חולם אותך",
+      "artist": "Omer Adam",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:14.560Z"
+    },
     {
       "id": "6AyfBYsrJZL3QG4N53vp9B",
       "title": "שמור על העולם",
