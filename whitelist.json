@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15186,
-  "last_updated": "2026-12-30T12:51:19.443Z",
+  "version": 15188,
+  "last_updated": "2026-12-30T12:51:26.528Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Aqc3VTpz9HQ",
+      "title": "You Give Love A Bad Name",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:51:26.528Z"
+    },
+    {
+      "id": "0sI87gNV9YOP5mL2wDTBoJ",
+      "title": "V'haer Einenu",
+      "artist": "Mordechai Sobol, Shalom Katz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:51:26.528Z"
+    },
     {
       "id": "youtube:NvR60Wg9R7Q",
       "title": "Bed Of Roses (Official Music Video)",
