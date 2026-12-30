@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15339,
-  "last_updated": "2026-12-30T18:29:32.234Z",
+  "version": 15343,
+  "last_updated": "2026-12-30T18:29:38.031Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5iGDPjKwzSwRo8IpP7QFvU",
+      "title": "Sevduğum",
+      "artist": "Marsis",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:38.031Z"
+    },
+    {
+      "id": "07pYZnO83ajTavjqlUmDOy",
+      "title": "Nihavent Oriental",
+      "artist": "Burhan Öçal, Istanbul Oriental Ensemble",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:38.031Z"
+    },
+    {
+      "id": "7pLDzl6wSd5HNzvacPSEk2",
+      "title": "Gonca Mualla",
+      "artist": "Başar Keklik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:38.031Z"
+    },
+    {
+      "id": "0c3vUiksPi7mXsoM522Gf9",
+      "title": "Nihavend Longa",
+      "artist": "The Mediterranean Soloists, Haig Yazdjian",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:38.031Z"
+    },
     {
       "id": "3Ie6hgTV2zARc4z77ohKZi",
       "title": "הטבעת נפלה",
