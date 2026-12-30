@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15108,
-  "last_updated": "2026-12-30T08:00:08.278Z",
+  "version": 15109,
+  "last_updated": "2026-12-30T08:01:00.908Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "58zsLZPvfflaiIbNWoA22O",
+      "title": "Human",
+      "artist": "Rag'n'Bone Man",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:01:00.908Z"
+    },
     {
       "id": "6Mzf55QDNX5H6I9UqrM8gR",
       "title": "תרקוד - גרסת שלמה והאנדלוסים",
