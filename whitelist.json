@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15188,
-  "last_updated": "2026-12-30T12:51:26.528Z",
+  "version": 15189,
+  "last_updated": "2026-12-30T12:51:32.953Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kBVOtBs3YunWqXO7yD2Di",
+      "title": "Smooth Criminal - 2026 Remastered",
+      "artist": "Alien Ant Farm",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:51:32.953Z"
+    },
     {
       "id": "youtube:Aqc3VTpz9HQ",
       "title": "You Give Love A Bad Name",
