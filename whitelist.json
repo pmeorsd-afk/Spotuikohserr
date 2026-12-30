@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15146,
-  "last_updated": "2026-12-30T10:05:28.773Z",
+  "version": 15148,
+  "last_updated": "2026-12-30T10:05:33.163Z",
   "artists": [
     {
       "id": "6waw90GXk1TPGCcN42nfiA",
@@ -7030,6 +7030,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7s3VamLgN0rvQ0W0FlDST8",
+      "title": "Train Wreck",
+      "artist": "James Arthur",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:33.163Z"
+    },
+    {
+      "id": "4YwbSZaYeYja8Umyt222Qf",
+      "title": "You Can't Hurry Love - 2016 Remaster",
+      "artist": "Phil Collins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T10:05:33.163Z"
+    },
     {
       "id": "3S2R0EVwBSAVMd5UMgKTL0",
       "title": "Thriller",
