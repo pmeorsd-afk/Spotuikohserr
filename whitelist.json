@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15268,
-  "last_updated": "2026-12-30T17:34:27.383Z",
+  "version": 15269,
+  "last_updated": "2026-12-30T17:34:33.091Z",
   "artists": [
+    {
+      "id": "4IfaT4kZnDe6reF2a408jz",
+      "canonical_name": "Yisroel Laub",
+      "aliases": [
+        "Yisroel Laub"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:34:33.091Z"
+    },
     {
       "id": "0Sctok0Xgrn39g44dYEmGK",
       "canonical_name": "ינון אהרוני",
