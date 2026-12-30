@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15379,
-  "last_updated": "2026-12-30T21:27:04.548Z",
+  "version": 15384,
+  "last_updated": "2026-12-30T21:27:16.163Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "22ivLEynlJIrfzHRVIq4XG",
+      "title": "מכתבים של אמת",
+      "artist": "גיא זהבי, Maor Ashkenazi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:16.163Z"
+    },
+    {
+      "id": "2MWOqewf5j0qf2b6S5J6cS",
+      "title": "Marry Me",
+      "artist": "Train",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:16.163Z"
+    },
+    {
+      "id": "7N3G0eoQu32prwOktYMLG3",
+      "title": "עפר",
+      "artist": "Vibe Ish",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:16.163Z"
+    },
+    {
+      "id": "0TXNKTzawI6VgLoA9UauRp",
+      "title": "When You Love Someone",
+      "artist": "James TW",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:16.163Z"
+    },
+    {
+      "id": "1IotSoYeDYR5AlSnPZdEfK",
+      "title": "I Won't Give Up",
+      "artist": "Jason Mraz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T21:27:16.163Z"
+    },
     {
       "id": "youtube:IEK-YJQb_PU",
       "title": "בא לי",
