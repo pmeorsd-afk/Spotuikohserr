@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15215,
-  "last_updated": "2026-12-30T17:23:57.733Z",
+  "version": 15216,
+  "last_updated": "2026-12-30T17:24:04.665Z",
   "artists": [
     {
       "id": "22c8QWKxi3FzfQe1dET8CY",
@@ -7085,6 +7085,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0nNXR9v8wIxPBG9kpK27Ed",
+      "title": "Way Up",
+      "artist": "Nbhd Nick",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:24:04.665Z"
+    },
     {
       "id": "2JxgFlmxFPvufMftmWxTTo",
       "title": "Chedvas Yamim",
