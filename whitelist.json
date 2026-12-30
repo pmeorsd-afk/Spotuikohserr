@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15174,
-  "last_updated": "2026-12-30T12:50:43.531Z",
+  "version": 15176,
+  "last_updated": "2026-12-30T12:50:48.349Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "22Ms7VEonKQ73OJOKVNKcw",
+      "title": "Keli Atah",
+      "artist": "Yisroel Kisilevich",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:48.349Z"
+    },
+    {
+      "id": "7lqWgEpIk7JLkSUkLzqrSA",
+      "title": "Adama Veshamaim",
+      "artist": "Eliel Mizrahi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:50:48.349Z"
+    },
     {
       "id": "0qJJveFdD5jglxepX9smye",
       "title": "Essen Est Zich",
