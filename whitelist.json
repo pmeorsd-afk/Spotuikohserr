@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15095,
-  "last_updated": "2026-12-30T07:59:34.214Z",
+  "version": 15098,
+  "last_updated": "2026-12-30T07:59:39.510Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6W9rbkBueZQrwuzO24GHZ2",
+      "title": "Witchoo",
+      "artist": "Durand Jones & The Indications, Durand Jones, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:39.510Z"
+    },
+    {
+      "id": "5Dxv2JoDim8FfyUzCbOqvQ",
+      "title": "The Way That I Do",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:39.510Z"
+    },
+    {
+      "id": "6KNV6L3b7beomEUnzWgw0X",
+      "title": "Ride or Die",
+      "artist": "Durand Jones & The Indications, Aaron Frazer",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:39.510Z"
+    },
     {
       "id": "1J3OmWoLweRgS3QnBawS8R",
       "title": "רק מספר",
