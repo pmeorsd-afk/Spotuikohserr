@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15054,
-  "last_updated": "2026-12-30T07:58:15.972Z",
+  "version": 15057,
+  "last_updated": "2026-12-30T07:58:21.555Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "68TkU8WrTkVAS59YNtkaW3",
+      "title": "דיג דיג דוג",
+      "artist": "Nurit Hirsh, Sharon Shahal, Dalik Wollinitz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:21.555Z"
+    },
+    {
+      "id": "0oHOO4Yh8P0KDyoyr6gkaB",
+      "title": "Waiting for a Girl like You",
+      "artist": "Foreigner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:21.555Z"
+    },
+    {
+      "id": "1wwLcIt96NgUWejYmd8W58",
+      "title": "בים בם בום",
+      "artist": "גולי והגיטרה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:58:21.555Z"
+    },
     {
       "id": "09pCPJBwNiJmm2Gp88S8la",
       "title": "מי זה מסתתר",
