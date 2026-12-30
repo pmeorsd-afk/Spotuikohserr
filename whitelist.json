@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15048,
-  "last_updated": "2026-12-30T07:57:51.716Z",
+  "version": 15051,
+  "last_updated": "2026-12-30T07:57:56.429Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5X1AZOKzsIpAiliHPSdoEi",
+      "title": "איך צומחים?",
+      "artist": "Ofra Weingarte, Effi Ben Israel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:56.429Z"
+    },
+    {
+      "id": "3u1i3gIL7ayYfBdJQsFnGO",
+      "title": "מה עושים העצים",
+      "artist": "Uzi Hitman, Chani Nachmias",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:56.429Z"
+    },
+    {
+      "id": "5yAOPWvB89qVVoPRuKB0nE",
+      "title": "והילד הזה הוא אני",
+      "artist": "Yoel Lerner, Effi Ben Israel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:57:56.429Z"
+    },
     {
       "id": "3rQL2D4pVou1fdGA38xzXM",
       "title": "בשתי ידיים",
