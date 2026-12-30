@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15119,
-  "last_updated": "2026-12-30T08:44:20.761Z",
+  "version": 15120,
+  "last_updated": "2026-12-30T08:44:26.816Z",
   "artists": [
     {
       "id": "2ig6MiWM1qSfyNfprwvJo6",
@@ -7019,6 +7019,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "352ZCxS0C14ZryCgaNbMbC",
+      "title": "מפה לשם",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T08:44:26.816Z"
+    },
     {
       "id": "4wfpDEZaQXK5Oct0X5vTsP",
       "title": "The Message - Original Mix",
