@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15297,
-  "last_updated": "2026-12-30T17:35:40.454Z",
+  "version": 15299,
+  "last_updated": "2026-12-30T17:35:46.700Z",
   "artists": [
     {
       "id": "4IfaT4kZnDe6reF2a408jz",
@@ -7250,6 +7250,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2PLqaZFfEtq3QiUzElMf5D",
+      "title": "Hellbound Holler",
+      "artist": "Ben Jamn",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:46.700Z"
+    },
+    {
+      "id": "3K8AE9hI5te7Wi9uwfWQ3b",
+      "title": "Human Greatness 2.0",
+      "artist": "Dustin Paul, Nissim Black",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:35:46.700Z"
+    },
     {
       "id": "1HSU7MEHjDhpXFvloVLBlO",
       "title": "ברוך אבא",
