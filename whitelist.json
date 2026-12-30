@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15198,
-  "last_updated": "2026-12-30T17:22:21.712Z",
+  "version": 15201,
+  "last_updated": "2026-12-30T17:22:26.293Z",
   "artists": [
     {
       "id": "4i4bFvmrHlkchdwrlYlqUh",
@@ -7063,6 +7063,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5oS6MhVXXQ0bdoumQJw2US",
+      "title": "Oy Dedim",
+      "artist": "Onur Atmaca",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:26.293Z"
+    },
+    {
+      "id": "3p3dOq2D9Nv53Q4QZ1pt7C",
+      "title": "Bu Tepe Pullu Tepe",
+      "artist": "Paul Dwyer, Dilan Ekinci",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:26.293Z"
+    },
+    {
+      "id": "1ohM1UzaaKdlPx6ZvmBGlH",
+      "title": "מחרוזת: יברכך",
+      "artist": "Ori Harpaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:22:26.293Z"
+    },
     {
       "id": "3jzDnNW0LjemxVeMJgxoW4",
       "title": "Hamalach",
