@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15189,
-  "last_updated": "2026-12-30T12:51:32.953Z",
+  "version": 15190,
+  "last_updated": "2026-12-30T12:51:38.246Z",
   "artists": [
     {
       "id": "192SxpXT7Mqc5gNPlQdwe0",
@@ -7041,6 +7041,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:bY3vXr7fm8k",
+      "title": "It's My Life",
+      "artist": "שיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T12:51:38.246Z"
+    },
     {
       "id": "4kBVOtBs3YunWqXO7yD2Di",
       "title": "Smooth Criminal - 2026 Remastered",
