@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15092,
-  "last_updated": "2026-12-30T07:59:23.751Z",
+  "version": 15094,
+  "last_updated": "2026-12-30T07:59:29.241Z",
   "artists": [
     {
       "id": "58n5kIyLf88bzFqouNtTS6",
@@ -6986,6 +6986,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6EtoKA8QUAAegeWBO9zJrC",
+      "title": "Nihavent Saz Semaisi",
+      "artist": "Nhafa, Evyatar Morad, Eyal Litvin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:29.241Z"
+    },
+    {
+      "id": "4QDOVTM1JWsOzQ35UpGO31",
+      "title": "מכתב לאחי - בייבי בוטנר",
+      "artist": "Elai Botner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T07:59:29.241Z"
+    },
     {
       "id": "6DZQNXZf3Ebc0EKwKmyqiN",
       "title": "הלב יודע",
