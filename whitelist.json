@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15304,
-  "last_updated": "2026-12-30T17:36:08.064Z",
+  "version": 15306,
+  "last_updated": "2026-12-30T17:36:13.634Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4rLpoYY4aFb8AfQvENqxJ1",
+      "title": "Awoke",
+      "artist": "Mic Manik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:13.634Z"
+    },
+    {
+      "id": "7k9VMydtiGuEPvf0YGtuLa",
+      "title": "Provincia Romana",
+      "artist": "Dynamedion",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T17:36:13.634Z"
+    },
     {
       "id": "5MDt8nzv2O62rIDlwGYQWO",
       "title": "Water Finds a Way",
