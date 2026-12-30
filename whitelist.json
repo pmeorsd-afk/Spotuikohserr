@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15324,
-  "last_updated": "2026-12-30T18:29:01.802Z",
+  "version": 15327,
+  "last_updated": "2026-12-30T18:29:07.132Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TfZXov5Cyz5hrV16LmraT",
+      "title": "And Then There Was Peace",
+      "artist": "Anton Fargau Petrini",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:07.132Z"
+    },
+    {
+      "id": "1atAFx274FVxeTlqellCDQ",
+      "title": "אליעזר בן יהודה",
+      "artist": "Matti Caspi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:07.132Z"
+    },
+    {
+      "id": "1e0vsza0hIVYv9Mkz542qn",
+      "title": "Fable",
+      "artist": "Gigi Perez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-30T18:29:07.132Z"
+    },
     {
       "id": "youtube:ppLQaaAQmrk",
       "title": "\"מלכה שלי\"",
