@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15693,
-  "last_updated": "2026-12-31T21:21:45.194Z",
+  "version": 15694,
+  "last_updated": "2026-12-31T21:21:50.456Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5LMDR9OJOVfRAB99Vr96zn",
+      "title": "Change Partners",
+      "artist": "Antônio Carlos Jobim, Frank Sinatra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:50.456Z"
+    },
     {
       "id": "4PgvC0DHsskr5nWWC1gqT2",
       "title": "להיות לבד",
