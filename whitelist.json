@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15537,
-  "last_updated": "2026-12-31T16:53:31.605Z",
+  "version": 15540,
+  "last_updated": "2026-12-31T16:53:37.063Z",
   "artists": [
     {
       "id": "0cnPKZ9UzKYks6hKGguBKR",
@@ -7371,6 +7371,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1NhPKVLsHhFUHIOZ32QnS2",
+      "title": "Secrets",
+      "artist": "OneRepublic",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:37.063Z"
+    },
+    {
+      "id": "2v7ywbUzCgcVohHaKUcacV",
+      "title": "Like a Prayer",
+      "artist": "Madonna",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:37.063Z"
+    },
+    {
+      "id": "0qJGlogD7AyMLAJfQ42aI2",
+      "title": "Heaven Knows",
+      "artist": "Five For Fighting",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:37.063Z"
+    },
     {
       "id": "4UJ95qdiWsWGVxku6MZxqo",
       "title": "אל תטוסי",
