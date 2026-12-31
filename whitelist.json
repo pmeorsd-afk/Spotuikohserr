@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15676,
-  "last_updated": "2026-12-31T16:58:38.037Z",
+  "version": 15677,
+  "last_updated": "2026-12-31T17:22:22.003Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4e9eGQYsOiBcftrWXwsVco",
+      "title": "Aerials",
+      "artist": "System Of A Down",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T17:22:22.003Z"
+    },
     {
       "id": "6M1poH6EE1uLsN5QXJnkNR",
       "title": "decay - Slowed",
