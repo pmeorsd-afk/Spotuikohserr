@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15496,
-  "last_updated": "2026-12-31T12:20:52.232Z",
+  "version": 15498,
+  "last_updated": "2026-12-31T12:20:56.679Z",
   "artists": [
+    {
+      "id": "6YvMcYjiFBmoPwPIm6Zp4N",
+      "canonical_name": "אליסף ניצן",
+      "aliases": [
+        "אליסף ניצן"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:56.679Z"
+    },
+    {
+      "id": "5RxAubN9Y0ps1UrHI2vNsp",
+      "canonical_name": "יוסף ארנסטי",
+      "aliases": [
+        "יוסף ארנסטי"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:56.679Z"
+    },
     {
       "id": "75pyXdGFaDCzULIZyg46Wu",
       "canonical_name": "צחי קליין",
