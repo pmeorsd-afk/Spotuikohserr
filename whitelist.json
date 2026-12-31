@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15463,
-  "last_updated": "2026-12-31T08:10:01.955Z",
+  "version": 15465,
+  "last_updated": "2026-12-31T08:10:12.141Z",
   "artists": [
+    {
+      "id": "1klqMUTZRvt0MUFzWFkGWu",
+      "canonical_name": "המדרגות",
+      "aliases": [
+        "המדרגות"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:12.141Z"
+    },
+    {
+      "id": "6h3KRmZtsJ9YuUGcGHn5R5",
+      "canonical_name": "שיבי קלר",
+      "aliases": [
+        "שיבי קלר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:12.141Z"
+    },
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
       "canonical_name": "iZZy D JaY",
