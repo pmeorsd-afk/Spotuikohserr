@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15703,
-  "last_updated": "2026-12-31T21:22:28.092Z",
+  "version": 15704,
+  "last_updated": "2026-12-31T21:22:54.400Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5UQPt1PsISKN36EKfjJbns",
+      "title": "Love on Your Side - 2025 Remaster",
+      "artist": "Thompson Twins",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:22:54.400Z"
+    },
     {
       "id": "7ygp7PFQu9oYlV72tSd2Wz",
       "title": "Living On The Ceiling",
