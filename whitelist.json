@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15465,
-  "last_updated": "2026-12-31T08:10:12.141Z",
+  "version": 15467,
+  "last_updated": "2026-12-31T08:10:40.947Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3vv9phIu6Y1vX3jcqaGz5Z",
+      "title": "Roses",
+      "artist": "The Chainsmokers, ROZES",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:40.947Z"
+    },
+    {
+      "id": "48MbioIABDmbPaXpTEQPKD",
+      "title": "עיניים",
+      "artist": "Full Trunk, Gaya Elbas",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:40.947Z"
+    },
     {
       "id": "0txA8cFKpWRm9qjuetgH3O",
       "title": "Together Forever - 2022 Remaster",
