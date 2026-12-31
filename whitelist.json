@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15706,
-  "last_updated": "2026-12-31T21:22:59.111Z",
+  "version": 15707,
+  "last_updated": "2026-12-31T21:23:04.440Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4WCDSDVpgcxtjT9iT8TMGt",
+      "title": "Cowboys and Angels - 2010 Remastered Version",
+      "artist": "George Michael",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:04.440Z"
+    },
     {
       "id": "1LLYmUrNeb77HTwtr4e2Wr",
       "title": "Missing",
