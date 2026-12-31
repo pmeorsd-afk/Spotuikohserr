@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15743,
-  "last_updated": "2026-12-31T21:24:16.207Z",
+  "version": 15745,
+  "last_updated": "2026-12-31T21:24:22.075Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1dX2zOGAJbcIKg5soHJ4ud",
+      "title": "כל הבנות סביבי",
+      "artist": "Tamir Gal",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:22.075Z"
+    },
+    {
+      "id": "3WbphvawbMZ8FyqDxYGdSQ",
+      "title": "When I'm Gone",
+      "artist": "3 Doors Down",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:22.075Z"
+    },
     {
       "id": "3qo3CvT7cxZGToY1XKSAzy",
       "title": "הלילה",
