@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15555,
-  "last_updated": "2026-12-31T16:54:27.615Z",
+  "version": 15558,
+  "last_updated": "2026-12-31T16:54:33.681Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4pEcZyWJqSQS0kPPZyTA5Q",
+      "title": "השיר האחרון",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:33.681Z"
+    },
+    {
+      "id": "010ALbbh5KlQ4fKWgSdhRd",
+      "title": "Look On Down From The Bridge",
+      "artist": "Mazzy Star",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:33.681Z"
+    },
+    {
+      "id": "7eF8yVvapw13fHW6w3HR2i",
+      "title": "עוד יום שעבר",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:33.681Z"
+    },
     {
       "id": "3xyZYW2VpNF6UBHs5REtIm",
       "title": "נערה",
