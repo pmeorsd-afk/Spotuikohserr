@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15492,
-  "last_updated": "2026-12-31T12:20:41.148Z",
+  "version": 15494,
+  "last_updated": "2026-12-31T12:20:47.203Z",
   "artists": [
+    {
+      "id": "7hPUMXTozxRtcU0ZIEYjWK",
+      "canonical_name": "סיני תור",
+      "aliases": [
+        "סיני תור"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:47.203Z"
+    },
+    {
+      "id": "6eOUBpnb1oRi2MQ5XIRy9u",
+      "canonical_name": "מרדכי יצהר",
+      "aliases": [
+        "מרדכי יצהר"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:47.203Z"
+    },
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
       "canonical_name": "המדרגות",
