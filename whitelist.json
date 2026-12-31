@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15626,
-  "last_updated": "2026-12-31T16:57:09.302Z",
+  "version": 15628,
+  "last_updated": "2026-12-31T16:57:13.843Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6iSa5ySmWZ4NGjSAIAAIvS",
+      "title": "O Último por do Sol - Instrumental",
+      "artist": "Luiz King",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:13.843Z"
+    },
+    {
+      "id": "3LdLQZ7fQVYRvzQTRO4aat",
+      "title": "נמס בגשם - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:13.843Z"
+    },
     {
       "id": "56S8kuc7u0Dz687OAOca6Z",
       "title": "Dez Mil Razões",
