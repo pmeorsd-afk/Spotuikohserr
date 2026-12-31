@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15541,
-  "last_updated": "2026-12-31T16:53:42.370Z",
+  "version": 15543,
+  "last_updated": "2026-12-31T16:53:47.400Z",
   "artists": [
     {
       "id": "0cnPKZ9UzKYks6hKGguBKR",
@@ -7371,6 +7371,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6wdviVWctiZnY6tVn6bh6A",
+      "title": "Black or White - Single Version",
+      "artist": "Michael Jackson",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:47.400Z"
+    },
+    {
+      "id": "42kRNYUjrtEruOr3k0Kr4F",
+      "title": "Rift",
+      "artist": "A Perfect Sphere, Perfect Stranger, Sphera",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:47.400Z"
+    },
     {
       "id": "1NhPKVLsHhFUHIOZ32QnS2",
       "title": "Secrets",
