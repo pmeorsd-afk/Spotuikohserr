@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15668,
-  "last_updated": "2026-12-31T16:58:12.194Z",
+  "version": 15672,
+  "last_updated": "2026-12-31T16:58:17.660Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4cCNcNP1Pk7OvI0CKz1Hwk",
+      "title": "לעיניך הכחולות - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:17.660Z"
+    },
+    {
+      "id": "5IchXh6jCKlhNlZZFEjvLd",
+      "title": "צעירים לנצח - V2",
+      "artist": "Doli & Penn, Liran Danino, רביב כנר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:17.660Z"
+    },
+    {
+      "id": "3dkDWp0N11BuSk9yRaBTSI",
+      "title": "תאהב אותי ככה",
+      "artist": "מור",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:17.660Z"
+    },
+    {
+      "id": "2iXmGGSbPmDaewdGziPLtS",
+      "title": "אולפנה של צביה",
+      "artist": "Mor",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:17.660Z"
+    },
     {
       "id": "0Nfwcdv8iXDMGWmw6tmWlq",
       "title": "הצל ואני - Live",
