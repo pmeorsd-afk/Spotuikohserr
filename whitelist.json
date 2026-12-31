@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15635,
-  "last_updated": "2026-12-31T16:57:36.774Z",
+  "version": 15654,
+  "last_updated": "2026-12-31T16:57:51.718Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,177 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4KFEucfTabEpQ4Rkk0FGZ5",
+      "title": "Tu És Tudo",
+      "artist": "Rafael Alves Fingerstyle",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "0NdLYBCj4B9omiAiU1Xo7O",
+      "title": "פלסטר על פלסטר",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "5dFpHLaYwaYvnndg7zr1CW",
+      "title": "סיפור זמנים עברו - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "1hZdpQNcLyS33pqXRgUaSh",
+      "title": "אלקו - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "42sy7MkA1DiZnaxnl3WhVg",
+      "title": "כסף קל",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "15UgyUxdUJyoYSc6SCuXyh",
+      "title": "Mutter",
+      "artist": "Rob Scallon",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "5jW6D7U6FWMWfsTHBz8sWB",
+      "title": "Santo pra Sempre",
+      "artist": "Adryan Ribeiro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "7hJ5v7X4GZCWVmxLf22ynK",
+      "title": "בוקר יום ראשון - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "33o5YsXGDPJUoURanFAIXp",
+      "title": "רקדו הבחורים ושותה הכפר - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "6mBNyrgQgRTauqhTTvIRnn",
+      "title": "משב רוח - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "2hreUNI36gnXXSObq3a4FJ",
+      "title": "אם הייתי יכול",
+      "artist": "דודא, Teddy Neguse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "6aNt9qlbohUSeH0vXQUmQV",
+      "title": "עדיין כאן",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "2PKROk2tU30x5SohVnp5BQ",
+      "title": "שיחות חולין",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "4qhNLRRaOy7yOTyZh4yWoG",
+      "title": "Diablo - Tristram",
+      "artist": "Super Guitar Bros",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "4EpFdYDP4ak5wEQevs3kuU",
+      "title": "חלון לים התיכון - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "58CRZunQNlVrhZumNDI0jt",
+      "title": "Cornerstone",
+      "artist": "Josh Snodgrass",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "4bSywbJYxVIUaYc0V2XOFi",
+      "title": "פנים אל מול פנים - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "6HWYSUWpRt0QnTG79GL0mH",
+      "title": "Goodnight Romeo",
+      "artist": "Colin Hay",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
+    {
+      "id": "0Sw9khxKKzmOYmJPQBbHGG",
+      "title": "Planets I - Alternate Take",
+      "artist": "10 Years",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:51.718Z"
+    },
     {
       "id": "4DUThhJYABq8qUdQy5Bkic",
       "title": "אפר ואבק - Live",
