@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15573,
-  "last_updated": "2026-12-31T16:55:28.695Z",
+  "version": 15576,
+  "last_updated": "2026-12-31T16:55:34.454Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3F9vo4ueI8V0fIy1rLmY5m",
+      "title": "Funeral",
+      "artist": "The Buttress",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:34.454Z"
+    },
+    {
+      "id": "2hdNya0b6Cc2YJ8IyaQIWp",
+      "title": "Livin' Thing",
+      "artist": "Electric Light Orchestra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:34.454Z"
+    },
+    {
+      "id": "5MMnwYs0hIxkENRsbkWJ2G",
+      "title": "Smoke On The Water - Remastered 2012",
+      "artist": "Deep Purple",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:34.454Z"
+    },
     {
       "id": "youtube:3VZTkws5YmE",
       "title": "אין לנו דמעות",
