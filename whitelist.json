@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15619,
-  "last_updated": "2026-12-31T16:56:59.833Z",
+  "version": 15623,
+  "last_updated": "2026-12-31T16:57:04.625Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0JIgdimf3fNuGV6U6txnQf",
+      "title": "מי אני",
+      "artist": "דודא, Gilad Kahana, Yossi Fine",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:04.625Z"
+    },
+    {
+      "id": "2oQTyy5Oe0OvLK4lFPX64G",
+      "title": "קין - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:04.625Z"
+    },
+    {
+      "id": "2uTZ17vyFCCvRTu9Iw1zyV",
+      "title": "פוש",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:04.625Z"
+    },
+    {
+      "id": "1RnAkMJut3FkA3ZwomObXU",
+      "title": "Te Agradeço",
+      "artist": "Adryan Ribeiro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:04.625Z"
+    },
     {
       "id": "2HwMaulsEkZZEERWGQNJN2",
       "title": "Stillness",
