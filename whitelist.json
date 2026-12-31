@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15592,
-  "last_updated": "2026-12-31T16:56:07.696Z",
+  "version": 15593,
+  "last_updated": "2026-12-31T16:56:17.821Z",
   "artists": [
+    {
+      "id": "6eSawnmW8O4mMNvsuFjWu2",
+      "canonical_name": "דניאל בן חיים",
+      "aliases": [
+        "דניאל בן חיים"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:17.821Z"
+    },
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
       "canonical_name": "Nemouel",
