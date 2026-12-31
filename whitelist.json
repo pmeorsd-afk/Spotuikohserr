@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15525,
-  "last_updated": "2026-12-31T16:53:03.149Z",
+  "version": 15527,
+  "last_updated": "2026-12-31T16:53:07.659Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1jRPHIgaR1pThsNKSVFxJw",
+      "title": "Too Much Power - Extended Mix",
+      "artist": "METODI, Sam WOLFE",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:07.659Z"
+    },
+    {
+      "id": "1nFusfst42jPWjXa8EAhyE",
+      "title": "Shackles",
+      "artist": "Steven Rodriguez",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:07.659Z"
+    },
     {
       "id": "1PHopcanJ3tYbdXp9XGI1J",
       "title": "מי רוצה עוד",
