@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15506,
-  "last_updated": "2026-12-31T12:21:23.582Z",
+  "version": 15507,
+  "last_updated": "2026-12-31T16:51:34.825Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7eWZwWRLrh28NCaUXF4tqW",
+      "title": "Ava (Sped Up) - This World Is Primal, My Grinding Jaw",
+      "artist": "MADAX",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:51:34.825Z"
+    },
     {
       "id": "1n0kUPcJvSn0gamSmeSX4k",
       "title": "Hole in the Hawthorn",
