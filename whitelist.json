@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15549,
-  "last_updated": "2026-12-31T16:54:13.110Z",
+  "version": 15550,
+  "last_updated": "2026-12-31T16:54:18.852Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2R81XYNFqkLyemIxYb9aF7",
+      "title": "Fire Blazing",
+      "artist": "Dropgun",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:18.852Z"
+    },
     {
       "id": "7na0gwOSwSZWBLzMUvU44W",
       "title": "ילדתי נא שובי",
