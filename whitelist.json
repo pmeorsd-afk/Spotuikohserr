@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15673,
-  "last_updated": "2026-12-31T16:58:25.689Z",
+  "version": 15676,
+  "last_updated": "2026-12-31T16:58:38.037Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6M1poH6EE1uLsN5QXJnkNR",
+      "title": "decay - Slowed",
+      "artist": "VUTRA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:38.037Z"
+    },
+    {
+      "id": "0Qu1GMXlO4Id4dNJf4xfCX",
+      "title": "דם דיגי דם (שירת הפסיכופטים)",
+      "artist": "Ravid Plotnik",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:38.037Z"
+    },
+    {
+      "id": "6eN1f9KNmiWEhpE2RhQqB5",
+      "title": "Paradise City",
+      "artist": "Guns N' Roses",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:38.037Z"
+    },
     {
       "id": "5lCqi1duvzahzMzW7RfLDI",
       "title": "Rhinestone Eyes",
