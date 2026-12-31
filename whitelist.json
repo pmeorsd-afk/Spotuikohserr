@@ -1,8 +1,30 @@
 {
   "schema_version": 2,
-  "version": 15494,
-  "last_updated": "2026-12-31T12:20:47.203Z",
+  "version": 15496,
+  "last_updated": "2026-12-31T12:20:52.232Z",
   "artists": [
+    {
+      "id": "75pyXdGFaDCzULIZyg46Wu",
+      "canonical_name": "צחי קליין",
+      "aliases": [
+        "צחי קליין"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:52.232Z"
+    },
+    {
+      "id": "6IS7YEEjarS75iu6WP1mxx",
+      "canonical_name": "ירמיהו פיחה",
+      "aliases": [
+        "ירמיהו פיחה"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:52.232Z"
+    },
     {
       "id": "7hPUMXTozxRtcU0ZIEYjWK",
       "canonical_name": "סיני תור",
