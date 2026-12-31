@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15576,
-  "last_updated": "2026-12-31T16:55:34.454Z",
+  "version": 15578,
+  "last_updated": "2026-12-31T16:55:39.809Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4QUpUMnv7MCz1FwIF1vjUz",
+      "title": "תני לי",
+      "artist": "Subliminal, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:39.809Z"
+    },
+    {
+      "id": "3esdtJNbspJtPffrdRSeqA",
+      "title": "תתקעו בחצוצרה",
+      "artist": "Shabak Samech",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:39.809Z"
+    },
     {
       "id": "3F9vo4ueI8V0fIy1rLmY5m",
       "title": "Funeral",
