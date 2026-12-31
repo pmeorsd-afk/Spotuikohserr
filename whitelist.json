@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15605,
-  "last_updated": "2026-12-31T16:56:42.133Z",
+  "version": 15608,
+  "last_updated": "2026-12-31T16:56:47.557Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4kjMm3Q9jnhjlGtb0defwJ",
+      "title": "משמרת לילה - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:47.557Z"
+    },
+    {
+      "id": "7wMq5n8mYSKlQIGECKUgTX",
+      "title": "Hall of Fame (feat. will.i.am)",
+      "artist": "The Script, will.i.am",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:47.557Z"
+    },
+    {
+      "id": "1w7tUhe1zULgvqlH5aPtW8",
+      "title": "High Tide",
+      "artist": "Danny Black",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:47.557Z"
+    },
     {
       "id": "0kVkt9KMOYCQ9UtSXMosT0",
       "title": "התחלה חדשה - Live",
