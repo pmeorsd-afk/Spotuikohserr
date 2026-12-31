@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15584,
-  "last_updated": "2026-12-31T16:55:51.863Z",
+  "version": 15587,
+  "last_updated": "2026-12-31T16:55:56.574Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4OiJyTSdbVnET1lCCxTHRA",
+      "title": "הפינאלי",
+      "artist": "Subliminal, The Shadow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:56.574Z"
+    },
+    {
+      "id": "4qgAvzs6gsk0I4UzPMZhIG",
+      "title": "הילדים קופצים",
+      "artist": "Shotei Hanevuah",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:56.574Z"
+    },
+    {
+      "id": "2Cy0je383HEoGsRPk7ZVUr",
+      "title": "The Opening (Original Video Game Soundtrack)",
+      "artist": "Paweł Górniak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:56.574Z"
+    },
     {
       "id": "youtube:SdVcy-BxFuQ",
       "title": "This Is How",
