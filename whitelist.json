@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15717,
-  "last_updated": "2026-12-31T21:23:46.516Z",
+  "version": 15721,
+  "last_updated": "2026-12-31T21:23:51.241Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6I4snLrVOrJsLdd43isc27",
+      "title": "A View to a Kill",
+      "artist": "Duran Duran",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:51.241Z"
+    },
+    {
+      "id": "youtube:gxc16tzqXqo",
+      "title": "Trust",
+      "artist": "The Cure",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:51.241Z"
+    },
+    {
+      "id": "0sPlPljjJkWQ0U5FBpMapY",
+      "title": "Lullaby - Extended Mix",
+      "artist": "The Cure, Chris Parry, Mark Saunders, Robert Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:51.241Z"
+    },
+    {
+      "id": "4FtcubXLzT1821D5vLK9H8",
+      "title": "Beautiful Girl",
+      "artist": "INXS",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:51.241Z"
+    },
     {
       "id": "5h0tegsWAEZlOzB4uOymPQ",
       "title": "A View to a Kill",
