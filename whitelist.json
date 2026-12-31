@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15416,
-  "last_updated": "2026-12-31T04:35:43.873Z",
+  "version": 15417,
+  "last_updated": "2026-12-31T04:35:53.564Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5ssJOZG26gyonC1XCChoEQ",
+      "title": "עור ברווז",
+      "artist": "Arutz Hakibud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:53.564Z"
+    },
     {
       "id": "youtube:ObXggtcBGYk",
       "title": "הכוכב הבא של ישראל לאירוויזיון 2027 💫 האודישן של איתי קר",
