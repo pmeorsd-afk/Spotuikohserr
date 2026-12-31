@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15547,
-  "last_updated": "2026-12-31T16:54:03.429Z",
+  "version": 15548,
+  "last_updated": "2026-12-31T16:54:08.085Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3wBy12K7BHKHJspUwJw8fq",
+      "title": "Mojo Pin",
+      "artist": "Jeff Buckley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:08.085Z"
+    },
     {
       "id": "4yphI3FgNTGtAZG5YyG4bb",
       "title": "ים פשן",
