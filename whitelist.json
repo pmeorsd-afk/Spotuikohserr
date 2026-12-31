@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15709,
-  "last_updated": "2026-12-31T21:23:10.195Z",
+  "version": 15711,
+  "last_updated": "2026-12-31T21:23:15.858Z",
   "artists": [
+    {
+      "id": "4nR2zKLcgVo5s4hhCCQe26",
+      "canonical_name": "Mzamrim",
+      "aliases": [
+        "Mzamrim"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:15.858Z"
+    },
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
       "canonical_name": "דניאל בן חיים",
@@ -7393,6 +7404,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34E0Higz6fFVXlbVsn6TIW",
+      "title": "Honesty",
+      "artist": "Billy Joel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:15.858Z"
+    },
     {
       "id": "0j5FJJOmmnXPd0XajFWkMF",
       "title": "Unfinished Sympathy - 2012 Mix/Master",
