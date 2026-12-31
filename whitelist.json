@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15404,
-  "last_updated": "2026-12-30T21:39:03.710Z",
+  "version": 15405,
+  "last_updated": "2026-12-31T04:35:00.252Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4ERNyaBcpiS1zvHFIC5STb",
+      "title": "מאמי",
+      "artist": "Haim Ifargan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:00.252Z"
+    },
     {
       "id": "7cpCU3Denug5NGZsSpQl8v",
       "title": "XO",
