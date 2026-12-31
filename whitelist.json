@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15616,
-  "last_updated": "2026-12-31T16:56:55.226Z",
+  "version": 15619,
+  "last_updated": "2026-12-31T16:56:59.833Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2HwMaulsEkZZEERWGQNJN2",
+      "title": "Stillness",
+      "artist": "Revocation",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:59.833Z"
+    },
+    {
+      "id": "6rROJXl0AWc5Ffja11HmIX",
+      "title": "Embers",
+      "artist": "Ethan Hibbs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:59.833Z"
+    },
+    {
+      "id": "2KdH7s2sZW9EhZyUnKWKSO",
+      "title": "טרנס אוריינט - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:59.833Z"
+    },
     {
       "id": "7aIZrck9fEkOfEmogjducs",
       "title": "אוויר פסגות",
