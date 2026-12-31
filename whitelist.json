@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15701,
-  "last_updated": "2026-12-31T21:22:22.782Z",
+  "version": 15703,
+  "last_updated": "2026-12-31T21:22:28.092Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7ygp7PFQu9oYlV72tSd2Wz",
+      "title": "Living On The Ceiling",
+      "artist": "Blancmange",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:22:28.092Z"
+    },
+    {
+      "id": "2lJ0GhJgBEXrFceBkCJwmt",
+      "title": "Lose Your Love - Single Version",
+      "artist": "Blancmange",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:22:28.092Z"
+    },
     {
       "id": "0DUvVMqI2wW8YvFuH8fcOe",
       "title": "One That Got Away",
