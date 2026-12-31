@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15457,
-  "last_updated": "2026-12-31T08:09:52.389Z",
+  "version": 15460,
+  "last_updated": "2026-12-31T08:09:56.830Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2gG7E5OZi5D5QLRIctv63z",
+      "title": "I'm Your Man",
+      "artist": "Wham!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:56.830Z"
+    },
+    {
+      "id": "4IrUBK4fJp0gPleQXuCymu",
+      "title": "Paid to Exist",
+      "artist": "brux XTN",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:56.830Z"
+    },
+    {
+      "id": "5BeBfnubllFy69omQHNavT",
+      "title": "Step Up",
+      "artist": "Darin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:56.830Z"
+    },
     {
       "id": "7gpenCboJVOmDblyXbIsXa",
       "title": "עלי בבא",
