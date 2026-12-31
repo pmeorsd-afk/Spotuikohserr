@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15478,
-  "last_updated": "2026-12-31T12:20:15.337Z",
+  "version": 15480,
+  "last_updated": "2026-12-31T12:20:20.553Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0l2QvrbpFqgcfiJH9hLW9U",
+      "title": "Like a Prayer - Afro House",
+      "artist": "Josh Fawaz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:20.553Z"
+    },
+    {
+      "id": "6A1QxUptNzwrCkAoBCbD5m",
+      "title": "I Will Find You in My Next Life - Afro Hosue",
+      "artist": "Zenthra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:20.553Z"
+    },
     {
       "id": "youtube:luMNry-fMno",
       "title": "בנימין דנישמן - רבינו יורם אברג'יל זיע\"א",
