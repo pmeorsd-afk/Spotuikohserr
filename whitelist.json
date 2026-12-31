@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15472,
-  "last_updated": "2026-12-31T08:10:46.498Z",
+  "version": 15474,
+  "last_updated": "2026-12-31T08:10:50.769Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "16EQYNtNVeWAuFHMLj1Zz2",
+      "title": "9 ממ אין עוד מלבדו",
+      "artist": "Apocalipsa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:50.769Z"
+    },
+    {
+      "id": "1TqLJpy7Z3xJxvfb6Mof0s",
+      "title": "Shirat Ha’asavim",
+      "artist": "Oded Melchner",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:50.769Z"
+    },
     {
       "id": "4Y8vb1uy9IjM2V1hqvrAid",
       "title": "You'll Be In My Heart",
