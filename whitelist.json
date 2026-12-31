@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15460,
-  "last_updated": "2026-12-31T08:09:56.830Z",
+  "version": 15463,
+  "last_updated": "2026-12-31T08:10:01.955Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0txA8cFKpWRm9qjuetgH3O",
+      "title": "Together Forever - 2022 Remaster",
+      "artist": "Rick Astley",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:01.955Z"
+    },
+    {
+      "id": "5GNWc8NuzopV94scnUtHGH",
+      "title": "מחזיק באהבתך",
+      "artist": "אליה פרץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:01.955Z"
+    },
+    {
+      "id": "7HW5WIw7ZgZORCzUxv5gW5",
+      "title": "Don't Go Breaking My Heart",
+      "artist": "Elton John, Kiki Dee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:01.955Z"
+    },
     {
       "id": "2gG7E5OZi5D5QLRIctv63z",
       "title": "I'm Your Man",
