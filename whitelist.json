@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15689,
-  "last_updated": "2026-12-31T21:21:15.019Z",
+  "version": 15690,
+  "last_updated": "2026-12-31T21:21:23.039Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1oisIWIcCmz3ANFfM6Ear1",
+      "title": "אבא",
+      "artist": "הכוכב הבא, יעל אלבו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:23.039Z"
+    },
     {
       "id": "4vpeKl0vMGdAXpZiQB2Dtd",
       "title": "White Rabbit",
