@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15628,
-  "last_updated": "2026-12-31T16:57:13.843Z",
+  "version": 15630,
+  "last_updated": "2026-12-31T16:57:18.918Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "61aQ4VbyGy0xiGew0wKWbd",
+      "title": "למעלה",
+      "artist": "חנן בן ארי, Teddy Neguse",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:18.918Z"
+    },
+    {
+      "id": "6vVNNMIogmN0y0b69Whl2B",
+      "title": "מה יהיה יהיה - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:18.918Z"
+    },
     {
       "id": "6iSa5ySmWZ4NGjSAIAAIvS",
       "title": "O Último por do Sol - Instrumental",
