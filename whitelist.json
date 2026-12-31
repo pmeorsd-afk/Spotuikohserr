@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15481,
-  "last_updated": "2026-12-31T12:20:25.506Z",
+  "version": 15484,
+  "last_updated": "2026-12-31T12:20:30.813Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2hKdd3qO7cWr2Jo0Bcs0MA",
+      "title": "Drops of Jupiter (Tell Me)",
+      "artist": "Train",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:30.813Z"
+    },
+    {
+      "id": "3gd3zXG85vH24jz25nAhnd",
+      "title": "Misty Corrie",
+      "artist": "Charlie Grey and Joseph Peach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:30.813Z"
+    },
+    {
+      "id": "youtube:JmAFOGE-ncQ",
+      "title": "לירן דנינו – השיבה לאוקטובר  (Prod. By Offir Cohen & Yishay Raziel)",
+      "artist": "לירן דנינו",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:30.813Z"
+    },
     {
       "id": "youtube:82KsU9o7GcA",
       "title": "מחר",
