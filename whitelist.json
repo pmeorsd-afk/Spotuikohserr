@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15593,
-  "last_updated": "2026-12-31T16:56:17.821Z",
+  "version": 15597,
+  "last_updated": "2026-12-31T16:56:23.257Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5peQp3REASxSq9qH01rbJZ",
+      "title": "Moonbathing",
+      "artist": "Max Hobbs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:23.257Z"
+    },
+    {
+      "id": "6lgs53mF8I2v2XW6Yg5Arp",
+      "title": "Dreamers",
+      "artist": "Saehun Kim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:23.257Z"
+    },
+    {
+      "id": "7HoHnZpYuRCQX0ex3Tivqw",
+      "title": "חופשי זה לגמרי לבד - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:23.257Z"
+    },
+    {
+      "id": "6mMednyKoUfGoeCJSfD4rl",
+      "title": "Equinox",
+      "artist": "Ethan Hibbs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:23.257Z"
+    },
     {
       "id": "3KECBzzFADuFwForyHAcz0",
       "title": "Tempest",
