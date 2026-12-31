@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15418,
-  "last_updated": "2026-12-31T04:36:02.528Z",
+  "version": 15419,
+  "last_updated": "2026-12-31T04:36:07.717Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6gQVGd91v6kyUHmS4iKeaz",
+      "title": "ראובן ואסתי - אשפיל אפי",
+      "artist": "ארץ נהדרת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:36:07.717Z"
+    },
     {
       "id": "160l1A2DXqnkQextdzxcZs",
       "title": "מה אתה רוצה ממני",
