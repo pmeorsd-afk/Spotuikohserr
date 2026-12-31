@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15422,
-  "last_updated": "2026-12-31T08:08:54.781Z",
+  "version": 15426,
+  "last_updated": "2026-12-31T08:08:59.890Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3XWS8fmwWb5Nfs8vDcGz84",
+      "title": "בלנסיאגה",
+      "artist": "Static",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:08:59.890Z"
+    },
+    {
+      "id": "6tDigsiR82oFD1K5ylP5Nu",
+      "title": "Headlights (feat. KIDDO) - Sped Up Version",
+      "artist": "Alok, Alan Walker, KIDDO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:08:59.890Z"
+    },
+    {
+      "id": "6kk07URPWTiRzULynSOVrs",
+      "title": "Maniac - From \"Flashdance\"",
+      "artist": "Michael Sembello",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:08:59.890Z"
+    },
+    {
+      "id": "0ExTSyvl9wTX1sYS2SzeB6",
+      "title": "Khatem",
+      "artist": "Zaid Khaled, Ahmed Diaa",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:08:59.890Z"
+    },
     {
       "id": "4mRSbPLnOm54ttkTYvxxSY",
       "title": "Decks Dark",
