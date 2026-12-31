@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15520,
-  "last_updated": "2026-12-31T16:52:42.465Z",
+  "version": 15521,
+  "last_updated": "2026-12-31T16:52:47.821Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,15 +7360,6 @@
     }
   ],
   "tracks": [
-    {
-      "id": "1nXTM2CVdaoCySSD5kgt3J",
-      "title": "Sweat (A La La La La Long)",
-      "artist": "Inner Circle",
-      "status": "approved",
-      "prev_status": "none",
-      "notes": "approved via telegram",
-      "updated_at": "2026-12-31T16:52:42.465Z"
-    },
     {
       "id": "4fxF8ljwryMZX5c9EKrLFE",
       "title": "Boombastic",
