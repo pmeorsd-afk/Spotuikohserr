@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15659,
-  "last_updated": "2026-12-31T16:58:02.200Z",
+  "version": 15665,
+  "last_updated": "2026-12-31T16:58:07.377Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,60 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5qLEhUY5hMirptjyEr9Acb",
+      "title": "לא יודע - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
+    {
+      "id": "3izu0SUCIQHRjiAj4vC1qC",
+      "title": "רדיו רמאללה - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
+    {
+      "id": "2AdnTwuFT8SD3lRaiFakW6",
+      "title": "כשתגדל - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
+    {
+      "id": "5W8oIDl8tigIxG8lCRi8yv",
+      "title": "מנגינת הנדודים",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
+    {
+      "id": "2C6IiaUb47KmhGDj5fVwlH",
+      "title": "והילדים באים - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
+    {
+      "id": "71PfIfGvZskFQ1egxqCk5A",
+      "title": "כשהיום עולה",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:07.377Z"
+    },
     {
       "id": "4bLZmZWYweVALQrwEq5Xf9",
       "title": "חלומות אחרים",
