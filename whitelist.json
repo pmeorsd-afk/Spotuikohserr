@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15566,
-  "last_updated": "2026-12-31T16:54:55.414Z",
+  "version": 15567,
+  "last_updated": "2026-12-31T16:55:00.201Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3g0GHCbp0NJsbjNn812PZt",
+      "title": "לא מבין",
+      "artist": "Osher Cohen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:00.201Z"
+    },
     {
       "id": "275gjiKgGwXHKD7v6DsdvR",
       "title": "תצאי לי מהראש",
