@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15690,
-  "last_updated": "2026-12-31T21:21:23.039Z",
+  "version": 15691,
+  "last_updated": "2026-12-31T21:21:34.836Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6rUp7v3l8yC4TKxAAR5Bmx",
+      "title": "I Hate Everything About You",
+      "artist": "Three Days Grace",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:34.836Z"
+    },
     {
       "id": "1oisIWIcCmz3ANFfM6Ear1",
       "title": "אבא",
