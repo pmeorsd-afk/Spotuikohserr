@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15527,
-  "last_updated": "2026-12-31T16:53:07.659Z",
+  "version": 15530,
+  "last_updated": "2026-12-31T16:53:13.224Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3ph4njFCyuFIw5shybxupZ",
+      "title": "יה ריבון עולם",
+      "artist": "Idan Amedi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:13.224Z"
+    },
+    {
+      "id": "75yr9HvaNFXrf3DDMLHZUi",
+      "title": "יום מעונן",
+      "artist": "Hi Five",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:13.224Z"
+    },
+    {
+      "id": "4Es6f0zquGHCrv9Hespx9W",
+      "title": "Kingdom of Fear",
+      "artist": "Cameron Whitcomb",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:13.224Z"
+    },
     {
       "id": "1jRPHIgaR1pThsNKSVFxJw",
       "title": "Too Much Power - Extended Mix",
