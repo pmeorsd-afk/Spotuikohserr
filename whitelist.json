@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15406,
-  "last_updated": "2026-12-31T04:35:14.028Z",
+  "version": 15407,
+  "last_updated": "2026-12-31T04:35:21.270Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6cO7EKIZNv4YiitxV0gI4S",
+      "title": "חגיגה מזרחית - מעיין הנעורים",
+      "artist": "חגיגה מזרחית",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:21.270Z"
+    },
     {
       "id": "5LVoGJTyG6fLJgoGkY2QAZ",
       "title": "Ahora Dice",
