@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15560,
-  "last_updated": "2026-12-31T16:54:39.654Z",
+  "version": 15563,
+  "last_updated": "2026-12-31T16:54:45.323Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1MSmIrVwajMfseFK0HRLgN",
+      "title": "גשם",
+      "artist": "אבימאיר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:45.323Z"
+    },
+    {
+      "id": "2b1bBSwz3bSE3ccZxOAUTI",
+      "title": "Esa Eynay",
+      "artist": "Nativ, Cosmic Flow",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:45.323Z"
+    },
+    {
+      "id": "6fAi0URcQSVXL09g2BmPNJ",
+      "title": "כשאחר - LIVE",
+      "artist": "Eyal Golan, נדב חנציס, היסטריה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:45.323Z"
+    },
     {
       "id": "6ttYF5VadzTssGV2i1Q08T",
       "title": "Codex",
