@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15563,
-  "last_updated": "2026-12-31T16:54:45.323Z",
+  "version": 15564,
+  "last_updated": "2026-12-31T16:54:50.875Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2moEnIDkhuALl31sfQnG3H",
+      "title": "גבר של הרוקנרול",
+      "artist": "Avi Aburomi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:50.875Z"
+    },
     {
       "id": "1MSmIrVwajMfseFK0HRLgN",
       "title": "גשם",
