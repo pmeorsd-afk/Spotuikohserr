@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15712,
-  "last_updated": "2026-12-31T21:23:21.484Z",
+  "version": 15714,
+  "last_updated": "2026-12-31T21:23:27.518Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5djDS1hmXg3kY7oOzErQBz",
+      "title": "Last Christmas - Single Version",
+      "artist": "Wham!",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:27.518Z"
+    },
+    {
+      "id": "1GbyYL0B0Mjn3kSbrEwKKI",
+      "title": "The Power Of Love",
+      "artist": "Frankie Goes To Hollywood",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:27.518Z"
+    },
     {
       "id": "3cGObotgWt5Y72Tfmfwt8v",
       "title": "Mercy Street",
