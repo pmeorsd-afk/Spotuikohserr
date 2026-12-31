@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15677,
-  "last_updated": "2026-12-31T17:22:22.003Z",
+  "version": 15679,
+  "last_updated": "2026-12-31T17:22:28.064Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7uUahoeqGNRMbpdeiLj1rS",
+      "title": "Panic Room",
+      "artist": "Au/Ra",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T17:22:28.064Z"
+    },
+    {
+      "id": "3pjkvuVQGc4r3bVnRDat7f",
+      "title": "הסתכלי אלי",
+      "artist": "Eyal Golan",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T17:22:28.064Z"
+    },
     {
       "id": "4e9eGQYsOiBcftrWXwsVco",
       "title": "Aerials",
