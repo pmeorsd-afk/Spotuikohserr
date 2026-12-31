@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15564,
-  "last_updated": "2026-12-31T16:54:50.875Z",
+  "version": 15566,
+  "last_updated": "2026-12-31T16:54:55.414Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "275gjiKgGwXHKD7v6DsdvR",
+      "title": "תצאי לי מהראש",
+      "artist": "Avi Aburomi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:55.414Z"
+    },
+    {
+      "id": "0WQiDwKJclirSYG9v5tayI",
+      "title": "There Is a Light That Never Goes Out - 2011 Remaster",
+      "artist": "The Smiths",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:55.414Z"
+    },
     {
       "id": "2moEnIDkhuALl31sfQnG3H",
       "title": "גבר של הרוקנרול",
