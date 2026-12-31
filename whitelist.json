@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15571,
-  "last_updated": "2026-12-31T16:55:20.597Z",
+  "version": 15573,
+  "last_updated": "2026-12-31T16:55:28.695Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:3VZTkws5YmE",
+      "title": "אין לנו דמעות",
+      "artist": "איתמר צור - Udi Damari, Itamar Tzur, אודי דמארי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:28.695Z"
+    },
+    {
+      "id": "5nRjKZdLi1v4Bl3e3Ppwbe",
+      "title": "Drown Me!",
+      "artist": "Junie & TheHutFriends",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:28.695Z"
+    },
     {
       "id": "5rm62ItlvYYw08RxpeI2IP",
       "title": "דילן - 3898*",
