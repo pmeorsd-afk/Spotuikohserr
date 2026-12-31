@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15691,
-  "last_updated": "2026-12-31T21:21:34.836Z",
+  "version": 15692,
+  "last_updated": "2026-12-31T21:21:39.541Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5BATmTqGopeifUzHN2bE0f",
+      "title": "She's Not There - Mono Remastered",
+      "artist": "The Zombies",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:39.541Z"
+    },
     {
       "id": "6rUp7v3l8yC4TKxAAR5Bmx",
       "title": "I Hate Everything About You",
