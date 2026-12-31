@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15544,
-  "last_updated": "2026-12-31T16:53:53.098Z",
+  "version": 15546,
+  "last_updated": "2026-12-31T16:53:57.942Z",
   "artists": [
     {
       "id": "0cnPKZ9UzKYks6hKGguBKR",
@@ -7371,6 +7371,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4yphI3FgNTGtAZG5YyG4bb",
+      "title": "ים פשן",
+      "artist": "Yarom, שרשי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:57.942Z"
+    },
+    {
+      "id": "1pwY6GXfMPgpxsvY6CNozQ",
+      "title": "Yuvi Szn",
+      "artist": "יובי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:57.942Z"
+    },
     {
       "id": "3hvXEaChJwIqsdCCCDwwoU",
       "title": "איש וכינור",
