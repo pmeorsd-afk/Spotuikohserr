@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15477,
-  "last_updated": "2026-12-31T12:20:06.806Z",
+  "version": 15478,
+  "last_updated": "2026-12-31T12:20:15.337Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:luMNry-fMno",
+      "title": "בנימין דנישמן - רבינו יורם אברג'יל זיע\"א",
+      "artist": "בנימין דנישמן | Binyamin Denishman",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:15.337Z"
+    },
     {
       "id": "youtube:Na1P6vsdEKs",
       "title": "עם אחד (עם יואב יצחק, Kevin Rubin, עמרי ששון ו-אלי קשת)",
