@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15530,
-  "last_updated": "2026-12-31T16:53:13.224Z",
+  "version": 15534,
+  "last_updated": "2026-12-31T16:53:20.141Z",
   "artists": [
+    {
+      "id": "0cnPKZ9UzKYks6hKGguBKR",
+      "canonical_name": "MRM Masri",
+      "aliases": [
+        "MRM Masri"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:20.141Z"
+    },
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
       "canonical_name": "אליסף ניצן",
@@ -7360,6 +7371,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6Dm6dbBGa8FpEC73fCK7ZO",
+      "title": "Shake It To The Max (Done With Ya Ex)",
+      "artist": "MOLIY, Silent Addy, Gladdest",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:20.141Z"
+    },
+    {
+      "id": "6DGS6DMicC6egTIX2rs3V6",
+      "title": "כמה מילים",
+      "artist": "Nathan Goshen",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:20.141Z"
+    },
+    {
+      "id": "5x3AF6IPLYPLbymfZV82Kh",
+      "title": "Shameless - Sped Up",
+      "artist": "Lewis Hanton",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:20.141Z"
+    },
     {
       "id": "3ph4njFCyuFIw5shybxupZ",
       "title": "יה ריבון עולם",
