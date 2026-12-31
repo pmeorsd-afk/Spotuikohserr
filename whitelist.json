@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15569,
-  "last_updated": "2026-12-31T16:55:09.909Z",
+  "version": 15570,
+  "last_updated": "2026-12-31T16:55:15.236Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:opz9Kn2i8Fs",
+      "title": "חורף 23",
+      "artist": "איזי, אודיה",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:15.236Z"
+    },
     {
       "id": "169t0mYuAzblcA5dYRKG08",
       "title": "Grookey Vs. Scorbunny Vs. Sobble",
