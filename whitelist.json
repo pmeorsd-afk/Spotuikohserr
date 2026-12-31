@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15489,
-  "last_updated": "2026-12-31T12:20:35.579Z",
+  "version": 15492,
+  "last_updated": "2026-12-31T12:20:41.148Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "41GNtUM0nuTeL9qxMD9ifk",
+      "title": "i don't wanna know",
+      "artist": "GOLDHOUSE, Mokita",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:41.148Z"
+    },
+    {
+      "id": "youtube:7Z3b2RXvAdU",
+      "title": "RTVT",
+      "artist": "Hershy Weinberger, שמואלי אונגר",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:41.148Z"
+    },
+    {
+      "id": "22TNIA66LxeO22H5d5TsIM",
+      "title": "Mellow",
+      "artist": "Whalebone",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:41.148Z"
+    },
     {
       "id": "6qnbAxXyH5WLvDUhC5BjIn",
       "title": "The Duchess",
