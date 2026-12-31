@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15476,
-  "last_updated": "2026-12-31T08:10:55.319Z",
+  "version": 15477,
+  "last_updated": "2026-12-31T12:20:06.806Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:Na1P6vsdEKs",
+      "title": "עם אחד (עם יואב יצחק, Kevin Rubin, עמרי ששון ו-אלי קשת)",
+      "artist": "אמני ישראל",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:06.806Z"
+    },
     {
       "id": "4yI7z3Qd7n53y42T3sk0dK",
       "title": "New Heart",
