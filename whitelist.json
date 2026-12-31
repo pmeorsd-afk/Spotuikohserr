@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15524,
-  "last_updated": "2026-12-31T16:52:57.576Z",
+  "version": 15525,
+  "last_updated": "2026-12-31T16:53:03.149Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1PHopcanJ3tYbdXp9XGI1J",
+      "title": "מי רוצה עוד",
+      "artist": "E-Z, תאקט 30",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:03.149Z"
+    },
     {
       "id": "0mEOPRobXw671f2H68XzoB",
       "title": "Scatterbrain",
