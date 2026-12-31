@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15518,
-  "last_updated": "2026-12-31T16:52:23.008Z",
+  "version": 15519,
+  "last_updated": "2026-12-31T16:52:36.745Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4fxF8ljwryMZX5c9EKrLFE",
+      "title": "Boombastic",
+      "artist": "Shaggy",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:52:36.745Z"
+    },
     {
       "id": "0Gbp9aWNohZ4Kwdi75ntzT",
       "title": "Love You Better",
