@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15509,
-  "last_updated": "2026-12-31T16:51:47.542Z",
+  "version": 15510,
+  "last_updated": "2026-12-31T16:52:01.042Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2S3CLEucVBc6mV7CN4111b",
+      "title": "Rolex On My Wrist",
+      "artist": "ALEX ACEA",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:52:01.042Z"
+    },
     {
       "id": "0WEuqfPZ0VKCcvywq4BVEd",
       "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
