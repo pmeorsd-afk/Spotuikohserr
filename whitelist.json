@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15417,
-  "last_updated": "2026-12-31T04:35:53.564Z",
+  "version": 15418,
+  "last_updated": "2026-12-31T04:36:02.528Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "160l1A2DXqnkQextdzxcZs",
+      "title": "מה אתה רוצה ממני",
+      "artist": "הכוכב הבא, קמילה טרגולוב",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:36:02.528Z"
+    },
     {
       "id": "5ssJOZG26gyonC1XCChoEQ",
       "title": "עור ברווז",
