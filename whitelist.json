@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15630,
-  "last_updated": "2026-12-31T16:57:18.918Z",
+  "version": 15633,
+  "last_updated": "2026-12-31T16:57:24.292Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3WqaRmnLs5FQC26cariO6N",
+      "title": "לב שלי שלך",
+      "artist": "דולב קאץ",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:24.292Z"
+    },
+    {
+      "id": "52kgZ7I9lhuyPZTxGWvRoC",
+      "title": "מאה אלף",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:24.292Z"
+    },
+    {
+      "id": "5JstxpXiUTJA2O0ezbkl3r",
+      "title": "מה יהיה",
+      "artist": "דודא, Keren Krispil",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:24.292Z"
+    },
     {
       "id": "61aQ4VbyGy0xiGew0wKWbd",
       "title": "למעלה",
