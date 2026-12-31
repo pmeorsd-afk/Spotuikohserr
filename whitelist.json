@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15407,
-  "last_updated": "2026-12-31T04:35:21.270Z",
+  "version": 15409,
+  "last_updated": "2026-12-31T04:35:27.968Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5WN4ByXJLl7SmsQMsx2yQr",
+      "title": "Hate You",
+      "artist": "Myles Smith",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:27.968Z"
+    },
+    {
+      "id": "2rtSjGAgCkHL5mKboZMVgD",
+      "title": "Free Loop",
+      "artist": "Daniel Powter",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:27.968Z"
+    },
     {
       "id": "6cO7EKIZNv4YiitxV0gI4S",
       "title": "חגיגה מזרחית - מעיין הנעורים",
