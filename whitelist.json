@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15711,
-  "last_updated": "2026-12-31T21:23:15.858Z",
+  "version": 15712,
+  "last_updated": "2026-12-31T21:23:21.484Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3cGObotgWt5Y72Tfmfwt8v",
+      "title": "Mercy Street",
+      "artist": "Peter Gabriel",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:23:21.484Z"
+    },
     {
       "id": "34E0Higz6fFVXlbVsn6TIW",
       "title": "Honesty",
