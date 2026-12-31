@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15597,
-  "last_updated": "2026-12-31T16:56:23.257Z",
+  "version": 15600,
+  "last_updated": "2026-12-31T16:56:28.537Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1ROaNYao9pbmsbPSchkCh6",
+      "title": "יום שישי - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:28.537Z"
+    },
+    {
+      "id": "3vJIaiTIHxHhYafTSPNiH4",
+      "title": "Zoo",
+      "artist": "Disney, Shakira",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:28.537Z"
+    },
+    {
+      "id": "3QrXbKayMndjaR6BRGD18E",
+      "title": "bits & pieces",
+      "artist": "Mark Wylie",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:28.537Z"
+    },
     {
       "id": "5peQp3REASxSq9qH01rbJZ",
       "title": "Moonbathing",
