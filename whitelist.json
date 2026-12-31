@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15685,
-  "last_updated": "2026-12-31T21:21:03.165Z",
+  "version": 15688,
+  "last_updated": "2026-12-31T21:21:09.266Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6AXwByTSSdqw89OK9oCpus",
+      "title": "Shemesh",
+      "artist": "Dave Olstein",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:09.266Z"
+    },
+    {
+      "id": "7kut4BqrCx4230Xn1ehlTS",
+      "title": "מה נשאר לך",
+      "artist": "Haim Benshimol",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:09.266Z"
+    },
+    {
+      "id": "49WHkTlNmI0UxFCSq5zJtq",
+      "title": "עד המדבר & לאן שהרוח תיקח & ילדה סוכר | זאפה 2022",
+      "artist": "Omri Sabach",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:21:09.266Z"
+    },
     {
       "id": "1Fid2jjqsHViMX6xNH70hE",
       "title": "Atlantis",
