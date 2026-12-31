@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15665,
-  "last_updated": "2026-12-31T16:58:07.377Z",
+  "version": 15668,
+  "last_updated": "2026-12-31T16:58:12.194Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Nfwcdv8iXDMGWmw6tmWlq",
+      "title": "הצל ואני - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:12.194Z"
+    },
+    {
+      "id": "46pBW7SzB4tVvQc1IAklpz",
+      "title": "הילד שבך - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:12.194Z"
+    },
+    {
+      "id": "3221ThiWxYIM0SBjM7dR1f",
+      "title": "אביתר",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:12.194Z"
+    },
     {
       "id": "5qLEhUY5hMirptjyEr9Acb",
       "title": "לא יודע - Live",
