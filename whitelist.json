@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15738,
-  "last_updated": "2026-12-31T21:24:10.081Z",
+  "version": 15743,
+  "last_updated": "2026-12-31T21:24:16.207Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3qo3CvT7cxZGToY1XKSAzy",
+      "title": "הלילה",
+      "artist": "Margalit Tzan'ani",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:16.207Z"
+    },
+    {
+      "id": "0UFDKFqW2oGspYeYqo9wjA",
+      "title": "Bleed It Out",
+      "artist": "Linkin Park",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:16.207Z"
+    },
+    {
+      "id": "779ooI3rBd0CLqCiiJmtVo",
+      "title": "Hero (feat. Josey Scott)",
+      "artist": "Chad Kroeger, Josey Scott",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:16.207Z"
+    },
+    {
+      "id": "1fLlRApgzxWweF1JTf8yM5",
+      "title": "Given Up",
+      "artist": "Linkin Park",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:16.207Z"
+    },
+    {
+      "id": "7wnagOAqma4Sg6JOGjWr5R",
+      "title": "Big in Japan - 2019 Remaster",
+      "artist": "Alphaville",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T21:24:16.207Z"
+    },
     {
       "id": "4JXfNOePhdgMOI7KZ1L25U",
       "title": "Breath",
