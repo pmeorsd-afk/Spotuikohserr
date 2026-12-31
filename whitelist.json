@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15600,
-  "last_updated": "2026-12-31T16:56:28.537Z",
+  "version": 15605,
+  "last_updated": "2026-12-31T16:56:42.133Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0kVkt9KMOYCQ9UtSXMosT0",
+      "title": "התחלה חדשה - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:42.133Z"
+    },
+    {
+      "id": "1XwQ1WZRY0fZGPSsOp8VyV",
+      "title": "עיניים שלי - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:42.133Z"
+    },
+    {
+      "id": "6ze99dOspYoLiQbmm7yq1b",
+      "title": "Set Fire to the Rain - Sped Up",
+      "artist": "Speedy Jack",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:42.133Z"
+    },
+    {
+      "id": "4kgblHdilxZpK4JmILpCh0",
+      "title": "Eutow",
+      "artist": "Shane Parish",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:42.133Z"
+    },
+    {
+      "id": "7n1A7EmPPxaoML73fHK1GA",
+      "title": "Notte",
+      "artist": "Lorenzo Cotula",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:42.133Z"
+    },
     {
       "id": "1ROaNYao9pbmsbPSchkCh6",
       "title": "יום שישי - Live",
