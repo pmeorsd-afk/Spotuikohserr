@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15427,
-  "last_updated": "2026-12-31T08:09:09.632Z",
+  "version": 15431,
+  "last_updated": "2026-12-31T08:09:14.636Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0PNt5WTw092eED0ru9SuIp",
+      "title": "Romeo And Juliet",
+      "artist": "Dire Straits",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:14.636Z"
+    },
+    {
+      "id": "0tXmnOCqmb2VLBWYyYlnik",
+      "title": "שיר המונדיאל 2010",
+      "artist": "Srutonim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:14.636Z"
+    },
+    {
+      "id": "5OtwVQLDywG331AFXncyOX",
+      "title": "ככה זה אצלנו",
+      "artist": "Arutz Hakibud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:14.636Z"
+    },
+    {
+      "id": "4vLY6fJQWgBzQYHzguDZme",
+      "title": "Forever (Remix)",
+      "artist": "Gyakie, OMAH LAY",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:14.636Z"
+    },
     {
       "id": "3aaGGEGxcFNF5k7he5JEPz",
       "title": "House of the Rising Sun",
