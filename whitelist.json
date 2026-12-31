@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15567,
-  "last_updated": "2026-12-31T16:55:00.201Z",
+  "version": 15568,
+  "last_updated": "2026-12-31T16:55:04.790Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1DvdtYWQAgTURN1YOitWGH",
+      "title": "נועדת לי",
+      "artist": "Lihi Toledano",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:04.790Z"
+    },
     {
       "id": "3g0GHCbp0NJsbjNn812PZt",
       "title": "לא מבין",
