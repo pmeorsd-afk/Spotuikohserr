@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15409,
-  "last_updated": "2026-12-31T04:35:27.968Z",
+  "version": 15410,
+  "last_updated": "2026-12-31T04:35:33.117Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1YzIwbA0ILJAunk8T9cJ01",
+      "title": "אלף גלגולים",
+      "artist": "יהודה בוחבוט",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:33.117Z"
+    },
     {
       "id": "5WN4ByXJLl7SmsQMsx2yQr",
       "title": "Hate You",
