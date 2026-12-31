@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15419,
-  "last_updated": "2026-12-31T04:36:07.717Z",
+  "version": 15420,
+  "last_updated": "2026-12-31T04:36:12.403Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7J7Ll5ZAaM9nznlhXzRSTe",
+      "title": "טניה",
+      "artist": "Arutz Hakibud, ארץ נהדרת",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:36:12.403Z"
+    },
     {
       "id": "6gQVGd91v6kyUHmS4iKeaz",
       "title": "ראובן ואסתי - אשפיל אפי",
