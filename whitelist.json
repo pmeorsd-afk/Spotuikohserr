@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15421,
-  "last_updated": "2026-12-31T04:36:17.892Z",
+  "version": 15422,
+  "last_updated": "2026-12-31T08:08:54.781Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4mRSbPLnOm54ttkTYvxxSY",
+      "title": "Decks Dark",
+      "artist": "Radiohead",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:08:54.781Z"
+    },
     {
       "id": "6uK2o2kfTYW2DFtswAM92x",
       "title": "Washed Away",
