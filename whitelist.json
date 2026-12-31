@@ -1,8 +1,19 @@
 {
   "schema_version": 2,
-  "version": 15546,
-  "last_updated": "2026-12-31T16:53:57.942Z",
+  "version": 15547,
+  "last_updated": "2026-12-31T16:54:03.429Z",
   "artists": [
+    {
+      "id": "40Ba3QmJk8yQWUimbFBIGT",
+      "canonical_name": "Nemouel",
+      "aliases": [
+        "Nemouel"
+      ],
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:54:03.429Z"
+    },
     {
       "id": "0cnPKZ9UzKYks6hKGguBKR",
       "canonical_name": "MRM Masri",
