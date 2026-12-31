@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15657,
-  "last_updated": "2026-12-31T16:57:56.832Z",
+  "version": 15659,
+  "last_updated": "2026-12-31T16:58:02.200Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4bLZmZWYweVALQrwEq5Xf9",
+      "title": "חלומות אחרים",
+      "artist": "Meir Banai",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:02.200Z"
+    },
+    {
+      "id": "6rpds4Vh8zoLMBC9EjEOzt",
+      "title": "Drifting",
+      "artist": "Andy McKee",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:58:02.200Z"
+    },
     {
       "id": "4PgGR3M1TPpUoiuLPaac8H",
       "title": "Late",
