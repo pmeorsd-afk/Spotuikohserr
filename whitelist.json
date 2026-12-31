@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15426,
-  "last_updated": "2026-12-31T08:08:59.890Z",
+  "version": 15427,
+  "last_updated": "2026-12-31T08:09:09.632Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "3aaGGEGxcFNF5k7he5JEPz",
+      "title": "House of the Rising Sun",
+      "artist": "The Animals",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:09.632Z"
+    },
     {
       "id": "3XWS8fmwWb5Nfs8vDcGz84",
       "title": "בלנסיאגה",
