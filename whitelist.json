@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15453,
-  "last_updated": "2026-12-31T08:09:47.980Z",
+  "version": 15457,
+  "last_updated": "2026-12-31T08:09:52.389Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7gpenCboJVOmDblyXbIsXa",
+      "title": "עלי בבא",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:52.389Z"
+    },
+    {
+      "id": "5ztfv4fZNNWAfeQIO3R7MU",
+      "title": "היפהפיה הנרדמת",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:52.389Z"
+    },
+    {
+      "id": "6xAvOnSrkGbJPcDBqQtJiU",
+      "title": "العب يلا",
+      "artist": "Oka Wi Ortega",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:52.389Z"
+    },
+    {
+      "id": "0f2HvlISnn5GPEev6H9SlZ",
+      "title": "עליסה בארץ הפלאות",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:52.389Z"
+    },
     {
       "id": "3R7fjB38qajI6JR69y5k4e",
       "title": "Walking Away",
