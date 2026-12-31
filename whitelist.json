@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15536,
-  "last_updated": "2026-12-31T16:53:25.160Z",
+  "version": 15537,
+  "last_updated": "2026-12-31T16:53:31.605Z",
   "artists": [
     {
       "id": "0cnPKZ9UzKYks6hKGguBKR",
@@ -7371,6 +7371,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4UJ95qdiWsWGVxku6MZxqo",
+      "title": "אל תטוסי",
+      "artist": "Tomer Yosef",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:53:31.605Z"
+    },
     {
       "id": "4kaQdcdz4pmtgR04eZyJoU",
       "title": "אם את בעניין",
