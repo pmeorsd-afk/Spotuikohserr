@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15484,
-  "last_updated": "2026-12-31T12:20:30.813Z",
+  "version": 15489,
+  "last_updated": "2026-12-31T12:20:35.579Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6qnbAxXyH5WLvDUhC5BjIn",
+      "title": "The Duchess",
+      "artist": "Gnoss",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:35.579Z"
+    },
+    {
+      "id": "0IcnZNnvK5Hk1MB5HvxKFw",
+      "title": "Now I Go (Original Video Game Soundtrack)",
+      "artist": "Paweł Górniak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:35.579Z"
+    },
+    {
+      "id": "youtube:y0k8ZlAD6OI",
+      "title": "השם יתברך - מחרוזת || HASHEM ITBARACH",
+      "artist": "דניאל בן חיים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:35.579Z"
+    },
+    {
+      "id": "6rScZ7C7tnwF1T8rOH0K9w",
+      "title": "April",
+      "artist": "Irving",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:35.579Z"
+    },
+    {
+      "id": "41gP4bugns4fJf0tVPTR4d",
+      "title": "Hidden View",
+      "artist": "The Fretless",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:35.579Z"
+    },
     {
       "id": "2hKdd3qO7cWr2Jo0Bcs0MA",
       "title": "Drops of Jupiter (Tell Me)",
