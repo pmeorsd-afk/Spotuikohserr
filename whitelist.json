@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15633,
-  "last_updated": "2026-12-31T16:57:24.292Z",
+  "version": 15635,
+  "last_updated": "2026-12-31T16:57:36.774Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4DUThhJYABq8qUdQy5Bkic",
+      "title": "אפר ואבק - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:36.774Z"
+    },
+    {
+      "id": "1H8dbvboHGpyiZUX82rxIe",
+      "title": "Era a Mão de Deus - Playback",
+      "artist": "Pedro Henrique",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:36.774Z"
+    },
     {
       "id": "3WqaRmnLs5FQC26cariO6N",
       "title": "לב שלי שלך",
