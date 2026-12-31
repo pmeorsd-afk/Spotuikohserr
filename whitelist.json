@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15608,
-  "last_updated": "2026-12-31T16:56:47.557Z",
+  "version": 15616,
+  "last_updated": "2026-12-31T16:56:55.226Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,78 @@
     }
   ],
   "tracks": [
+    {
+      "id": "7aIZrck9fEkOfEmogjducs",
+      "title": "אוויר פסגות",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "2pRBd2smk4LAFyVFzFv2dW",
+      "title": "להרים",
+      "artist": "דודא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "28JmvfFlnTMhTbZ9N1lS3C",
+      "title": "Mom's Wedding",
+      "artist": "Casper Esmann",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "4ntw7MTJ6MoIkqOULCbkEA",
+      "title": "To Where I Belong",
+      "artist": "Saehun Kim",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "4TMR4SpApN7e4Kg0GhYGAI",
+      "title": "Can't Help Falling in Love - Acoustic Instrumental",
+      "artist": "Moses Lin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "18OSV4GtgIopCOlDnpFshz",
+      "title": "זינגואלה - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "50bUwKlysHiJyYft7oYvbK",
+      "title": "מזוודות - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
+    {
+      "id": "67qJqpO7WUFTe9d0eJavur",
+      "title": "טוגרמה (המכתב) - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:55.226Z"
+    },
     {
       "id": "4kjMm3Q9jnhjlGtb0defwJ",
       "title": "משמרת לילה - Live",
