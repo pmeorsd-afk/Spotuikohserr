@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15587,
-  "last_updated": "2026-12-31T16:55:56.574Z",
+  "version": 15591,
+  "last_updated": "2026-12-31T16:56:02.294Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,42 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0Ey1KeHvUaDIVDpIvgo4kS",
+      "title": "Ladies' Tobacco",
+      "artist": "James Spaite",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:02.294Z"
+    },
+    {
+      "id": "0sgxUj8sLRG2J8qSFwG3IJ",
+      "title": "Ocean Eyes",
+      "artist": "Ethan Hibbs",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:02.294Z"
+    },
+    {
+      "id": "1Mys1gf9SkMBAVGGxpkJ7d",
+      "title": "Reality",
+      "artist": "Lost Frequencies, Janieck",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:02.294Z"
+    },
+    {
+      "id": "68DQgjdbRjLq3a97nQEam1",
+      "title": "רוני",
+      "artist": "Gazoz",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:56:02.294Z"
+    },
     {
       "id": "4OiJyTSdbVnET1lCCxTHRA",
       "title": "הפינאלי",
