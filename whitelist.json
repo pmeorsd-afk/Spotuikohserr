@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15410,
-  "last_updated": "2026-12-31T04:35:33.117Z",
+  "version": 15412,
+  "last_updated": "2026-12-31T04:35:38.500Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:oBiSxJBv77c",
+      "title": "הכוכב הבא של ישראל לאירוויזיון 2027 - האודישן של עילאי אלמקייס",
+      "artist": "קשת 12 - הטלוויזיה של הישראלים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:38.500Z"
+    },
+    {
+      "id": "youtube:UTuJ8G-aZxI",
+      "title": "הכוכב הבא של ישראל לאירוויזיון 2027 - האודישן של יעל אלבו",
+      "artist": "קשת 12 - הטלוויזיה של הישראלים",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:35:38.500Z"
+    },
     {
       "id": "1YzIwbA0ILJAunk8T9cJ01",
       "title": "אלף גלגולים",
