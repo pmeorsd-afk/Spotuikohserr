@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15505,
-  "last_updated": "2026-12-31T12:21:12.843Z",
+  "version": 15506,
+  "last_updated": "2026-12-31T12:21:23.582Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1n0kUPcJvSn0gamSmeSX4k",
+      "title": "Hole in the Hawthorn",
+      "artist": "Paul Alan Morris",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:21:23.582Z"
+    },
     {
       "id": "youtube:ePIBRs2zv3E",
       "title": "RTVT - Hershy Weinberger, Shmueli Ungar, Neriya Amar | ראטעוועט! (חנוכה 2026)",
