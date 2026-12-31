@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15474,
-  "last_updated": "2026-12-31T08:10:50.769Z",
+  "version": 15476,
+  "last_updated": "2026-12-31T08:10:55.319Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "4yI7z3Qd7n53y42T3sk0dK",
+      "title": "New Heart",
+      "artist": "Crash Adams",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:55.319Z"
+    },
+    {
+      "id": "0V7oLs7j1j1kucu67TkVmr",
+      "title": "Heaven",
+      "artist": "DJ Sammy, Yanou, Do",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:10:55.319Z"
+    },
     {
       "id": "16EQYNtNVeWAuFHMLj1Zz2",
       "title": "9 ממ אין עוד מלבדו",
