@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15420,
-  "last_updated": "2026-12-31T04:36:12.403Z",
+  "version": 15421,
+  "last_updated": "2026-12-31T04:36:17.892Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6uK2o2kfTYW2DFtswAM92x",
+      "title": "Washed Away",
+      "artist": "Melatonin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T04:36:17.892Z"
+    },
     {
       "id": "7J7Ll5ZAaM9nznlhXzRSTe",
       "title": "טניה",
