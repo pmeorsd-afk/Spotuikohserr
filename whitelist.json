@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15623,
-  "last_updated": "2026-12-31T16:57:04.625Z",
+  "version": 15626,
+  "last_updated": "2026-12-31T16:57:09.302Z",
   "artists": [
     {
       "id": "6eSawnmW8O4mMNvsuFjWu2",
@@ -7393,6 +7393,33 @@
     }
   ],
   "tracks": [
+    {
+      "id": "56S8kuc7u0Dz687OAOca6Z",
+      "title": "Dez Mil Razões",
+      "artist": "Adryan Ribeiro",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:09.302Z"
+    },
+    {
+      "id": "4pMOarIfVwlmLXad8s6C8n",
+      "title": "Paper Whales",
+      "artist": "Alan Gogoll",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:09.302Z"
+    },
+    {
+      "id": "1KkXRYv2YXv8MQt3o1yoLU",
+      "title": "פרח - Live",
+      "artist": "Yehuda Poliker",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:57:09.302Z"
+    },
     {
       "id": "0JIgdimf3fNuGV6U6txnQf",
       "title": "מי אני",
