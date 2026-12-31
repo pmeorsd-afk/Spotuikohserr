@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15583,
-  "last_updated": "2026-12-31T16:55:47.366Z",
+  "version": 15584,
+  "last_updated": "2026-12-31T16:55:51.863Z",
   "artists": [
     {
       "id": "40Ba3QmJk8yQWUimbFBIGT",
@@ -7382,6 +7382,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:SdVcy-BxFuQ",
+      "title": "This Is How",
+      "artist": "זושא",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T16:55:51.863Z"
+    },
     {
       "id": "youtube:vyrlR-c_y70",
       "title": "Ishay Ribo - Tehilatecha Ba'rabim Cover | ישי ריבו -  תהילתך ברבים_קאבר נחום ביטון_נריה עמר 2026",
