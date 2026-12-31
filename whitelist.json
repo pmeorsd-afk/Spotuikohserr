@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15480,
-  "last_updated": "2026-12-31T12:20:20.553Z",
+  "version": 15481,
+  "last_updated": "2026-12-31T12:20:25.506Z",
   "artists": [
     {
       "id": "1klqMUTZRvt0MUFzWFkGWu",
@@ -7294,6 +7294,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "youtube:82KsU9o7GcA",
+      "title": "מחר",
+      "artist": "אודי דמארי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:20:25.506Z"
+    },
     {
       "id": "0l2QvrbpFqgcfiJH9hLW9U",
       "title": "Like a Prayer - Afro House",
