@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15443,
-  "last_updated": "2026-12-31T08:09:34.255Z",
+  "version": 15448,
+  "last_updated": "2026-12-31T08:09:38.713Z",
   "artists": [
     {
       "id": "4hP9phvfxIsZP0xVKgVpRu",
@@ -7272,6 +7272,51 @@
     }
   ],
   "tracks": [
+    {
+      "id": "08A6jtkE54rRzKBCd5CKNK",
+      "title": "חתול במגפיים",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:38.713Z"
+    },
+    {
+      "id": "3980JqciZeYRrwvqGkBNHb",
+      "title": "פינוקיו",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:38.713Z"
+    },
+    {
+      "id": "3ZZSRdovtY8611TqadIbo9",
+      "title": "נסיך צפרדע",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:38.713Z"
+    },
+    {
+      "id": "5wSotzcPVMOHCmDZO18mo8",
+      "title": "שלגיה ושבעת הגמדים",
+      "artist": "Nurit Hirsh",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:38.713Z"
+    },
+    {
+      "id": "3Gf5nttwcX9aaSQXRWidEZ",
+      "title": "Ride Wit Me",
+      "artist": "Nelly, City Spud",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T08:09:38.713Z"
+    },
     {
       "id": "6Eq716u4loQ2INs3Zfo5uE",
       "title": "Here Main Kind",
