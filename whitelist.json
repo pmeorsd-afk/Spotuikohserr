@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15498,
-  "last_updated": "2026-12-31T12:20:56.679Z",
+  "version": 15499,
+  "last_updated": "2026-12-31T12:21:01.402Z",
   "artists": [
     {
       "id": "6YvMcYjiFBmoPwPIm6Zp4N",
@@ -7360,6 +7360,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5jeYCC0FJ3JGMIUPYhFYQf",
+      "title": "מחרוזת יוסף הצדיק",
+      "artist": "Various Artists, סיני תור, מרדכי יצהר, הראל טל, ירמיהו פיחה, צחי קליין, יאיר כהן, יוסף ארנסטי, אליסף ניצן",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2026-12-31T12:21:01.402Z"
+    },
     {
       "id": "41GNtUM0nuTeL9qxMD9ifk",
       "title": "i don't wanna know",
