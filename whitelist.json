@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15745,
-  "last_updated": "2026-12-31T21:24:22.075Z",
+  "version": 15746,
+  "last_updated": "2027-01-01T03:55:49.631Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2xAc3c7Iiv0uQzkBf1jk00",
+      "title": "צרחות",
+      "artist": "דניאל אזולאי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:55:49.631Z"
+    },
     {
       "id": "1dX2zOGAJbcIKg5soHJ4ud",
       "title": "כל הבנות סביבי",
