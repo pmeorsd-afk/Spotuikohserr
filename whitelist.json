@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15770,
-  "last_updated": "2027-01-01T06:52:23.265Z",
+  "version": 15776,
+  "last_updated": "2027-01-01T06:52:30.572Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,60 @@
     }
   ],
   "tracks": [
+    {
+      "id": "1Bq0fxuFVwCCakT6E7aTDK",
+      "title": "סוסי פרא",
+      "artist": "Loren Peled",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
+    {
+      "id": "3FfYWqLuY1g19BmR0KIcFG",
+      "title": "Terrified",
+      "artist": "Bradley Marshall",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
+    {
+      "id": "40HdCmzghUr9KVjZh6JVUp",
+      "title": "יומולדת",
+      "artist": "Yaldey Bet Haetz, Café Shahor Hazak",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
+    {
+      "id": "1d83zcTZSVhf3IHFddyT3N",
+      "title": "דעת",
+      "artist": "Vibe Ish, Shir David Gadasi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
+    {
+      "id": "65HMf26A9vuK0gfbUZaJ8b",
+      "title": "שפוי בשבילך",
+      "artist": "ליאור נרקיס",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
+    {
+      "id": "61imD1xZwpt8a3S1xGuAYp",
+      "title": "אליך, ירושלים",
+      "artist": "Ohad Pilo",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:30.572Z"
+    },
     {
       "id": "1hPcjpGTbuN4vXzYklDkFp",
       "title": "Three Steps Ahead",
