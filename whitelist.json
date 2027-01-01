@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15781,
-  "last_updated": "2027-01-01T06:52:49.973Z",
+  "version": 15783,
+  "last_updated": "2027-01-01T06:52:54.468Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "34sWPN1U9FD1ZkRvI3shNY",
+      "title": "not friends, not enemies",
+      "artist": "Isaac Levi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:54.468Z"
+    },
+    {
+      "id": "73zCzkocfn0aboczjt1YSE",
+      "title": "Locksmith",
+      "artist": "Chanin",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:54.468Z"
+    },
     {
       "id": "0tC4UIBaGstNZiyn57kpdo",
       "title": "רוקדים כל הלילה 2",
