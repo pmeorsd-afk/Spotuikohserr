@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15766,
-  "last_updated": "2027-01-01T03:56:47.241Z",
+  "version": 15768,
+  "last_updated": "2027-01-01T06:52:18.692Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0G1RrHdBlblJD4Q6TsIr8c",
+      "title": "Story of a Warrior",
+      "artist": "John Michael Howell",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:18.692Z"
+    },
+    {
+      "id": "1NPoJrLTT8MMFFPmGK0AAh",
+      "title": "כסף ואלכוהול",
+      "artist": "דודו אהרון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:18.692Z"
+    },
     {
       "id": "youtube:5oFv1BXA9E4",
       "title": "שיר חייל (Live)",
