@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15763,
-  "last_updated": "2027-01-01T03:56:38.478Z",
+  "version": 15765,
+  "last_updated": "2027-01-01T03:56:42.765Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "6TymkOrjVLXAwB4vpqlm1I",
+      "title": "Ты не моя пара",
+      "artist": "Dima Bilan, Mari Kraimbrery",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:42.765Z"
+    },
+    {
+      "id": "3runnm7eT71GCu8AwyeMtB",
+      "title": "Сладко",
+      "artist": "SEREBRO",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:42.765Z"
+    },
     {
       "id": "2erwvnNpf1mIyC0M6F7KDg",
       "title": "Луна не знает пути",
