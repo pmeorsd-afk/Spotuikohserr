@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15751,
-  "last_updated": "2027-01-01T03:56:17.809Z",
+  "version": 15752,
+  "last_updated": "2027-01-01T03:56:22.410Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "02tPY07ryLMVhgXgnQboYJ",
+      "title": "תחת שמי ים התיכון - Live",
+      "artist": "Shlomo Artzi",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:22.410Z"
+    },
     {
       "id": "youtube:k1y2k-1IRPU",
       "title": "שני ילדים - רועי מזוז (Prod. by Guyku)",
