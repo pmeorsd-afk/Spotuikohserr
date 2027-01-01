@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15746,
-  "last_updated": "2027-01-01T03:55:49.631Z",
+  "version": 15748,
+  "last_updated": "2027-01-01T03:55:54.466Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5JG515SKevi2aEWz9qCNAc",
+      "title": "מקום ראשון שלי",
+      "artist": "יהונתן שתיוי",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:55:54.466Z"
+    },
+    {
+      "id": "4bkutqoI9tnQ8KBj95iprf",
+      "title": "שטן בקלאס",
+      "artist": "אושר ביטון",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:55:54.466Z"
+    },
     {
       "id": "2xAc3c7Iiv0uQzkBf1jk00",
       "title": "צרחות",
