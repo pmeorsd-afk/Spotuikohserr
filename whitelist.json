@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15779,
-  "last_updated": "2027-01-01T06:52:44.843Z",
+  "version": 15781,
+  "last_updated": "2027-01-01T06:52:49.973Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "0tC4UIBaGstNZiyn57kpdo",
+      "title": "רוקדים כל הלילה 2",
+      "artist": "Gangshmang",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:49.973Z"
+    },
+    {
+      "id": "5GT2wEvbynl0BCvR4BtNNH",
+      "title": "אולי הכל בראש",
+      "artist": "Shahar Hadad",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T06:52:49.973Z"
+    },
     {
       "id": "28NKbOSwvuz7b4vmwL5qL1",
       "title": "באה לי טוב",
