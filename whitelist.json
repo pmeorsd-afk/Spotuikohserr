@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15748,
-  "last_updated": "2027-01-01T03:55:54.466Z",
+  "version": 15749,
+  "last_updated": "2027-01-01T03:56:02.138Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,15 @@
     }
   ],
   "tracks": [
+    {
+      "id": "5sk2XfO4gbx3F6EL9eLrGr",
+      "title": "Uvnei",
+      "artist": "Waterbury Mesivta, EKEV",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:02.138Z"
+    },
     {
       "id": "5JG515SKevi2aEWz9qCNAc",
       "title": "מקום ראשון שלי",
