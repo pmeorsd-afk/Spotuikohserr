@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": 15761,
-  "last_updated": "2027-01-01T03:56:33.936Z",
+  "version": 15763,
+  "last_updated": "2027-01-01T03:56:38.478Z",
   "artists": [
     {
       "id": "4nR2zKLcgVo5s4hhCCQe26",
@@ -7404,6 +7404,24 @@
     }
   ],
   "tracks": [
+    {
+      "id": "2erwvnNpf1mIyC0M6F7KDg",
+      "title": "Луна не знает пути",
+      "artist": "Тайпан, Agunda",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:38.478Z"
+    },
+    {
+      "id": "35ZAtVfPjFwdKjpTLCxnuz",
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "status": "approved",
+      "prev_status": "none",
+      "notes": "approved via telegram",
+      "updated_at": "2027-01-01T03:56:38.478Z"
+    },
     {
       "id": "1dEpbFXDk6sm3vhBQzAgdR",
       "title": "La vie en rose",
